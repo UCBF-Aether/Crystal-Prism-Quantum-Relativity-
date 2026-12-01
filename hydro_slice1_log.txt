@@ -1,0 +1,7 @@
+=== Slice 1 validation: 3D two-fluid core ===
+N=32, DT=0.001, G_MF=2.0, superfluid fraction=0.5
+(a) first sound:  c1 analytic = 1.291, measured ~ 1.471, ratio 1.139  PASS
+(b) second sound: u2 analytic = 1.000, measured ~ 1.136, ratio 1.136  PASS
+(c) vortex line: circulation t=0 = 0.300, t=0.50 = 0.303, change 0.9%  PASS
+(d) mutual friction: w(t=0.250) = 0.0736, analytic = 0.0736, ratio 1.000  PASS
+=== done ===

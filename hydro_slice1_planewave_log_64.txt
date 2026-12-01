@@ -1,0 +1,4 @@
+=== plane-wave sound speeds at N=64 ===
+first sound plane wave: c1 analytic = 1.291, measured = 1.285, ratio 0.996  PASS
+second sound plane wave: NO PERIOD FOUND (crossings=1)
+=== done ===

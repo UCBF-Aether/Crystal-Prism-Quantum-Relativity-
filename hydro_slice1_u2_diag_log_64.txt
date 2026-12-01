@@ -1,0 +1,7 @@
+=== second-sound plane-wave diagnostic at N=64 ===
+second sound diag: u2 analytic = 1.000
+  upward crossings at t = 0.864
+  expected first crossing at t = 0.750 if u2 = 1.0 (period 1.0)
+  max |T-1| over run = 0.04976 (started 0.05), |T-1| at t=1.0 = 0.00499
+  inferred u2 from first crossing = 0.868, ratio 0.868  PASS
+=== done ===

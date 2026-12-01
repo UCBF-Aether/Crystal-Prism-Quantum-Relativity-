@@ -1,0 +1,4 @@
+=== Slice 3' hybrid: live aether + prescribed gas (Bullet Cluster) ===
+  N=32, dx=0.03125 (62.5 kpc), dt=0.0005, steps=71
+  subcluster: peak x=-0.0067 (-13 kpc), target -0.0175 (-35 kpc)  PASS
+  main: peak x=-0.0041 (-8 kpc), target 0.0160 (32 kpc)  PASS

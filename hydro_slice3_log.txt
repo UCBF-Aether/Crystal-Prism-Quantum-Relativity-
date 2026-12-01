@@ -1,0 +1,12 @@
+Bullet Cluster hydro run: N=32, L=1.0, dx=0.03125, dt=0.0005, steps=107
+  t from -0.0178 to 0.0356 code units (1.0 = 4217 Myr)
+  V_REL=10.13 (4700 km/s), box = 2 Mpc, dx = 62.5 kpc
+  t=-0.0053 (-22 Myr)  sub BCG x=-0.054
+  t=0.0072 (30 Myr)  sub BCG x=0.073
+  t=0.0197 (83 Myr)  sub BCG x=0.200
+  t=0.0322 (136 Myr)  sub BCG x=0.326
+=== Bullet Cluster hydro result (t = 0.0356, 150 Myr after closest approach) ===
+  subcluster peak: x=NaN, BCG x=0.3606, offset=NaN code units (NaN kpc), target -0.0175 (-35 kpc)
+  main peak:       x=NaN, BCG x=0.0000, offset=NaN code units (NaN kpc), target -0.016 (-32 kpc)
+  sub within 50 kpc of target: FAIL
+  main within 50 kpc of target: FAIL

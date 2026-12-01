@@ -1,0 +1,6 @@
+=== Slice 2 validation: gravity + gas + stars + pinning ===
+N=32, G=1.0, C_PIN=1.0
+(a) Poisson residual: max|lap(Phi) - 4piG(rho-mean)| / max|4piG(rho-mean)| = 0.0147  PASS
+(b) Sod: shock x = 0.188 (analytic 0.185), post-shock rho = 0.228 (analytic 0.230)  PASS
+(c) pinning: mean vsx dense = 0.1095, diffuse = 0.4553, ratio = 4.16  PASS
+=== done ===
