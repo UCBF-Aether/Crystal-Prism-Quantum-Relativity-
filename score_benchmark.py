@@ -193,6 +193,23 @@ register_law('rar', 0, predict_fn=rar_pred)
 
 
 # ---- test-set loading ----
+def _testset_files(path):
+    """Resolve a test-set path to the file(s) to read. A missing file
+    falls back to its uploaded parts (<base>_partN.csv in the same
+    directory): oos.csv is 12 MB, over the GitHub upload size limit,
+    so it ships split as oos_part1..4.csv and the scorer reassembles
+    it here. Parts are split by galaxy, so no galaxy's points are
+    divided; aggregation by (galaxy, survey) below is identical
+    either way."""
+    if os.path.exists(path):
+        return [path]
+    base, ext = os.path.splitext(path)
+    parts = sorted(glob.glob(base + '_part*' + ext))
+    if parts:
+        return parts
+    return [path]
+
+
 def load_testset(path):
     """Long-format test-set CSV -> list of galaxy dicts (sorted by
     (survey, name), points sorted by R).
@@ -203,22 +220,23 @@ def load_testset(path):
     THINGS-oos-extra entry; NGC1385 is PHANGS and PROBES). They are
     distinct measurements and must stay distinct entries."""
     gals = {}
-    with open(path) as f:
-        for r in csv.DictReader(f):
-            key = (r['galaxy'], r['survey'])
-            g = gals.setdefault(key, {
-                'galaxy': r['galaxy'], 'survey': r['survey'],
-                'RHI': fnum(r['RHI']), 'Rdisk': fnum(r['Rdisk']),
-                'gasfrac': fnum(r['gasfrac']), 'MHI': fnum(r['MHI']),
-                'L36': fnum(r['L36']), 'Mbar': fnum(r['Mbar']),
-                'rhi_estimated': r.get('rhi_estimated', '0') == '1',
-                'vf_source': r.get('vf_source', 'percentile'),
-                'vbar_kind': r.get('vbar_kind', ''),
-                'inc_deg': fnum(r.get('inc_deg', '')),
-                'extra': r.get('extra', '0') == '1',
-                '_pts': []})
-            g['_pts'].append((fnum(r['R_kpc']), fnum(r['Vobs']),
-                              fnum(r['Vbar'])))
+    for fpath in _testset_files(path):
+        with open(fpath) as f:
+            for r in csv.DictReader(f):
+                key = (r['galaxy'], r['survey'])
+                g = gals.setdefault(key, {
+                    'galaxy': r['galaxy'], 'survey': r['survey'],
+                    'RHI': fnum(r['RHI']), 'Rdisk': fnum(r['Rdisk']),
+                    'gasfrac': fnum(r['gasfrac']), 'MHI': fnum(r['MHI']),
+                    'L36': fnum(r['L36']), 'Mbar': fnum(r['Mbar']),
+                    'rhi_estimated': r.get('rhi_estimated', '0') == '1',
+                    'vf_source': r.get('vf_source', 'percentile'),
+                    'vbar_kind': r.get('vbar_kind', ''),
+                    'inc_deg': fnum(r.get('inc_deg', '')),
+                    'extra': r.get('extra', '0') == '1',
+                    '_pts': []})
+                g['_pts'].append((fnum(r['R_kpc']), fnum(r['Vobs']),
+                                  fnum(r['Vbar'])))
     out = []
     for key in sorted(gals):
         g = gals[key]

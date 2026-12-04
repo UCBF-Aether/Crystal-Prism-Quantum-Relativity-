@@ -29,7 +29,7 @@ and the Gas Law inputs where available.
 | file | galaxies | points | what it is |
 |---|---|---|---|
 | `sparc171.csv` | 171 | 3,346 | SPARC, in-sample. The Gas Law was fit here. 4 of the 175 SPARC galaxies (D512-2, D564-8, D631-7, NGC5907) are excluded: RHI <= 0, so the Gas Law cannot score them. |
-| `oos.csv` | 1,700 | 96,542 | Out-of-sample pool: PROBES, GHASP, WALLABY, PHANGS, THINGS, LITTLE THINGS. 1,588 in-pool + 112 `extra=1` cross-check galaxies (see below). |
+| `oos.csv` | 1,700 | 96,542 | Out-of-sample pool: PROBES, GHASP, WALLABY, PHANGS, THINGS, LITTLE THINGS. 1,588 in-pool + 112 `extra=1` cross-check galaxies (see below). On GitHub this file ships split as `oos_part1.csv` … `oos_part4.csv` (12 MB, over the upload size limit); `score_benchmark.py` reassembles the parts automatically when `oos.csv` is absent. `build_testsets.py` still builds the single `oos.csv` locally. |
 | `apertif333.csv` | 333 | 1,627 | Apertif AWES (Haubner et al. 2026, A&A 714, A250). 235 of the 568 Apertif curves have no L36/Rdisk and are unscored. |
 | `wallaby188.csv` | 188 | 1,335 | WALLABY combined: 145 from the coverage-expansion pool + 43 extras from the Unified HI Rotation Curve Corpus v7.3. |
 
