@@ -1,0 +1,8162 @@
+[
+ {
+  "root": [
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "adj",
+  "colour_weight": [
+   2,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "gluon"
+ },
+ {
+  "root": [
+   1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "adj",
+  "colour_weight": [
+   -2,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "gluon"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "adj",
+  "colour_weight": [
+   1,
+   -2
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "gluon"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "adj",
+  "colour_weight": [
+   -1,
+   2
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "gluon"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.3764,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.3249,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.3249,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.3764,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "adj",
+  "colour_weight": [
+   1,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "gluon"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.7435,
+  "colour": "adj",
+  "colour_weight": [
+   -1,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "gluon"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.3764,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.3249,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.3249,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.3764,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.0,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.3764,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 0.3249,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 0.3249,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.3764,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.5257,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   2,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   -1,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   2
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   1,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -2
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -2,
+   1,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -2,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   0,
+   -2,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   -2,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   2,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   0,
+   2,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.0,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.0,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   -1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.0,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.0,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   1,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   -1,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -2
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   2
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   1,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   2,
+   0
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   2
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -2
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.0,
+   0.0
+  ],
+  "shell_r": 1.203,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": null,
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -2,
+   0
+  ],
+  "role": "d4-boson"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   1,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   0.0,
+   -1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   -1,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   -1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -1.0,
+   -1.0
+  ],
+  "shell_r": 0.8507,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8c",
+  "d4_labels": [
+   0,
+   0,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3",
+  "colour_weight": [
+   1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   1,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   0,
+   -1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   0,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "1",
+  "colour_weight": [
+   0,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "lepton"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3",
+  "colour_weight": [
+   -1,
+   1
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "quark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   0,
+   -1,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   1,
+   -1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   -1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   -1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.2814,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   1,
+   0,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   0,
+   0,
+   1,
+   -1
+  ],
+  "d2a_labels": [
+   0,
+   -1
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  "shell_r": 0.7255,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   1,
+   0
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   1,
+   0,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  "shell_r": 0.9867,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8a",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   1
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   0,
+   -1
+  ],
+  "role": "antiquark"
+ },
+ {
+  "root": [
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  "shell_r": 1.192,
+  "colour": "3b",
+  "colour_weight": [
+   -1,
+   0
+  ],
+  "generation": "8b",
+  "d4_labels": [
+   -1,
+   0,
+   1,
+   0
+  ],
+  "d2a_labels": [
+   -1,
+   0
+  ],
+  "d2b_labels": [
+   -1,
+   0
+  ],
+  "role": "antiquark"
+ }
+]
