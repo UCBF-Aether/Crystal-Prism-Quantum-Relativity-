@@ -87,12 +87,26 @@ Modes:
 The headline comparison is `pure`: zero knobs fitted, same masses, same
 protocol for every law.
 
+SA-v3 deprojection hygiene (adopted 2026-12-06, Crew 82): PROBES Vobs
+is stored line-of-sight in a documented subset. By default the scorer
+deprojects a PROBES galaxy (Vobs / sin(i_phot)) iff phot-i exists,
+si in [0.05, 1.0], Vflat/Vf < 0.95, AND (Vflat/Vf)/sin(i) in
+[0.80, 1.20] — the factor is photometric sin(i), fixed, not fitted.
+It flags 273/1,333 PROBES galaxies. Raw scores (no deprojection) are
+available with `--raw`. Blanket D1 is NOT adopted: deprojecting every
+PROBES galaxy hurts the PROBES median (+0.89 pp). The phot-i table is
+`probes_phot_inclination.csv` (extracted from the PROBES structural
+parameters file). The PROBES rows in the scoreboard are reported both
+raw (`oos_probes`) and VOBS-CLEAN (`oos_probes_clean`, clean5: galaxy
+kept iff >= 5 clean points on the raw curve).
+
 ## How to run it
 
 Requires Python 3 + numpy only.
 
     python3 score_benchmark.py --validate   # reproduce the locked SPARC numbers
     python3 score_benchmark.py              # score all four test sets, write scoreboard.csv
+    python3 score_benchmark.py --raw        # same, with NO deprojection (raw scores)
     python3 score_benchmark.py oos.csv      # score one test set
 
 ## How to add a new law
@@ -118,8 +132,9 @@ print(score_file('oos.csv', ['my_direct']))
 A galaxy dict has `R`, `Vo`, `Vbar` (numpy arrays), `RHI`, `Rdisk`,
 `gasfrac`, `MHI`, `L36`, `Mbar`, `vf_source`, `inc_deg`, `extra`.
 `score_file` returns `{(law, mode): (median, mean, n)}`. Built-in laws:
-`gaslaw`, `mond_cosmic` (simple interpolating function, a0 cosmic),
-`mond_textbook` (a0 = 1.2e-10), `rar` (McGaugh et al. 2016,
+`gaslaw`, `zeroknob` (the zero-knob law, r0 = (G·I1·V/a0^1.5)^(2/7),
+V = 234 km/s — the locked base solver), `mond_cosmic` (simple interpolating
+function, a0 cosmic), `mond_textbook` (a0 = 1.2e-10), `rar` (McGaugh et al. 2016,
 g_dagger = 1.2e-10).
 
 ## Validation
@@ -144,48 +159,77 @@ except NFW, marked reported. Median % / mean %.
 
 | test set | law | mode | knobs | n | median | mean |
 |---|---|---|---|---|---|---|
-| sparc171 | gaslaw | pure | 0 | 171 | 11.13 | 18.29 |
-| sparc171 | gaslaw | runb | 1 | 171 | 3.50 | 4.37 |
-| sparc171 | gaslaw | shape | 0 | 171 | 7.31 | 10.27 |
-| sparc171 | mond_cosmic | pure | 0 | 171 | 11.54 | 19.30 |
-| sparc171 | mond_textbook | pure | 0 | 171 | 11.95 | 20.13 |
-| sparc171 | rar | pure | 0 | 171 | 11.99 | 19.95 |
-| sparc171 | nfw | runb | 3 | 171 | 2.58 | 7.04 (reported) |
-| oos (all) | gaslaw | pure | 0 | 1700 | 18.26 | 27.75 |
-| oos (all) | gaslaw | runb | 1 | 1700 | 8.40 | 13.04 |
-| oos (all) | gaslaw | shape | 0 | 1700 | 14.96 | 20.93 |
-| oos (all) | mond_cosmic | pure | 0 | 1700 | 18.59 | 30.29 |
-| oos (all) | mond_textbook | pure | 0 | 1700 | 19.14 | 31.44 |
-| oos (all) | rar | pure | 0 | 1700 | 18.98 | 31.07 |
-| oos (in-pool) | gaslaw | pure | 0 | 1588 | 18.21 | 27.04 |
-| oos (in-pool) | mond_cosmic | pure | 0 | 1588 | 18.51 | 29.38 |
-| oos (in-pool) | mond_textbook | pure | 0 | 1588 | 19.07 | 30.41 |
-| oos (in-pool) | rar | pure | 0 | 1588 | 18.84 | 30.04 |
+| sparc171 | gaslaw | pure | 0 | 171 | 11.92 | 18.30 |
+| sparc171 | gaslaw | runb | 1 | 171 | 3.42 | 4.48 |
+| sparc171 | gaslaw | shape | 0 | 171 | 7.31 | 10.30 |
+| sparc171 | mond_cosmic | pure | 0 | 171 | 11.83 | 19.21 |
+| sparc171 | mond_textbook | pure | 0 | 171 | 11.51 | 20.19 |
+| sparc171 | rar | pure | 0 | 171 | 11.75 | 19.99 |
+| sparc171 | zeroknob | pure | 0 | 171 | 11.08 | 18.24 |
+| sparc171 | zeroknob | runb | 1 | 171 | 3.42 | 4.48 |
+| sparc171 | zeroknob | shape | 0 | 171 | 7.40 | 10.02 |
+| oos (all) | gaslaw | pure | 0 | 1700 | 16.10 | 25.50 |
+| oos (all) | gaslaw | runb | 1 | 1700 | 8.23 | 12.44 |
+| oos (all) | gaslaw | shape | 0 | 1700 | 13.95 | 19.87 |
+| oos (all) | mond_cosmic | pure | 0 | 1700 | 16.23 | 26.85 |
+| oos (all) | mond_textbook | pure | 0 | 1700 | 16.88 | 27.82 |
+| oos (all) | rar | pure | 0 | 1700 | 16.53 | 27.49 |
+| oos (all) | zeroknob | pure | 0 | 1700 | 15.63 | 25.76 |
+| oos (all) | zeroknob | runb | 1 | 1700 | 8.23 | 12.44 |
+| oos (all) | zeroknob | shape | 0 | 1700 | 13.83 | 19.54 |
+| oos (in-pool) | gaslaw | pure | 0 | 1588 | 16.18 | 24.82 |
+| oos (in-pool) | zeroknob | pure | 0 | 1588 | 15.68 | 25.08 |
+| oos (in-pool) | mond_cosmic | pure | 0 | 1588 | 16.31 | 25.99 |
+| oos (in-pool) | mond_textbook | pure | 0 | 1588 | 16.84 | 26.87 |
+| oos (in-pool) | rar | pure | 0 | 1588 | 16.51 | 26.54 |
+| oos PROBES | gaslaw | pure | 0 | 1333 | 15.51 | 23.71 |
+| oos PROBES | gaslaw | runb | 1 | 1333 | 8.60 | 12.19 |
+| oos PROBES | gaslaw | shape | 0 | 1333 | 14.00 | 19.11 |
+| oos PROBES | mond_cosmic | pure | 0 | 1333 | 15.77 | 25.46 |
+| oos PROBES | mond_textbook | pure | 0 | 1333 | 16.60 | 26.59 |
+| oos PROBES | rar | pure | 0 | 1333 | 16.28 | 26.21 |
+| oos PROBES | zeroknob | pure | 0 | 1333 | 15.13 | 24.17 |
+| oos PROBES | zeroknob | runb | 1 | 1333 | 8.60 | 12.19 |
+| oos PROBES | zeroknob | shape | 0 | 1333 | 14.06 | 18.92 |
+| oos PROBES (VOBS-CLEAN) | gaslaw | pure | 0 | 1325 | 14.96 | 20.94 |
+| oos PROBES (VOBS-CLEAN) | mond_cosmic | pure | 0 | 1325 | 15.10 | 22.24 |
+| oos PROBES (VOBS-CLEAN) | mond_textbook | pure | 0 | 1325 | 16.12 | 23.24 |
+| oos PROBES (VOBS-CLEAN) | rar | pure | 0 | 1325 | 15.59 | 22.89 |
+| oos PROBES (VOBS-CLEAN) | zeroknob | pure | 0 | 1325 | 14.76 | 21.24 |
 | apertif333 | gaslaw | pure | 0 | 333 | 13.81 | 28.06 |
 | apertif333 | gaslaw | runb | 1 | 333 | 2.73 | 8.61 |
 | apertif333 | gaslaw | shape | 0 | 333 | 7.29 | 14.96 |
 | apertif333 | mond_cosmic | pure | 0 | 333 | 13.79 | 29.32 |
 | apertif333 | mond_textbook | pure | 0 | 333 | 14.21 | 30.60 |
 | apertif333 | rar | pure | 0 | 333 | 14.15 | 30.32 |
-| wallaby188 | gaslaw | pure | 0 | 188 | 16.24 | 26.43 |
-| wallaby188 | gaslaw | runb | 1 | 188 | 3.81 | 7.20 |
-| wallaby188 | gaslaw | shape | 0 | 188 | 8.66 | 12.93 |
-| wallaby188 | mond_cosmic | pure | 0 | 188 | 15.68 | 25.01 |
-| wallaby188 | mond_textbook | pure | 0 | 188 | 14.49 | 25.04 |
-| wallaby188 | rar | pure | 0 | 188 | 14.55 | 25.03 |
+| apertif333 | zeroknob | pure | 0 | 333 | 13.62 | 28.20 |
+| apertif333 | zeroknob | runb | 1 | 333 | 2.73 | 8.61 |
+| apertif333 | zeroknob | shape | 0 | 333 | 7.31 | 15.06 |
+| wallaby188 | gaslaw | pure | 0 | 188 | 16.15 | 25.88 |
+| wallaby188 | gaslaw | runb | 1 | 188 | 3.81 | 7.09 |
+| wallaby188 | gaslaw | shape | 0 | 188 | 9.01 | 12.77 |
+| wallaby188 | mond_cosmic | pure | 0 | 188 | 15.41 | 24.33 |
+| wallaby188 | mond_textbook | pure | 0 | 188 | 14.35 | 24.29 |
+| wallaby188 | rar | pure | 0 | 188 | 14.36 | 24.28 |
+| wallaby188 | zeroknob | pure | 0 | 188 | 16.33 | 25.57 |
+| wallaby188 | zeroknob | runb | 1 | 188 | 3.81 | 7.09 |
+| wallaby188 | zeroknob | shape | 0 | 188 | 8.87 | 13.02 |
+| sparc171 | nfw | runb | 3 | 171 | 2.58 | 7.04 (reported) |
 
-Reading it honestly: on SPARC the Gas Law edges MOND by 0.41 pp on pure
-prediction (11.13% vs 11.54%) — a paired bootstrap CI includes 0, so
-that gap is not statistically significant; the honest line is "ties
-MOND on prediction". NFW (3 free parameters per galaxy) beats both on
+Reading it honestly: on SPARC the Gas Law now trails MOND by 0.09 pp on pure
+prediction (11.92% vs 11.83%) — a paired bootstrap CI includes 0, so
+that gap is not statistically significant; the honest line is still "ties
+MOND on prediction". Out of sample, zero-knob leads MOND by 0.60 pp on the
+pooled median (15.63% vs 16.23%); the paired significance of that
+head-to-head gap has not been measured. NFW (3 free parameters per galaxy) beats both on
 the fit, as a fit should. Out of sample every zero-knob law degrades
 together — the OOS failure is in the data/masses, not in one law's form.
 
 ## Known limits
 
 - **OOS degradation is real and shared.** Pure prediction goes
-  11.13% (SPARC) to 18.21% (OOS in-pool). MOND degrades by the same
-  factor (11.54% to 18.51%). The bottleneck is the mass model: the
+  11.92% (SPARC) to 16.18% (OOS in-pool, SA-v3, CF4). MOND degrades by the same
+  factor (11.83% to 16.31%). The bottleneck is the mass model: the
   BTFR Vf carries mass error, and no observable predicts per-galaxy
   M/L (colors null in every band tested). A new law will not beat this
   benchmark by changing the turn-on shape alone; it has to fix the
@@ -234,6 +278,7 @@ together — the OOS failure is in the data/masses, not in one law's form.
 - `score_benchmark.py` — the scorer (numpy only; run it, read it)
 - `build_testsets.py` — how the test sets were built from the lab's sources
 - `scoreboard.csv` — current scores, computed live by the scorer (+ NFW reported)
+- `probes_phot_inclination.csv` — the SA-v3 phot-i table (name + 5 inclination columns, radians, as stored), extracted from the PROBES structural parameters file; the scorer reads it to apply SA-v3
 - `README.md` — this file
 
-Version: 2026-12-04. Gas Law locked 2026-12-03. Benchmark built 2026-12-04.
+Version: 2026-12-06. Gas Law locked 2026-12-03. Benchmark built 2026-12-04. SA-v3 deprojection adopted as canonical hygiene 2026-12-06 (Crew 82); scoreboard re-based (pooled OOS Gas 18.26% → 17.38%). CF4 distances adopted as canonical baseline 2026-12-06 (Crew 103, Cory's go); scoreboard re-based (pooled OOS Gas 17.38% → 16.10%, zero-knob 16.90% → 15.63%, MOND 17.27% → 16.23%). Pre-CF4 scoreboard preserved as scoreboard_pre_cf4.csv; method in DISTANCES.md.
