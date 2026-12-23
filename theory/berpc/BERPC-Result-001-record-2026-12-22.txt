@@ -1,0 +1,63 @@
+BERPC-I RESULT 001 — E6 PROJECTION EXTREMALITY AND SHELL SELECTION
+Recorded 2026-12-22. Independently reproduced by examiner.
+
+DEFINITION
+BERPC (Brent Exceptional Root Projection Configuration):
+B = { (X_l, m_l, K(X_l)) } for l = 3..8
+X_l = projected point set, m_l = root multiplicity function,
+K(X_l) = complete graph imposed on the points (not inherited).
+371 vertices, 19,033 edges, six components, no inter-layer edges.
+Layers: E3 8pts/28, E4 20/190, E5 32/496, E6 48/1128, E7 126/7875,
+E8 137/9316. Merged roots 135 (E5 8, E6 24, E8 103).
+E8 multiplicities: 60x1, 64x2, 13x4 = 240.
+
+RESULT
+Under the fixed golden-ratio-weighted E8 icosahedral projection
+P(x) = ((x1+phi x5),(x2+phi x6),(x3+phi x7))/sqrt(2+phi),
+the selected E6 embedding (colour singlets; A2 roots (1,1,0,...),
+(-1,0,1,0,...)) occupies 35 distinct projected positions, the minimum
+among all 1,120 E6xA2 embeddings (distribution: 35 in 80, 51 in 512,
+64 in 120, 72 in 408; 45 shell signatures).
+The complete minimum-position class (80 embeddings) forms a single
+orbit under the reflection-generated subgroup preserving the
+projection's position-fiber partition (64 reflections; 9 orbits total:
+12,12,16,16,80,120,240,240,384).
+Within that orbit eight shell-occupancy signatures occur
+(12,12,12,12,12,12,4,4). The representative signature
+(4,4,0,0,12,0,24,12,0,4,12,0) over shells
+(0,.2814,.3249,.5257,.7255,.7435,.8507,.9867,1,1.192,1.203,1.3764)
+occurs 4 times; the four A2s are supported on coordinates 1,2,3.
+Shell-radii stabilizer reflection subgroup: 4 reflections, 490 orbits
+(112x1, 252x2, 126x4); representative alone in its orbit.
+Collision rule: same position iff coords 1,2,3,5,6,7 agree.
+
+STATUS
+Extremality explained by inherited Weyl symmetry. Exact shell-selection
+rarity (4/1120) not explained by shell-preserving reflection subgroup.
+Open: full shell stabilizer beyond reflection-generated subgroup
+(490 orbits could merge). Novelty of assembly not established;
+hierarchy/projections/embeddings established mathematics.
+
+FILES: ~/workspace/theory/staircase-data/ (scripts + JSON),
+reply drafts CPQR-reply-berpc-*-2026-12-22.txt in ~/workspace/theory/.
+
+CHAIN EXTREMALITY (2026-12-22 late, KURO direct, exhaustive)
+E7 in E8: positions 67 min of 120 (67x30,93x66,116x24); signature
+(4,8,2,8,24,2,24,24,8,8,12,2) count 6/120, 13 signatures.
+D5 in E6: 27 subsystems total (Weyl orbit exhaustive); positions
+17x6,19x1,27x16,34x4; unique D5 signature (4,0,0,0,0,0,24,0,0,0,12,0)
+count 1/27 = distinguished hypercharge D5 (shells 0,0.8507,1.203).
+Note: E6 roots orthogonal to one E6 root = A5 (30), not D5.
+A4 in unique D5: 16 subsystems, ALL identical signature
+(2,0,0,0,0,0,12,0,0,0,6,0), 13 positions. Forced.
+E3(A2xA1) in A4: 10 subsystems, signatures counts 6,3,1; unique
+(2,0,0,0,0,0,0,0,0,0,6,0), 7 positions.
+Scripts: staircase-data/layer_extremality.py, run_it.py,
+d5_exhaustive.py, a4_e3.py.
+
+CHAIN CLOSURE (2026-12-22 late)
+Unique E3 A2 factor supported on coordinates 5,6,7 (phi-partners of
+colour A2 coordinates 1,2,3; projection pairs x1+phi x5 etc).
+Below E3: E2 = A1xA1 / two U(1), E1 = A1 / one U(1), E0 = nothing.
+Staircase finite both ends: nothing below, E8 last finite crystal,
+E9+ infinite. Script staircase-data/chain_nested.py.

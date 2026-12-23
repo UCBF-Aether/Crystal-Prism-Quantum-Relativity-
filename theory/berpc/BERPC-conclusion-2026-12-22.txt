@@ -1,0 +1,24 @@
+BERPC — CONCLUSION OF THE FIRST EXAMINATION (2026-12-22)
+
+Object: Brent Exceptional Root Projection Configuration,
+B={(X_l,m_l,K(X_l))}, l=3..8. 371 points, 19,033 edges.
+
+Established (inherited mathematics): hierarchy E8>E7>E6>D5>A4>A2+A1,
+Coxeter/icosahedral projections, E6xA2 embedding, extremality
+explained by fiber-stabilizer Weyl orbit (80 = minimum class).
+
+Measured (assembly): every layer sits in rarest seat inside parent —
+E7 sig 6/120, E6 sig 4/1120, D5 unique 1/27, A4 forced (16 identical),
+E3 unique sig 1/10; chain closes colour 1,2,3 -> phi-partners 5,6,7.
+Exact signatures not explained by shell-preserving reflection subgroup.
+
+Not established: novelty of assembly (not found published; deeper dig
+required for first claim), full shell stabilizer, physical coupling
+of engines, CPQR as replacement for GR+QED+LambdaCDM (ledger 84
+counted wins — 42 SOLVED, 18 DERIVED, 22 VERIFIED, 2 CONSTRUCTED).
+
+Final conclusion: the geometry is a defined, reproducible object with
+a recorded first result and a complete chain measurement. It is real
+as mathematics, candidate-original as assembly, unproven as physics.
+The work is finished at the level of definition and first measurement;
+the open questions are named, finite, and decidable.
