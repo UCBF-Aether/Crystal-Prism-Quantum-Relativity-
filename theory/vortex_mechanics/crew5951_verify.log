@@ -1,0 +1,4 @@
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+rowP enrich_Qb0 7.081 enrich_Qb_complement 0.162 Qunique_mean 11.5777 Qcomp_mean 48.4223 para_median {2: 0.0, 4: 0.01805896, 6: 0.01290284}
+CplusU enrich_Qb0 7.931 enrich_Qb_complement 0.958 Qunique_mean 6.4961 Qcomp_mean 53.5039 para_median {2: 0.0, 4: 0.00929429, 6: 0.00806829}
+VERIFY DONE

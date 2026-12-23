@@ -1,0 +1,48 @@
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+w [0.276393 0.276393 0.276393 0.       0.723607 0.723607 0.723607 0.      ] Gamma [-0.447214 -0.447214 -0.447214 -1.        0.447214  0.447214  0.447214
+ -1.      ]
+M1 t 0 D5x 1.054 A2x 0.854 jointx 0.0 Efrac C/Phi/U [0.377, 0.376, 0.248]
+M1 t 0.25 D5x 1.233 A2x 1.372 jointx 0.38 Efrac C/Phi/U [0.399, 0.276, 0.325]
+M1 t 0.5 D5x 2.121 A2x 1.666 jointx 1.13 Efrac C/Phi/U [0.405, 0.192, 0.404]
+M1 t 1 D5x 5.384 A2x 2.31 jointx 1.13 Efrac C/Phi/U [0.373, 0.079, 0.548]
+M1 t 1.5 D5x 9.451 A2x 2.45 jointx 1.13 Efrac C/Phi/U [0.31, 0.028, 0.663]
+M1 t 2 D5x 13.148 A2x 2.128 jointx 1.89 Efrac C/Phi/U [0.24, 0.009, 0.752]
+M1 t 3 D5x 18.761 A2x 0.91 jointx 0.76 Efrac C/Phi/U [0.126, 0.001, 0.873]
+M1 t 5 D5x 24.227 A2x 0.084 jointx 0.0 Efrac C/Phi/U [0.026, 0.0, 0.974]
+M1 t 10 D5x 26.837 A2x 0.0 jointx 0.0 Efrac C/Phi/U [0.0, 0.0, 1.0]
+M2 amp2 [0.447214 0.447214 0.447214 1.       0.       0.       0.       1.      ] support [0, 1, 2, 3, 7]
+M2 discrete {"D5_prob": 0.0, "D5_enrich": 0.0, "A2_prob": 0.0, "A2_enrich": 0.0, "joint_prob": 0.0, "joint_count": 0, "joint_enrich_vs_indep_uniform": 0.0, "unique_D5_F_range": [5.014971864468646, 5.014971864468646], "D5_winner_counts": [[7, 12], [8, 12], [25, 4], [2, 2], [1, 2]], "rep_A2_F_range": [1.1462792833071198, 1.1462792833071198], "A2_winner_counts_top": [[916, 2], [917, 2], [919, 2], [918, 2], [921, 2]]}
+M2 gauss {'D5_prob': 0.33245, 'D5_enrich': 8.97615, 'A2_prob': 0.04235, 'A2_enrich': 11.858, 'joint_prob': 0.0019, 'joint_count': 38, 'joint_enrich_vs_indep_uniform': 14.364000000000003}
+M2 amp2_squared {'D5_prob': 0.45405, 'D5_enrich': 12.25935, 'A2_prob': 0.01965, 'A2_enrich': 5.502000000000001, 'joint_prob': 0.001, 'joint_count': 20, 'joint_enrich_vs_indep_uniform': 7.560000000000001}
+M2 sqrt_amp2 {'D5_prob': 0.2772, 'D5_enrich': 7.4844, 'A2_prob': 0.06065, 'A2_enrich': 16.982, 'joint_prob': 0.00295, 'joint_count': 59, 'joint_enrich_vs_indep_uniform': 22.302000000000003}
+M2 iso control eigs [-1. -1. -1. -1. -1.  1.  1.  1.]
+M3 table {"A+B+C+1": {"bounded_below": true, "nontrivial_global_min": false}, "A+B+C+0": {"bounded_below": true, "nontrivial_global_min": false}, "A+B+C-1": {"bounded_below": false, "nontrivial_global_min": false}, "A+B-C+1": {"bounded_below": true, "nontrivial_global_min": false}, "A+B-C+0": {"bounded_below": false, "nontrivial_global_min": false}, "A+B-C-1": {"bounded_below": false, "nontrivial_global_min": false}, "A-B+C+1": {"bounded_below": true, "nontrivial_global_min": true}, "A-B+C+0": {"bounded_below": true, "nontrivial_global_min": true}, "A-B+C-1": {"bounded_below": false, "nontrivial_global_min": false}, "A-B-C+1": {"bounded_below": true, "nontrivial_global_min": true}, "A-B-C+0": {"bounded_below": false, "nontrivial_global_min": false}, "A-B-C-1": {"bounded_below": false, "nontrivial_global_min": false}}
+M3 C+U:
+M3 alpha 0.0 D5x 0.703 A2x 0.0 jointx 0.0
+M3 alpha 0.01 D5x 0.743 A2x 0.0 jointx 0.0
+M3 alpha 0.03 D5x 0.837 A2x 0.0 jointx 0.0
+M3 alpha 0.1 D5x 1.187 A2x 0.0 jointx 0.0
+M3 alpha 0.2 D5x 2.09 A2x 0.0 jointx 0.0
+M3 alpha 0.3 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 0.5 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 1.0 D5x 0.0 A2x 0.0 jointx 0.0
+M3 rowP:
+M3 alpha 0.0 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 0.01 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 0.03 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 0.1 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 0.2 D5x 0.217 A2x 0.0 jointx 0.0
+M3 alpha 0.3 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 0.5 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 1.0 D5x 0.0 A2x 0.0 jointx 0.0
+M3 M2-direction:
+M3 alpha 0.0 D5x 1.045 A2x 0.0 jointx 0.0
+M3 alpha 0.01 D5x 1.099 A2x 0.0 jointx 0.0
+M3 alpha 0.03 D5x 1.233 A2x 0.0 jointx 0.0
+M3 alpha 0.1 D5x 1.717 A2x 0.0 jointx 0.0
+M3 alpha 0.2 D5x 2.893 A2x 0.0 jointx 0.0
+M3 alpha 0.3 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 0.5 D5x 0.0 A2x 0.0 jointx 0.0
+M3 alpha 1.0 D5x 0.0 A2x 0.0 jointx 0.0
+M4 {'F_D5_over_F_A2rep_range': [4.374999999999997, 4.374999999999997], 'amp_U_over_amp_C': 1.4953487812212205, 'amp2_U_over_amp2_C': 2.2360679774997894}
+DONE

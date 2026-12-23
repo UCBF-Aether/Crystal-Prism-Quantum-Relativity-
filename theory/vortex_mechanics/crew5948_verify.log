@@ -1,0 +1,6 @@
+closest E=104.4218 MeV ratio=204.348
+L_req/a = 281.265
+theta=0: sqrt(s)=0.000000 MeV, 2E sin(t/2)=0.000000
+theta=90: sqrt(s)=0.722662 MeV, 2E sin(t/2)=0.722662
+theta=180: sqrt(s)=1.021998 MeV, 2E sin(t/2)=1.021998
+VERIFY PASS: matches crew5948_summary.json; grade NOT SOLVED

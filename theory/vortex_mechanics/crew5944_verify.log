@@ -1,0 +1,8 @@
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+verify M1 t 1 D5x 5.623 A2x 3.15 jointx 0.0
+verify M1 t 2 D5x 13.54 A2x 2.1 jointx 0.0
+verify M1 t 5 D5x 24.395 A2x 0.28 jointx 0.0
+verify M2 gauss D5x 9.005 A2x 11.2 jointx 20.79 joint_n 11
+verify M2 discrete D5x 0.0 A2x 0.0 F_direct 5.014972 F_scores 5.014972
+verify M3 C+U alpha=0.2 D5x 1.91 A2x 0.0 jointx 0.0
+DONE

@@ -1,0 +1,35 @@
+target m_e c^2 = 0.51099895 MeV
+
+H1 identity M_sys c^2 / (2E) = sin(theta/2):
+  theta=  0 deg  ratio=0.000000
+  theta= 30 deg  ratio=0.258819
+  theta= 60 deg  ratio=0.500000
+  theta= 90 deg  ratio=0.707107
+  theta=120 deg  ratio=0.866025
+  theta=180 deg  ratio=1.000000
+  head-on threshold E_gamma = m_e c^2 = 0.510999 MeV each, total 1.021998 MeV (m_e INPUT)
+
+H2 primary E_i = hbar c/(a r_i):
+  shell  1 r=0.2814  E=  510.7540 MeV  E/(m_e c^2)=  999.521
+  shell  2 r=0.3249  E=  442.3705 MeV  E/(m_e c^2)=  865.697
+  shell  3 r=0.5257  E=  273.3996 MeV  E/(m_e c^2)=  535.030
+  shell  4 r=0.7255  E=  198.1064 MeV  E/(m_e c^2)=  387.684
+  shell  5 r=0.7435  E=  193.3103 MeV  E/(m_e c^2)=  378.299
+  shell  6 r=0.8507  E=  168.9505 MeV  E/(m_e c^2)=  330.628
+  shell  7 r=0.9867  E=  145.6635 MeV  E/(m_e c^2)=  285.056
+  shell  8 r=1.0000  E=  143.7262 MeV  E/(m_e c^2)=  281.265
+  shell  9 r=1.1920  E=  120.5756 MeV  E/(m_e c^2)=  235.961
+  shell 10 r=1.2030  E=  119.4731 MeV  E/(m_e c^2)=  233.803
+  shell 11 r=1.3764  E=  104.4218 MeV  E/(m_e c^2)=  204.348
+closest shell 11 r=1.3764 E=104.4218 MeV ratio=204.348 miss x204.35
+
+H3 diagnostics (ungraded): hbar c/a = 143.7262 MeV ratio 281.265
+  pi*hbar c/(a r_max) = 328.0508 MeV ratio 641.979
+  h c/(a r_max) = 656.1016 MeV ratio 1283.959
+L_req = hbar/(m_e c) = 3.861593e-13 m = 281.265 a = 204.348 a*r_max
+lambda_threshold = h c/(m_e c^2) = 2.426310e-12 m = 1767.2 a
+shell span r_max/r_min = 4.8913 (needed span to reach threshold from bare voxel: 281.3)
+if E fixed at closest shell, threshold angle theta_min = 0.5608 deg (any wider angle exceeds threshold; excess -> kinetic)
+
+GRADE (prereg bars): NOT SOLVED  (SOLVED needs <=1% + selection rule; PARTIAL needs ratio<=2; got x204.35)
+wrote crew5948_summary.json

@@ -1,0 +1,114 @@
+{
+ "crew": 5946,
+ "C44_Pa": 4.6205e+34,
+ "T1_rho_kg_m3": 5.140999583995744e+17,
+ "T1_sqrt(pi)fm": {
+  "a_m": 1.772453850905516e-15,
+  "k_cell_N_per_m": 8.189623018108936e+19,
+  "m_cell_kg": 2.8626771915263664e-27,
+  "m_cell_over_mp": 1.7114910548281559,
+  "omega_E_rad_s": 1.6913978202977823e+23,
+  "omega_over_c_over_a": 1.0,
+  "E_MeV": 111.32982685985617,
+  "E_over_e": 217.86701512107885,
+  "E_over_mu": 1.053680997746088,
+  "E_over_p": 0.11865410761469612,
+  "C44_cancel_check_omega_times_a_over_c": 1.0
+ },
+ "T3_sqrt(pi)fm_x_over_a": {
+  "e": 0.025227448485126584,
+  "mu": 0.36275590920946127,
+  "tau": 1.4876128059794989,
+  "p": 1.0810049460086322
+ },
+ "T5_T6_sqrt(pi)fm": {
+  "x_zp_over_a": 0.18618259280322608,
+  "quartic_corr_scale_(xzp/a)^2": 0.03466395786293189,
+  "alpha_a_hbarc_over_C44a4": 0.06932791572586378,
+  "1/alpha_a": 14.424204009741139,
+  "alpha_b_(xzp/a)^2": 0.03466395786293189,
+  "1/alpha_b": 28.848408019482278,
+  "alpha_c_sqrt_alpha_a_rhyme_only": 0.2633019478201097,
+  "1/alpha_c": 3.797921011519479,
+  "alpha_target": 0.0072973525205055605
+ },
+ "T1_sqrt(3pi/5)fm": {
+  "a_m": 1.3729368492956537e-15,
+  "k_cell_N_per_m": 6.343654712170567e+19,
+  "m_cell_kg": 1.3304521306019329e-27,
+  "m_cell_over_mp": 0.7954291623038898,
+  "omega_E_rad_s": 2.1835851966082782e+23,
+  "omega_over_c_over_a": 1.0,
+  "E_MeV": 143.7261884547927,
+  "E_over_e": 281.2651070839526,
+  "E_over_mu": 1.3602963188286044,
+  "E_over_p": 0.15318179425027356,
+  "C44_cancel_check_omega_times_a_over_c": 1.0
+ },
+ "T3_sqrt(3pi/5)fm_x_over_a": {
+  "e": 0.03700495583518435,
+  "mu": 0.5321095554773424,
+  "tau": 2.1821091505778494,
+  "p": 1.585675234189843
+ },
+ "T5_T6_sqrt(3pi/5)fm": {
+  "x_zp_over_a": 0.3103043213387101,
+  "quartic_corr_scale_(xzp/a)^2": 0.09628877184147747,
+  "alpha_a_hbarc_over_C44a4": 0.19257754368295488,
+  "1/alpha_a": 5.192713443506811,
+  "alpha_b_(xzp/a)^2": 0.09628877184147747,
+  "1/alpha_b": 10.385426887013619,
+  "alpha_c_sqrt_alpha_a_rhyme_only": 0.4388365797001828,
+  "1/alpha_c": 2.2787526069116875,
+  "alpha_target": 0.0072973525205055605
+ },
+ "T2_required_k_ratios": {
+  "mu/e": {
+   "mass_ratio": 206.768,
+   "i_fixed_mosc_r^2": 42753.005824,
+   "ii_selfconsistent_r^3": 8839953.508216832,
+   "iii_fixed_x_r": 206.768,
+   "eligible_max": 10
+  },
+  "tau/e": {
+   "mass_ratio": 3477.44,
+   "i_fixed_mosc_r^2": 12092588.9536,
+   "ii_selfconsistent_r^3": 42051252530.806786,
+   "iii_fixed_x_r": 3477.44,
+   "eligible_max": 10
+  }
+ },
+ "T2ii_implied_k_N_per_m": {
+  "e": 549031932592.599,
+  "mu": 4.853383515707836e+18,
+  "tau": 2.3083256960747647e+22,
+  "p": 3.398785231852853e+21
+ },
+ "T2ii_implied_k_over_kcell": {
+  "e": 6.703995182422644e-09,
+  "mu": 0.05926259981657288,
+  "tau": 281.85982321415565,
+  "p": 41.50111945736015
+ },
+ "T2ii_selfconsistent_mass_from_kcell_MeV": 271.0038656219434,
+ "T4_hooke_on_S7": {
+  "N": 20000,
+  "mean_V_k1": 0.5,
+  "std_V": 6.630941382031827e-17,
+  "hessian_eigenvalues_k_units": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pure_hooke_k_pos_min": "g=0 unique, no condensation, no selection"
+ },
+ "generation_springs_eligible_any_reading": false,
+ "hits_within_bars": [],
+ "verdict": "NOT SOLVED",
+ "ledger": "84 unchanged (reported, not edited)"
+}

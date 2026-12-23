@@ -1,0 +1,50 @@
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+{
+ "total2_row_range": [
+  59.99999999999997,
+  60.00000000000004
+ ],
+ "total4_row_range": [
+  35.999999999999964,
+  36.00000000000005
+ ],
+ "rowP": {
+  "D5_defect_u": 0.0,
+  "D5_defect_rank": 1,
+  "D5_defect_second": 0.2585995127625118,
+  "A2_defect_rep_rank": 125,
+  "C1_identical": true,
+  "dev_pure_D5": 0.0,
+  "dev_pure_A2": 0.0,
+  "dev_pure_joint": 0.0,
+  "dev_mixed_D5_lam0.286": 0.0,
+  "dev_mixed_D5_lam10": 0.11245,
+  "baseline_mixed_joint_lam0.286": 0.0,
+  "dev_mixed_joint_lam0.286": 0.0,
+  "pureE4_joint": 0.0,
+  "C4_mu1_D5": 0.8193
+ },
+ "CplusU": {
+  "D5_defect_u": 17.527121840165318,
+  "D5_defect_rank": 23,
+  "D5_defect_second": 16.024980499208105,
+  "A2_defect_rep_rank": 1081,
+  "C1_identical": true,
+  "dev_pure_D5": 0.20395,
+  "dev_pure_A2": 0.0211,
+  "dev_pure_joint": 0.0011,
+  "dev_mixed_D5_lam0.286": 0.2397,
+  "dev_mixed_D5_lam10": 0.258,
+  "baseline_mixed_joint_lam0.286": 0.0007,
+  "dev_mixed_joint_lam0.286": 0.00335,
+  "pureE4_joint": 0.00495,
+  "C4_mu1_D5": 0.03915
+ },
+ "Qprime_u_eigs": [
+  10.588854381999829,
+  10.588854381999829,
+  10.588854381999829
+ ],
+ "Qprime_u_defect": 0.0
+}
+DONE
