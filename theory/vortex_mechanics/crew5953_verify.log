@@ -1,0 +1,31 @@
+unique_d5 0 rep_candidates_allC [0, 1, 28, 29]
+{
+ "V1": {
+  "N": 1000,
+  "D5_enrich_E6": 0.0,
+  "A2_enrich_E6": 0.28,
+  "joint_count_E6": 0,
+  "joint_enrich_E6": 0.0,
+  "block_frac_median": {
+   "C": 0.001545981170849461,
+   "Phi": 0.499169193205523,
+   "U": 0.2499754569673344
+  }
+ },
+ "V2": {
+  "N": 1000,
+  "D5_enrich_E6": 0.054,
+  "A2_enrich_E6": 0.28,
+  "joint_count_E6": 0,
+  "joint_enrich_E6": 0.0,
+  "block_frac_median": {
+   "C": 0.0012103626010932884,
+   "Phi": 0.499247533153569,
+   "U": 0.24993572254116217
+  }
+ }
+}
+weyl_orbit_uniqueD5 27 of 27
+weyl_orbit_repA2 1120 of 1120
+e6weyl_orbit_uniqueD5 27 of 27
+e6weyl_orbit_repA2 1 of 1120

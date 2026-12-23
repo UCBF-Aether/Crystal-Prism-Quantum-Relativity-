@@ -1,0 +1,106 @@
+{
+ "crew": 5959,
+ "date": "2026-12-23",
+ "targets": {
+  "mu_e": 206.768,
+  "tau_e": 3477.44,
+  "alpha_inv": 137.036
+ },
+ "R1": {
+  "untruncated": "infinite (n in Z); eps+n*Omega are replicas of ONE Floquet state, quasienergy mod Omega",
+  "truncated_signed": {
+   "0": 1,
+   "1": 3,
+   "2": 5,
+   "3": 7
+  },
+  "paired_pm_classes_truncated": {
+   "0": 1,
+   "1": 2,
+   "2": 3,
+   "3": 4
+  },
+  "with_A2_bit_signed_Nmax1": 6,
+  "with_A2_bit_paired_Nmax1": 4,
+  "spatial_harmonics_driven_f": [
+   1,
+   2
+  ],
+  "note": "3 signed sidebands iff Nmax=1 inserted; 3 paired classes iff Nmax=2; bit multiplies to 6 signed / 4 paired at Nmax=1"
+ },
+ "R2_bessel_weights": {
+  "0.1": {
+   "w0": 0.9950093663241901,
+   "w1_each": 0.0024937565066203483,
+   "w2_each": 1.559897731391293e-06,
+   "sum_|n|<=7": 1.0000000000000002,
+   "tail_outside_|n|<=1": 3.120662569133792e-06
+  },
+  "0.3": {
+   "w0": 0.9557530779205573,
+   "w1_each": 0.02199847126065478,
+   "w2_each": 0.0001246764730655545,
+   "sum_|n|<=7": 1.0,
+   "tail_outside_|n|<=1": 0.00024997955813310657
+  },
+  "0.5": {
+   "w0": 0.8807255791026086,
+   "w1_each": 0.058694005584162164,
+   "w2_each": 0.0009366062518595972,
+   "sum_|n|<=7": 1.0,
+   "tail_outside_|n|<=1": 0.0018864097290670623
+  },
+  "1.0": {
+   "w0": 0.5855274995136641,
+   "w1_each": 0.19364451801445912,
+   "w2_each": 0.013202810849495485,
+   "sum_|n|<=7": 0.9999999999999823,
+   "tail_outside_|n|<=1": 0.027183464457417594
+  }
+ },
+ "R2_note": "a>0: J_n(a)!=0 generically all n, tail>0; a=0: only n=0 (1 sideband). Exactly 3 nonzero never.",
+ "R4": {
+  "additive_tau_pred_from_mu": 412.536,
+  "additive_tau_rel_err": -0.8813679028250667,
+  "additive_mu_pred_from_tau": 1739.22,
+  "additive_mu_rel_err": 7.41145631819237,
+  "geometric_tau_pred_from_mu": 42753.005824,
+  "geometric_tau_rel_err": 11.29439065059354,
+  "observed_step_ratio_tau_mu_over_mu_e": 0.08133790672673336,
+  "bessel_linear_scan_a_0_10": {
+   "best_max_log_err": 0.6057233700051301,
+   "a_best": 0.03545,
+   "mu_e_best": 112.82907035541382,
+   "tau_e_best": 6364.532883239145,
+   "mu_rel_err": -0.45432044438494434,
+   "tau_rel_err": 0.8302351394241583,
+   "grid_hits_both_1pct": 0
+  },
+  "bessel_squared_scan_a_0_10": {
+   "best_max_log_err": 0.36815727752853805,
+   "a_best": 0.33285,
+   "mu_e_best": 143.0851795702161,
+   "tau_e_best": 5023.2868116262125,
+   "mu_rel_err": -0.3079916642313313,
+   "tau_rel_err": 0.4445358688075747,
+   "grid_hits_both_1pct": 0
+  },
+  "bessel_small_a_tau_over_mu2": 0.4999999583333292
+ },
+ "R5_alpha": {
+  "alpha": 0.0072973525205055605,
+  "n_candidates": 29,
+  "best": "depth_s0.5",
+  "best_value": 0.0078125,
+  "best_rel_err": 0.07059375000000001,
+  "any_within_1pct": false,
+  "invariance": "no alpha/charge in 5951 functional or 5954 drive equations; d(output)/d(alpha)=0 identically"
+ },
+ "bars": {
+  "exactly3_derived": false,
+  "mu_tau_1pct": false,
+  "alpha_1pct": false,
+  "grade": "PARTIAL",
+  "ledger": "84 unchanged, not edited"
+ }
+}

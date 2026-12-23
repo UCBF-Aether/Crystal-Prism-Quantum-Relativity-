@@ -1,0 +1,4 @@
+minority m=0.00 D5 7.16x A2 25.39x joint 34 42.84x repA2max 1.64e+01
+minority m=0.02 D5 5.17x A2 18.48x joint 10 12.60x repA2max 1.61e+01
+minority m=0.05 D5 4.36x A2 15.77x joint 2 2.52x repA2max 1.59e+01
+majority m=0.00 D5 4.00x A2 0.00x joint 0 0.00x repA2max 0.00e+00

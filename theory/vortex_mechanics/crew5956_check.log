@@ -1,0 +1,80 @@
+{
+ "crew": 5956,
+ "date": "2026-12-23",
+ "unique_D5": 0,
+ "T1_norm": {
+  "n_alternatives": 27,
+  "per_alternative_total_norm2": 27.0,
+  "superposition_total_norm2": 1.0,
+  "equal_amplitude_weight_each": 0.037037037037037035,
+  "equal_superposition_incidence_norm2": 14.999999999999996,
+  "orthogonal_would_give": 1.0
+ },
+ "T2_gram": {
+  "intersection_offdiag_min_mean_max": [
+   20,
+   21.53846153846154,
+   24
+  ],
+  "gram_offdiag_min_mean_max": [
+   0.5000000000000001,
+   0.5384615384615387,
+   0.6000000000000002
+  ],
+  "gram_eig_min_max": [
+   -3.927728048535581e-16,
+   15.000000000000009
+  ],
+  "gram_rank": 21,
+  "orthogonality_defect_mean_abs_offdiag": 0.5384615384615387
+ },
+ "T3_canon": {
+  "statistical_vacuum": "Crew123/125 v3.0/v3.1: states counted by E8, partition function/equation of state, phases; one global counting norm, no per-alternative norm on disk",
+  "supersolid": "STATUS: supersolid routes both dead 2026-12-04; primer FCC supersolid conceptual, one coherent order parameter; no candidate-sector norm",
+  "global_norm_consequence_given_5951": {
+   "Qb0_enrich_rowP": 7.32,
+   "Qb_complement_enrich_rowP": 0.139
+  },
+  "extra_axiom_needed": "superselection / decoherence-to-mixture / measurement-conditionalisation (none in canon grep: superselection 0/0, POVM 0/0)"
+ },
+ "T4_invariance": {
+  "max_abs_FoverQ2_change_under_lambda": {
+   "0.01": 2.0122792321330962e-16,
+   "0.5": 0.0,
+   "2.0": 0.0,
+   "100.0": 1.457167719820518e-16
+  },
+  "d_enrich_d_alpha": 0.0,
+  "d_enrich_d_mass_scale": 0.0,
+  "d_enrich_d_absB": 0.0,
+  "note": "sign(B) only; magnitude, rho, lambda, alpha, mass scale all free with postulate fixed"
+ },
+ "T5_generations": {
+  "classes_no_bit": 1,
+  "classes_with_A2_projection_bit": [
+   1,
+   26
+  ],
+  "n_classes_with_bit": 2,
+  "observed_ratios": {
+   "mu_e": 206.768283,
+   "tau_e": 3477.22828
+  },
+  "log_ratio_k_needed_if_ratio_exp_k": {
+   "mu_e": 5.331598760465641,
+   "tau_e": 8.153990784152397
+  },
+  "ratio_span_as_free_k_varies": "(1,inf) each; distinct k per ratio = extra inputs",
+  "alpha_observed": 0.0072973525692838015,
+  "alpha_determined": false
+ },
+ "bars": {
+  "H1_canon_implies_postulate": false,
+  "extra_axiom_exactly_identified": true,
+  "H2_generation_or_alpha_bar_met": false,
+  "H2_nogo_quantified": true,
+  "grade": "PARTIAL",
+  "solved_not_met": "postulate is new axiom (superselection/decoherence/conditionalisation), candidates non-orthogonal, B<0 input, mass/alpha/scale undetermined by invariance+degeneracy"
+ },
+ "ledger": "84 counted wins (42 SOLVED 18 DERIVED 22 VERIFIED 2 CONSTRUCTED) unchanged, not edited"
+}

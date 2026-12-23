@@ -1,0 +1,9 @@
+PASS R4 best mu
+PASS R4 best tau
+PASS R4 zero hits
+PASS R3 J_n(2.5)>0 n=3..12
+PASS R2 circulant ratios
+PASS R5 exp pred=3
+PASS R5 obs ln ratio
+PASS R1 lcm/gcd
+ALL PASS

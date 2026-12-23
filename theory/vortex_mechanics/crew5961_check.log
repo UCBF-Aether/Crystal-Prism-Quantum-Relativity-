@@ -1,0 +1,122 @@
+{
+ "R1": {
+  "classes_mod_h": {
+   "12": 12,
+   "18": 18,
+   "30": 30
+  },
+  "classes_simultaneous_mod_lcm": 180,
+  "classes_common_mod_gcd": 6,
+  "classes_mod_3_triality_quotient": 3,
+  "tower_per_mod3_sector": "infinite (n=3k+r, k in Z)",
+  "staircase_counts": {
+   "exceptional_E_only": 3,
+   "E3_to_E8": 6,
+   "all_exceptional_G2F4E6E7E8": 5
+  },
+  "exponent_counts_ranks": [
+   6,
+   7,
+   8
+  ],
+  "note": "mod-h gives 12/18/30/180/6 classes, never 3; mod-3 gives 3 sectors only by inserting triality order, each sector an infinite tower; '3 steps' requires choosing exceptional-E list (excl. G2,F4,E3-E5) by hand"
+ },
+ "R2": {
+  "S3_or_Z3_plus_T": "1+2 pattern (b real: eig a+2b, a-b, a-b); pair degenerate",
+  "S2_axis": "1+2 pattern diag(x,y,y); one pair exactly degenerate",
+  "chiral_Z3_circulant": "eig a+2r cos(phi+2pi k/3); phi=pi/2 arithmetic, phi=0 is 1+2; general phi splits all three",
+  "exact_fit_params": {
+   "r_over_a": 0.9167078851014078,
+   "phi_deg": 3.023707214743525,
+   "note": "2 params (r/a, phi) fit 2 ratios exactly = zero prediction; neither value is fold/triality-discrete"
+  },
+  "special_phi_fit_r_to_mu": {
+   "0": {
+    "r_over_a_fitted_to_mu": 0.9989950049999999,
+    "tau_pred": 2983.089478059551,
+    "tau_rel_err": -0.14215932465849856
+   },
+   "pi/6": {
+    "r_over_a_fitted_to_mu": 0.574559865,
+    "tau_pred": 412.81121153421907,
+    "tau_rel_err": -0.8812887608314682
+   },
+   "pi/4": {
+    "r_over_a_fitted_to_mu": 0.514470015,
+    "tau_pred": 282.2711653854309,
+    "tau_rel_err": -0.918827883332155
+   },
+   "pi/3": {
+    "r_over_a_fitted_to_mu": 0.49638312,
+    "tau_pred": 206.86104045475724,
+    "tau_rel_err": -0.9405134120344975
+   },
+   "pi/2": {
+    "r_over_a_fitted_to_mu": 0.574559865,
+    "tau_pred": 412.81121153425687,
+    "tau_rel_err": -0.8812887608314574
+   },
+   "2pi/12": {
+    "r_over_a_fitted_to_mu": 0.574559865,
+    "tau_pred": 412.81121153421907,
+    "tau_rel_err": -0.8812887608314682
+   },
+   "2pi/18": {
+    "r_over_a_fitted_to_mu": 0.65025909,
+    "tau_pred": 593.3041807898313,
+    "tau_rel_err": -0.8293847828316718
+   },
+   "2pi/30": {
+    "r_over_a_fitted_to_mu": 0.745288965,
+    "tau_pred": 942.2388684141255,
+    "tau_rel_err": -0.7290423793324614
+   }
+  },
+  "arith_mu_pred_from_e_tau": 1739.22,
+  "arith_mu_rel_err": 7.41145631819237,
+  "observed_step_ratio": 0.08133790672673336,
+  "note": "symmetry fixes pattern class only; splitting magnitudes/phase are drive inputs CPQR does not fix (5954 kappa/s give no phi, no r/a)"
+ },
+ "R5": {
+  "observed_ln_ratio": 1.5293824853395108,
+  "observed_additive_ratio": 16.8949496520353,
+  "exp_family_pred_ln_ratio": 3.0,
+  "power_family_pred_ln_ratio": 2.259851004564663,
+  "additive_family_pred_ratio": 3.0,
+  "h_power": {
+   "1": {
+    "mu_e": 1.5,
+    "tau_e": 2.5,
+    "mu_rel_err": -0.9927454925326936,
+    "tau_rel_err": -0.9992810803349591
+   },
+   "2": {
+    "mu_e": 2.25,
+    "tau_e": 6.25,
+    "mu_rel_err": -0.9891182387990405,
+    "tau_rel_err": -0.9982027008373976
+   },
+   "3": {
+    "mu_e": 3.375,
+    "tau_e": 15.625,
+    "mu_rel_err": -0.9836773581985607,
+    "tau_rel_err": -0.995506752093494
+   },
+   "4": {
+    "mu_e": 5.0625,
+    "tau_e": 39.0625,
+    "mu_rel_err": -0.9755160372978411,
+    "tau_rel_err": -0.9887668802337352
+   }
+  }
+ },
+ "bars": {
+  "exactly3_derived": false,
+  "mu_tau_1pct": false,
+  "grade": "PARTIAL",
+  "ledger": "84 unchanged, not edited"
+ }
+}
+R3 all positive: True
+R4 candidates 30 hits [] best 6/18|squared mu_err -31.002% tau_err 43.602%
+R6 hits []

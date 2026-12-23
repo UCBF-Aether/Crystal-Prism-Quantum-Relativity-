@@ -1,0 +1,9 @@
+mean_intersection 280/13 21.53846153846154
+gram_mean_offdiag 0.5384615384615384
+equal_superposition_norm2 15.0
+per_alt_total 27 equal_weight 0.037037037037037035
+k_mu 5.331598760465641 k_tau 8.153990784152397
+lambda 0.01 maxdiff 1.7763568394002505e-15
+lambda 3.0 maxdiff 8.881784197001252e-16
+lambda 100.0 maxdiff 8.881784197001252e-16
+VERIFY OK grade PARTIAL

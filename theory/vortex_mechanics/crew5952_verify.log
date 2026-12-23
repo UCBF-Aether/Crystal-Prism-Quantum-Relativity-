@@ -1,0 +1,8 @@
+stable (Fraction(0, 1), Fraction(1, 8), Fraction(-1, 48)) signflipped (Fraction(0, 1), Fraction(-1, 8), Fraction(1, 48))
+fstar series resid x 0.01 -1.1102230246251565e-16
+fstar series resid x 0.05 -6.09512440519211e-14
+rowP fstar_min {'D5_enrich': 6.0102, 'A2_enrich': 0.0, 'joint_enrich': 0.0, 'joint_count': 0}
+rowP absx3_max_as_min {'D5_enrich': 4.6953, 'A2_enrich': 0.0, 'joint_enrich': 0.0, 'joint_count': 0}
+CplusU fstar_min {'D5_enrich': 6.021, 'A2_enrich': 25.256, 'joint_enrich': 40.824000000000005, 'joint_count': 54}
+CplusU absx3_max_as_min {'D5_enrich': 5.2245, 'A2_enrich': 25.256, 'joint_enrich': 30.996000000000006, 'joint_count': 41}
+VERIFY_DONE

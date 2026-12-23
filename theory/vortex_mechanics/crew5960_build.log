@@ -1,0 +1,182 @@
+Crew5960 build log 2026-12-23
+{
+ "crew": 5960,
+ "date": "2026-12-23",
+ "tau_s": 4.5796248816906525e-24,
+ "c_over_a": 2.1835849569208204e+23,
+ "hbar_c_over_a_MeV": 143.7261726782776,
+ "T1_alpha_windows": {
+  "floquet_alpha_max": 3.516015268500151,
+  "enrich_safe_s_le_0.5_alpha_max": 1.4999999999999998,
+  "enrich_bracket_alpha": [
+   0.5399999999999999,
+   1.4999999999999998
+  ],
+  "L_bracket": [
+   0.7348469228349533,
+   1.224744871391589
+  ]
+ },
+ "T2_candidates": {
+  "alpha1_shear_L1": {
+   "L": 1.0,
+   "s": 0.4082482904638631,
+   "floquet_stable": true,
+   "s_le_0.5": true
+  },
+  "sqrt2_longitudinal": {
+   "L": 1.4142135623730951,
+   "s": 0.5773502691896258,
+   "floquet_stable": true,
+   "s_le_0.5": false
+  },
+  "sqrt3_longitudinal": {
+   "L": 1.7320508075688772,
+   "s": 0.7071067811865476,
+   "floquet_stable": true,
+   "s_le_0.5": false
+  },
+  "zone_edge_2": {
+   "L": 2.0,
+   "s": 0.8164965809277261,
+   "floquet_stable": false,
+   "s_le_0.5": false
+  },
+  "k_pi_over_a": {
+   "L": 3.141592653589793,
+   "s": 1.282549830161864,
+   "floquet_stable": false,
+   "s_le_0.5": false
+  },
+  "kappa": {
+   "L": 0.8614,
+   "s": 0.3516650774055717,
+   "floquet_stable": true,
+   "s_le_0.5": true
+  },
+  "sqrt_kappa": {
+   "L": 0.9281163720137686,
+   "s": 0.3789019222261438,
+   "floquet_stable": true,
+   "s_le_0.5": true
+  },
+  "inv_kappa": {
+   "L": 1.1609008590666356,
+   "s": 0.47393579111198403,
+   "floquet_stable": true,
+   "s_le_0.5": true
+  },
+  "V_over_c": {
+   "L": 0.0007805399827636758,
+   "s": 0.0003186541136019638,
+   "floquet_stable": true,
+   "s_le_0.5": true
+  },
+  "a0_tau_over_V": {
+   "L": 2.0421251905132726e-39,
+   "s": 8.336941179402341e-40,
+   "floquet_stable": true,
+   "s_le_0.5": true
+  },
+  "sqrt_a0_over_a_tau": {
+   "L": 1.2625214299189135e-21,
+   "s": 5.154222154383883e-22,
+   "floquet_stable": true,
+   "s_le_0.5": true
+  }
+ },
+ "T3": {
+  "rho_lat": 5.140999583995744e+17,
+  "m0_kg": 3.3261314218116227e-28,
+  "sqrt_C44_over_rho_over_c": 1.0,
+  "E0_MeV": 746.329156742015,
+  "L_E0_quantum": 5.192715723479453,
+  "Vpp_lo": {
+   "omega_E": 2.886347126888545e+23,
+   "L_E": 1.3218387119495107,
+   "s": 0.5396383944223425,
+   "floquet_stable": true
+  },
+  "Vpp_mid": {
+   "omega_E": 3.424227422968329e+23,
+   "L_E": 1.5681677106793221,
+   "s": 0.640201787045463,
+   "floquet_stable": true
+  },
+  "Vpp_hi": {
+   "omega_E": 3.85149971502024e+23,
+   "L_E": 1.7638423926731148,
+   "s": 0.720085641456489,
+   "floquet_stable": true
+  }
+ },
+ "T4_sensitivity": {
+  "0.7348469228349533": {
+   "s": 0.3,
+   "A_eff": 0.022499999999999996,
+   "ratio_shift": 0.011249999999999998,
+   "stable": true
+  },
+  "1.0": {
+   "s": 0.4082482904638631,
+   "A_eff": 0.041666666666666664,
+   "ratio_shift": 0.020833333333333332,
+   "stable": true
+  },
+  "1.224744871391589": {
+   "s": 0.5,
+   "A_eff": 0.06249999999999999,
+   "ratio_shift": 0.031249999999999997,
+   "stable": true
+  },
+  "1.4142135623730951": {
+   "s": 0.5773502691896258,
+   "A_eff": 0.08333333333333336,
+   "ratio_shift": 0.04166666666666668,
+   "stable": true
+  },
+  "1.7320508075688772": {
+   "s": 0.7071067811865476,
+   "A_eff": 0.12499999999999999,
+   "ratio_shift": 0.06249999999999999,
+   "stable": true
+  },
+  "1.8751040687119611": {
+   "s": 0.7655080304934921,
+   "A_eff": 0.14650063618750628,
+   "ratio_shift": 0.07325031809375314,
+   "stable": true
+  }
+ },
+ "T4_waveform_s_at_L1": {
+  "square": 0.4082482904638631,
+  "sinusoid": 0.3183098861837907,
+  "triangular": 0.2581988897471611
+ },
+ "grade_inputs": {
+  "canon_equation_fixes_alpha": false,
+  "L1_conditional_inside_window": true,
+  "identity_rho_defined_from_c": true
+ },
+ "grade": "PARTIAL"
+}
+--- independent verify ---
+alpha_bracket_lo 0.54 0.5399999999999999 True
+alpha_bracket_hi 1.5 1.4999999999999998 True
+alpha_floquet 3.516015268500151 3.516015268500151 True
+trace_L1.0000 1.6674600502622983 1.6674600502622983 True
+ stable 1.0 True
+trace_L1.4142 0.6793479833894491 0.6793479833894491 True
+ stable 1.4142135623730951 True
+trace_L1.7321 -0.9359089304050582 -0.9359089304050582 True
+ stable 1.7320508075688772 True
+trace_L2.0000 -3.131251670631487 -3.131251670631487 True
+ stable 2.0 False
+trace_L3.1416 -23.183906551043037 -23.183906551043037 True
+ stable 3.141592653589793 False
+Vpp_lo_L_E 1.3218387119495107 1.3218387119495107 True
+Vpp_mid_L_E 1.5681677106793221 1.5681677106793221 True
+Vpp_hi_L_E 1.7638423926731148 1.7638423926731148 True
+L_E0 5.192715723479453 5.192715723479453 True
+s_L1 0.4082482904638631 0.4082482904638631 True
+ALL PASS 13 / 13

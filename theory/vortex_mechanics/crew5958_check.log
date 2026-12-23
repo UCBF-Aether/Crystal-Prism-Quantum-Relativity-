@@ -1,0 +1,66 @@
+T1 accounting: {
+ "conditional_transversal_class_size": 2,
+ "conditional_bits": 1.0,
+ "unconditional_5subsets_of_8": 56,
+ "unconditional_bits": 5.807354922057604,
+ "all_coordinate_subsets_nonempty_proper": 254,
+ "all_subsets_bits": 7.9886846867721655,
+ "exact_direction_dof_in_S": 4,
+ "exact_scale_dof": 1,
+ "P_BC_constraints_maintained": 3,
+ "P_INIT_extra_continuous_inputs": [
+  "mixing rate/timescale (when m grows)",
+  "direction law (isotropy in S assumed)"
+ ]
+}
+minority_CplusU m=0.00 D5 6.27x A2 24.15x joint 77 36.38x blocks {'C': 0.6, 'Phi': 0.0, 'U': 0.4}
+minority_CplusU m=0.01 D5 5.14x A2 21.33x joint 32 15.12x blocks {'C': 0.6, 'Phi': 0.006, 'U': 0.394}
+minority_CplusU m=0.02 D5 4.83x A2 19.15x joint 24 11.34x blocks {'C': 0.593, 'Phi': 0.012, 'U': 0.395}
+minority_CplusU m=0.03 D5 4.45x A2 18.97x joint 24 11.34x blocks {'C': 0.591, 'Phi': 0.017, 'U': 0.391}
+minority_CplusU m=0.05 D5 3.97x A2 16.50x joint 13 6.14x blocks {'C': 0.583, 'Phi': 0.029, 'U': 0.389}
+minority_CplusU m=0.07 D5 3.51x A2 15.17x joint 13 6.14x blocks {'C': 0.572, 'Phi': 0.043, 'U': 0.386}
+minority_CplusU m=0.10 D5 3.23x A2 12.25x joint 6 2.84x blocks {'C': 0.565, 'Phi': 0.056, 'U': 0.379}
+minority_CplusU m=0.15 D5 2.66x A2 8.84x joint 9 4.25x blocks {'C': 0.55, 'Phi': 0.078, 'U': 0.372}
+minority_CplusU m=0.20 D5 2.23x A2 8.14x joint 2 0.95x blocks {'C': 0.541, 'Phi': 0.102, 'U': 0.357}
+minority_CplusU m=0.35 D5 1.58x A2 4.73x joint 3 1.42x blocks {'C': 0.503, 'Phi': 0.161, 'U': 0.336}
+minority_CplusU m=0.50 D5 1.23x A2 3.19x joint 3 1.42x blocks {'C': 0.47, 'Phi': 0.215, 'U': 0.315}
+minority_CplusU m=1.00 D5 1.01x A2 1.03x joint 1 0.47x blocks {'C': 0.379, 'Phi': 0.373, 'U': 0.247}
+majority_PhiplusU m=0.00 D5 4.20x A2 0.00x joint 0 0.00x blocks {'C': 0.0, 'Phi': 0.602, 'U': 0.398}
+majority_PhiplusU m=0.05 D5 3.19x A2 0.00x joint 0 0.00x blocks {'C': 0.029, 'Phi': 0.582, 'U': 0.388}
+majority_PhiplusU m=0.10 D5 2.72x A2 0.00x joint 0 0.00x blocks {'C': 0.056, 'Phi': 0.562, 'U': 0.383}
+majority_PhiplusU m=0.20 D5 2.29x A2 0.00x joint 0 0.00x blocks {'C': 0.1, 'Phi': 0.539, 'U': 0.36}
+majority_PhiplusU m=0.35 D5 1.75x A2 0.05x joint 0 0.00x blocks {'C': 0.16, 'Phi': 0.505, 'U': 0.336}
+majority_PhiplusU m=0.50 D5 1.59x A2 0.09x joint 0 0.00x blocks {'C': 0.216, 'Phi': 0.47, 'U': 0.314}
+majority_PhiplusU m=0.75 D5 1.23x A2 0.42x joint 0 0.00x blocks {'C': 0.298, 'Phi': 0.419, 'U': 0.283}
+majority_PhiplusU m=1.00 D5 1.06x A2 1.03x joint 0 0.00x blocks {'C': 0.375, 'Phi': 0.375, 'U': 0.25}
+T3 audit: {
+ "builds_scanned": [
+  "crew5935_build.md",
+  "crew5936_build.md",
+  "crew5937_build.md",
+  "crew5938_build.md",
+  "crew5939_build.md",
+  "crew5940_build.md",
+  "crew5941_build.md",
+  "crew5942_build.md",
+  "crew5943_build.md",
+  "crew5944_build.md",
+  "crew5945_build.md",
+  "crew5946_build.md",
+  "crew5947_build.md",
+  "crew5948_build.md",
+  "crew5950_build.md",
+  "crew5951_build.md",
+  "crew5952_build.md",
+  "crew5953_build.md",
+  "crew5954_build.md",
+  "crew5956_build.md"
+ ],
+ "no_mass_alpha_statements": 7,
+ "observable_depends_on_bit": [],
+ "../CPQR-SOLVED.md C+U hits": 0,
+ "../CPQR-SOLVED.md word5958 hits": 0,
+ "STATUS.md C+U hits": 0,
+ "STATUS.md word5958 hits": 0
+}
+wrote /home/hatch/workspace/theory/vortex_mechanics/crew5958_summary.json

@@ -1,0 +1,260 @@
+{
+ "crew": 5955,
+ "N": 40000,
+ "seed": 5955,
+ "exact": {
+  "w": [
+   0.276393202250021,
+   0.276393202250021,
+   0.276393202250021,
+   0.0,
+   0.723606797749979,
+   0.723606797749979,
+   0.723606797749979,
+   0.0
+  ],
+  "diag_ker_cov_minus_1mw_max": 0.0,
+  "ker_eigs": [
+   -0.0,
+   -0.0,
+   -0.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "pair_corr_exactP": [
+   -1.0000000000000002,
+   -1.0000000000000002,
+   -1.0000000000000002
+  ],
+  "unobs_var_total": 4.999999999999999,
+  "unobs_var_CplusU_share": 0.8341640786499874,
+  "minority_set": [
+   0,
+   1,
+   2,
+   3,
+   7
+  ],
+  "trace_ker_x_PhiU": 2.8291796067500625,
+  "trace_row_x_C": 0.829179606750063
+ },
+ "models": {
+  "A_isotropic": {
+   "D5_enrich": 0.9821249999999999,
+   "A2_enrich": 0.924,
+   "joint_enrich": 0.5670000000000001,
+   "joint_count": 3,
+   "block_energy_frac_mean": {
+    "C": 0.37558310597509525,
+    "Phi": 0.37411192349438394,
+    "U": 0.2503049705305208
+   }
+  },
+  "B_exactP_a0.0": {
+   "D5_enrich": 2.14245,
+   "A2_enrich": 0.0,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.4350827438544953,
+    "Phi": 0.166186819768337,
+    "U": 0.3987304363771677
+   }
+  },
+  "B_exactP_a0.3": {
+   "D5_enrich": 1.464075,
+   "A2_enrich": 0.637,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.41693193871923084,
+    "Phi": 0.23179149136932992,
+    "U": 0.35127656991143913
+   }
+  },
+  "B_exactP_a0.6": {
+   "D5_enrich": 0.998325,
+   "A2_enrich": 0.9099999999999999,
+   "joint_enrich": 0.37800000000000006,
+   "joint_count": 2,
+   "block_energy_frac_mean": {
+    "C": 0.37540828221498107,
+    "Phi": 0.3683732313040154,
+    "U": 0.25621848648100354
+   }
+  },
+  "B_exactP_a0.9": {
+   "D5_enrich": 1.95345,
+   "A2_enrich": 0.16799999999999998,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.31794768152643754,
+    "Phi": 0.5767243706387624,
+    "U": 0.10532794783480019
+   }
+  },
+  "C_coord_dephased_var1mw": {
+   "D5_enrich": 1.65915,
+   "A2_enrich": 2.499,
+   "joint_enrich": 0.9450000000000002,
+   "joint_count": 5,
+   "block_energy_frac_mean": {
+    "C": 0.4362287825000765,
+    "Phi": 0.1965435196186606,
+    "U": 0.3672276978812629
+   }
+  },
+  "D_majority_var_w": {
+   "D5_enrich": 4.6872,
+   "A2_enrich": 1.694,
+   "joint_enrich": 0.5670000000000001,
+   "joint_count": 3,
+   "block_energy_frac_mean": {
+    "C": 0.3274036416700068,
+    "Phi": 0.6627597040549653,
+    "U": 0.00983665427502789
+   }
+  },
+  "E_row_only": {
+   "D5_enrich": 6.108750000000001,
+   "A2_enrich": 0.0,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.2763932008407077,
+    "Phi": 0.7236067991572304,
+    "U": 2.062091171243005e-12
+   }
+  },
+  "F_shuffled_w": {
+   "D5_enrich": 1.66995,
+   "A2_enrich": 0.077,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.19617758233296928,
+    "Phi": 0.4342806832809396,
+    "U": 0.36954173438609106
+   }
+  },
+  "G_rho0.0": {
+   "D5_enrich": 1.73475,
+   "A2_enrich": 2.4219999999999997,
+   "joint_enrich": 0.18900000000000003,
+   "joint_count": 1,
+   "block_energy_frac_mean": {
+    "C": 0.4364753341716111,
+    "Phi": 0.195799445756165,
+    "U": 0.3677252200722239
+   }
+  },
+  "G_rho0.25": {
+   "D5_enrich": 1.7401499999999999,
+   "A2_enrich": 2.3729999999999998,
+   "joint_enrich": 0.9450000000000002,
+   "joint_count": 5,
+   "block_energy_frac_mean": {
+    "C": 0.4357715717698201,
+    "Phi": 0.193437753970583,
+    "U": 0.37079067425959694
+   }
+  },
+  "G_rho0.5": {
+   "D5_enrich": 1.806975,
+   "A2_enrich": 1.596,
+   "joint_enrich": 0.18900000000000003,
+   "joint_count": 1,
+   "block_energy_frac_mean": {
+    "C": 0.4328619262440283,
+    "Phi": 0.19149665808520216,
+    "U": 0.37564141567076953
+   }
+  },
+  "G_rho0.75": {
+   "D5_enrich": 1.9473749999999999,
+   "A2_enrich": 0.679,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.43524209841891315,
+    "Phi": 0.18152001993487424,
+    "U": 0.3832378816462126
+   }
+  },
+  "G_rho0.9": {
+   "D5_enrich": 2.0736,
+   "A2_enrich": 0.182,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.43419698377919347,
+    "Phi": 0.1736498779654366,
+    "U": 0.39215313825536985
+   }
+  },
+  "G_rho1.0": {
+   "D5_enrich": 2.1788999999999996,
+   "A2_enrich": 0.0,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.43447535849120433,
+    "Phi": 0.16595481406044896,
+    "U": 0.39956982744834674
+   }
+  },
+  "H_bottom_decile": {
+   "D5_enrich": 1.793475,
+   "A2_enrich": 0.33599999999999997,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.4246237285411954,
+    "Phi": 0.19938085528756178,
+    "U": 0.3759954161712429
+   },
+   "frac_P_range": [
+    0.0,
+    0.10213101512533189
+   ],
+   "n": 40000
+  },
+  "H_middle": {
+   "D5_enrich": 0.53325,
+   "A2_enrich": 1.6239999999999999,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.3772612338057326,
+    "Phi": 0.36335728224550135,
+    "U": 0.2593814839487661
+   },
+   "frac_P_range": [
+    0.3212510959955843,
+    0.3851846732369782
+   ],
+   "n": 40000
+  },
+  "H_top_decile": {
+   "D5_enrich": 2.0141999999999998,
+   "A2_enrich": 0.0,
+   "joint_enrich": 0.0,
+   "joint_count": 0,
+   "block_energy_frac_mean": {
+    "C": 0.31169162345073603,
+    "Phi": 0.5994508891721645,
+    "U": 0.08885748737709952
+   },
+   "frac_P_range": [
+    0.6855070174097903,
+    1.01
+   ],
+   "n": 40000
+  }
+ },
+ "ledger": "84 counted wins (42 SOLVED 18 DERIVED 22 VERIFIED 2 CONSTRUCTED), unchanged, not edited"
+}
