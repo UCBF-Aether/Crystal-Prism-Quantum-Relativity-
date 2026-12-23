@@ -1,0 +1,29 @@
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+unique D5 0 sig (4, 0, 0, 0, 0, 0, 24, 0, 0, 0, 12, 0)
+rowP {'p_unique': 0.268625, 'enrichment': 7.252875, 'posterior_odds_unique_other': 0.36728764313792517, 'entropy_bits': 3.561340517238264, 'eff_candidates_2H': 11.805117672827942, 'unique_rank': 1, 'top_p': 0.268625}
+CplusU {'p_unique': 0.28165, 'enrichment': 7.604550000000001, 'posterior_odds_unique_other': 0.39207907009118115, 'entropy_bits': 3.299282956116217, 'eff_candidates_2H': 9.844261325960765, 'unique_rank': 1, 'top_p': 0.28165}
+{
+ "root_counts_all": [
+  40
+ ],
+ "ranks_all": [
+  5
+ ],
+ "n_signature_classes": 8,
+ "unique_signature_multiplicity": 1,
+ "wyler_inv_alpha": 137.0360824481643,
+ "wyler_ppm_vs_137.035999084": 0.6083376986598665,
+ "alpha_variance_across_winners_Rtype": 8.077935669463161e-28,
+ "I_alpha_winner_bits_Rtype": 0.0,
+ "bayes_factor_alpha_Rtype": 1.0,
+ "Runique_success_p_rowP": 0.268625,
+ "Runique_failure_p_rowP": 0.731375,
+ "enrichment_needed_p50_p90_p99": [
+  13.5,
+  24.3,
+  26.73
+ ],
+ "uniform_entropy_bits": 4.754887502163468,
+ "uniform_p": 0.037037037037037035
+}
+grade PARTIAL

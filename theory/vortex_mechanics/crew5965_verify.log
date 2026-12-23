@@ -1,0 +1,14 @@
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+{
+ "N": 6000,
+ "seed": 777,
+ "p_unique": 0.26766666666666666,
+ "enrichment": 7.227,
+ "entropy_bits": 3.570327095181259,
+ "eff_2H": 11.878881500370548,
+ "odds": 0.3654984069185253,
+ "wyler": 137.0360824481643,
+ "uniform_H": 4.754887502163468,
+ "counts_ok": true
+}
+verify PASS

@@ -1,0 +1,132 @@
+{
+ "crew": 5964,
+ "date": "2026-12-23",
+ "targets": {
+  "mu_e": 206.768,
+  "tau_e": 3477.44,
+  "tau_mu": 16.8180762980732
+ },
+ "R1": {
+  "cos3_odd_max_err": 3.920475055707584e-15,
+  "cos6_even_max_err": 7.840950111415168e-15,
+  "gamma_from_even_selection": 0,
+  "first_angular_term": "eta*rho^6*cos6theta",
+  "minima_eta_pos": [
+   {
+    "theta_deg": 30,
+    "cos_sorted": [
+     -0.8660254037844387,
+     -1.8369701987210297e-16,
+     0.8660254037844387
+    ],
+    "gaps": [
+     0.8660254037844385,
+     0.8660254037844389
+    ],
+    "kind": "arithmetic progression"
+   },
+   {
+    "theta_deg": 90,
+    "cos_sorted": [
+     -0.8660254037844386,
+     6.123233995736766e-17,
+     0.8660254037844384
+    ],
+    "gaps": [
+     0.8660254037844387,
+     0.8660254037844383
+    ],
+    "kind": "arithmetic progression"
+   }
+  ],
+  "minima_eta_neg": [
+   {
+    "theta_deg": 0,
+    "cos_sorted": [
+     -0.5000000000000004,
+     -0.4999999999999998,
+     1.0
+    ],
+    "gaps": [
+     6.661338147750939e-16,
+     1.4999999999999998
+    ],
+    "kind": "degenerate pair"
+   },
+   {
+    "theta_deg": 60,
+    "cos_sorted": [
+     -1.0,
+     0.5000000000000001,
+     0.5000000000000001
+    ],
+    "gaps": [
+     1.5,
+     0.0
+    ],
+    "kind": "degenerate pair"
+   }
+  ],
+  "eta_zero": "theta flat/unselected (continuous free parameter)",
+  "mixed_cubic_sextic": {
+   "V_theta": "g*cos3theta + eta*cos6theta, u=cos3theta, cos6=2u^2-1",
+   "stationary": "sin3theta=0 (axis/degenerate) or u*=-g/(4eta)",
+   "generic_theta_requires": "|g|<4eta and ratio g/eta as continuous input = fit; driven selection g=0 gives u*=0 (arithmetic, eta>0) or axis minima (eta<0)"
+  }
+ },
+ "R2": {
+  "n_candidates": 72,
+  "hits_both_1pct": 0,
+  "max_tau_e_candidate": {
+   "case": "eta>0",
+   "theta": 30,
+   "eps_name": "kappa*",
+   "eps": 0.45402316687,
+   "map": "linear",
+   "mu_e": 1.647977493396196,
+   "tau_e": 2.2959549867923923,
+   "mu_rel_err": -0.9920298233121363,
+   "tau_rel_err": -0.9993397571239785,
+   "hit": false
+  },
+  "pattern_relations": {
+   "arithmetic_mu_pred_from_e_tau": 1739.22,
+   "arithmetic_mu_rel_err": 7.41145631819237,
+   "geometric_mu_pred": 58.96982279098353,
+   "geometric_mu_rel_err": -0.7148019868113851,
+   "harmonic_mu_pred": 1.999425029610975,
+   "harmonic_mu_rel_err": -0.9903301041282453
+  }
+ },
+ "R3": {
+  "eps_max_discrete": 0.45402316687,
+  "bound_linear_or_inverse_tau_e": 2.66315909144773,
+  "bound_exp_tau_e": 2.479473734282235,
+  "eps_required_linear": 0.999425029610975,
+  "eps_required_exp": 4.077025834937244,
+  "eps_required_inverse": 0.999425029610975,
+  "shortfall_factor_linear_eps": 2.2012643903194027,
+  "shortfall_factor_exp_eps": 8.979774893523471,
+  "odds_misuse_control": {
+   "ln7": 1.9459101490553132,
+   "ln42.3": 3.744787086052232,
+   "exp_bound_ln42.3": 1789.2899999999993,
+   "exp_bound_ln42.3_rel_err_vs_tau": -0.48545769301555186,
+   "note": "odds over D5 alternatives, not field magnitude; even misused, exp bound misses; linear eps>1 gives negative mass eigenvalue"
+  }
+ },
+ "R4": {
+  "orbit3_cos_sum_max_abs": 1.27675647831893e-15,
+  "flat_theta": "unselected; discrete eps capped by R3 bound at any theta",
+  "one_bit": "selects only among R1 discrete minima (degenerate/arithmetic)"
+ },
+ "R5": {
+  "eig_pattern": "a, a-b, a+b (arithmetic)",
+  "arithmetic_mu_rel_err": 7.41145631819237,
+  "squared_mu_pred": 899.0949113954919,
+  "squared_mu_rel_err": 3.3483271656904927
+ },
+ "verdict": "PARTIAL (quantified no-go); NOT SOLVED for mass ratios",
+ "ledger": "84 unchanged (42 SOLVED 18 DERIVED 22 VERIFIED 2 CONSTRUCTED), not edited"
+}
+OK crew5964

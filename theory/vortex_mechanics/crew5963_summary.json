@@ -1,0 +1,239 @@
+{
+ "crew": 5963,
+ "date": "2026-12-23",
+ "tau_s": 4.5796248816906525e-24,
+ "L_enrich": [
+  0.7348469228349535,
+  1.224744871391589
+ ],
+ "L_floquet_max": 1.8751040687119611,
+ "R1_action_audit": {
+  "CPQR-ACTION-CANONICAL.md": {
+   "lines": 108,
+   "rho_mentions": 1,
+   "rho_assignments": 0,
+   "V_E8_mentions": 2,
+   "V_E8_assignments": 0
+  },
+  "cpqr_action_v14.py": {
+   "lines": 55,
+   "rho_mentions": 2,
+   "rho_assignments": 0,
+   "V_E8_mentions": 1,
+   "V_E8_assignments": 0
+  },
+  "canon_fixes_rho_or_U0": false
+ },
+ "rho_values": {
+  "rho_lat=C44/c^2[defined-from-c]": 5.140999583995744e+17,
+  "m0/a^3[m0=C44a^3/4c^2,reverse-eng]": 1.285249895998936e+17,
+  "hbar/(a^4 c)[quantum voxel]": 9.900406372623349e+16,
+  "E_coh/(a^3 c^2)[asserted 144eV]": 99192686418.2916
+ },
+ "U0_values": {
+  "C44[normalisation]": 4.6205e+34,
+  "hbar c/a^4[quantum]": 8.898041498994226e+33,
+  "E_coh/a^3[asserted]": 8.914994061125676e+27,
+  "Vpp/a[row113 pinned-C44]": 2.840625607729998e+34
+ },
+ "R2_pairing_matrix": {
+  "rho_lat=C44/c^2[defined-from-c] x C44[normalisation]": {
+   "L": 1.0,
+   "s": 0.4082482904638631,
+   "dex_from_L1": 0.0,
+   "in_enrich": true,
+   "floquet_stable": true,
+   "shared_scale_cancellation": true
+  },
+  "rho_lat=C44/c^2[defined-from-c] x hbar c/a^4[quantum]": {
+   "L": 0.43883648335989006,
+   "s": 0.1791542441248486,
+   "dex_from_L1": -0.3576972738429197,
+   "in_enrich": false,
+   "floquet_stable": true,
+   "shared_scale_cancellation": false
+  },
+  "rho_lat=C44/c^2[defined-from-c] x E_coh/a^3[asserted]": {
+   "L": 0.00043925432040479615,
+   "s": 0.000179324825384124,
+   "dex_from_L1": -3.357283958190698,
+   "in_enrich": false,
+   "floquet_stable": true,
+   "shared_scale_cancellation": false
+  },
+  "rho_lat=C44/c^2[defined-from-c] x Vpp/a[row113 pinned-C44]": {
+   "L": 0.7840838553396611,
+   "s": 0.3201008935227315,
+   "dex_from_L1": -0.10563748838210224,
+   "in_enrich": true,
+   "floquet_stable": true,
+   "shared_scale_cancellation": true
+  },
+  "m0/a^3[m0=C44a^3/4c^2,reverse-eng] x C44[normalisation]": {
+   "L": 2.0,
+   "s": 0.8164965809277261,
+   "dex_from_L1": 0.3010299956639812,
+   "in_enrich": false,
+   "floquet_stable": false,
+   "shared_scale_cancellation": true
+  },
+  "m0/a^3[m0=C44a^3/4c^2,reverse-eng] x hbar c/a^4[quantum]": {
+   "L": 0.8776729667197801,
+   "s": 0.3583084882496972,
+   "dex_from_L1": -0.056667278178938504,
+   "in_enrich": true,
+   "floquet_stable": true,
+   "shared_scale_cancellation": false
+  },
+  "m0/a^3[m0=C44a^3/4c^2,reverse-eng] x E_coh/a^3[asserted]": {
+   "L": 0.0008785086408095923,
+   "s": 0.000358649650768248,
+   "dex_from_L1": -3.056253962526717,
+   "in_enrich": false,
+   "floquet_stable": true,
+   "shared_scale_cancellation": false
+  },
+  "m0/a^3[m0=C44a^3/4c^2,reverse-eng] x Vpp/a[row113 pinned-C44]": {
+   "L": 1.5681677106793221,
+   "s": 0.640201787045463,
+   "dex_from_L1": 0.19539250728187893,
+   "in_enrich": false,
+   "floquet_stable": true,
+   "shared_scale_cancellation": true
+  },
+  "hbar/(a^4 c)[quantum voxel] x C44[normalisation]": {
+   "L": 2.2787531071793303,
+   "s": 0.9302970603951777,
+   "dex_from_L1": 0.3576972738429197,
+   "in_enrich": false,
+   "floquet_stable": false,
+   "shared_scale_cancellation": false
+  },
+  "hbar/(a^4 c)[quantum voxel] x hbar c/a^4[quantum]": {
+   "L": 1.0,
+   "s": 0.4082482904638631,
+   "dex_from_L1": 0.0,
+   "in_enrich": true,
+   "floquet_stable": true,
+   "shared_scale_cancellation": true
+  },
+  "hbar/(a^4 c)[quantum voxel] x E_coh/a^3[asserted]": {
+   "L": 0.0010009521474643743,
+   "s": 0.00040863700303846336,
+   "dex_from_L1": -2.9995866843477788,
+   "in_enrich": false,
+   "floquet_stable": true,
+   "shared_scale_cancellation": false
+  },
+  "hbar/(a^4 c)[quantum voxel] x Vpp/a[row113 pinned-C44]": {
+   "L": 1.7867335216444011,
+   "s": 0.7294309057258044,
+   "dex_from_L1": 0.2520597854608174,
+   "in_enrich": false,
+   "floquet_stable": true,
+   "shared_scale_cancellation": false
+  },
+  "E_coh/(a^3 c^2)[asserted 144eV] x C44[normalisation]": {
+   "L": 2276.5854621041562,
+   "s": 929.4121229989055,
+   "dex_from_L1": 3.357283958190698,
+   "in_enrich": false,
+   "floquet_stable": false,
+   "shared_scale_cancellation": false
+  },
+  "E_coh/(a^3 c^2)[asserted 144eV] x hbar c/a^4[quantum]": {
+   "L": 999.0487582580382,
+   "s": 407.85994764888926,
+   "dex_from_L1": 2.9995866843477783,
+   "in_enrich": false,
+   "floquet_stable": false,
+   "shared_scale_cancellation": false
+  },
+  "E_coh/(a^3 c^2)[asserted 144eV] x E_coh/a^3[asserted]": {
+   "L": 1.0,
+   "s": 0.4082482904638631,
+   "dex_from_L1": 0.0,
+   "in_enrich": true,
+   "floquet_stable": true,
+   "shared_scale_cancellation": true
+  },
+  "E_coh/(a^3 c^2)[asserted 144eV] x Vpp/a[row113 pinned-C44]": {
+   "L": 1785.0339061368506,
+   "s": 728.7370406004011,
+   "dex_from_L1": 3.251646469808596,
+   "in_enrich": false,
+   "floquet_stable": false,
+   "shared_scale_cancellation": false
+  }
+ },
+ "R2_in_enrich": [
+  "rho_lat=C44/c^2[defined-from-c] x C44[normalisation]",
+  "rho_lat=C44/c^2[defined-from-c] x Vpp/a[row113 pinned-C44]",
+  "m0/a^3[m0=C44a^3/4c^2,reverse-eng] x hbar c/a^4[quantum]",
+  "hbar/(a^4 c)[quantum voxel] x hbar c/a^4[quantum]",
+  "E_coh/(a^3 c^2)[asserted 144eV] x E_coh/a^3[asserted]"
+ ],
+ "R3_dislocation": {
+  "alpha=0.54": {
+   "R_over_a_screw": 885.2234789817848,
+   "R_over_a_edge_nu1/4": 162.28922758058292,
+   "R_m_screw": 1.2153560675628146e-12
+  },
+  "alpha=1.0": {
+   "R_over_a_screw": 286751.31313665316,
+   "R_over_a_edge_nu1/4": 12391.647807916694,
+   "R_m_screw": 3.9369148760389716e-10
+  },
+  "alpha=1.5": {
+   "R_over_a_screw": 153552935.39544657,
+   "R_over_a_edge_nu1/4": 1379410.7058059827,
+   "R_m_screw": 2.108185064630182e-07
+  },
+  "alpha=3.516015268500151": {
+   "R_over_a_screw": 1.5440891395906521e+19,
+   "R_over_a_edge_nu1/4": 246322609218537.06,
+   "R_m_screw": 21199.37111042171
+  },
+  "canon_cutoff_R_stated": false
+ },
+ "R4_lindemann": {
+  "delta_for_L": {
+   "0.7348469228349535": 0.8248720006399608,
+   "1.0": 0.7071067811865475,
+   "1.224744871391589": 0.6389431042462724,
+   "1.8751040687119611": 0.5163834491970479
+  },
+  "L_at_delta": {
+   "0.1": 49.99999999999999,
+   "0.15": 22.22222222222222
+  },
+  "m_indep_kg": 2.5621517517488145e-28,
+  "m0_kg": 3.3261314218116227e-28,
+  "delta_implied_m0_L1": 0.6206085064316716,
+  "L_m0_delta0.1": 38.51549182553501
+ },
+ "R5_buckingham": {
+  "Pi": {
+   "kappa": 0.8614,
+   "V/c": 0.0007805399827636758,
+   "a0*a/V^2": 2.6162979931952665e-36,
+   "a0*a/c^2": 1.5939603610044982e-42,
+   "C44*a^4/(hbar c)": 5.192715723479453
+  },
+  "p_for_alpha_0.54": -0.37406804544804684,
+  "p_for_alpha_1.50": 0.24614565434598548,
+  "alpha_at_p0": 1.0,
+  "note": "any alpha>0 = base^p for some p; dimensions fix no p"
+ },
+ "grade_inputs": {
+  "canon_fixes_rho_or_U0": false,
+  "cross_scale_in_enrich": [
+   "m0/a^3[m0=C44a^3/4c^2,reverse-eng] x hbar c/a^4[quantum]"
+  ],
+  "all_in_enrich_shared_scale": false,
+  "cross_scale_min_abs_dex_from_L1": 0.056667278178938504,
+  "cross_in_enrich_is_derivation": false
+ },
+ "grade": "PARTIAL",
+ "ledger": "84 counted wins unchanged (42/18/22/2); not edited"
+}

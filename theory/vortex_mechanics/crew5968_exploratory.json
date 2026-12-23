@@ -1,0 +1,75 @@
+{
+ "exploratory_post_prereg": true,
+ "models": {
+  "PHIONLY_g1": {
+   "D5_enrich": 1.059615,
+   "A2_enrich": 2.219,
+   "joint_enrich": 0.45360000000000006,
+   "joint_count": 12,
+   "block_energy_frac_mean": {
+    "C": 0.44724621159947253,
+    "Phi": 0.25500035990811054,
+    "U": 0.29775342849241687
+   },
+   "gamma": 1,
+   "leakage_frac": 0.29455227744231255
+  },
+  "PHIONLY_g3": {
+   "D5_enrich": 1.572075,
+   "A2_enrich": 4.506600000000001,
+   "joint_enrich": 1.1340000000000001,
+   "joint_count": 30,
+   "block_energy_frac_mean": {
+    "C": 0.5030825502221485,
+    "Phi": 0.16069721082304295,
+    "U": 0.3362202389548087
+   },
+   "gamma": 3,
+   "leakage_frac": 0.23858864435870383
+  },
+  "PHIONLY_g10": {
+   "D5_enrich": 2.775465,
+   "A2_enrich": 10.1906,
+   "joint_enrich": 2.9484000000000004,
+   "joint_count": 78,
+   "block_energy_frac_mean": {
+    "C": 0.556213193918141,
+    "Phi": 0.0725701864091653,
+    "U": 0.37121661967269376
+   },
+   "gamma": 10,
+   "leakage_frac": 0.19468613909483845
+  },
+  "PHIONLY_g30": {
+   "D5_enrich": 3.93849,
+   "A2_enrich": 15.946,
+   "joint_enrich": 6.728400000000001,
+   "joint_count": 178,
+   "block_energy_frac_mean": {
+    "C": 0.5827022508227396,
+    "Phi": 0.029238583003721924,
+    "U": 0.3880591661735384
+   },
+   "gamma": 30,
+   "leakage_frac": 0.17642650761077144
+  },
+  "PHIONLY_g100": {
+   "D5_enrich": 4.953555,
+   "A2_enrich": 20.183799999999998,
+   "joint_enrich": 12.700800000000003,
+   "joint_count": 336,
+   "block_energy_frac_mean": {
+    "C": 0.5944663852746953,
+    "Phi": 0.009580315867676348,
+    "U": 0.3959532988576284
+   },
+   "gamma": 100,
+   "leakage_frac": 0.1691298438484376
+  }
+ },
+ "threshold_support": [
+  4,
+  5,
+  6
+ ]
+}

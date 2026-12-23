@@ -1,0 +1,9 @@
+E8 det_frac 1 match True
+E9 det_frac 0 match True
+E10 det_frac -1 match True
+E11 det_frac -2 match True
+A9@marks [0 0 0 0 0 0 0 0 0] sum 30
+c0 0.2702488375053534 diff 0.0
+k* 108.3549460296759 sqrt_c(k*) 0.0854245431318412 sqrt_alpha 0.08542454313184122
+event hits T2 114 fold count 114 pos diff 5.588441361664233e-15 xmin event 0.004840327011016732 xmin fold 0.0048403270110179974
+VERIFY PASS
