@@ -1,0 +1,41 @@
+{
+ "row_lam-0.286": {
+  "D5_prob": 0.082,
+  "D5_enrich": 2.214,
+  "A2_prob": 0.0,
+  "joint_prob": 0.0
+ },
+ "row_Landau": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "joint_prob": 0.0
+ },
+ "row_gamma1": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "joint_prob": 0.0
+ },
+ "cu_firstorder": {
+  "D5_prob": 0.092,
+  "D5_enrich": 2.484,
+  "A2_prob": 0.0,
+  "joint_prob": 0.0
+ },
+ "cu_lam-3": {
+  "D5_prob": 0.11625,
+  "D5_enrich": 3.1387500000000004,
+  "A2_prob": 0.01775,
+  "joint_prob": 0.00075
+ },
+ "cu_Landau": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "joint_prob": 0.0
+ },
+ "Fu_axis": 8.377708763999665,
+ "Fu_bodydiag": 6.9814239699997245,
+ "Fu_ratio": 1.1999999999999995
+}

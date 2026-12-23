@@ -1,0 +1,199 @@
+/home/hatch/workspace/theory/vortex_mechanics/crew5942_check.py:184: RuntimeWarning: invalid value encountered in divide
+  str(qb): report(Qd/(Qd+qb)+Fd/(Qd+qb)**2, Qa/(Qa+qb)+Fa/(Qa+qb)**2)
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+rowP {
+ "T1_common_x": {
+  "lambda=0.134": {
+   "D5_prob": 0.0354,
+   "D5_enrich": 0.9558,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "lambda=0.286": {
+   "D5_prob": 0.0685,
+   "D5_enrich": 1.8495000000000001,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "lambda=1.0": {
+   "D5_prob": 0.13515,
+   "D5_enrich": 3.64905,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "lambda=Pi(0.151576)": {
+   "D5_prob": 0.0394,
+   "D5_enrich": 1.0637999999999999,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  }
+ },
+ "T2b_density_Qx_rho_Bneg_max_F_over_Q2": {
+  "D5_prob": 0.2587,
+  "D5_enrich": 6.9849,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "T2b_density_Qx_rho_Bpos_min_F_over_Q2": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "T2b_quartic_density_Fx2_rho": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "T2b_sextic_density_Hx3_rho_Bneg": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "A2_F_over_Q2_mean_std": [
+  0.2499963615928491,
+  0.0009537235184867402
+ ]
+}
+CplusU {
+ "T1_common_x": {
+  "lambda=0.134": {
+   "D5_prob": 0.08035,
+   "D5_enrich": 2.1694500000000003,
+   "A2_prob": 0.0876,
+   "A2_enrich": 24.528,
+   "joint_prob": 0.00045,
+   "joint_count": 9,
+   "joint_enrich_vs_indep_uniform": 3.4020000000000006
+  },
+  "lambda=0.286": {
+   "D5_prob": 0.10895,
+   "D5_enrich": 2.94165,
+   "A2_prob": 0.0876,
+   "A2_enrich": 24.528,
+   "joint_prob": 0.0006,
+   "joint_count": 12,
+   "joint_enrich_vs_indep_uniform": 4.5360000000000005
+  },
+  "lambda=1.0": {
+   "D5_prob": 0.1604,
+   "D5_enrich": 4.3308,
+   "A2_prob": 0.0876,
+   "A2_enrich": 24.528,
+   "joint_prob": 0.00115,
+   "joint_count": 23,
+   "joint_enrich_vs_indep_uniform": 8.694
+  },
+  "lambda=Pi(0.151576)": {
+   "D5_prob": 0.0851,
+   "D5_enrich": 2.2977,
+   "A2_prob": 0.0876,
+   "A2_enrich": 24.528,
+   "joint_prob": 0.0005,
+   "joint_count": 10,
+   "joint_enrich_vs_indep_uniform": 3.7800000000000007
+  }
+ },
+ "T2b_density_Qx_rho_Bneg_max_F_over_Q2": {
+  "D5_prob": 0.278,
+  "D5_enrich": 7.506,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "T2b_density_Qx_rho_Bpos_min_F_over_Q2": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "T2b_quartic_density_Fx2_rho": {
+  "D5_prob": 0.0,
+  "D5_enrich": 0.0,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "T2b_sextic_density_Hx3_rho_Bneg": {
+  "D5_prob": 0.0241,
+  "D5_enrich": 0.6507,
+  "A2_prob": 0.0,
+  "A2_enrich": 0.0,
+  "joint_prob": 0.0,
+  "joint_count": 0,
+  "joint_enrich_vs_indep_uniform": 0.0
+ },
+ "A2_F_over_Q2_mean_std": [
+  0.24999422038660507,
+  0.0012020274309698417
+ ]
+}
+T3 {
+ "1": {
+  "kappa": 0.25975450004689576,
+  "lambda_inf_required_2x": 1.101039635303203,
+  "lambda_inf_required_1x": 0.5158717172399624
+ },
+ "2": {
+  "kappa": 0.612043764977078,
+  "lambda_inf_required_2x": 0.4672868451012014,
+  "lambda_inf_required_1x": 0.2189385917607028
+ },
+ "3": {
+  "kappa": 0.8006187293078444,
+  "lambda_inf_required_2x": 0.3572237190194818,
+  "lambda_inf_required_1x": 0.16737055366647052
+ },
+ "5": {
+  "kappa": 0.9297451419879355,
+  "lambda_inf_required_2x": 0.3076111797567329,
+  "lambda_inf_required_1x": 0.14412551778811963
+ },
+ "10": {
+  "kappa": 0.9836381686979371,
+  "lambda_inf_required_2x": 0.29075732225660206,
+  "lambda_inf_required_1x": 0.13622895518316322
+ },
+ "50": {
+  "kappa": 0.9993629483241179,
+  "lambda_inf_required_2x": 0.2861823129220548,
+  "lambda_inf_required_1x": 0.1340854193411026
+ }
+}
+T4 Pi 0.1515760775332647
+rowP T2d {'0': 6.98, '1': 6.43, '3': 2.39, '10': 0.76, '30': 0.24, '100': 0.08} {'Q_unique_mean_std_min_max': [11.577708763999663, 4.377269097820251e-15, 11.577708763999649, 11.577708763999679], 'F_over_Q2_unique_mean': [0.05625753442962359], 'F_over_Q2_best_other_mean': [0.05759063216646896], 'margin_ratio_median': 0.9750337937137452}
+CplusU T2d {'0': 7.51, '1': 5.69, '3': 3.53, '10': 1.92, '30': 1.11, '100': 0.58} {'Q_unique_mean_std_min_max': [6.42765441259182, 4.217535794416688, 5.5863580281024875e-05, 15.992708147660307], 'F_over_Q2_unique_mean': [0.058572808941661614], 'F_over_Q2_best_other_mean': [0.0593285789483302], 'margin_ratio_median': 0.9912520087022867}
+DONE

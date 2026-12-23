@@ -1,0 +1,57 @@
+grade PARTIAL
+canon_both [] canon_A2_new []
+enriched_A2 ['C/E6', 'C+Phi/E6', 'C+U/E6'] enriched_joint ['C+Phi/E4', 'C+Phi/E6', 'C+U/E4', 'C+U/E6']
+C      E2      A2 strict 1.00000 enrich 280.00 ever_top 4 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+C      E4      A2 strict 1.00000 enrich 280.00 ever_top 4 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+C      E6      A2 strict 1.00000 enrich 280.00 ever_top 4 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+C      E1abs   A2 strict 0.00000 enrich 0.00 ever_top 160 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+C      Emin    A2 strict 0.00000 enrich 0.00 ever_top 240 | D5 1.00000 (27.00x) | joint 0 enrich 0.00 compat None
+C      compE4  A2 strict 0.00000 enrich 0.00 ever_top 160
+Phi    E2      A2 strict 0.00000 enrich 0.00 ever_top 4 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+Phi    E4      A2 strict 0.00000 enrich 0.00 ever_top 4 | D5 0.65455 (17.67x) | joint 0 enrich 0.00 compat 0.0
+Phi    E6      A2 strict 0.00000 enrich 0.00 ever_top 4 | D5 0.65455 (17.67x) | joint 0 enrich 0.00 compat 0.0
+Phi    E1abs   A2 strict 0.00000 enrich 0.00 ever_top 160 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+Phi    Emin    A2 strict 0.00000 enrich 0.00 ever_top 200 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+Phi    compE4  A2 strict 0.00000 enrich 0.00 ever_top 40
+U      E2      A2 strict 0.00000 enrich 0.00 ever_top 24 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+U      E4      A2 strict 0.00000 enrich 0.00 ever_top 24 | D5 1.00000 (27.00x) | joint 0 enrich 0.00 compat None
+U      E6      A2 strict 0.00000 enrich 0.00 ever_top 24 | D5 1.00000 (27.00x) | joint 0 enrich 0.00 compat None
+U      E1abs   A2 strict 0.00000 enrich 0.00 ever_top 56 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+U      Emin    A2 strict 0.00000 enrich 0.00 ever_top 80 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+U      compE4  A2 strict 0.00000 enrich 0.00 ever_top 80
+C+Phi  E2      A2 strict 0.03055 enrich 8.55 ever_top 592 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat 0.010286844708209694
+C+Phi  E4      A2 strict 0.03055 enrich 8.55 ever_top 592 | D5 0.14160 (3.82x) | joint 25 enrich 9.45 compat 0.008638360175695461
+C+Phi  E6      A2 strict 0.03055 enrich 8.55 ever_top 592 | D5 0.15145 (4.09x) | joint 27 enrich 10.21 compat 0.008105673971780246
+C+Phi  E1abs   A2 strict 0.00000 enrich 0.00 ever_top 1096 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+C+Phi  Emin    A2 strict 0.00340 enrich 0.95 ever_top 136 | D5 0.09190 (2.48x) | joint 0 enrich 0.00 compat 0.0012327773749093547
+C+Phi  compE4  A2 strict 0.00370 enrich 1.04 ever_top 136
+C+U    E2      A2 strict 0.08915 enrich 24.96 ever_top 456 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat 0.031413612565445025
+C+U    E4      A2 strict 0.08915 enrich 24.96 ever_top 456 | D5 0.23360 (6.31x) | joint 103 enrich 38.93 compat 0.024879930714117
+C+U    E6      A2 strict 0.08915 enrich 24.96 ever_top 456 | D5 0.26045 (7.03x) | joint 112 enrich 42.34 compat 0.024239096328835894
+C+U    E1abs   A2 strict 0.00000 enrich 0.00 ever_top 1056 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+C+U    Emin    A2 strict 0.00000 enrich 0.00 ever_top 76 | D5 0.16290 (4.40x) | joint 0 enrich 0.00 compat None
+C+U    compE4  A2 strict 0.00000 enrich 0.00 ever_top 28
+Phi+U  E2      A2 strict 0.00000 enrich 0.00 ever_top 456 | D5 0.99955 (26.99x) | joint 0 enrich 0.00 compat 0.0
+Phi+U  E4      A2 strict 0.00000 enrich 0.00 ever_top 456 | D5 0.15245 (4.12x) | joint 0 enrich 0.00 compat 0.0
+Phi+U  E6      A2 strict 0.00000 enrich 0.00 ever_top 456 | D5 0.14755 (3.98x) | joint 0 enrich 0.00 compat 0.0
+Phi+U  E1abs   A2 strict 0.00000 enrich 0.00 ever_top 1056 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+Phi+U  Emin    A2 strict 0.00000 enrich 0.00 ever_top 64 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+Phi+U  compE4  A2 strict 0.00000 enrich 0.00 ever_top 28
+rowP   E2      A2 strict 0.00000 enrich 0.00 ever_top 52 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat 0.0
+rowP   E4      A2 strict 0.00000 enrich 0.00 ever_top 52 | D5 0.22570 (6.09x) | joint 0 enrich 0.00 compat 0.0
+rowP   E6      A2 strict 0.00000 enrich 0.00 ever_top 52 | D5 0.25795 (6.96x) | joint 0 enrich 0.00 compat 0.0
+rowP   E1abs   A2 strict 0.00000 enrich 0.00 ever_top 404 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+rowP   Emin    A2 strict 0.00655 enrich 1.83 ever_top 94 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat 0.0
+rowP   compE4  A2 strict 0.00670 enrich 1.88 ever_top 81
+kerP   E2      A2 strict 0.00000 enrich 0.00 ever_top 417 | D5 0.02830 (0.76x) | joint 0 enrich 0.00 compat 0.0
+kerP   E4      A2 strict 0.00000 enrich 0.00 ever_top 417 | D5 0.07705 (2.08x) | joint 0 enrich 0.00 compat 0.0
+kerP   E6      A2 strict 0.00000 enrich 0.00 ever_top 417 | D5 0.07830 (2.11x) | joint 0 enrich 0.00 compat 0.0
+kerP   E1abs   A2 strict 0.00000 enrich 0.00 ever_top 912 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+kerP   Emin    A2 strict 0.00000 enrich 0.00 ever_top 1020 | D5 0.03065 (0.83x) | joint 0 enrich 0.00 compat 0.0
+kerP   compE4  A2 strict 0.00000 enrich 0.00 ever_top 1020
+R8     E2      A2 strict 0.00390 enrich 1.09 ever_top 1120 | D5 0.03725 (1.01x) | joint 0 enrich 0.00 compat 0.0009
+R8     E4      A2 strict 0.00390 enrich 1.09 ever_top 1120 | D5 0.03610 (0.97x) | joint 0 enrich 0.00 compat 0.0009
+R8     E6      A2 strict 0.00390 enrich 1.09 ever_top 1120 | D5 0.03615 (0.98x) | joint 0 enrich 0.00 compat 0.0009
+R8     E1abs   A2 strict 0.00000 enrich 0.00 ever_top 1120 | D5 0.00000 (0.00x) | joint 0 enrich 0.00 compat None
+R8     Emin    A2 strict 0.00310 enrich 0.87 ever_top 1120 | D5 0.03665 (0.99x) | joint 1 enrich 0.38 compat 0.0008
+R8     compE4  A2 strict 0.00250 enrich 0.70 ever_top 1119

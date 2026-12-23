@@ -1,0 +1,13 @@
+roots with zero C coords: 40
+their block energies C/Phi/U: [0.0, 48.0, 32.0]
+roots supported in C: 12
+rep A2 block energies: [12.0, 0.0, 0.0]
+A2 total: 1120
+A2s with E_C=12 (all energy in C): 4
+w by coord (1-indexed): [0.276393, 0.276393, 0.276393, 0.0, 0.723607, 0.723607, 0.723607, 0.0]
+coords with w<1/2 (1-indexed): [1, 2, 3, 4, 8]
+pair weight sums: [1.0, 1.0, 1.0]
+C+U expE4 repA2 MC 2.0643 formula 2.0571
+C+U expE4 uniqueD5 MC 3.4125 formula 3.4286
+factorisation errs A2-vs-U-change, D5-vs-C-change: 0.0 0.0
+VERIFY DONE

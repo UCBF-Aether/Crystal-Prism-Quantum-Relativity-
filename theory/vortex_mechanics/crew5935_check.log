@@ -1,0 +1,81 @@
+{
+  "targets": {
+    "unique_D5_index": 0,
+    "unique_D5_signature": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24,
+      0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "rep_A2_index": 1,
+    "rep_A2_orbit_indices": [
+      0,
+      1,
+      28,
+      29
+    ],
+    "n_D5": 27,
+    "n_A2": 1120
+  },
+  "checks": {
+    "linear_coupling_max_abs": 0.0,
+    "E2_projector_identity_err_D5": 5.417888360170764e-14,
+    "E2_projector_identity_err_A2": 4.440892098500626e-15,
+    "scale_sign_invariance_winner": true
+  },
+  "canonical_any_target_selected": true,
+  "enriched_ge_2x_wilson_excl_uniform": [
+    "rowP/D5_E4",
+    "kerP/D5_E4"
+  ],
+  "hysteresis_T3": {
+    "planes": 200,
+    "delta": 0.05,
+    "steps_per_turn": 720,
+    "frac_final_differs_cw_vs_ccw": 0.44,
+    "mean_switches_cw": 2.735,
+    "mean_switches_ccw": 2.425
+  },
+  "generations_T4": {
+    "model": "m_a propto (g_a)^2, a=1..3",
+    "direction_dof_on_S2": 2,
+    "ratios_to_fit": 2,
+    "predicted_ratios": 0,
+    "lepton_fit_direction": [
+      0.016473324516446338,
+      0.23687815828492062,
+      0.9713996951342532
+    ],
+    "lepton_fit_max_rel_residual": 1.1102230246251565e-16,
+    "note": "any positive ratios fitted exactly by direction choice; canonical directions give degenerate/zero components (see canon)"
+  },
+  "grade": "PARTIAL"
+}
+R8 D5_E2 distinct_in_ties 27 / 27 tie_frac 0.000 strict 0.03637 in_tie 0.03637 frac_credit 0.03637 uniform 0.03704 enrich_frac 0.982 med_margin 0.0008
+R8 A2_E2 distinct_in_ties 1120 / 1120 tie_frac 0.000 strict 0.00357 in_tie 0.00357 frac_credit 0.00357 uniform 0.00357 enrich_frac 0.999 med_margin 0.0287
+R8 D5_E4 distinct_in_ties 27 / 27 tie_frac 0.000 strict 0.03755 in_tie 0.03755 frac_credit 0.03755 uniform 0.03704 enrich_frac 1.014 med_margin 0.0396
+R8 A2_E4 distinct_in_ties 1120 / 1120 tie_frac 0.000 strict 0.00295 in_tie 0.00295 frac_credit 0.00295 uniform 0.00357 enrich_frac 0.826 med_margin 0.0559
+rowP D5_E2 distinct_in_ties 22 / 27 tie_frac 0.609 strict 0.00000 in_tie 0.00000 frac_credit 0.00000 uniform 0.03704 enrich_frac 0.000 med_margin 0.0000
+rowP A2_E2 distinct_in_ties 52 / 1120 tie_frac 0.189 strict 0.00000 in_tie 0.00000 frac_credit 0.00000 uniform 0.00357 enrich_frac 0.000 med_margin 0.0343
+rowP D5_E4 distinct_in_ties 23 / 27 tie_frac 0.677 strict 0.22360 in_tie 0.22360 frac_credit 0.22360 uniform 0.03704 enrich_frac 6.037 med_margin 0.0000
+rowP A2_E4 distinct_in_ties 52 / 1120 tie_frac 0.191 strict 0.00000 in_tie 0.00000 frac_credit 0.00000 uniform 0.00357 enrich_frac 0.000 med_margin 0.0686
+kerP D5_E2 distinct_in_ties 27 / 27 tie_frac 0.000 strict 0.02922 in_tie 0.02922 frac_credit 0.02922 uniform 0.03704 enrich_frac 0.789 med_margin 0.0007
+kerP A2_E2 distinct_in_ties 424 / 1120 tie_frac 0.000 strict 0.00000 in_tie 0.00000 frac_credit 0.00000 uniform 0.00357 enrich_frac 0.000 med_margin 0.0279
+kerP D5_E4 distinct_in_ties 27 / 27 tie_frac 0.000 strict 0.08085 in_tie 0.08085 frac_credit 0.08085 uniform 0.03704 enrich_frac 2.183 med_margin 0.0407
+kerP A2_E4 distinct_in_ties 416 / 1120 tie_frac 0.000 strict 0.00000 in_tie 0.00000 frac_credit 0.00000 uniform 0.00357 enrich_frac 0.000 med_margin 0.0546
+e1_colour {'D5_E2': (16, False, False), 'D5_E4': (16, False, False), 'A2_E2': (84, False, True), 'A2_E4': (84, False, True)} pair_norms [1.0, 0.0, 0.0]
+e5_phi {'D5_E2': (9, False, True), 'D5_E4': (1, True, True), 'A2_E2': (84, False, False), 'A2_E4': (84, False, False)} pair_norms [1.0, 0.0, 0.0]
+e4_unpaired {'D5_E2': (9, False, True), 'D5_E4': (1, True, True), 'A2_E2': (84, False, False), 'A2_E4': (84, False, False)} pair_norms [0.0, 0.0, 0.0]
+(e4+e8)/sqrt2 {'D5_E2': (15, False, True), 'D5_E4': (15, False, True), 'A2_E2': (28, False, False), 'A2_E4': (28, False, False)} pair_norms [0.0, 0.0, 0.0]
+(e4-e8)/sqrt2 {'D5_E2': (15, False, True), 'D5_E4': (15, False, True), 'A2_E2': (28, False, False), 'A2_E4': (28, False, False)} pair_norms [0.0, 0.0, 0.0]
+P_row1 {'D5_E2': (8, False, False), 'D5_E4': (1, True, True), 'A2_E2': (12, False, False), 'A2_E4': (12, False, False)} pair_norms [1.0, 0.0, 0.0]
+w_staircase_weights {'D5_E2': (4, False, False), 'D5_E4': (4, False, False), 'A2_E2': (1, False, False), 'A2_E4': (1, False, False)} pair_norms [0.57735, 0.57735, 0.57735]
+u_colour_phi {'D5_E2': (10, False, False), 'D5_E4': (10, False, False), 'A2_E2': (1, False, False), 'A2_E4': (1, False, False)} pair_norms [0.57735, 0.57735, 0.57735]

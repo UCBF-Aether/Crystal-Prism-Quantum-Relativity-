@@ -1,0 +1,391 @@
+{
+ "crew": 5942,
+ "date": "2026-12-23",
+ "unique_D5": 0,
+ "rep_A2": [
+  0,
+  1,
+  28,
+  29
+ ],
+ "novelty_grep": {
+  "CPQR-SOLVED.md": {
+   "amplitude pin": 0,
+   "supersolid": 0,
+   "vortex core": 13,
+   "fixed density": 1,
+   "Crew 5942": 0
+  },
+  "STATUS.md": {
+   "amplitude pin": 0,
+   "supersolid": 8,
+   "vortex core": 10,
+   "fixed density": 0,
+   "Crew 5942": 0
+  }
+ },
+ "T4_cosmology": {
+  "a0": 1.043442e-10,
+  "t_age_s": 4.3549488e+17,
+  "Pi_a0_tage_over_c": 0.1515760775332647,
+  "c_over_2pi_tage": 1.095614524615523e-10,
+  "drift_lambda_prop_t_cross_frac": {
+   "0.134": 0.8840445153397806,
+   "0.286": 1.8868412790087852
+  },
+  "drift_lambda_prop_inv_t_cross_frac": {
+   "0.134": 1.1311647577109307,
+   "0.286": 0.5299862850813452
+  },
+  "note": "lambda=Pi illustrative identity only; lambda=F(Pi) unspecified = free function"
+ },
+ "rowP": {
+  "T1_common_x": {
+   "lambda=0.134": {
+    "D5_prob": 0.0354,
+    "D5_enrich": 0.9558,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "lambda=0.286": {
+    "D5_prob": 0.0685,
+    "D5_enrich": 1.8495000000000001,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "lambda=1.0": {
+    "D5_prob": 0.13515,
+    "D5_enrich": 3.64905,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "lambda=Pi(0.151576)": {
+    "D5_prob": 0.0394,
+    "D5_enrich": 1.0637999999999999,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   }
+  },
+  "T2b_density_Qx_rho_Bneg_max_F_over_Q2": {
+   "D5_prob": 0.2587,
+   "D5_enrich": 6.9849,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "T2b_density_Qx_rho_Bpos_min_F_over_Q2": {
+   "D5_prob": 0.0,
+   "D5_enrich": 0.0,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "T2b_quartic_density_Fx2_rho": {
+   "D5_prob": 0.0,
+   "D5_enrich": 0.0,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "T2b_sextic_density_Hx3_rho_Bneg": {
+   "D5_prob": 0.0,
+   "D5_enrich": 0.0,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "A2_F_over_Q2_mean_std": [
+   0.2499963615928491,
+   0.0009537235184867402
+  ],
+  "T2d_background_density_Qb_scan": {
+   "0": {
+    "D5_prob": 0.2587,
+    "D5_enrich": 6.9849,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "1": {
+    "D5_prob": 0.2382,
+    "D5_enrich": 6.4314,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "3": {
+    "D5_prob": 0.08865,
+    "D5_enrich": 2.3935500000000003,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "10": {
+    "D5_prob": 0.02825,
+    "D5_enrich": 0.76275,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "30": {
+    "D5_prob": 0.009,
+    "D5_enrich": 0.243,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "100": {
+    "D5_prob": 0.0031,
+    "D5_enrich": 0.0837,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   }
+  },
+  "T2b_unique_anatomy": {
+   "Q_unique_mean_std_min_max": [
+    11.577708763999663,
+    4.377269097820251e-15,
+    11.577708763999649,
+    11.577708763999679
+   ],
+   "F_over_Q2_unique_mean": [
+    0.05625753442962359
+   ],
+   "F_over_Q2_best_other_mean": [
+    0.05759063216646896
+   ],
+   "margin_ratio_median": 0.9750337937137452
+  }
+ },
+ "CplusU": {
+  "T1_common_x": {
+   "lambda=0.134": {
+    "D5_prob": 0.08035,
+    "D5_enrich": 2.1694500000000003,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.00045,
+    "joint_count": 9,
+    "joint_enrich_vs_indep_uniform": 3.4020000000000006
+   },
+   "lambda=0.286": {
+    "D5_prob": 0.10895,
+    "D5_enrich": 2.94165,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.0006,
+    "joint_count": 12,
+    "joint_enrich_vs_indep_uniform": 4.5360000000000005
+   },
+   "lambda=1.0": {
+    "D5_prob": 0.1604,
+    "D5_enrich": 4.3308,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.00115,
+    "joint_count": 23,
+    "joint_enrich_vs_indep_uniform": 8.694
+   },
+   "lambda=Pi(0.151576)": {
+    "D5_prob": 0.0851,
+    "D5_enrich": 2.2977,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.0005,
+    "joint_count": 10,
+    "joint_enrich_vs_indep_uniform": 3.7800000000000007
+   }
+  },
+  "T2b_density_Qx_rho_Bneg_max_F_over_Q2": {
+   "D5_prob": 0.278,
+   "D5_enrich": 7.506,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "T2b_density_Qx_rho_Bpos_min_F_over_Q2": {
+   "D5_prob": 0.0,
+   "D5_enrich": 0.0,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "T2b_quartic_density_Fx2_rho": {
+   "D5_prob": 0.0,
+   "D5_enrich": 0.0,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "T2b_sextic_density_Hx3_rho_Bneg": {
+   "D5_prob": 0.0241,
+   "D5_enrich": 0.6507,
+   "A2_prob": 0.0,
+   "A2_enrich": 0.0,
+   "joint_prob": 0.0,
+   "joint_count": 0,
+   "joint_enrich_vs_indep_uniform": 0.0
+  },
+  "A2_F_over_Q2_mean_std": [
+   0.24999422038660507,
+   0.0012020274309698417
+  ],
+  "T2d_background_density_Qb_scan": {
+   "0": {
+    "D5_prob": 0.278,
+    "D5_enrich": 7.506,
+    "A2_prob": 0.0,
+    "A2_enrich": 0.0,
+    "joint_prob": 0.0,
+    "joint_count": 0,
+    "joint_enrich_vs_indep_uniform": 0.0
+   },
+   "1": {
+    "D5_prob": 0.21085,
+    "D5_enrich": 5.692950000000001,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.0013,
+    "joint_count": 26,
+    "joint_enrich_vs_indep_uniform": 9.828000000000001
+   },
+   "3": {
+    "D5_prob": 0.13065,
+    "D5_enrich": 3.5275499999999997,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.00075,
+    "joint_count": 15,
+    "joint_enrich_vs_indep_uniform": 5.670000000000001
+   },
+   "10": {
+    "D5_prob": 0.07115,
+    "D5_enrich": 1.9210500000000001,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.00035,
+    "joint_count": 7,
+    "joint_enrich_vs_indep_uniform": 2.6460000000000004
+   },
+   "30": {
+    "D5_prob": 0.0412,
+    "D5_enrich": 1.1124,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.0002,
+    "joint_count": 4,
+    "joint_enrich_vs_indep_uniform": 1.5120000000000002
+   },
+   "100": {
+    "D5_prob": 0.0214,
+    "D5_enrich": 0.5778,
+    "A2_prob": 0.0876,
+    "A2_enrich": 24.528,
+    "joint_prob": 0.0001,
+    "joint_count": 2,
+    "joint_enrich_vs_indep_uniform": 0.7560000000000001
+   }
+  },
+  "T2b_unique_anatomy": {
+   "Q_unique_mean_std_min_max": [
+    6.42765441259182,
+    4.217535794416688,
+    5.5863580281024875e-05,
+    15.992708147660307
+   ],
+   "F_over_Q2_unique_mean": [
+    0.058572808941661614
+   ],
+   "F_over_Q2_best_other_mean": [
+    0.0593285789483302
+   ],
+   "margin_ratio_median": 0.9912520087022867
+  }
+ },
+ "T3_vortex_core": {
+  "profile": "f=tanh(r/(sqrt2 xi))",
+  "kappa_by_R_over_xi": {
+   "1": {
+    "kappa": 0.25975450004689576,
+    "lambda_inf_required_2x": 1.101039635303203,
+    "lambda_inf_required_1x": 0.5158717172399624
+   },
+   "2": {
+    "kappa": 0.612043764977078,
+    "lambda_inf_required_2x": 0.4672868451012014,
+    "lambda_inf_required_1x": 0.2189385917607028
+   },
+   "3": {
+    "kappa": 0.8006187293078444,
+    "lambda_inf_required_2x": 0.3572237190194818,
+    "lambda_inf_required_1x": 0.16737055366647052
+   },
+   "5": {
+    "kappa": 0.9297451419879355,
+    "lambda_inf_required_2x": 0.3076111797567329,
+    "lambda_inf_required_1x": 0.14412551778811963
+   },
+   "10": {
+    "kappa": 0.9836381686979371,
+    "lambda_inf_required_2x": 0.29075732225660206,
+    "lambda_inf_required_1x": 0.13622895518316322
+   },
+   "50": {
+    "kappa": 0.9993629483241179,
+    "lambda_inf_required_2x": 0.2861823129220548,
+    "lambda_inf_required_1x": 0.1340854193411026
+   }
+  },
+  "core_centre_f": 0.0,
+  "psi_inf_sq": "mu/g_int (mu = reservoir input, not in CPQR canon)"
+ },
+ "T2a_supersolid_common_density": "identical to T1 by construction; rho value = lambda input",
+ "T2c_density_vs_gradient": "stiffness pins rho, not |grad phi|=t; critical velocity bounds t<=t_c only, so lambda<=(B/A)t_c^2: an upper bound with free ratio, not a value; selecting window lambda>=0.286 is not implied by any bound",
+ "T5_consequence": {
+  "free_dimensionless_before": "lambda=(B/A)x (1 ratio) + sign(B) + support",
+  "after_common_pin": "lambda value itself (pin must supply it in units of A/B)",
+  "after_density_normalised": "0 free (rho cancels) but criterion F/Q^2",
+  "after_vortex": "lambda_inf free, kappa<1 worsens requirement",
+  "after_cosmology": "Pi supplied, lambda=F(Pi) free function",
+  "mass_alpha_scale_number": null
+ }
+}

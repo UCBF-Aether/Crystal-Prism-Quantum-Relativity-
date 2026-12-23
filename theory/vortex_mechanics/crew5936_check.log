@@ -1,0 +1,28 @@
+V2_rootsum aniso 0.0 max basin D5E4 0.036 min basin D5E4 0.034 clusters 1000 1000
+V4_rootsum aniso 0.0 max basin D5E4 0.026 min basin D5E4 0.035 clusters 1000 1000
+V6_rootsum aniso 0.0 max basin D5E4 0.043 min basin D5E4 0.033 clusters 1000 1000
+V8_rootsum aniso 0.312321 max basin D5E4 0.034 min basin D5E4 0.023 clusters 218 724
+shell_rho2_quartic aniso 0.862765 max basin D5E4 0.235 min basin D5E4 0.077 clusters 891 1000
+shell_rho4_quartic aniso 1.514635 max basin D5E4 0.0 min basin D5E4 0.0 clusters 6 212
+proj_quartic aniso 7.444411 max basin D5E4 1.0 min basin D5E4 0.089 clusters 9 1000
+proj_quadratic aniso 2.585745 max basin D5E4 0.243 min basin D5E4 0.074 clusters 889 1000
+D5/E2/R8/delta0.0 0.029 distinct 27
+D5/E2/R8/delta0.05 0.0385 distinct 27
+D5/E2/rowP/delta0.0 0.0 distinct 22
+D5/E2/rowP/delta0.05 0.0 distinct 22
+D5/E4/R8/delta0.0 0.036 distinct 27
+D5/E4/R8/delta0.05 0.0375 distinct 27
+D5/E4/rowP/delta0.0 0.2565 distinct 17
+D5/E4/rowP/delta0.05 0.231 distinct 22
+A2/E2/R8/delta0.05 0.003 distinct 679
+A2/E2/rowP/delta0.05 0.0 distinct 39
+A2/E4/R8/delta0.05 0.001 distinct 650
+A2/E4/rowP/delta0.05 0.0 distinct 34
+D4 R8 {'static_E2_target': 0.0377, 'static_E4_target': 0.0373, 'sweep_up_E2toE4': 0.0365, 'sweep_down_E4toE2': 0.0374}
+D4 rowP {'static_E2_target': 0.0, 'static_E4_target': 0.2276, 'sweep_up_E2toE4': 0.082, 'sweep_down_E4toE2': 0.1709}
+D4 kerP {'static_E2_target': 0.0284, 'static_E4_target': 0.0813, 'sweep_up_E2toE4': 0.0706, 'sweep_down_E4toE2': 0.0751}
+D5 E2 R8 {'n_planes': 500, 'CW_target_frac': 0.038, 'CCW_target_frac': 0.036, 'frac_final_differs': 0.482}
+D5 E2 rowP {'n_planes': 500, 'CW_target_frac': 0.0, 'CCW_target_frac': 0.0, 'frac_final_differs': 0.51}
+D5 E4 R8 {'n_planes': 500, 'CW_target_frac': 0.044, 'CCW_target_frac': 0.044, 'frac_final_differs': 0.424}
+D5 E4 rowP {'n_planes': 500, 'CW_target_frac': 0.196, 'CCW_target_frac': 0.216, 'frac_final_differs': 0.534}
+DONE 555.9 s  G_fixes_unique_D5 True

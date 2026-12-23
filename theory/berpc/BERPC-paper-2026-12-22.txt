@@ -1,0 +1,70 @@
+BERPC: THE BRENT EXCEPTIONAL ROOT PROJECTION CONFIGURATION
+Layered Projection Configurations of the Exceptional Root Systems
+and Inclusion Extremality Along the Chain E8 > E7 > E6 > D5 > A4 > A2+A1
+
+Cory Stephen Brent
+Crystal Prism Quantum Relativity
+22 December 2026
+
+ABSTRACT
+We define a finite layered geometric configuration assembled from the
+exceptional root-system chain E8 > E7 > E6 > D5 > A4 > A2+A1 under
+fixed projections, principally the golden-ratio-weighted icosahedral
+projection of E8 to three dimensions. Each layer carries three
+structures: a projected point configuration, a root multiplicity
+function, and the complete graph on its points. The configuration has
+371 vertices and 19,033 edges in six components. We measure, by
+exhaustive finite computation, how each layer sits inside its parent:
+the selected E6 embedding occupies 35 projected positions, the minimum
+among all 1,120 E6xA2 embeddings, with exact shell-occupancy signature
+occurring 4 times; E7 is extremal with signature 6 in 120; the
+distinguished D5 is unique among 27 D5 subsystems of E6; A4 inside it
+is forced (16 identical); E3 has a unique signature in 10. Extremality
+is explained by inherited Weyl symmetry (the 80 minimum embeddings
+form one fiber-stabilizer orbit); exact signatures are not explained
+by the shell-preserving reflection subgroup, though the fourfold E6
+signature is one orbit under coordinate shell symmetries. The chain
+closes: colour A2 on coordinates 1,2,3 at the top, its phi-partners
+5,6,7 at the bottom. Hierarchy and projections are established
+mathematics; the assembly and inclusion measurements are presented as
+candidate-original, with limits stated. All scripts and coordinates
+are public and reproducible.
+
+1. DEFINITION
+BERPC B = {(X_l, m_l, K(X_l))}, l=3..8. Layers (points/roots/edges):
+E3 8/8/28, E4 20/20/190, E5 32/40/496, E6 48/72/1128, E7 126/126/7875,
+E8 137/240/9316. Total 371 points, 506 roots, 19,033 edges, merged
+roots 135. E8 multiplicities 60x1, 64x2, 13x4.
+Projection P(x)=((x1+phi x5),(x2+phi x6),(x3+phi x7))/sqrt(2+phi).
+Collision rule: equal positions iff coordinates 1,2,3,5,6,7 agree.
+
+2. RESULT 001
+E6 (colour singlets, A2 roots (1,1,0,...),(-1,0,1,0,...)) occupies 35
+positions, minimum of 1,120 (35x80, 51x512, 64x120, 72x408; 45
+signatures). Signature (4,4,0,0,12,0,24,12,0,4,12,0) over shells
+(0,.2814,.3249,.5257,.7255,.7435,.8507,.9867,1,1.192,1.203,1.3764),
+count 4. Fiber stabilizer: 64 reflections, 9 orbits, minimum class =
+one 80-orbit, eight signatures (12x6,4,4). Shell stabilizer reflection
+subgroup: 4 reflections, 490 orbits, representative alone. Coordinate
+shell symmetries (16 even sign flips, 12 permutations) act with orbit
+exactly 4 on the representative.
+
+3. CHAIN
+E7: 67 positions min of 120 (67x30,93x66,116x24), signature count 6.
+D5 in E6: 27 total, positions 17x6,19x1,27x16,34x4; unique signature
+(4,0,0,0,0,0,24,0,0,0,12,0) = distinguished hypercharge D5.
+A4 in unique D5: 16, all identical (2,0,0,0,0,0,12,0,0,0,6,0).
+E3 in A4: 10, signature counts 6,3,1; unique A2 on coordinates 5,6,7.
+
+4. STATUS AND LIMITS
+Established: hierarchy, projections, embeddings, fiber extremality.
+Candidate-original: assembly, inclusion signatures, chain rarity.
+Not established: priority (literature search found pieces, not
+assembly; absence is not proof), full shell stabilizer beyond
+reflection/coordinate subgroups, physical coupling. CPQR ledger:
+84 counted wins — 42 SOLVED, 18 DERIVED, 22 VERIFIED, 2 CONSTRUCTED.
+
+5. REPRODUCIBILITY
+Scripts and coordinates:
+https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/berpc
+Benchmark: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/benchmark

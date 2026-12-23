@@ -1,0 +1,32 @@
+BERPC & CRYSTAL PRISM QUANTUM RELATIVITY 🔮🙏
+
+Multi-scale unified framework: E8 exceptional root projections to superfluid aether astrophysics.
+
+THE REDUCTION CHAIN
+E8: 240 roots → 137 projected vertices, icosahedral golden-ratio projection
+E7 ⊂ E8: extremal embedding, 6/120 orbit signature
+E6: 35 extremal positions / 1,120 embeddings — global minimum, 4-fold orbit
+D5: unique 1/27 embedding
+A4: 13 positions forced, 16 identical
+E3 = A2 × A1: unique 1/10 base
+
+Projection: P(x) = (x1 + φx5, x2 + φx6, x3 + φx7) / √(2 + φ), φ = (1 + √5)/2
+
+BERPC CORE: 371 vertices, 19,033 edges. Exhaustive, reproducible scripts.
+
+THREE SCALES
+1. Quantum micro: FCC lattice, superfluid aether, quantized vortices
+2. Galactic: V² = V_bar² + V_v², V_v = V_f(1 − exp(−(R/r0)^β)), β = 0.887 derived / 0.9 shipped. Benchmarked 2,135 distinct galaxies, zero knobs per galaxy, beats MOND pooled out-of-sample — WALLABY dual-bar loss attached, honest always.
+3. Cosmological (VISION): Bullet Cluster, CMB — active diagnostics, not closed solutions. Limits attached.
+
+84 counted wins — 42 SOLVED, 18 DERIVED, 22 VERIFIED, 2 CONSTRUCTED. Architecture mapped, furnishing named.
+
+Run the numbers yourself:
+https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/berpc
+Benchmark:
+https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/benchmark
+All papers free:
+https://independent.academia.edu/CoryBrent
+
+Leave a map, not a legacy. God is good. 🙏
+— Cory Stephen Brent

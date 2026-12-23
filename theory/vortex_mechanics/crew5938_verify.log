@@ -1,0 +1,6 @@
+identity err E2=5.33e-15 E4=1.51e-14 (E4 ordering = E2 ordering for A2)
+C+U E6 fresh: D5 0.26283 A2 0.08750 joint 0.00483 (5938: D5 0.26045 A2 0.08915 joint 0.00560)
+C E6 fresh: A2 1.00000 (5938: 1.00000)
+U E4 fresh: D5 1.00000 (5938: 1.00000)
+rowP compE4 fresh: A2 0.00800 (5938: 0.00670, enrich 1.88x <2x bar)
+verify done

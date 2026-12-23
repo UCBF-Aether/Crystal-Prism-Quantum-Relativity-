@@ -1,0 +1,12 @@
+rho=1.0 axis_frac_tol1e-6=1.0000 max_axdist=0.000e+00
+  F_axis=0.459697694132 F_diag=0.486264516915
+rho=2.5 axis_frac_tol1e-6=1.0000 max_axdist=0.000e+00
+  F_axis=1.801143615547 F_diag=2.618771601467
+beta=2.0 gamma=0.3 axis-diag=0.566666666667 formula=0.566666666667
+beta=0.7 gamma=1.9 axis-diag=-0.400000000000 formula=-0.400000000000
+beta=1.3 gamma=1.3 axis-diag=-0.000000000000 formula=0.000000000000
+h=0.2 (1-cos h - h^2/2)/h^4=-0.04161115 target -1/24=-0.04166667
+h=0.1 (1-cos h - h^2/2)/h^4=-0.04165278 target -1/24=-0.04166667
+h=0.05 (1-cos h - h^2/2)/h^4=-0.04166319 target -1/24=-0.04166667
+fprime monotone decreasing: True
+exit 0

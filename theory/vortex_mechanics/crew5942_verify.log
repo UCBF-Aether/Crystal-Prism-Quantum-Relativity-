@@ -1,0 +1,14 @@
+unique D5 0 rep A2 orbit [0, 1, 28, 29]
+rowP common lambda=0.286 {'D5_prob': 0.07125, 'D5_enrich': 1.9237499999999998, 'A2_prob': 0.0, 'A2_enrich': 0.0, 'joint_prob': 0.0, 'joint_count': 0, 'joint_enrich_vs_indep_uniform': 0.0}
+rowP density F/Q2 {'D5_prob': 0.26225, 'D5_enrich': 7.080749999999999, 'A2_prob': 0.0, 'A2_enrich': 0.0, 'joint_prob': 0.0, 'joint_count': 0, 'joint_enrich_vs_indep_uniform': 0.0}
+rowP density B>0 {'D5_prob': 0.0, 'D5_enrich': 0.0, 'A2_prob': 0.0, 'A2_enrich': 0.0, 'joint_prob': 0.0, 'joint_count': 0, 'joint_enrich_vs_indep_uniform': 0.0}
+rowP Qb=3 {'D5_prob': 0.0935, 'D5_enrich': 2.5245, 'A2_prob': 0.0, 'A2_enrich': 0.0, 'joint_prob': 0.0, 'joint_count': 0, 'joint_enrich_vs_indep_uniform': 0.0}
+CplusU common lambda=0.286 {'D5_prob': 0.118, 'D5_enrich': 3.186, 'A2_prob': 0.0835, 'A2_enrich': 23.380000000000003, 'joint_prob': 0.0005, 'joint_count': 2, 'joint_enrich_vs_indep_uniform': 3.7800000000000007}
+CplusU density F/Q2 {'D5_prob': 0.29375, 'D5_enrich': 7.93125, 'A2_prob': 0.0, 'A2_enrich': 0.0, 'joint_prob': 0.0, 'joint_count': 0, 'joint_enrich_vs_indep_uniform': 0.0}
+CplusU density B>0 {'D5_prob': 0.0, 'D5_enrich': 0.0, 'A2_prob': 0.0, 'A2_enrich': 0.0, 'joint_prob': 0.0, 'joint_count': 0, 'joint_enrich_vs_indep_uniform': 0.0}
+CplusU Qb=3 {'D5_prob': 0.1365, 'D5_enrich': 3.6855, 'A2_prob': 0.0835, 'A2_enrich': 23.380000000000003, 'joint_prob': 0.0005, 'joint_count': 2, 'joint_enrich_vs_indep_uniform': 3.7800000000000007}
+kappa R 1 0.2597544998927839
+kappa R 3 0.8006187293016827
+kappa R 10 0.9836381686979193
+Pi 0.1515760775332647
+VERIFY DONE
