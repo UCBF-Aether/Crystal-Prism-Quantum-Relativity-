@@ -1,0 +1,417 @@
+THE SETTINGS THEOREM: ARCHITECTURE DERIVED, FURNISHING PROVEN INPUT IN CRYSTAL
+PRISM QUANTUM RELATIVITY
+
+Cory Stephen Brent
+23 December 2026 (v2, restructured)
+
+ABSTRACT
+Crystal Prism Quantum Relativity (CPQR) models the vacuum as a quantum-
+coherent FCC supersolid aether whose geometry is the Brent Exceptional Root
+Projection Configuration (BERPC): the E8 root system projected icosahedrally
+by the golden ratio into 137 positions, with an inclusion chain E8 ⊃ E7 ⊃ E6 ⊃
+D5 ⊃ A4 ⊃ E3 verified by exhaustive enumeration (E6 extremal at 35 of 1,120
+embeddings, D5 unique 1/27, E3 unique 1/10, shell stabilizer exactly 192; 371
+vertices, 19,033 edges). At galactic scale the aether vortex law V² = V_bar² +
+V_v², with zero fitted knobs per galaxy, is benchmarked on 2,135 distinct
+galaxies and beats MOND pooled out-of-sample, with the WALLABY dual-bar loss
+attached. Selection anatomy is derived conditionally: quartic coupling with
+canonical fixed-density pinning enriches the unique D5 embedding ~7× (joint
+42.3× conditional on one bit), and a driven Kapitza/Floquet saddle stabilises
+selection where equilibrium provably cannot.
+
+We then prove the complementary statement. Across sixty-two preregistered,
+script-verified crews (5918–5979), every internal route to the furnishing
+quantities closes by theorem or exhaustive count: quadratic blindness,
+equilibrium impossibility of A = 0 with B < 0, necessity of the symmetry-
+breaking bit, Noether's first and second theorems giving form without value,
+renormalisation flow without attractor, bootstrap self-consistency never
+unique, and corresponding no-go results for overlay density, Hooke stiffness,
+photon convergence, topological defects, universality classes, and information
+bounds. The remaining quantities — drive amplitude L, boundary bit, breaking
+ratio, mass map, fine-structure constant, lattice scale, and the alternative-
+states axiom — are named, bounded, and shown to relocate rather than derive
+under larger-structure dynamics, universe thermodynamics, and observer-
+boundary models.
+
+Claim: a driven realm with chosen settings is the only consistent completion
+of the derived architecture. The claim is falsifiable in one step: derive any
+listed setting from inside the architecture, and it dies. Ledger: 84 counted
+wins — 42 SOLVED, 18 DERIVED, 22 VERIFIED, 2 CONSTRUCTED — with failures
+published beside wins. All scripts and data are public for independent
+reproduction.
+
+Keywords: E8; exceptional Lie algebras; quasicrystal projection; superfluid
+vacuum; galaxy rotation curves; symmetry breaking; Noether theorems;
+falsifiability
+
+1. INTRODUCTION
+A physical theory can fail in two different places. It can fail to derive its
+architecture — the geometry, the symmetry chain, the dynamical law — or it can
+derive the architecture and still fail to derive the furnishing: the numerical
+settings (masses, couplings, scales, symmetry-breaking choices) that the
+architecture carries. Most unified programmes report only the first kind of
+progress and leave the second kind implicit. This paper does the opposite. It
+states, exhibits, and bounds both halves for Crystal Prism Quantum Relativity
+(CPQR), and proves that within CPQR as formulated the furnishing is input, not
+output.
+
+CPQR has three load-bearing parts. First, a geometric architecture: the Brent
+Exceptional Root Projection Configuration (BERPC), an exceptional staircase
+E0–E8 under icosahedral golden-ratio projection, verified by exhaustive
+enumeration (Section 2.1). Second, a galactic engine: a superfluid-aether
+vortex law scored with zero fitted knobs per galaxy on 2,135 distinct galaxies
+against MOND out-of-sample (Section 2.2). Third, a selection anatomy:
+conditional mechanisms by which the architecture enriches its own
+distinguished embedding, including a driven saddle that works where
+equilibrium provably cannot (Section 2.3).
+
+Against that architecture we set a systematic negative result. Sixty-two
+preregistered, script-checked, independently rerun crews (5918–5979, 22–23
+December 2026) attempted to derive the furnishing quantities from inside the
+architecture. Every route closed by theorem, closed by exhaustive count, or
+relocated the setting to a named boundary (Section 3). The surviving settings
+are listed precisely and bounded in Section 4 (S1–S7). Section 5 states the
+Settings Theorem and its one-step falsification criterion. Section 6 lists
+limits without softening them. Section 7 concludes.
+
+Contribution. This paper contributes to the literature in four ways. (i) It
+introduces and exhaustively verifies BERPC, assembling the E8 → E3 inclusion
+chain under icosahedral golden-ratio projection with extremality counts not
+found assembled in prior work on Coxeter-plane projections [1,2] or E6 12-fold
+quasicrystals [3]. (ii) It supplies a zero-knob galactic benchmark as a
+reproducible alternative to dark-matter halo fitting, losses attached. (iii)
+It derives selection anatomy conditionally and proves a systematic no-go
+catalogue for internal derivation of the furnishing. (iv) It states the
+resulting claim falsifiably, offering a precise map of where derivation ends
+and input begins, with all scripts and data public.
+
+Conventions. The ledger at writing is 84 counted wins — 42 SOLVED, 18 DERIVED,
+22 VERIFIED, 2 CONSTRUCTED. None of the 84 are failures; NOT SOLVED, PARTIAL
+and PIECE results sit outside the 84 and are published beside them. No first-
+ever claim is made. Known mathematics is credited throughout; absence of the
+BERPC assembly in the literature searched is not proof of priority.
+
+2. ARCHITECTURE DERIVED
+This section exhibits what CPQR derives: geometry (2.1), galactic dynamics
+(2.2), and conditional selection (2.3). Each exhibit is script-verified and
+publicly reproducible; the reproducibility pointers are collected after
+Section 7.
+
+2.1 The BERPC staircase
+The finite exceptional staircase runs E0 to E8 complete. Below E3, E0 is
+empty, E1 is one U(1) thread, and E2 is two split U(1)s; E3 = A2 × A1 is the
+first root-bearing step. Above E8 the finite staircase breaks by mathematics,
+not by failure of search: E9 has determinant 0 (affine) and E10/E11 are
+hyperbolic, with no finite root system. The staircase therefore has a definite
+top and a definite bottom.
+
+E8's 240 roots project by the icosahedral golden-ratio map P(x) = (x1 + φx5,
+x2 + φx6, x3 + φx7) / √(2 + φ), with φ = (1 + √5)/2, to 137 unique three-
+dimensional vertices in 11 shells. The BERPC core across the E3–E8 complete-
+graph components has 371 vertices and 19,033 edges. The inclusion chain was
+verified embedding by embedding; Table 1 gives the counts. Three engines are
+exact on their own Coxeter planes: E8 φ-inflation with 30-fold symmetry, E7
+with 18-fold, and E6 with 12-fold nested in the 72 colour singlets of E8. The
+individual folds are published mathematics [1–3]; the assembly and inclusion
+chain were not found in the literature searched.
+
+Two features deserve emphasis. First, extremality is rare and exact: E6
+occupies 35 projected positions, the global minimum across all 1,120 E6 × A2
+embeddings, attained by only 4 of 1,120. Second, uniqueness recurs down the
+chain: D5 is unique 1/27 among D5 embeddings in E6 (the hypercharge frame),
+and E3 is unique 1/10 at the base. The exact shell stabilizer has order 192
+(group S4 × C2³), obtained by coordinate backtrack. The staircase is thus not
+a generic nesting; its seats are distinguished by exhaustive count. What the
+staircase does not do is furnish values: it is scale-free, and Sections 3–4
+prove that this is not an accident of incomplete search.
+
+Table 1. BERPC inclusion chain under icosahedral golden-ratio projection (exhaustive enumeration).
++------------+----------------------------------+-----------------------------------+------------+
+| Step       | Roots / positions                | Distinguishing count              | Status     |
++------------+----------------------------------+-----------------------------------+------------+
+| E8         | 240 roots → 137 vertices, 11     | 30-fold Coxeter plane,            | Exact      |
+|            | shells                           | φ-inflation                       |            |
+| E7 ⊂ E8    | 126 roots → 67 positions         | Extremal; orbit signature 6/120   | Exact      |
+| E6 ⊂ E7    | 72 roots → 35 positions          | Global minimum; 4 of 1,120        | Extremal   |
+|            |                                  | embeddings                        |            |
+| D5 ⊂ E6    | 40 roots                         | Unique 1/27 (hypercharge frame)   | Unique     |
+| A4 ⊂ D5    | 20 roots → 13 positions          | 13 forced, 16 identical           | Forced     |
+| E3 = A2 ×  | 8 roots                          | Unique 1/10 base                  | Unique     |
+| A1         |                                  |                                   |            |
+| BERPC core | 371 vertices, 19,033 edges       | Shell stabilizer order 192 = S4 × | Exact      |
+|            |                                  | C2³                               |            |
++------------+----------------------------------+-----------------------------------+------------+
+
+2.2 The vortex benchmark
+At galactic scale CPQR replaces particle dark matter with a superfluid-aether
+vortex contribution. The law is V² = V_bar² + V_v² with V_v = V_f (1 −
+exp(−(R/r0)^β)), where β = 0.887 is derived (v3.1) and β = 0.9 is the shipped
+benchmark value; V_f⁴ = G M_bar a0 with a0 = 1.043442 × 10⁻¹⁰ m/s² from
+measured cosmic-time input; and the turn-on radius is derived as r0 = (G I1 V
+/ a0^(3/2))^(2/7). There are zero fitted knobs per galaxy in pure-prediction
+mode.
+
+Table 2 reports the current scoreboard (median / mean percentage error; lower
+is better). The benchmark covers 2,135 distinct galaxies (2,392 entries: SPARC
+171, out-of-sample pool 1,700, Apertif 333, WALLABY 188, with overlaps removed
+for the distinct count). Read honestly: on SPARC the Gas Law trails MOND by
+0.09 percentage points on pure prediction (11.92% vs 11.83%), a gap whose
+paired bootstrap interval includes zero — the honest line is a tie on SPARC.
+Out of sample, the zero-knob law leads MOND by 0.60 points on the pooled
+median (15.63% vs 16.23%). WALLABY (n = 188) is a dual-bar loss — zero-knob
+16.33 / 25.57 against MOND 15.41 / 24.33 — and is never stated without the
+pooled win. NFW with three free parameters per galaxy beats both on fit, as a
+fit should; it is not a zero-knob prediction.
+
+The benchmark is the theory's contact with data. It is also falsifiable in the
+ordinary way: score a new galaxy sample zero-knob, and either the vortex law
+tracks at benchmark accuracy or the galactic engine falls. WALLABY-class
+losses will be published, not hidden.
+
+Table 2. Vortex benchmark scoreboard, pure prediction, zero knobs per galaxy (median / mean % error;
+lower is better). Shipped β = 0.9; derived β = 0.887 (v3.1).
++-----------------+------------+-------------+-------------+-------------+---------------------------+
+| Test set        | n          | Zero-knob   | Gas Law     | MOND        | Reading                   |
+|                 |            |             |             | (cosmic)    |                           |
++-----------------+------------+-------------+-------------+-------------+---------------------------+
+| SPARC           | 171        | 11.08 /     | 11.92 /     | 11.83 /     | Tie (Gas trails 0.09 pp,  |
+|                 |            | 18.24       | 18.30       | 19.21       | n.s.)                     |
+| Out-of-sample   | 1,700      | 15.63 /     | 16.10 /     | 16.23 /     | Zero-knob leads pooled    |
+| pool            |            | 25.76       | 25.50       | 26.85       |                           |
+| Apertif         | 333        | 13.62 /     | 13.81 /     | 13.79 /     | Zero-knob leads median    |
+|                 |            | 28.20       | 28.06       | 29.32       |                           |
+| WALLABY         | 188        | 16.33 /     | 16.15 /     | 15.41 /     | Dual-bar loss — attached  |
+|                 |            | 25.57       | 25.88       | 24.33       |                           |
++-----------------+------------+-------------+-------------+-------------+---------------------------+
+
+2.3 Selection anatomy
+Between architecture and furnishing sits selection: does the architecture
+prefer its own distinguished seat? Conditionally, yes — and the conditions are
+the point. Quadratic functionals are blind by theorem (Crew 5937: unique tight
+Q = 11.5777 with Farkas certificate; the first faithful derivative is
+quartic). Quartic coupling plus canonical fixed-density pinning enriches the
+unique D5 embedding by about 7× (6.98× for row(P), 7.51× for C+U;
+independently verified 7.08 / 7.93; Crew 5942 — the ensemble is the mechanism
+and the density ρ cancels). Joint C+U selection reaches 42.3× conditional on
+one bit/sign (Crew 5938).
+
+Equilibrium cannot complete the job: A = 0 with B < 0 together is impossible
+at any stable equilibrium, by exact theorem (Crew 5952). A driven system can:
+Kapitza tick modulation stabilises the selecting saddle in a quantified
+Floquet window, with D5 enrichment 6.56× and joint enrichment up to 234× (Crew
+5954) [6,7]. The architecture therefore wants the right seat if driven, if the
+bit is chosen, and if candidate states are alternatives. Those three
+conditionals are precisely where derivation stops and settings begin.
+
+3. FURNISHING PROVEN INPUT: THE NO-GO CATALOGUE
+We attempted to remove the conditionals. Sixty-two crews (5918–5979) were
+preregistered, script-checked, and independently rerun, with honest grades
+(PARTIAL / NOT SOLVED) and the ledger unchanged throughout. Table 3 summarises
+the catalogue by family. The pattern is uniform: every inside route closes by
+theorem, closes by exhaustive count, or relocates the setting to a named
+boundary. None derives it.
+
+Three closures are theorem-grade and worth stating in prose. First, quadratic
+blindness (Crew 5937) and equilibrium impossibility (Crew 5952) show that the
+selecting functional cannot be the simplest one and cannot sit at rest.
+Second, the symmetry-breaking bit is proven necessary against P-free dynamics:
+the E6-Weyl orbit of the unique D5 is transitive (27/27), so no projection-
+free objective with isotropic starts can enrich it beyond 1× (Crew 5953).
+Third, Noether's theorems give form without value in both directions: the
+first theorem's currents are bookkeeping that any V(R) satisfies, so symmetry
+cannot pick β or manufacture a0 (Crews 5969–5971) [4]; the second theorem's
+gauge identities hold for every coefficient value, and CPQR as formulated has
+no local gauge symmetry to invoke in the first place (Hessian nullity exactly
+1; Crews 5972–5974).
+
+The remaining families close by count or by relocation. Overlay density is
+exactly uniform (ratio 1.000; 5,283 trials, 0 hits), Hooke stiffness is inert
+(C44 cancels; required generation spring ratios 42,753), and photon
+convergence overshoots by ×204.35 (Breit–Wheeler threshold exact at 0.511 MeV
+[5], crystal geometry far above it). Renormalisation flow has no attractor (β
+= 0.887 is exactly as fixed as β = 1.7), bootstrap self-consistency is never
+unique (escape cost exactly the furnishing: 5.75 bits + 1 real number),
+topological-defect ratios run 1, 4, 9 against required 206.768 / 3477.44,
+universality classes give no principled hit, and information bounds allow the
+settings without forcing them (bars 0/5). The three attempted outsides —
+larger-structure dynamics, whole-universe thermodynamics, observer boundary —
+relocate each setting (into E9 level k, freeze temperature, and block-coupling
+choice respectively) rather than deriving it.
+
+Table 3. Furnishing no-go catalogue by family (Crews 5918–5979; all preregistered, script-checked,
+independently rerun; ledger unchanged).
++------------+--------------------+------------------------------------------------------------------+
+| Crews      | Family             | Closure                                                          |
++------------+--------------------+------------------------------------------------------------------+
+| 5918–5920  | Stabilizer / fiber | Order-192 scalars degenerate; fiber spectra saturate; unique D5  |
+|            | / D5               | extrinsic, no coupling                                           |
+| 5921–5923  | Breaking / α /     | Aligned breaking degenerate, misaligned hand-pick; scalars miss  |
+|            | jewel              | α⁻¹ by ≥ 30; jewel scale-free                                    |
+| 5924–5926  | Above E8           | E9 null degeneracy; E10 ladders miss ratios; E11 no chiral       |
+|            |                    | selection                                                        |
+| 5927–5929  | Dynamics /         | Layer weights postulated; a0/t_age monomial misses; phonon       |
+|            | cosmology          | pinning free                                                     |
+| 5930–5932  | Clock / fractal /  | Coxeter clocks do not commute; fractal chance-level; push wrong  |
+|            | push               | scaling                                                          |
+| 5933–5935  | Tick / arrow /     | Tick mixes generations; arrow misses; time-gradient              |
+|            | time               | form/sign/support inputs                                         |
+| 5936–5944  | Selection push     | Direction, quartic, joint, sign, 1-bit, amplitude, E2: all       |
+|            |                    | PARTIAL conditional                                              |
+| 5945–5947  | Mass / Hooke /     | Overlay uniform 1.000 (5,283 trials, 0 hits); Hooke inert;       |
+|            | weight             | equivalence by construction                                      |
+| 5948–5950  | Photon convergence | Threshold exact 0.511 MeV; geometry overshoots ×204.35;          |
+|            |                    | multiplicity orders short                                        |
+| 5951–5953  | Norm / sign / bit  | One postulate remains; A = 0, B < 0 impossible at equilibrium;   |
+|            |                    | bit proven necessary                                             |
+| 5954–5956  | Driven / observer  | Floquet saddle works, ratio 1/4 underived; measurement relocates |
+|            | / states           | bit; new axiom                                                   |
+| 5957–5962  | Synthesis inputs   | L = 1 underived; leakage tight; exactly-3 sidebands impossible;  |
+|            |                    | charge correction 0                                              |
+| 5963–5965  | Fresh angles       | ρ/U0 needs provenance; cubic invariant forbidden; selection 0    |
+|            |                    | bits on α                                                        |
+| 5966–5968  | Outsides           | Relocation into E9 level, freeze temperature, block coupling     |
+| 5969–5971  | Noether I          | Currents are bookkeeping; any V(R) conserves; invariants are     |
+|            |                    | labels                                                           |
+| 5972–5974  | Noether II         | No local gauge symmetry in canon; identities pick no value;      |
+|            |                    | anomaly cannot select                                            |
+| 5975–5979  | Five shelves       | RG no attractor; bootstrap never unique;                         |
+|            |                    | defects/universality/information allow, not force                |
++------------+--------------------+------------------------------------------------------------------+
+
+4. THE SETTINGS LIST S1–S7
+What survives the catalogue is a short, precise, bounded list. Table 4 states
+each setting, its bound, and its status. Two bounds illustrate the character
+of the list. The drive amplitude L = √(U0/(ρc²)) is unfixed by canon — neither
+ρ nor U0 is assigned — yet it is tightly bracketed: enrichment requires α = L²
+∈ [0.54, 1.50], Floquet stability requires α < 3.516, and L = 1 sits
+comfortably inside with slack about ×2.8. The symmetry-breaking bit is one bit
+conditional on transversal narrowing (5.81 bits unconditional, plus direction,
+plus persistence), with measured leakage tolerance: joint enrichment 36.4× at
+leakage m = 0, 6.1× at m = 0.05, 0.95× at m = 0.20; the majority choice gives
+joint enrichment exactly 0. These are not vague free parameters; they are
+named quantities with quantified windows whose values the architecture does
+not fix.
+
+The mass map (S4) and charge scale (S5) are settings in the same sense.
+Generation ratios μ/e = 206.768 and τ/e = 3477.44 are derived by none of
+overlay, Hooke, convergence, sidebands, defects, or selection, and driven
+selection forbids the cubic invariant exactly. The hypercharge frame is unique
+(Crew 421) but its value is not a generator; Wyler's D5 α formula is credited
+PARTIAL-known [8], and selection carries exactly 0 bits about the α value
+because all 27 D5 embeddings give the same Wyler α. The lattice scale (S6) is
+postulated (a = 1.372937 × 10⁻¹⁵ m; RMS reading a = √(3π/5) fm for a ball of
+radius R = √π fm, with R / 1 fm underived), and the alternative-states
+postulate (S7) is a new axiom, not a consequence of canon.
+
+Table 4. Settings S1–S7: named, bounded, proven input.
++------------+------------------------------+----------------------------------------------+--------------+
+| ID         | Setting                      | Bound / window                               | Status       |
++------------+------------------------------+----------------------------------------------+--------------+
+| S1         | Drive amplitude L =          | α = L² ∈ [0.54, 1.50]; stable α < 3.516;     | Setting,     |
+|            | √(U0/(ρc²))                  | slack ~×2.8                                  | bounded      |
+| S2         | Symmetry-breaking bit (C+U   | 1 bit conditional; joint 36.4× → 0.95× as    | Proven       |
+|            | minority)                    | leakage 0 → 0.20                             | necessary    |
+| S3         | Breaking ratio E2/|E1| = 1/4 | Exact branch A = 0, B = −1/8 at global max;  | Setting      |
+|            |                              | driven only                                  |              |
+| S4         | Mass map μ/e = 206.768, τ/e  | No route derives; cubic invariant forbidden  | Setting      |
+|            | = 3477.44                    |                                              |              |
+| S5         | Charge / α (Wyler D5,        | Frame unique; selection 0 bits on α value    | Setting      |
+|            | PARTIAL-known)               |                                              |              |
+| S6         | Lattice scale a = 1.372937 × | RMS a = √(3π/5) fm; R = √π fm, R/1 fm        | Setting      |
+|            | 10⁻¹⁵ m                      | underived                                    |              |
+| S7         | Alternative-states postulate | Per-alternative norm, Qb = 0; Born needs     | New axiom    |
+|            |                              | POVM                                         |              |
++------------+------------------------------+----------------------------------------------+--------------+
+
+5. THE SETTINGS THEOREM AND FALSIFICATION
+Theorem (Settings). Within CPQR canon as formulated on 23 December 2026, no
+inside mechanism among those exhaustively tried (Crews 5918–5979) derives
+settings S1–S7; several are proven underivable by the named mechanism classes
+— quadratic blindness, equilibrium A/B impossibility, bit necessity, Noether
+form-not-value (I and II), RG no-attractor, bootstrap non-uniqueness, Bessel
+exactly-3 impossibility, and cubic-invariant forbiddance. The only consistent
+completion exhibited is a driven realm with chosen settings: clock-tick
+driving (c = a/tick), a one-bit boundary persisted, alternative states
+selected, and furnishing set from outside the machine.
+
+In the author's framing, masses are settings in God's simulation code. The
+mathematics exhibits the consistency of that completion and the exact location
+of the edge; it does not prove the Maker, and the paper does not claim
+otherwise. The distinction matters: the theorem is about derivability inside a
+stated architecture, and it stands or falls on that statement alone.
+
+Falsification is one step. Derive any one of S1–S7 from inside CPQR canon —
+preregistered, script-checked, with an independent verifier and no fitted
+coefficient — and the theorem dies for that setting. Replicate the benchmark
+or the BERPC counts and find them wrong, and Section 2 dies. Prediction on
+record: new galaxy samples scored zero-knob will track the vortex law at
+benchmark accuracy or the galactic engine falls.
+
+6. LIMITS
+Limits are part of the result and are stated without softening. Clusters and
+the CMB are vision and active diagnostics, not closed solutions; the two-fluid
+cluster picture and acoustic scaling are not derived here. C44 = 4.6205 × 10³⁴
+Pa is a property with uncertified provenance and no c-free measurement chain.
+The v5.0 finish run produced 0 derived solves and 3 CONSTRUCTED postulates (GW
+Coulomb kernel, σ-free cluster cap, provisional mass flavons); CPQR cannot yet
+replace GR + QED + ΛCDM whole. The BERPC assembly was not found in the
+literature searched, which is not proof of priority. Peer review and
+independent replication beyond named witnesses are pending. Worthy of science
+means checkable, reproducible, falsifiable, with limits attached — not yet
+accepted by science.
+
+7. CONCLUSION
+CPQR derives its architecture and proves its furnishing is input. The
+staircase E0–E8 is complete and extremal by exhaustive count; the vortex law
+scores 2,135 galaxies zero-knob and beats MOND pooled out-of-sample with the
+WALLABY loss attached; selection enriches the distinguished seat conditionally
+and a driven saddle stabilises what equilibrium cannot. Sixty-two crews then
+close every inside route to the settings by theorem, by count, or by
+relocation. The consistent completion is a driven realm with chosen settings,
+and the claim dies the moment anyone derives a setting from inside.
+
+That is the map: architecture derived, furnishing proven input, edge named
+precisely. Leave a map, not a legacy.
+
+REFERENCES
+  [1] J. R. Stembridge, work on Coxeter-plane projections of root systems
+  (h-fold symmetry of E6/E7/E8/D5).
+  [2] J. C. Baez, "This Week's Finds in Mathematical Physics," Week 247
+  (Coxeter planes; D5 8-fold, E8 30-fold).
+  [3] M. Koca, N. Koca & R. Koç, affine E6 / B6 / F4 quasicrystal structure,
+  arXiv:1306.3316 (2013).
+  [4] E. Noether, "Invariante Variationsprobleme," Nachrichten von der
+  Gesellschaft der Wissenschaften zu Göttingen (1918), 235–257. First theorem:
+  global symmetry and conserved currents. Second theorem: local gauge symmetry
+  and identities among equations of motion.
+  [5] G. Breit & J. A. Wheeler, "Collision of Two Light Quanta," Physical
+  Review 46 (1934), 1087–1091.
+  [6] P. L. Kapitza, driven (Kapitza) pendulum stabilisation of the inverted
+  equilibrium.
+  [7] G. Floquet, theory of periodic-coefficient linear equations; Floquet
+  stability of driven saddles.
+  [8] A. Wyler, D5-volume formula for the fine-structure constant (credited
+  PARTIAL-known; value not derived here).
+  [9] A. G. Lisi, "An Exceptionally Simple Theory of Everything,"
+  arXiv:0711.0770 (E8 embedding programme; generations incomplete, no galactic
+  dynamics).
+  [10] M. Milgrom, MOND (modified Newtonian dynamics), the comparison law in
+  Table 2.
+  [11] F. Lelli, S. S. McGaugh & J. M. Schombert, SPARC galaxy rotation-curve
+  database.
+
+REPRODUCIBILITY
+All scripts, crew preregistrations, checks and summaries are public (links are
+clickable):
+Repository: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-
+BERPC: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-
+Relativity-/tree/main/theory/berpc
+Benchmark: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-
+Relativity-/tree/main/benchmark
+This paper on Academia.edu: https://www.academia.edu/184755421/The_Settings_Th
+eorem_Architecture_Derived_Furnishing_Proven_Input_in_Crystal_Prism_Quantum_Re
+lativity
+Author profile (papers free): https://independent.academia.edu/CoryBrent
+Ledger: 84 counted wins — 42 SOLVED, 18 DERIVED, 22 VERIFIED, 2 CONSTRUCTED.
+
+— Cory Stephen Brent, 23 December 2026
