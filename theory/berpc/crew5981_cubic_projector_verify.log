@@ -1,0 +1,11 @@
+weights 27 |w|^2 Counter({Fraction(4, 3): 27})
+pair ips {Fraction(-2, 3): 135, Fraction(1, 3): 216}
+cubic triples 45 per index Counter({5: 27})
+MM^T=5I True trace P 27
+roots 72 positive by coeff-sum 36
+dim omega1 27
+dim omega6 27
+dim 2omega1 351
+dim omega2 adjoint 78
+Casimir omega6 52/3 2omega1 112/3 adjoint 24
+VERIFY DONE

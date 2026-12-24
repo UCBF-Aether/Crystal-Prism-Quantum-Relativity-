@@ -1,0 +1,23 @@
+D5 subsystems 27 positions {17: 6, 19: 1, 27: 16, 34: 4}
+H1 distinct complement lines 27 of 27
+H1 pairing value sets (dir . actual E6 root): {'(Fraction(-3, 2), Fraction(0, 1), Fraction(3, 2))': 1, '(Fraction(-1, 1), Fraction(0, 1), Fraction(1, 1))': 10, '(Fraction(-2, 1), Fraction(0, 1), Fraction(2, 1))': 16}
+H1 |w|^2 values Counter({Fraction(4, 3): 27})
+H1 pairing counts per w Counter({((Fraction(-1, 1), 16), (Fraction(0, 1), 40), (Fraction(1, 1), 16)): 27})
+H2 signed inner products (canonical sign)  {Fraction(-2, 3): 45, Fraction(-1, 3): 92, Fraction(1, 3): 124, Fraction(2, 3): 90}
+H2 |intersection| dist {20: 216, 24: 135}
+H2 squared-ip -> intersection sizes {'1/9': {20: 216}, '4/9': {24: 135}}
+H2 deterministic: True
+H3 cubic sign-triples (lines, first sign +) 45
+H3 cubic triple-intersection sizes {24: 45}
+H3 all triple-intersection sizes {8: 720, 12: 2160, 24: 45}
+H3 cubic triples per line Counter({5: 27})
+H4 unique 19-pos index 0 line (1, -1, 1, 0, 0, 0, 0, 0) w (Fraction(2, 3), Fraction(-2, 3), Fraction(2, 3), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
+H4 its signed ips to others {Fraction(-2, 3): 5, Fraction(-1, 3): 8, Fraction(1, 3): 8, Fraction(2, 3): 5}
+H4 P-coeffs unique ((Fraction(2, 3), Fraction(0, 1)), (Fraction(-2, 3), Fraction(0, 1)), (Fraction(2, 3), Fraction(0, 1)))
+H4 sum |P coeffs| dist {Fraction(1, 1): 4, Fraction(2, 1): 23}
+H4 unique sum|P| 2
+H4 perp |w3|+|w7| dist {Fraction(0, 1): 7, Fraction(1, 1): 20} unique 0
+H5 classes ['1/9', '4/9'] degrees [16, 10] all commute True
+H5 reflection perms distinct 36 fixed D5s per reflection Counter({15: 72})
+Casimir dims Sym2(27)= 378 =27+351? 378 E7 Sym2(56)= 1596 1596
+ALL EXACT CHECKS DONE

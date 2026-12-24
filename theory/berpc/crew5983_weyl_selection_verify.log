@@ -1,0 +1,16 @@
+positions {17: 6, 19: 1, 27: 16, 34: 4} unique idx 0
+C3 reflections distinct 36 fixed per refl Counter({15: 72})
+C3 refl fixing each D5 dist Counter({20: 27}) unique 20
+E6 simple roots [(0, 0, 0, 2, 2, 0, 0, 0), (0, 0, 0, 2, -2, 0, 0, 0), (1, -1, 1, -1, -1, 1, 1, -1), (-1, 1, -1, -1, 1, 1, -1, 1), (0, 0, 0, 0, 0, -2, 2, 0), (0, 0, 0, 0, 0, 0, -2, -2)]
+C1 W(E6) perm group order 51840
+C1 orbit of unique size 27
+C1 point stabilizer order 1920 51840/27= 1920
+C1 stabilizers all same order Counter({1920: 27})
+cubic triples(intersection24) 45
+C2 distinct intrinsic invariant tuples 1 of 27
+C2 invariant tuple (((20, 16), (24, 10)), ((8, 80), (12, 240), (24, 5)), 5, ((Fraction(1, 9), 16), (Fraction(4, 9), 10)), Fraction(4, 3), ((Fraction(-1, 1), 16), (Fraction(0, 1), 40), (Fraction(1, 1), 16)))
+V reflections distinct 36 fixed each Counter({20: 27}) fixed per refl Counter({15: 36})
+V group order (all-36 gens, line route) 51840
+V orbit unique 27 stabilizer 1920
+V ip2 profiles distinct 1 {((Fraction(1, 9), 16), (Fraction(4, 9), 10))}
+VERIFY PASS

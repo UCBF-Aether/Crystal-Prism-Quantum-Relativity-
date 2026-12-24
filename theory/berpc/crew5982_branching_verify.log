@@ -1,0 +1,15 @@
+V A2 subsystems 1120
+V A2 sector positions/disjoint/sum -> count ((51, 6, 63, 63), False, 183) 480
+V A2 sector positions/disjoint/sum -> count ((72, 6, 75, 75), False, 228) 384
+V A2 sector positions/disjoint/sum -> count ((64, 6, 78, 78), False, 226) 120
+V A2 sector positions/disjoint/sum -> count ((35, 6, 48, 48), True, 137) 80
+V A2 sector positions/disjoint/sum -> count ((51, 3, 42, 42), False, 138) 32
+V A2 sector positions/disjoint/sum -> count ((72, 3, 54, 54), False, 183) 24
+V D5 subsystems 27
+V D5 spinor sizes/positions/disjoint/sum -> count (16, 16, (27, 12, 12), False, 51) 16
+V D5 spinor sizes/positions/disjoint/sum -> count (16, 16, (17, 9, 9), True, 35) 6
+V D5 spinor sizes/positions/disjoint/sum -> count (16, 16, (34, 15, 15), False, 64) 4
+V D5 spinor sizes/positions/disjoint/sum -> count (16, 16, (19, 8, 8), True, 35) 1
+V dims 248 248 78 78 27 27 56 56 56->D5 56
+V shell totals E8/E7/E6 positions 137 67 35
+ALL VERIFY CHECKS DONE

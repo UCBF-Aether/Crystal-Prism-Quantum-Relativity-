@@ -1,0 +1,21 @@
+oriented signed ips {Fraction(-2, 3): 135, Fraction(1, 3): 216}
+P1 zero-sum triples 45 triple-intersection24 45 equal sets True
+P1 triples per index Counter({5: 27})
+P1 pairs in triples 135 counts Counter({1: 135}) all ip -2/3 True
+P2 MM^T diagonal Counter({Fraction(5, 1): 27}) offdiag Counter({Fraction(0, 1): 702})
+P2 trace(P)= 27 rank 27, complement rank 351 idempotent exact via MM^T=5I: True
+P3 distinct reflection perms 36
+P3 all perms preserve triple support True
+P3 triple orbit size under reflections 45 of 45 transitive: True
+P3 M equivariant (hence P commutes) for 36 of 36 reflection perms
+P4 random signs trial 0 MM^T=5I: True
+P4 random signs trial 1 MM^T=5I: True
+P4 random signs trial 2 MM^T=5I: True
+P4 single sign flip: MM^T=5I True reflection equivariance fails for 24 of 36 perms
+P4 gauge signs MM^T=5I: True (basis phase freedom, conjugate projector)
+P5 Casimir 27 omega1 52/3
+P5 Casimir 27bar omega6 52/3
+P5 Casimir 351 2omega1 112/3
+P5 Casimir adjoint omega2 24
+P5 ratio 351/27bar 28/13
+ALL EXACT CHECKS DONE

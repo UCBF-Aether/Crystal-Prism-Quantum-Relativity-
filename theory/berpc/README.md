@@ -17,3 +17,9 @@ to the origin). One internal script step labeled D5 is the A5
 construction, per the record. Independent recomputation by Kit Cosby
 held every result exact: 240 roots to 137 positions, 1,120 A2
 subsystems, E6 minimum 35, 27 D5 subsystems, stabilizer 192.
+
+## Crews 5980-5983 (2026-12-24)
+
+Lie-group follow-up crews, all PARTIAL, ledger unchanged
+(84 counted wins — 42 SOLVED, 18 DERIVED, 22 VERIFIED, 2 CONSTRUCTED).
+See CREWS-5980-5983-README.md and crew598*_summary.md files.

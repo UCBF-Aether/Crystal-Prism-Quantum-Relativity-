@@ -1,0 +1,21 @@
+positions {17: 6, 19: 1, 27: 16, 34: 4} unique idx 0
+C3 reflections distinct 36 fixed per refl Counter({15: 72})
+C3 refl fixing each D5 dist Counter({20: 27}) unique 20
+E6 simple roots [(0, 0, 0, 2, 2, 0, 0, 0), (0, 0, 0, 2, -2, 0, 0, 0), (1, -1, 1, -1, -1, 1, 1, -1), (-1, 1, -1, -1, 1, 1, -1, 1), (0, 0, 0, 0, 0, -2, 2, 0), (0, 0, 0, 0, 0, 0, -2, -2)]
+C1 W(E6) perm group order 51840
+C1 orbit of unique size 27
+C1 point stabilizer order 1920 51840/27= 1920
+C1 stabilizers all same order Counter({1920: 27})
+cubic triples(intersection24) 45
+C2 distinct intrinsic invariant tuples 1 of 27
+C2 invariant tuple (((20, 16), (24, 10)), ((8, 80), (12, 240), (24, 5)), 5, ((Fraction(1, 9), 16), (Fraction(4, 9), 10)), Fraction(4, 3), ((Fraction(-1, 1), 16), (Fraction(0, 1), 40), (Fraction(1, 1), 16)))
+C2 unique equals all True
+C4 group elts sending unique->each target dist [(26, 1920), (12, 1920), (16, 1920)] distinct targets 27 count per target set {1920}
+C5 coordinate maps preserving E8 root set 192
+C5 of those preserving every shell 192
+C5 shell+E6 preserving 48
+C5 action perms distinct 24 orbit unique 1 fix unique count 48
+C5 orbits on 27 sizes [1, 2, 2, 3, 3, 4, 6, 6] unique orbit [[0]]
+ALL EXACT CHECKS DONE
+C5 orbit/positions crosstab [([(19, 1)], 1), ([(34, 4)], 4), ([(17, 3)], 3), ([(17, 3)], 3), ([(27, 6)], 6), ([(27, 6)], 6), ([(27, 2)], 2), ([(27, 2)], 2)]
+C5 distinct coord maps 192 distinct shellpres 192

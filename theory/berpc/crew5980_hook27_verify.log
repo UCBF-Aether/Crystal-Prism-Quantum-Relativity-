@@ -1,0 +1,11 @@
+inverse Cartan diag [Fraction(4, 3), Fraction(2, 1), Fraction(10, 3), Fraction(6, 1), Fraction(10, 3), Fraction(4, 3)]
+27 orbit size 27
+|omega1|^2 4/3 expected 4/3
+pair inner products in 27 (signed, true weights) {Fraction(-2, 3): 135, Fraction(1, 3): 216}
+abs pair ips {Fraction(1, 3): 216, Fraction(2, 3): 135}
+cubic triples u+v+w=0 in 27: 45 per weight Counter({5: 27})
+E6 roots 72
+roots orthogonal per weight (D5 size) Counter({40: 27})
+deg16 graph charpoly factor: (x - 16)*(x - 4)**6*(x + 2)**20
+deg10 graph charpoly factor: (x - 10)*(x - 1)**20*(x + 5)**6
+VERIFY DONE
