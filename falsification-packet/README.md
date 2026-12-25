@@ -136,7 +136,7 @@ FAIL against 0.01 percent bar. Theory did not fail, demo candidate did.
 2. Run checker with demo, confirm FAIL.
 3. Write candidate derive() from architecture only.
 4. Run checker with chosen setting, publish candidate either way.
-Mathematicians: rerun exact targets above via theory/staircase-data/exact_*.py
+Mathematicians: rerun exact targets above via exact/exact_*.py in this packet
 and theory/berpc/ in repository. Exact verify rerun 2026-12-25: ALL PASS.
 Astronomers: blind rerun protocol below on benchmark/ in repository.
 
