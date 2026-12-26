@@ -1,0 +1,4 @@
+# Crew 6003A preregistration (before script run)
+Question: derive R_a0 coherence + cell dimension d (6002B screened N_eff=(R500/R_a0)^d, d=1 scored 12.4/11.5/15.4) from a vortex field equation.
+SOLVED bar (all): (1) field equation stated from CPQR premises only (vortex law, a0, Vf cap; no fitted constants), (2) coherence length = R_a0 with prefactor derived within factor 1.5, (3) cell dimension d=1 derived uniquely (d=2,3 excluded by equation, not sample score), (4) galaxy merged leg exact, (5) cluster amplitude median<=15 mean<=15 worst<=25 on same 7 diagnostic inputs, (6) no countermodel satisfying premises with different d.
+Otherwise PARTIAL/NOT SOLVED, ledger untouched. MOND x2 control 6.4/7.5/12.1 noted; beating it not required for derivation leg but SOLVED withheld if derivation is premise-equivalent ansatz.
