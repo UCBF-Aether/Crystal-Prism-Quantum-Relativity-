@@ -1,0 +1,294 @@
+{
+ "canonical_union": {
+  "line_cos2_spectrum": {
+   "0": 3,
+   "1/4": 12,
+   "1/5": 15,
+   "1/5+1/10phi": 12,
+   "3/10+2/5phi": 6,
+   "3/10-1/10phi": 12,
+   "7/10-2/5phi": 6
+  },
+  "lines": 12,
+  "shared_lines": 0,
+  "vertices": 24
+ },
+ "cross_cub_ico": {
+  "line_cos2": {
+   "1/5+1/10phi": 12,
+   "3/10+2/5phi": 6,
+   "3/10-1/10phi": 12,
+   "7/10-2/5phi": 6
+  },
+  "line_pairs": 36,
+  "max_cos2": "3/10+2/5phi",
+  "min_angle_deg": 13.2825,
+  "nearest_dot_from_A": {
+   "1+1phi": 12
+  },
+  "nearest_dot_from_B": {
+   "1+1phi": 12
+  },
+  "pair": "cuboct x ico",
+  "shared_lines": 0,
+  "vertex_pairs": 144,
+  "vertex_signed_cos2": {
+   "-1:1/5+1/10phi": 24,
+   "-1:3/10+2/5phi": 12,
+   "-1:3/10-1/10phi": 24,
+   "-1:7/10-2/5phi": 12,
+   "1:1/5+1/10phi": 24,
+   "1:3/10+2/5phi": 12,
+   "1:3/10-1/10phi": 24,
+   "1:7/10-2/5phi": 12
+  }
+ },
+ "cross_cub_ico2": {
+  "line_cos2": {
+   "1/5+1/10phi": 12,
+   "3/10+2/5phi": 6,
+   "3/10-1/10phi": 12,
+   "7/10-2/5phi": 6
+  },
+  "line_pairs": 36,
+  "max_cos2": "3/10+2/5phi",
+  "min_angle_deg": 13.2825,
+  "nearest_dot_from_A": {
+   "1+1phi": 12
+  },
+  "nearest_dot_from_B": {
+   "1+1phi": 12
+  },
+  "pair": "cuboct x ico-alt",
+  "shared_lines": 0,
+  "vertex_pairs": 144,
+  "vertex_signed_cos2": {
+   "-1:1/5+1/10phi": 24,
+   "-1:3/10+2/5phi": 12,
+   "-1:3/10-1/10phi": 24,
+   "-1:7/10-2/5phi": 12,
+   "1:1/5+1/10phi": 24,
+   "1:3/10+2/5phi": 12,
+   "1:3/10-1/10phi": 24,
+   "1:7/10-2/5phi": 12
+  }
+ },
+ "cross_e8_cub_ico0": {
+  "line_cos2": {
+   "1/5+1/10phi": 12,
+   "3/10+2/5phi": 6,
+   "3/10-1/10phi": 12,
+   "7/10-2/5phi": 6
+  },
+  "line_pairs": 36,
+  "max_cos2": "3/10+2/5phi",
+  "min_angle_deg": 13.2825,
+  "nearest_dot_from_A": {
+   "1+1phi": 12
+  },
+  "nearest_dot_from_B": {
+   "1+1phi": 12
+  },
+  "pair": "E8 shell5 cuboct x ico-subset0",
+  "shared_lines": 0,
+  "vertex_pairs": 144,
+  "vertex_signed_cos2": {
+   "-1:1/5+1/10phi": 24,
+   "-1:3/10+2/5phi": 12,
+   "-1:3/10-1/10phi": 24,
+   "-1:7/10-2/5phi": 12,
+   "1:1/5+1/10phi": 24,
+   "1:3/10+2/5phi": 12,
+   "1:3/10-1/10phi": 24,
+   "1:7/10-2/5phi": 12
+  }
+ },
+ "cross_e8_cub_ico1": {
+  "line_cos2": {
+   "1/5+1/10phi": 12,
+   "3/10+2/5phi": 6,
+   "3/10-1/10phi": 12,
+   "7/10-2/5phi": 6
+  },
+  "line_pairs": 36,
+  "max_cos2": "3/10+2/5phi",
+  "min_angle_deg": 13.2825,
+  "nearest_dot_from_A": {
+   "1+1phi": 12
+  },
+  "nearest_dot_from_B": {
+   "1+1phi": 12
+  },
+  "pair": "E8 shell5 cuboct x ico-subset1",
+  "shared_lines": 0,
+  "vertex_pairs": 144,
+  "vertex_signed_cos2": {
+   "-1:1/5+1/10phi": 24,
+   "-1:3/10+2/5phi": 12,
+   "-1:3/10-1/10phi": 24,
+   "-1:7/10-2/5phi": 12,
+   "1:1/5+1/10phi": 24,
+   "1:3/10+2/5phi": 12,
+   "1:3/10-1/10phi": 24,
+   "1:7/10-2/5phi": 12
+  }
+ },
+ "cross_e8_cub_shell8": {
+  "line_cos2": {
+   "1/5+1/10phi": 24,
+   "3/10+2/5phi": 12,
+   "3/10-1/10phi": 24,
+   "7/10-2/5phi": 12
+  },
+  "line_pairs": 72,
+  "max_cos2": "3/10+2/5phi",
+  "min_angle_deg": 13.2825,
+  "nearest_dot_from_A": {
+   "1+1phi": 12
+  },
+  "nearest_dot_from_B": {
+   "1+1phi": 24
+  },
+  "pair": "E8 shell5 cuboct x shell8 (both ico)",
+  "shared_lines": 0,
+  "vertex_pairs": 288,
+  "vertex_signed_cos2": {
+   "-1:1/5+1/10phi": 48,
+   "-1:3/10+2/5phi": 24,
+   "-1:3/10-1/10phi": 48,
+   "-1:7/10-2/5phi": 24,
+   "1:1/5+1/10phi": 48,
+   "1:3/10+2/5phi": 24,
+   "1:3/10-1/10phi": 48,
+   "1:7/10-2/5phi": 24
+  }
+ },
+ "cross_ico_ico2": {
+  "line_cos2": {
+   "0": 6,
+   "1/5+1/5phi": 12,
+   "2/5-1/5phi": 12,
+   "4/5": 6
+  },
+  "line_pairs": 36,
+  "max_cos2": "4/5",
+  "min_angle_deg": 26.5651,
+  "nearest_dot_from_A": {
+   "0+2phi": 12
+  },
+  "nearest_dot_from_B": {
+   "0+2phi": 12
+  },
+  "pair": "ico x ico-alt",
+  "shared_lines": 0,
+  "vertex_pairs": 144,
+  "vertex_signed_cos2": {
+   "-1:1/5+1/5phi": 24,
+   "-1:2/5-1/5phi": 24,
+   "-1:4/5": 12,
+   "0:0": 24,
+   "1:1/5+1/5phi": 24,
+   "1:2/5-1/5phi": 24,
+   "1:4/5": 12
+  }
+ },
+ "cuboctahedron": {
+  "E": 24,
+  "F_euler": 14,
+  "V": 12,
+  "degree": 4,
+  "line_cos2_spectrum": {
+   "0": 3,
+   "1/4": 12
+  },
+  "lines": 6,
+  "min_chord2": "2",
+  "name": "FCC cuboctahedron (NN shell)",
+  "norm2": "2",
+  "triangle_faces": 8,
+  "vertex_cos2_spectrum": {
+   "0": 12,
+   "1": 6,
+   "1/4": 48
+  }
+ },
+ "e8": {
+  "cub_ico_shared_lines": 0,
+  "icosa_subsets": 2,
+  "shell10_positions": 12,
+  "shell5_positions": 12,
+  "shell8_lines": 12,
+  "shell8_positions": 24
+ },
+ "e8_literal": {
+  "shell10_equals_phi_times_cuboctahedron": true,
+  "shell5_equals_canonical_cuboctahedron": true,
+  "shell8_equals_ico_union_ico_alt": true
+ },
+ "icosahedron": {
+  "E": 30,
+  "F_euler": 20,
+  "V": 12,
+  "degree": 5,
+  "line_cos2_spectrum": {
+   "1/5": 15
+  },
+  "lines": 6,
+  "min_chord2": "4",
+  "name": "icosahedron (0,1,phi)",
+  "norm2": "2+1phi",
+  "triangle_faces": 20,
+  "vertex_cos2_spectrum": {
+   "1": 6,
+   "1/5": 60
+  }
+ },
+ "icosahedron_alt": {
+  "E": 30,
+  "F_euler": 20,
+  "V": 12,
+  "degree": 5,
+  "line_cos2_spectrum": {
+   "1/5": 15
+  },
+  "lines": 6,
+  "min_chord2": "4",
+  "name": "icosahedron alt (0,phi,1)",
+  "norm2": "2+1phi",
+  "triangle_faces": 20,
+  "vertex_cos2_spectrum": {
+   "1": 6,
+   "1/5": 60
+  }
+ },
+ "sym_cub": {
+  "pair": "cuboct alone",
+  "rotations": 24,
+  "stabilizer": 48
+ },
+ "sym_e8_joint": {
+  "pair": "E8 shell5 + shell8",
+  "rotations": 24,
+  "stabilizer": 48
+ },
+ "sym_e8_shell8": {
+  "pair": "E8 shell8 alone",
+  "rotations": 24,
+  "stabilizer": 48
+ },
+ "sym_ico": {
+  "pair": "ico alone (signed-perm part)",
+  "rotations": 12,
+  "stabilizer": 24
+ },
+ "sym_joint": {
+  "pair": "cuboct + ico",
+  "rotations": 12,
+  "stabilizer": 24
+ },
+ "sym_joint_alt": {
+  "pair": "cuboct + ico-alt",
+  "rotations": 12,
+  "stabilizer": 24
+ }
+}

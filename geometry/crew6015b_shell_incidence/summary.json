@@ -1,0 +1,211 @@
+{
+ "positions": 137,
+ "shells": 12,
+ "relations": 76,
+ "group_order": 48,
+ "shells_are_octahedral_orbits": true,
+ "lift_preserves_roots_and_intertwines": true,
+ "shell_uniform_incidence_all_76": true,
+ "reciprocity_and_reconstruction": true,
+ "centroid_zero_covariance_r2_over_3_I": true,
+ "association_scheme": false,
+ "counterexample": {
+  "a_d2": "18/5+(-11/5)phi",
+  "b_d2": "21/20+(-3/5)phi",
+  "c_d2": "49/20+(-7/5)phi",
+  "intersection_counts": [
+   0,
+   1
+  ],
+  "witness_pairs": [
+   [
+    1,
+    18
+   ],
+   [
+    9,
+    41
+   ]
+  ],
+  "witness_shells": [
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ]
+ },
+ "shell_table": [
+  {
+   "shell": 0,
+   "radius": 0.0,
+   "radius2_exact": "0",
+   "positions": 1,
+   "multiplicity": 4,
+   "stabilizer": 48,
+   "pattern": "origin",
+   "representative_display": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "shell": 1,
+   "radius": 0.281389,
+   "radius2_exact": "21/20+(-3/5)phi",
+   "positions": 8,
+   "multiplicity": 2,
+   "stabilizer": 6,
+   "pattern": "body-diagonal (t,t,t)",
+   "representative_display": [
+    0.16246,
+    0.16246,
+    0.16246
+   ]
+  },
+  {
+   "shell": 2,
+   "radius": 0.32492,
+   "radius2_exact": "7/5+(-4/5)phi",
+   "positions": 6,
+   "multiplicity": 1,
+   "stabilizer": 8,
+   "pattern": "axis (t,0,0)",
+   "representative_display": [
+    0.32492,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "shell": 3,
+   "radius": 0.525731,
+   "radius2_exact": "3/5+(-1/5)phi",
+   "positions": 6,
+   "multiplicity": 4,
+   "stabilizer": 8,
+   "pattern": "axis (t,0,0)",
+   "representative_display": [
+    -0.525731,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "shell": 4,
+   "radius": 0.72553,
+   "radius2_exact": "17/20+(-1/5)phi",
+   "positions": 24,
+   "multiplicity": 2,
+   "stabilizer": 2,
+   "pattern": "(t,t,u), t!=u",
+   "representative_display": [
+    -0.688191,
+    0.16246,
+    0.16246
+   ]
+  },
+  {
+   "shell": 5,
+   "radius": 0.743496,
+   "radius2_exact": "6/5+(-2/5)phi",
+   "positions": 12,
+   "multiplicity": 1,
+   "stabilizer": 4,
+   "pattern": "face-diagonal (t,t,0)",
+   "representative_display": [
+    -0.525731,
+    -0.525731,
+    0.0
+   ]
+  },
+  {
+   "shell": 6,
+   "radius": 0.850651,
+   "radius2_exact": "2/5+(1/5)phi",
+   "positions": 6,
+   "multiplicity": 4,
+   "stabilizer": 8,
+   "pattern": "axis (t,0,0)",
+   "representative_display": [
+    -0.850651,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "shell": 7,
+   "radius": 0.986715,
+   "radius2_exact": "13/20+(1/5)phi",
+   "positions": 24,
+   "multiplicity": 2,
+   "stabilizer": 2,
+   "pattern": "(t,t,u), t!=u",
+   "representative_display": [
+    -0.688191,
+    -0.688191,
+    0.16246
+   ]
+  },
+  {
+   "shell": 8,
+   "radius": 1.0,
+   "radius2_exact": "1",
+   "positions": 24,
+   "multiplicity": 1,
+   "stabilizer": 2,
+   "pattern": "face-plane (t,u,0), t!=u",
+   "representative_display": [
+    -0.525731,
+    -0.850651,
+    0.0
+   ]
+  },
+  {
+   "shell": 9,
+   "radius": 1.191982,
+   "radius2_exact": "9/20+(3/5)phi",
+   "positions": 8,
+   "multiplicity": 2,
+   "stabilizer": 6,
+   "pattern": "body-diagonal (t,t,t)",
+   "representative_display": [
+    -0.688191,
+    -0.688191,
+    -0.688191
+   ]
+  },
+  {
+   "shell": 10,
+   "radius": 1.203002,
+   "radius2_exact": "4/5+(2/5)phi",
+   "positions": 12,
+   "multiplicity": 1,
+   "stabilizer": 4,
+   "pattern": "face-diagonal (t,t,0)",
+   "representative_display": [
+    -0.850651,
+    -0.850651,
+    0.0
+   ]
+  },
+  {
+   "shell": 11,
+   "radius": 1.376382,
+   "radius2_exact": "3/5+(4/5)phi",
+   "positions": 6,
+   "multiplicity": 1,
+   "stabilizer": 8,
+   "pattern": "axis (t,0,0)",
+   "representative_display": [
+    -1.376382,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}
