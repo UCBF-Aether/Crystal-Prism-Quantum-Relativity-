@@ -1,0 +1,9 @@
+B2 support determines entry layer for all 240 roots: True
+generated subsystem root counts by key: {(2, 3, (2, 12, 8, 12, 2)): 12, (0, 4, (0, 8, 20, 8, 0)): 20, (0, 4, (0, 12, 12, 12, 0)): 24, (0, 4, (0, 0, 36, 0, 0)): 12}
+B6 A2 relative-position key determines E6 intersection size: True | distinct keys: 4
+  shared=0 dim=4 cross(2,1,0,-1,-2)=(0, 0, 36, 0, 0) -> inter 12 : 67200 pairs
+  shared=0 dim=4 cross(2,1,0,-1,-2)=(0, 8, 20, 8, 0) -> inter 20 : 362880 pairs
+  shared=0 dim=4 cross(2,1,0,-1,-2)=(0, 12, 12, 12, 0) -> inter 24 : 151200 pairs
+  shared=2 dim=3 cross(2,1,0,-1,-2)=(2, 12, 8, 12, 2) -> inter 40 : 45360 pairs
+certificate bytes 81935 sha256 76ee9b273515c3f01b8f7c5c19e743e846a0d16b73851f4018ee341151063f64
+ALL GENERATOR CHECKS PASS

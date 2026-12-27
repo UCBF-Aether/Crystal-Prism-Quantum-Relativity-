@@ -1,0 +1,21 @@
+PASS manifest sha256
+PASS 240 roots from lattice definition
+PASS simple roots are roots with E8 Gram
+PASS entry layers = coefficient-support prediction, all 240
+PASS antipodal preserves entry layer
+PASS step span/orth root sets, mixed, entry sizes (all 9 steps)
+PASS orth matrix
+PASS chords with multiplicity
+PASS overlay multiplicity
+PASS chord cell table (layer,layer,dot) full recount
+PASS chord +1/-1 symmetry every cell
+PASS smallest-step + antipodal tables
+PASS 120 E7 translates size 126
+PASS E7 pair intersection table
+PASS 1120 A2 subsystems
+PASS certificate A2 witnesses = independent A2 census
+PASS 1120 E6 translates size 72
+PASS E6 pair intersection sizes + component reps
+PASS A2 relative-position table (4 keys, determines size)
+PASS canonical step vs translates distributions
+20/20 PASS
