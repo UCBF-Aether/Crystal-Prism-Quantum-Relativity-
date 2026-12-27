@@ -1,0 +1,3 @@
+certificate 84688 bytes sha256 518e266fc7bc1993...
+sectors: [('omega_1', 'omega_2', 50), ('omega_2', 'omega_4', 50), ('omega_3', 'omega_1', 50), ('omega_4', 'omega_3', 50)]
+global: {'ordered_chains': 5806080, 'ordered_bases_per_subsystem': 240, 'a4_subsystems': 24192, 'subsystems_per_root': 2016}

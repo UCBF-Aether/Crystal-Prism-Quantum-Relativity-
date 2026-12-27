@@ -1,0 +1,9566 @@
+{
+ "a_roots": [
+  [
+   0,
+   0,
+   -2,
+   0,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   -2,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   -2,
+   0,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   -2,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   -2,
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   -2,
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   -2,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   -2,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   -2,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   -2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   2,
+   -2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   -2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2,
+   -2,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2,
+   0,
+   -2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   -2,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   -2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   0,
+   -2,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   0,
+   0,
+   -2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   -2,
+   0
+  ]
+ ],
+ "a_simples_nodes_5_6_7_8": [
+  [
+   0,
+   0,
+   -2,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   -2,
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   -2,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2,
+   2,
+   0
+  ]
+ ],
+ "b_roots": [
+  [
+   -2,
+   -2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   -2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2
+  ],
+  [
+   -2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   -2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  [
+   -1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   -1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  [
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1
+  ],
+  [
+   0,
+   -2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2
+  ],
+  [
+   0,
+   -2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  [
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1
+  ],
+  [
+   1,
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1
+  ],
+  [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   2,
+   -2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2
+  ],
+  [
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2
+  ],
+  [
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "b_simples": [
+  [
+   -2,
+   -2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -2
+  ],
+  [
+   1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   -1,
+   1
+  ],
+  [
+   1,
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1
+  ]
+ ],
+ "crew": 6045,
+ "decomposition": {
+  "a4": 20,
+  "b4_orth": 20,
+  "mixed": 200
+ },
+ "global": {
+  "a4_subsystems": 24192,
+  "ordered_bases_per_subsystem": 240,
+  "ordered_chains": 5806080,
+  "subsystems_per_root": 2016
+ },
+ "mixed_entries": [
+  {
+   "a_weight": 0,
+   "b_weight": 5,
+   "root": [
+    -2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 5,
+   "root": [
+    -2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 5,
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 5,
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 5,
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 15,
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 15,
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 15,
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 15,
+   "root": [
+    -2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 15,
+   "root": [
+    -2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 16,
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 16,
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 15,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 16,
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 16,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 17,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 5,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 16,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 18,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 19,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 6,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 20,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 7,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 8,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 6,
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 16,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 21,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 22,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 9,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 23,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 10,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 11,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 6,
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 24,
+   "b_weight": 0,
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 12,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 13,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 6,
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 14,
+   "b_weight": 25,
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 6,
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 6,
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 17,
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 17,
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 15,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 17,
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 16,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 17,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 5,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 17,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 18,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 19,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 6,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 20,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 7,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 8,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 7,
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 17,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 21,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 22,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 9,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 23,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 10,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 11,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 7,
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 24,
+   "b_weight": 1,
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 12,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 13,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 7,
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 14,
+   "b_weight": 26,
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 7,
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 7,
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 8,
+   "root": [
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 8,
+   "root": [
+    0,
+    -2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 8,
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 8,
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 8,
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 18,
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 18,
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 18,
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 18,
+   "root": [
+    0,
+    -2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 18,
+   "root": [
+    0,
+    -2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 5,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 6,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 7,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 8,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 9,
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 10,
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 9,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 10,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 11,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 9,
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 10,
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 12,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    -2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 13,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 9,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 10,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 14,
+   "b_weight": 27,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 9,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 10,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 9,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    -2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 10,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    2
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 19,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    -2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 20,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 19,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 20,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 15,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 19,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 20,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 16,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 17,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 19,
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 20,
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 18,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 19,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 20,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 19,
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 20,
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 21,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 22,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 23,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 24,
+   "b_weight": 2,
+   "root": [
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 11,
+   "root": [
+    0,
+    2,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 11,
+   "root": [
+    0,
+    2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 11,
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 11,
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 11,
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 21,
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 21,
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 21,
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 21,
+   "root": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 21,
+   "root": [
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 22,
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 22,
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 15,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 22,
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 16,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 17,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 5,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 22,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 18,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 19,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 6,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 20,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 7,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 8,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 12,
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 22,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 21,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 22,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 9,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 23,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 10,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 11,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 12,
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 24,
+   "b_weight": 3,
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 12,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 13,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 12,
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 14,
+   "b_weight": 28,
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 12,
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 12,
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 23,
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 23,
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 15,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 23,
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 16,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 17,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 5,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 23,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 18,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 19,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 6,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 20,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 7,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 8,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 13,
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 23,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 21,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 22,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 9,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 23,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 10,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 11,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 13,
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 24,
+   "b_weight": 4,
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_3",
+    "omega_1"
+   ]
+  },
+  {
+   "a_weight": 12,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 13,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 13,
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 14,
+   "b_weight": 29,
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": [
+    "omega_2",
+    "omega_4"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 13,
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 13,
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 0,
+   "b_weight": 14,
+   "root": [
+    2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 1,
+   "b_weight": 14,
+   "root": [
+    2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 2,
+   "b_weight": 14,
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 3,
+   "b_weight": 14,
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 4,
+   "b_weight": 14,
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": [
+    "omega_1",
+    "omega_2"
+   ]
+  },
+  {
+   "a_weight": 25,
+   "b_weight": 24,
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 26,
+   "b_weight": 24,
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 27,
+   "b_weight": 24,
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 28,
+   "b_weight": 24,
+   "root": [
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  },
+  {
+   "a_weight": 29,
+   "b_weight": 24,
+   "root": [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": [
+    "omega_4",
+    "omega_3"
+   ]
+  }
+ ],
+ "petersen_srg": {
+  "A:omega_2": [
+   10,
+   3,
+   0,
+   1
+  ],
+  "A:omega_3": [
+   10,
+   3,
+   0,
+   1
+  ],
+  "B:omega_2": [
+   10,
+   3,
+   0,
+   1
+  ],
+  "B:omega_3": [
+   10,
+   3,
+   0,
+   1
+  ]
+ },
+ "root_pair_census_scaled": {
+  "A": {
+   "-4": 60,
+   "-8": 10,
+   "0": 60,
+   "4": 60
+  },
+  "B": {
+   "-4": 60,
+   "-8": 10,
+   "0": 60,
+   "4": 60
+  }
+ },
+ "scaling": "x2 roots, norm^2=8, unscaled dot = scaled/4",
+ "sectors": [
+  {
+   "a_orbit": "omega_1",
+   "b_orbit": "omega_2",
+   "count": 50
+  },
+  {
+   "a_orbit": "omega_2",
+   "b_orbit": "omega_4",
+   "count": 50
+  },
+  {
+   "a_orbit": "omega_3",
+   "b_orbit": "omega_1",
+   "count": 50
+  },
+  {
+   "a_orbit": "omega_4",
+   "b_orbit": "omega_3",
+   "count": 50
+  }
+ ],
+ "title": "A4 20 census theorem (A4xA4 in E8)",
+ "weight_censuses": {
+  "A:omega_1": {
+   "diff_distinct": 21,
+   "diff_multiplicity_hist": {
+    "1": 20,
+    "5": 1
+   },
+   "pair_census_scaled": {
+    "-4/5": 10
+   },
+   "size": 5,
+   "sum_distinct": 10,
+   "sum_multiplicity_hist": {
+    "1": 10
+   }
+  },
+  "A:omega_2": {
+   "diff_distinct": 51,
+   "diff_multiplicity_hist": {
+    "1": 30,
+    "10": 1,
+    "3": 20
+   },
+   "pair_census_scaled": {
+    "-16/5": 15,
+    "4/5": 30
+   },
+   "size": 10,
+   "sum_distinct": 35,
+   "sum_multiplicity_hist": {
+    "1": 30,
+    "3": 5
+   }
+  },
+  "A:omega_3": {
+   "diff_distinct": 51,
+   "diff_multiplicity_hist": {
+    "1": 30,
+    "10": 1,
+    "3": 20
+   },
+   "pair_census_scaled": {
+    "-16/5": 15,
+    "4/5": 30
+   },
+   "size": 10,
+   "sum_distinct": 35,
+   "sum_multiplicity_hist": {
+    "1": 30,
+    "3": 5
+   }
+  },
+  "A:omega_4": {
+   "diff_distinct": 21,
+   "diff_multiplicity_hist": {
+    "1": 20,
+    "5": 1
+   },
+   "pair_census_scaled": {
+    "-4/5": 10
+   },
+   "size": 5,
+   "sum_distinct": 10,
+   "sum_multiplicity_hist": {
+    "1": 10
+   }
+  },
+  "B:omega_1": {
+   "diff_distinct": 21,
+   "diff_multiplicity_hist": {
+    "1": 20,
+    "5": 1
+   },
+   "pair_census_scaled": {
+    "-4/5": 10
+   },
+   "size": 5,
+   "sum_distinct": 10,
+   "sum_multiplicity_hist": {
+    "1": 10
+   }
+  },
+  "B:omega_2": {
+   "diff_distinct": 51,
+   "diff_multiplicity_hist": {
+    "1": 30,
+    "10": 1,
+    "3": 20
+   },
+   "pair_census_scaled": {
+    "-16/5": 15,
+    "4/5": 30
+   },
+   "size": 10,
+   "sum_distinct": 35,
+   "sum_multiplicity_hist": {
+    "1": 30,
+    "3": 5
+   }
+  },
+  "B:omega_3": {
+   "diff_distinct": 51,
+   "diff_multiplicity_hist": {
+    "1": 30,
+    "10": 1,
+    "3": 20
+   },
+   "pair_census_scaled": {
+    "-16/5": 15,
+    "4/5": 30
+   },
+   "size": 10,
+   "sum_distinct": 35,
+   "sum_multiplicity_hist": {
+    "1": 30,
+    "3": 5
+   }
+  },
+  "B:omega_4": {
+   "diff_distinct": 21,
+   "diff_multiplicity_hist": {
+    "1": 20,
+    "5": 1
+   },
+   "pair_census_scaled": {
+    "-4/5": 10
+   },
+   "size": 5,
+   "sum_distinct": 10,
+   "sum_multiplicity_hist": {
+    "1": 10
+   }
+  }
+ },
+ "weights_a": [
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     -2,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "0",
+    "0",
+    "-8/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     -2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "0",
+    "0",
+    "2/5",
+    "-8/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "0",
+    "0",
+    "2/5",
+    "2/5",
+    "-8/5",
+    "2/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "0",
+    "0",
+    "2/5",
+    "2/5",
+    "2/5",
+    "-8/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "0",
+    "0",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "-8/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     -2,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "-6/5",
+    "-6/5",
+    "4/5",
+    "4/5",
+    "4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "-6/5",
+    "4/5",
+    "-6/5",
+    "4/5",
+    "4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "-6/5",
+    "4/5",
+    "4/5",
+    "-6/5",
+    "4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "-6/5",
+    "4/5",
+    "4/5",
+    "4/5",
+    "-6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "4/5",
+    "-6/5",
+    "-6/5",
+    "4/5",
+    "4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "4/5",
+    "-6/5",
+    "4/5",
+    "-6/5",
+    "4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "4/5",
+    "-6/5",
+    "4/5",
+    "4/5",
+    "-6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     -2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "4/5",
+    "4/5",
+    "-6/5",
+    "-6/5",
+    "4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     -2,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "4/5",
+    "4/5",
+    "-6/5",
+    "4/5",
+    "-6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     -2,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "4/5",
+    "4/5",
+    "4/5",
+    "-6/5",
+    "-6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "-4/5",
+    "-4/5",
+    "-4/5",
+    "6/5",
+    "6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "-4/5",
+    "-4/5",
+    "6/5",
+    "-4/5",
+    "6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "-4/5",
+    "-4/5",
+    "6/5",
+    "6/5",
+    "-4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "-4/5",
+    "6/5",
+    "-4/5",
+    "-4/5",
+    "6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "-4/5",
+    "6/5",
+    "-4/5",
+    "6/5",
+    "-4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "-4/5",
+    "6/5",
+    "6/5",
+    "-4/5",
+    "-4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "6/5",
+    "-4/5",
+    "-4/5",
+    "-4/5",
+    "6/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "6/5",
+    "-4/5",
+    "-4/5",
+    "6/5",
+    "-4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "6/5",
+    "-4/5",
+    "6/5",
+    "-4/5",
+    "-4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "6/5",
+    "6/5",
+    "-4/5",
+    "-4/5",
+    "-4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "0",
+    "0",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "8/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "0",
+    "0",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "8/5",
+    "-2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "0",
+    "0",
+    "-2/5",
+    "-2/5",
+    "8/5",
+    "-2/5",
+    "-2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     -2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "0",
+    "0",
+    "-2/5",
+    "8/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     -2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "0",
+    "0",
+    "8/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "0"
+   ]
+  }
+ ],
+ "weights_b": [
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "-1",
+    "-1",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "-1",
+    "1",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "0",
+    "0",
+    "4/5",
+    "4/5",
+    "4/5",
+    "4/5",
+    "4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "1",
+    "-1",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_1",
+   "weight": [
+    "1",
+    "1",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "-2",
+    "0",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "-1",
+    "-1",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "-1",
+    "1",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     -2,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "-2",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     -2
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     2
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "0",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "2"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     2,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "0",
+    "2",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "1",
+    "-1",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "1",
+    "1",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "3/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     2,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_2",
+   "weight": [
+    "2",
+    "0",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "-2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     -2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "1",
+    "0",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "-2",
+    "0",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "-1",
+    "-1",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "0",
+    "-1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "-1",
+    "1",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     -2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "-2",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     -2
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "-1",
+    "1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "-2"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "labels": [
+    "0",
+    "-1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "0",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "-1",
+    "1",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "0",
+    "2",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "1",
+    "-1",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "1",
+    "1",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "-3/5",
+    "1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_3",
+   "weight": [
+    "2",
+    "0",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "2/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "1",
+    "-1",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "-1",
+    "-1",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "1",
+    "-1",
+    "0"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "-1",
+    "1",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     0,
+     0,
+     -2,
+     -2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     -2,
+     0,
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     -2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     -2,
+     0,
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     -2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     -2,
+     0,
+     -2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2,
+     -2,
+     0
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "1",
+    "-1"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "0",
+    "0",
+    "-4/5",
+    "-4/5",
+    "-4/5",
+    "-4/5",
+    "-4/5",
+    "0"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     -1
+    ],
+    [
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ]
+   ],
+   "labels": [
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "1",
+    "-1",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "-1"
+   ]
+  },
+  {
+   "fiber": [
+    [
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     -1,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ]
+   ],
+   "labels": [
+    "-1",
+    "0",
+    "0",
+    "0"
+   ],
+   "orbit": "omega_4",
+   "weight": [
+    "1",
+    "1",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1/5",
+    "1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+PASS manifest sha256
+PASS 240 roots from lattice definition
+PASS A simples are an A4 chain of roots
+PASS B simples are an A4 chain of roots
+PASS A simples orthogonal to B simples
+PASS A interval sums = 20 listed roots
+PASS B interval sums = 20 listed roots
+PASS B = all roots orthogonal to A
+PASS decomposition 240 = 20 + 20 + 200
+PASS root pair censuses
+PASS A: 30 projected weights
+PASS A: listed weights = projected weights, no dup
+PASS A: labels, fibers, norms by orbit
+PASS A: Weyl orbits 5/10/10/5 with dominant labels
+PASS A: listed orbit tags match recomputed orbits
+PASS B: 30 projected weights
+PASS B: listed weights = projected weights, no dup
+PASS B: labels, fibers, norms by orbit
+PASS B: Weyl orbits 5/10/10/5 with dominant labels
+PASS B: listed orbit tags match recomputed orbits
+PASS mixed entries: roots, weight indices, sectors, norm split
+PASS joint projection is a bijection (200 pairs)
+PASS four sectors of 50, as listed
+PASS weight censuses all 8 orbits
+PASS 5-orbit census values
+PASS 10-orbit census values
+PASS Petersen srg(10,3,0,1) in all four 10-orbits
+PASS ordered A4 chains = 5,806,080
+PASS canonical A4 ordered bases = 240
+PASS global census fields
+PASS root graph (dot=+-4) connected on 240 roots
+31/31 PASS
