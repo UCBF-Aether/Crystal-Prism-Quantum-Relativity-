@@ -1,0 +1,39 @@
+PASS manifest sha256
+PASS 240 roots from lattice definition
+PASS 6 simples are roots
+PASS simple Gram matrix is E6 (Bourbaki nodes 1..6)
+PASS E6 closure has 72 roots
+PASS decomposition 72+6+162
+PASS orthogonal complement is A2 (6 roots, dots in {0,+-4,+-8})
+PASS cert A2 simples in complement with dot -4
+PASS 54 projection weights, fibers of 3
+PASS 6 A2 projection values x 27 roots
+PASS 27 distinct cert weights, all true projections
+PASS cert fibers match projection fibers
+PASS conjugate sector is exactly the negatives, disjoint
+PASS weight norm^2 = 16/3 scaled
+PASS pair census {4/3:216, -8/3:135}
+PASS per weight {16/3:1, 4/3:16, -8/3:10}
+PASS cross-sector census matches cert
+PASS unique dominant weight omega_1
+PASS difference census 343 distinct, mult {27:1,6:72,1:270}
+PASS sum census 243 distinct, mult {5:27,1:216}
+PASS each E6 root occurs exactly 6 times as a weight difference
+PASS simple reflections permute the 27 weights
+PASS Weyl orbit transitive, size 27
+PASS all E6 root reflections permute the 27 weights
+PASS per weight root split 16/40/16
+PASS per root weight split 6/15/6
+PASS cert D5 sets are the weight-orthogonal root sets, 27 distinct x40
+PASS each orthogonal set connected rank 5 (D5)
+PASS D5 intersections: 20 (A4) for dot 4/3, 24 (D4) for dot -8/3
+PASS each E6 root in exactly 15 of the 27 D5 sets
+PASS ALL D5 subsystems of E6 enumerated: exactly 27, equal to orth sets
+PASS schlaefli_skew graph regular degree 16, common neighbours exact
+PASS meet graph regular degree 10, common neighbours exact
+PASS triple census matches cert
+PASS zero-sum (tritangent) triples = 45, each weight in 5
+PASS mutually skew sixes = 72, each weight in 16
+PASS double sixes = 36, each six in exactly one
+PASS D5 branching 27 = 1+16+10 with exact pair censuses
+38/38 PASS

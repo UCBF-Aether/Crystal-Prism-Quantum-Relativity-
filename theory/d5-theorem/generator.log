@@ -1,0 +1,28 @@
+certificate sha256 751d78e217df959ae2b2e06719f6223bb18655619f5f426e37929f4081e2326e bytes 85225
+{
+ "decomposition": {
+  "e6_roots": 72,
+  "a2_roots": 6,
+  "mixed": 162,
+  "weights_total": 54,
+  "fiber_size": 3,
+  "a2_projection_values": 6,
+  "a2_fiber_size": 27
+ },
+ "pair_census_scaled": {
+  "-8/3": 135,
+  "4/3": 216
+ },
+ "dominant_labels_nodes1_6": [
+  "1",
+  "0",
+  "0",
+  "0",
+  "0",
+  "0"
+ ],
+ "weyl_orbit_size": 27,
+ "zero_sum_triples": 45,
+ "sixes": 72,
+ "double_sixes": 36
+}
