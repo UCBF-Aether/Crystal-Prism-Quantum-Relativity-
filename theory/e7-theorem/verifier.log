@@ -1,0 +1,32 @@
+PASS manifest sha256
+PASS 240 roots from lattice definition
+PASS u is a root
+PASS decomposition 126+2+112
+PASS dot-to-u census
+PASS 56 distinct weights
+PASS fibers project to weights, pair diff = +-u
+PASS fibers partition the 112 mixed roots
+PASS weights in E7 hyperplane, norm^2=6
+PASS pair census {2:756,-2:756,-6:28}
+PASS antipodal 28
+PASS per-weight split 27/27/1
+PASS ordered difference census
+PASS unordered sum census
+PASS each E7 root is a weight difference x12
+PASS all E7 root reflections permute weights
+PASS Weyl orbit transitive, size 56
+PASS dominant labels cert = omega_7
+PASS per-weight root split 27/72/27
+PASS per-root weight split 12/32/12
+PASS 28 orthogonal E6 sets, connected 72
+PASS pairwise E6 intersection exactly 40 connected (D5)
+PASS each E7 root in 16 of the 28 E6 sets
+PASS E6 singlets = antipodal pair
+PASS E6xU1 split 1+27+27+1
+PASS 27-subset pair census {2:216,-2:135}
+PASS D6xA1 split 12+32+12, D6 roots 60
+PASS Gosset degree 27
+PASS common neighbours 16/10/0
+PASS triple census matches cert
+PASS zero-sum quadruples 1008 = 630+378
+31/31 PASS

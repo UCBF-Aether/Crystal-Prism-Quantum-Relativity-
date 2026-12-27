@@ -1,0 +1,13 @@
+PASS positive control (verifier accepted)
+PASS dropped weight (verifier rejected)
+PASS duplicated weight (verifier rejected)
+PASS altered weight coordinate (verifier rejected)
+PASS altered fiber root (verifier rejected)
+PASS swapped fibers (verifier rejected)
+PASS fake pair census (verifier rejected)
+PASS fake quadruple count (verifier rejected)
+PASS altered u (verifier rejected)
+PASS fake decomposition (verifier rejected)
+PASS fake dominant labels (verifier rejected)
+PASS fake diff census (verifier rejected)
+12/12 PASS

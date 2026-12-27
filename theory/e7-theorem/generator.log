@@ -1,0 +1,42 @@
+certificate sha256 bb6b4bbff250175952b0dfa1081f61b48b78d2c97398d81697f8917d13bcdd4c bytes 14795
+{
+ "decomposition": {
+  "e7_roots": 126,
+  "a1_roots": 2,
+  "mixed": 112
+ },
+ "pair_census_scaled": {
+  "-6": 28,
+  "-2": 756,
+  "2": 756
+ },
+ "dominant_labels_nodes1_7": [
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "0",
+  "1"
+ ],
+ "weyl_orbit_size": 56,
+ "orth_e6_sets": 28,
+ "orth_e6_pair_intersection": {
+  "40": 378
+ },
+ "e6_u1_charge_split": {
+  "-6": 1,
+  "-2": 27,
+  "2": 27,
+  "6": 1
+ },
+ "d6_a1_charge_split": {
+  "-4": 12,
+  "0": 32,
+  "4": 12
+ },
+ "gosset_degree": [
+  27
+ ],
+ "zero_sum_quadruples": 1008
+}
