@@ -1,0 +1,13 @@
+PASS positive control accepted
+PASS rejected: dropped position
+PASS rejected: dropped fiber root
+PASS rejected: altered spectrum count
+PASS rejected: altered spectrum W
+PASS rejected: fake conjugate pairing
+PASS rejected: altered moment M1
+PASS rejected: altered T position permutation
+PASS rejected: altered root sign
+PASS rejected: altered shell conjugate pairing
+PASS rejected: altered trace count
+PASS rejected: unrefreshed tamper (manifest)
+12/12 adversarial tests pass

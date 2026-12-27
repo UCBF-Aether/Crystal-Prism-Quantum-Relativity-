@@ -1,0 +1,22 @@
+PASS manifest sha256 matches certificate
+PASS lattice enumeration gives 240 roots
+PASS certificate roots = lattice root set exactly
+PASS T permutes roots, cert t_root_perm correct
+PASS T^2=-I, order exactly 4
+PASS 137 positions, set equals recomputed fibers
+PASS fibers and multiplicities correct
+PASS fiber census 60x1+64x2+13x4
+PASS t_pos_perm correct, multiplicity-preserving bijection
+PASS fibers map onto fibers under T
+PASS cycle structure 1 fixed + 34 4-cycles
+PASS 12 shells
+PASS shell_id correct for every position
+PASS shell table exact incl. conjugate pairing
+PASS exactly 2 self-conjugate shells (origin, r2=1), 5 pairs
+PASS B3: d2(Tp,Tq)=conj(d2(p,q)) all 9316 pairs
+PASS 76 distinct d2, totals 9316 / W 28538
+PASS Galois-invariant multiset: counts and W preserved
+PASS certificate spectrum table exact
+PASS weighted moments k=1..6 rational, preregistered values
+PASS trace exactly 10 values, weighted counts exact
+ALL CHECKS PASS
