@@ -1,0 +1,70 @@
+{
+ "caveats": [
+  "AQUAL PDE 3D softened eps=0.05s, convergence in summary.json",
+  "screened branches unchanged (Newtonian inside transition)",
+  "no data scored"
+ ],
+ "fork_10kAU_M1": {
+  "B_two_avg_10kAU": 1.1197934866666666,
+  "pass": true,
+  "screened": 1.0,
+  "sigma_B_3sig_midpoint": 0.019965581111111092
+ },
+ "kill_survive": "angle-avg B>=1.10 kills screened; B<=1.03 kills unscreened (unchanged)",
+ "observable": "B_two equal-mass relative-accel boost; avg via cos^2 interp validated th45",
+ "packet": "CPQR wide-binary discriminator v3 two-body (Crew 6047, bins frozen 6041/6044)",
+ "table": {
+  "r0.6632": {
+   "B_tp_avg": 1.1088198797586368,
+   "B_tp_par": 1.1344745448168045,
+   "B_tp_perp": 1.108651261066971,
+   "B_two_avg_cos2": 1.06354837,
+   "B_two_par": 1.04872103,
+   "B_two_perp": 1.07096204,
+   "C2_avg": 0.959171448325321,
+   "C2_par": 0.9244112481777614,
+   "C2_perp": 0.9660044394567334,
+   "r_s": 0.66323462314679,
+   "s_kAU_M1": 5.0
+  },
+  "r1.3265": {
+   "B_tp_avg": 1.1324787356667205,
+   "B_tp_par": 1.1134830630001946,
+   "B_tp_perp": 1.1458858676266515,
+   "B_two_avg_cos2": 1.1197934866666666,
+   "B_two_par": 1.13793,
+   "B_two_perp": 1.11072523,
+   "C2_avg": 0.988798686809262,
+   "C2_par": 1.021955373918248,
+   "C2_perp": 0.9693157594311936,
+   "r_s": 1.32646924629358,
+   "s_kAU_M1": 10.0
+  },
+  "r1.9897": {
+   "B_tp_avg": 1.1331120844019207,
+   "B_tp_par": 1.1409540523920765,
+   "B_tp_perp": 1.1177092591521727,
+   "B_two_avg_cos2": 1.13256903,
+   "B_two_par": 1.18982917,
+   "B_two_perp": 1.10393896,
+   "C2_avg": 0.9995207407904335,
+   "C2_par": 1.042837060357912,
+   "C2_perp": 0.9876798916718128,
+   "r_s": 1.98970386944037,
+   "s_kAU_M1": 14.999999999999998
+  },
+  "r3.9794": {
+   "B_tp_avg": 1.1337580924516262,
+   "B_tp_par": 1.1727943503075722,
+   "B_tp_perp": 1.0964894906753746,
+   "B_two_avg_cos2": 1.1334797589168062,
+   "B_two_par": 1.2266337641373537,
+   "B_two_perp": 1.0869027563065325,
+   "C2_avg": 0.9997545035958966,
+   "C2_par": 1.0459069519013813,
+   "C2_perp": 0.9912568844021139,
+   "r_s": 3.97940773888074,
+   "s_kAU_M1": 29.999999999999996
+  }
+ }
+}
