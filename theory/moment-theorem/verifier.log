@@ -1,0 +1,17 @@
+PASS manifest
+PASS 240 lattice roots
+PASS 137 positions fiber census
+PASS 76 (U,s) types exact
+PASS s-symmetry (Galois)
+PASS totals
+PASS weighted moments rational exact
+PASS unweighted moments exact + denominators
+PASS moment denominators [1,1,1,5,1,2,5]
+PASS fiber-root identity k=1..7
+PASS inner-product census
+PASS A table integer exact
+PASS expansion terms exact
+PASS S/iso/delta exact
+PASS design isotropy k=1..3, deviations k=4..7
+PASS coord3 projector exact + 55/3 relation both projectors
+ALL CHECKS PASS

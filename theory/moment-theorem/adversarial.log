@@ -1,0 +1,18 @@
+PASS positive control accepted
+PASS rejected: dropped type
+PASS rejected: altered type W
+PASS rejected: altered type count
+PASS rejected: altered s (breaks Galois symmetry)
+PASS rejected: altered U
+PASS rejected: altered M5 (fake integrality shift)
+PASS rejected: altered M4 (fake integer)
+PASS rejected: altered unweighted M2
+PASS rejected: altered A04
+PASS rejected: altered term (hidden denominator 5)
+PASS rejected: altered Delta5 (breaks 55/3)
+PASS rejected: altered Iso3
+PASS rejected: altered coord3 Delta4
+PASS rejected: altered inner-product census
+PASS rejected: altered totals
+PASS rejected: unrefreshed tamper (manifest)
+17/17 adversarial tests pass
