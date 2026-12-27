@@ -1,0 +1,11 @@
+PASS manifest sha256
+PASS roots 240, scaled Gram diagonal 8
+PASS projection: 137 positions, 12 shells, counts [4,16,6,24,48,12,24,48,24,16,12,6]
+PASS E6: 1120 A2, 1120 distinct centralizers, witnesses valid, independent census identical
+PASS D5 witnesses: 7560 distinct, D5 Gram + closure + signature verified for each
+PASS independent D5 census: 7560 A3 subsystems, every orthogonal complement 40 roots, set identical to certificate
+PASS containment: 30240 (E6,D5) pairs, 27 D5 per E6, 4 E6 per D5
+PASS census aggregates: 45 E6 signatures, position distributions, 4-pattern lock, 19-position iff minimum E6
+PASS GLOBAL UNIQUE OCCUPANCY: sigma*=(4,0,0,0,0,0,24,0,0,0,12,0) belongs to exactly ONE distinct D5 (19 positions, 4 pair occurrences); 20 distinct 19-position D5 exist in total
+PASS certificate aggregates block
+ALL INDEPENDENT VERIFIER CHECKS PASS

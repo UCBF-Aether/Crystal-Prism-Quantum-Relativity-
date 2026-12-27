@@ -1,0 +1,10 @@
+positive control: exit 0 (want 0)
+PASS reject: drop one D5 (exit 1)
+PASS reject: duplicate one D5 over another (exit 1)
+PASS reject: fake second sigma* signature (exit 1)
+PASS reject: alter sigma* occupancy 24->23 (exit 1)
+PASS reject: alter one D5 root index (exit 1)
+PASS reject: drop one E6 (exit 1)
+PASS reject: drop one containing-E6 entry (exit 1)
+PASS reject: corrupt a D5 simple-system witness (exit 1)
+9/9 adversarial tests pass
