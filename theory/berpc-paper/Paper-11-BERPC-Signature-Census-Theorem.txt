@@ -1,0 +1,392 @@
+PAPER 11 — THE BERPC SIGNATURE CENSUS THEOREM, GLOBAL FORM
+
+An Exact Arithmetic Classification of A2 and D5 Structures in E8:
+Golden-Ratio Projection, Occupancy Signatures, and a Globally
+Unique D5 Occupancy
+
+Cory Stephen Brent
+Crystal Prism Quantum Relativity research programme
+27 December 2026
+
+Status: preprint. This paper has not been peer reviewed. The theorem
+below is proved as a finite exact census by a proof certificate and
+an independent verifier, both supplied with this paper and described
+in Section 8 so that any reader can reproduce every number.
+
+ABSTRACT
+
+We classify the A2 subsystems, their E6 centralizers, and the D5
+subsystems of the E8 root system relative to the golden-ratio
+projection that sends the 240 E8 roots onto 137 projected positions
+in 12 shells. There are exactly 1,120 A2 subsystems and 1,120
+distinct E6 centralizers, whose shell-occupancy signatures take
+exactly 45 values. Each E6 contains exactly 27 D5 subsystems,
+giving 30,240 (E6, D5) pairs and 7,560 distinct D5 subsystems,
+each lying in exactly 4 E6 centralizers. The per-E6 distribution
+of D5 projected-position counts takes exactly four patterns, locked
+to the position count of the containing E6. The headline result is
+a global uniqueness: the occupancy signature
+sigma* = (4, 0, 0, 0, 0, 0, 24, 0, 0, 0, 12, 0) belongs to exactly
+one distinct D5 subsystem in the entire census. That D5 occupies
+19 projected positions; twenty distinct D5 subsystems occupy 19
+positions, so the occupancy tuple, not the position count, is the
+globally unique object. The proof is a finite exact enumeration
+with explicit witnesses for every object counted, checked by an
+independent verifier that shares no code with the generator, uses
+different exact arithmetic, and re-derives the census by different
+enumeration routes. Adversarial corruptions of the certificate are
+rejected for mathematical reasons. The Lie-theoretic counts are
+known mathematics and are credited as such; the E8 icosahedral
+projection geometry is likewise known. Novelty of the
+projection-relative signature census layer is conditional on prior
+art: no precedent was located in our audit, and absence of a
+located precedent is not proof of being first. No physical
+hypothesis is used anywhere in this paper, and no physical claim
+is made by the theorem.
+
+1. INTRODUCTION
+
+The E8 root system is one of the most rigid objects in mathematics:
+240 roots in eight dimensions, a Weyl group of order 696,729,600,
+and a web of exceptional subgroups, among them E6 x A2 and the D5
+subsystems that sit inside E6. Separately, the golden ratio phi
+connects E8 to icosahedral symmetry: projecting the 240 roots along
+a suitable golden-ratio direction folds them onto a
+three-dimensional configuration with icosahedral character, a
+construction known since the quasicrystal literature of Elser and
+Sloane and of Moody and Patera. This paper joins those two
+classical ingredients and asks a finite, exact question. If every
+A2 subsystem, every E6 centralizer, and every D5 subsystem is
+labelled by how its roots occupy the shells of the projection, what
+does the complete census of those labels look like, and does any
+label single out one subsystem from all the others?
+
+The answer is a complete census with a rigid internal structure and
+one globally unique occupancy. The result supersedes an earlier
+scoped statement in this programme (BERPC-1.0, theorem T4), where
+the same occupancy signature was shown to be unique inside one
+fixed E6. Here the scope limit is removed: uniqueness holds over
+the whole census of 7,560 distinct D5 subsystems, and a corollary,
+using one imported and credited classification lemma, extends the
+statement to all D5 root subsystems of E8.
+
+Three separations govern the presentation, because they are what
+make the package usable by a reader who agrees with nothing else in
+the author's wider work. First, theorem, certificate, and verifier
+are separate layers: the theorem is a mathematical statement, the
+certificate is explicit witness data, and the verifier is an
+independent program that checks the witnesses from first principles
+and re-derives the census by a different route. Second, known
+mathematics is credited wherever it is used, so the reader can see
+exactly which layer is claimed as new and which is not. Third, any
+physical interpretation is outside this paper. The census is
+mathematics. It is not particle physics, it is not evidence for a
+physical lattice, and the count of 137 projected positions is a
+count, not a derivation of the fine-structure constant.
+
+2. DEFINITIONS AND CONVENTIONS
+
+Phi(E8) denotes the 240 roots of E8 in R^8. Throughout the
+computation the roots are stored scaled by 2 as integer vectors:
+112 roots of the form (+-2, +-2, 0, ...) under permutation, and 128
+roots (+-1)^8 with an even number of minus signs. The scaled Gram
+form is G(a, b) = 4 (a . b) in unscaled coordinates, so G(a, a) = 8
+for every root, and orthogonality, root addition, and Dynkin
+adjacency are all decided in integers. The canonical root order is
+the lexicographic sort of the scaled roots; certificate indices
+refer to this order.
+
+The projection is pi(x) = (x1 + phi x5, x2 + phi x6, x3 + phi x7) /
+sqrt(2 + phi), applied to unscaled coordinates x, where
+phi = (1 + sqrt(5)) / 2. The dropped coordinate pair is a stated
+convention of the construction, fixed once and used identically by
+generator and verifier. The 240 roots project onto 137 positions:
+136 nonzero positions plus the origin fiber. Squared radii of the
+projected positions take exactly 12 values, called shells and
+ordered by increasing radius, with root counts per shell
+[4, 16, 6, 24, 48, 12, 24, 48, 24, 16, 12, 6], summing to 240.
+Fiber multiplicities are 60 positions holding 1 root, 64 holding 2
+roots, and 13 holding 4 roots.
+
+The signature of a root set S is the pair consisting of its
+occupancy tuple over the 12 shells, counting how many roots of S
+project into each shell, together with the number of distinct
+projected positions occupied by S. Signature equality is a
+combinatorial equivalence relation. It is coarser than Weyl
+conjugacy, and no conjugacy claim is made from it anywhere in this
+paper.
+
+An A2 subsystem is a 6-root set {+-a, +-b, +-(a + b)} with
+a . b = -1, equivalently G(a, b) = -4. The E6 centralizer of an A2
+subsystem is the set of roots orthogonal to it; it is classical
+that this centralizer is an E6 root system of 72 roots, reflecting
+the maximal subgroup E6 x A2 of E8. A D5 subsystem is a 40-root set
+generated by reflections in a 5-root simple system whose scaled
+Gram matrix is the D5 Dynkin Gram, with edges (0,1), (0,2), (0,3),
+(3,4) at G = -4 and all other off-diagonal entries 0.
+
+The scope of the census is stated once and used consistently: E6
+means an A2 centralizer, and D5 means a D5 subsystem lying in at
+least one such E6. Section 4 gives the corollary that extends the
+D5 scope to all D5 root subsystems of E8, and names the single
+imported lemma that extension requires.
+
+3. THE THEOREM
+
+Theorem (BERPC signature census, global form). With the definitions
+and scope of Section 2:
+
+(1) There are exactly 1,120 A2 subsystems and 1,120 distinct E6
+centralizers, of 72 roots each. Their signatures take exactly 45
+distinct occupancy values. Their projected-position counts are
+distributed as {35: 80, 51: 512, 64: 120, 72: 408}; the minimum is
+35 positions, attained by exactly 80 centralizers.
+
+(2) Each E6 contains exactly 27 D5 subsystems. There are 30,240
+(E6, D5) pairs and 7,560 distinct D5 subsystems in scope, and each
+distinct D5 lies in exactly 4 of the E6 centralizers.
+
+(3) The per-E6 distribution of D5 projected-position counts takes
+exactly four patterns, locked to the E6's own position count. A
+35-position E6 (80 of them) has D5 pattern {17: 6, 19: 1, 27: 16,
+34: 4}; a 51-position E6 (512) has {27: 15, 40: 12}; a
+64-position E6 (120) has {32: 1, 34: 8, 40: 18}; and a
+72-position E6 (408) has {40: 27}. In particular, a 19-position
+D5 exists in an E6 if and only if the E6 is a minimum,
+35-position E6, and then there is exactly one.
+
+(4) The distinct-D5 projected-position distribution is
+{17: 120, 19: 20, 27: 2240, 32: 30, 34: 320, 40: 4830}, and the
+distinct D5 subsystems take exactly 196 distinct occupancy
+signatures.
+
+(5) Global unique occupancy. The signature
+sigma* = (4, 0, 0, 0, 0, 0, 24, 0, 0, 0, 12, 0) belongs to exactly
+one distinct D5 subsystem in the entire census. That D5 occupies
+19 projected positions and occurs in 4 (E6, D5) pairs, namely its
+4 containing E6 centralizers. Position count alone is not unique:
+20 distinct D5 subsystems occupy 19 positions. The occupancy tuple
+is what is unique.
+
+Statement (5) is the headline. Inside one fixed minimum E6, the
+unique 19-position D5 was already known in this programme; the new
+content is that its full occupancy tuple occurs nowhere else among
+all 7,560 distinct D5 subsystems, including the other nineteen
+19-position cases. The four-pattern lock in statement (3) is the
+structural reason the minimum E6 centralizers are special: only
+they admit a D5 as concentrated as 19 positions, and among those,
+exactly one D5 carries the extreme occupancy sigma*, with all 40
+roots in just three shells, 4 in the innermost shell, 24 in the
+seventh shell, and 12 in the outermost shell.
+
+4. COROLLARY: ALL D5 SUBSYSTEMS
+
+Imported lemma (known). The D5 reflection subgroups of the Weyl
+group W(E8) form a single conjugacy class of size 7,560, with
+30,240 A2D5 flags (Douglass, Pfeiffer and Rohrle, reflection
+subgroup classification, Table 5; arXiv:1101.5893).
+
+A D5 root set is recoverable from its 20 reflections, so the 7,560
+distinct verified D5 subsystems of the theorem are all the D5 root
+subsystems of E8, and statements (2) to (5) hold over all D5 root
+subsystems, not only those lying in an A2-centralizer E6. Without
+this lemma the theorem stands exactly as scoped in Section 2; the
+lemma is the only imported step in the corollary, and it is named
+rather than hidden. The counts 1,120, 27, 7,560 and 30,240 are
+likewise known: the A2 count appears in print in the
+reflection-subgroup tables, and 27 = |W(E6)| / |W(D5)| =
+51840 / 1920 is the classical 27 lines configuration. Agreement
+with known counts is a check on the computation, not a novelty
+claim.
+
+5. PROOF
+
+The proof is a finite exact enumeration with independently
+checkable witnesses. All arithmetic is integers and rational
+numbers; there are no floating-point numbers, no random number
+generation, and no tolerances anywhere in the generator or the
+verifier. Projected-position equality is exact equality of keys in
+Q(phi) in the verifier and in Q(sqrt(5)) in the generator, and
+shell ordering is decided by the exact sign of expressions of the
+form A + B sqrt(5). That two different exact arithmetics agree on
+every signature is itself part of the check.
+
+The generator, generate_certificate.py, runs in about 15 seconds.
+It constructs the roots spinor-first, uses Q(sqrt(5)) projection
+keys, finds the E6 centralizers by an A2 pair scan, and inside each
+E6 obtains one D5 simple system by Gram backtracking, closes it
+under reflections, and takes the orbit under the 72 E6 reflections.
+Transitivity of W(E6) on D5 subsystems, the 27 lines fact, is the
+known result that makes one orbit the full per-E6 census; the
+verifier's independent route below confirms the resulting set
+without using it. The generator emits certificate.json, about
+2.4 MB, containing all 1,120 E6 root sets with an A2 witness pair
+each, all 7,560 D5 root sets with a simple-system witness each,
+signatures, position counts, containing-E6 lists, and the aggregate
+census numbers, together with a SHA-256 manifest. Regeneration is
+byte-identical, which was verified by rerunning the generator and
+comparing hashes.
+
+The independent verifier, verify_independent.py, runs in about
+4 seconds and shares no code with the generator. It constructs the
+roots integer-first, uses Q(phi) projection keys of the form
+a + b phi, checks the manifest hash, and then verifies every
+witness from first principles: each A2 witness pair has the correct
+Gram value and sum, and its recomputed centralizer equals the
+listed E6; each D5 simple system has the D5 Gram matrix, and its
+reflection closure equals the listed 40 roots; every signature and
+position count is recomputed. It then re-derives the census by
+different routes and requires set equality with the certificate.
+For E6, a direct A2 pair scan collects centralizers; completeness
+holds because every A2 subsystem has a simple pair (a, b) with
+G(a, b) = -4 and a + b a root, and the scan examines all such
+pairs, yielding the identical 1,120-element set. For D5, A3
+subsystems are enumerated by chain backtracking; every A3
+subsystem has such a simple system and the scan examines all
+chains. There are exactly 7,560 A3 subsystems, every orthogonal
+complement has exactly 40 roots, and the resulting set is identical
+to the certificate D5 set. The certificate census therefore equals
+the A3-orthogonal-complement census, reached without the
+generator's E6-orbit route. Finally, containment, the per-E6
+patterns, the pattern lock, the 19-position-if-and-only-if-minimum
+statement, the distributions, the 196 signatures, and the unique
+sigma* occupancy are recomputed from the verified sets and asserted
+against the numbers in Section 3.
+
+Adversarial tests, in test_adversarial.py, pass 9 of 9: a positive
+control, plus eight corruptions of the certificate with the
+manifest hash refreshed after corruption, so rejection cannot be
+attributed to the hash. The corruptions are a dropped D5, a
+duplicated D5, a fake second sigma* signature, an altered sigma*
+occupancy, an altered D5 root index, a dropped E6, a dropped
+containing-E6 entry, and a corrupted D5 simple-system witness. All
+eight are rejected by the verifier for mathematical reasons.
+
+6. PRIOR ART AND NOVELTY
+
+The ingredients are classical and are credited plainly. E8 to
+icosahedral projection geometry and shell structure appear in
+Elser and Sloane (1987) on quasicrystal projection, in Moody and
+Patera (1993) on quasicrystals and icosians, in Sadoc and Mosseri
+(1993), and in Dechant (2016, arXiv:1602.05985) on the birth of E8
+from icosahedral spinors. The branching of E8 under E6 x A2,
+248 = (78, 1) + (1, 8) + (27, 3) + (27bar, 3bar), with root-weight
+count 240 = 72 + 6 + 81 + 81, is standard representation theory.
+The reflection-subgroup counts, including 1,120 A2 subsystems,
+7,560 D5 subsystems, and 30,240 A2D5 flags, match the tables of
+Douglass, Pfeiffer and Rohrle exactly.
+
+The candidate-new layer is narrower: the projection-relative
+occupancy signature census itself, meaning the 45 E6 signature
+classes with their position distribution, the four-pattern lock
+between an E6 and its D5 subsystems, the 196 D5 signatures, and
+the global uniqueness of the sigma* occupancy. No precedent for
+this census was located in our prior-art audit. Absence of a
+located precedent is not proof of being first, and the novelty
+claim is therefore stated as conditional. A reader who knows a
+precedent is invited to supply it; the theorem and its certificate
+stand regardless of how the novelty question is settled.
+
+7. WHAT IS NOT CLAIMED
+
+The count of 137 projected positions is a count. It is not a
+derivation of the fine-structure constant, and the near coincidence
+with 1/137 is a rhyme, not a result. The census is mathematics, not
+particle physics, and it is not evidence that any physical lattice
+exists. Signature equality is coarser than Weyl conjugacy, and no
+conjugacy or classification claim beyond the stated census is made.
+The theorem does not select a physical scale, a shell to condense,
+or any dynamics; in the author's wider programme those remain
+settings, audited separately. Finally, this paper claims no
+priority over the classical results credited in Section 6.
+
+8. FULL REPRODUCIBILITY: SCRIPT, DATA, AND RUN INSTRUCTIONS
+
+Everything needed to check this paper is in the accompanying
+package, and the only dependency is Python 3.10 or later with its
+standard library. There are no third-party packages, no network
+access, no floating-point arithmetic, and no randomness. The
+package files are: this paper as PDF and plain text;
+generate_certificate.py, the certificate generator;
+verify_independent.py, the independent verifier;
+test_adversarial.py, the adversarial test suite; certificate.json,
+the 2.4 MB proof certificate with explicit witnesses;
+manifest.sha256, the SHA-256 manifest for the certificate;
+THEOREM.md, the theorem statement in markdown; and SHA256SUMS, the
+hashes of the package files.
+
+To verify the theorem, unpack the package, change into its
+directory, and run the independent verifier:
+
+    python3 verify_independent.py
+
+The expected output ends with the lines PASS GLOBAL UNIQUE
+OCCUPANCY, reporting that sigma* belongs to exactly one distinct
+D5, and ALL INDEPENDENT VERIFIER CHECKS PASS, with exit code 0.
+The full expected output is eleven PASS lines covering the
+manifest, the 240 roots, the 137 positions and 12 shells, the
+1,120 E6 centralizers, the 7,560 D5 witnesses, the independent
+A3-complement census, containment, the census aggregates, the
+global unique occupancy, and the certificate aggregates block.
+
+To run the adversarial tests, which corrupt the certificate in
+eight ways, refresh the manifest each time, and require the
+verifier to reject every corruption mathematically, run:
+
+    python3 test_adversarial.py
+
+The expected output ends with 9/9 adversarial tests pass. To
+regenerate the certificate from scratch and confirm byte-identical
+output, run:
+
+    python3 generate_certificate.py
+    sha256sum -c manifest.sha256
+
+The certificate hash recorded in the manifest is
+01c106a8dc780e264cf957b0fd515b4c106850b327434e0153e9052f52ad6d18.
+The same package is published in the project repository at
+https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-
+under theory/berpc-theorem, so the certificate, generator,
+verifier, and tests can also be fetched and run from there. A
+challenge to this paper should take one of three concrete forms:
+exhibit a second D5 subsystem carrying the sigma* occupancy,
+exhibit a subsystem the census missed, or show a step where the
+verifier assumes what it claims to check. Any of the three, if
+sustained, breaks the theorem as stated, and the author invites
+exactly that examination.
+
+9. CONCLUSION
+
+The E8 root system, read through its golden-ratio projection,
+carries a complete and rigid occupancy census: 1,120 A2 subsystems,
+1,120 E6 centralizers in 45 signature classes, 7,560 distinct D5
+subsystems in 196 signature classes, a four-pattern lock between
+each E6 and its D5 subsystems, and exactly one D5 subsystem in the
+entire census carrying the occupancy sigma*. The result is proved
+by explicit witnesses and an independent verifier, with known
+mathematics credited, novelty conditional, and no physical claim
+attached. Do not believe any wider theory on the strength of this
+paper. Run the verifier, challenge completeness, challenge
+uniqueness, reproduce the census, and build on it or break it.
+
+REFERENCES
+
+[1] V. Elser and N. J. A. Sloane, A highly symmetric four-
+dimensional quasicrystal, Journal of Physics A 20 (1987).
+
+[2] R. V. Moody and J. Patera, Quasicrystals and icosians, Journal
+of Physics A 26 (1993).
+
+[3] J.-F. Sadoc and R. Mosseri, The E8 lattice and quasicrystals,
+Journal of Physics A 26 (1993).
+
+[4] P.-P. Dechant, The birth of E8 out of the spinors of the
+icosahedron, arXiv:1602.05985 (2016).
+
+[5] J. M. Douglass, G. Pfeiffer and G. Rohrle, On reflection
+subgroups of finite Coxeter groups, arXiv:1101.5893; Table 5 gives
+the D5 class of size 7,560 and 30,240 A2D5 flags in W(E8).
+
+[6] C. S. Brent, BERPC-1.0 theorem package and Crew 6023 theorem
+certificate, Crystal Prism Quantum Relativity repository,
+theory/berpc-theorem (2026). Preprint material, not peer reviewed.
