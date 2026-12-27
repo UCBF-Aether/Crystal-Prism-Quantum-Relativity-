@@ -1,0 +1,64 @@
+C=1.5520 Tc=1.8504e-25 r_gal=-0.003031 r_dom=-0.012125 dr=-0.009094
+PASS C 6028 C=1.5520
+PASS Tc 6033 Tc=1.850e-25
+[100] e/T= [-0.0, -0.0, -0.0, -0.0] sum -4.440892098500626e-16
+PASS e [100] 
+[110] e/T= [-0.5, 0.5, 0.5, -0.5] sum 0.0
+PASS e [110] 
+[111] e/T= [-1.0, 0.333333, 0.333333, 0.333333] sum -8.881784197001252e-16
+PASS e [111] 
+random orient max|sum e/T|=1.55e-15 mean Var(e/T)=0.2025 (analytic 1/5=0.2?)
+PASS trace zero all orientations 
+[100] s=0.1: S/S0=1.0000 Aeff=0.0625 x=[0.00391, 0.00391, 0.00391, 0.00391] F=-2.368e-05
+[100] s=0.5: S/S0=1.0000 Aeff=0.0625 x=[0.00391, 0.00391, 0.00391, 0.00391] F=-2.368e-05
+[100] s=1.0: S/S0=1.0000 Aeff=0.0625 x=[0.00391, 0.00391, 0.00391, 0.00391] F=-2.368e-05
+[100] s=2.0: S/S0=1.0000 Aeff=0.0625 x=[0.00391, 0.00391, 0.00391, 0.00391] F=-2.368e-05
+[100] s=3.0: S/S0=1.0000 Aeff=0.0625 x=[0.00391, 0.00391, 0.00391, 0.00391] F=-2.368e-05
+[110] s=0.1: S/S0=1.0000 Aeff=0.0625 x=[0.00375, 0.00407, 0.00407, 0.00375] F=-2.373e-05
+[110] s=0.5: S/S0=1.0000 Aeff=0.0625 x=[0.00311, 0.0047, 0.0047, 0.00311] F=-2.489e-05
+[110] s=1.0: S/S0=1.0000 Aeff=0.0625 x=[0.00231, 0.0055, 0.0055, 0.00231] F=-2.851e-05
+[110] s=2.0: S/S0=1.0000 Aeff=0.0625 x=[0.00072, 0.00709, 0.00709, 0.00072] F=-4.299e-05
+[110] s=3.0: S/S0=1.1227 Aeff=0.0662 x=[0.0, 0.00877, 0.00877, 0.0] F=-6.647e-05
+[111] s=0.1: S/S0=1.0000 Aeff=0.0625 x=[0.0036, 0.00401, 0.00401, 0.00401] F=-2.374e-05
+[111] s=0.5: S/S0=1.0041 Aeff=0.0626 x=[0.00264, 0.00435, 0.00435, 0.00435] F=-2.507e-05
+[111] s=1.0: S/S0=1.0251 Aeff=0.0633 x=[0.00189, 0.00471, 0.00471, 0.00471] F=-2.856e-05
+[111] s=2.0: S/S0=1.1210 Aeff=0.0662 x=[0.00118, 0.00544, 0.00544, 0.00544] F=-3.947e-05
+[111] s=3.0: S/S0=1.2590 Aeff=0.0701 x=[0.00092, 0.00625, 0.00625, 0.00625] F=-5.405e-05
+gamma_req(uniform linear)=4.9146e+22 s^2  gamma2_req(scalar E:E)=1.7707e+47 s^4
+1/sqrt(gamma_req)=4.5108e-12 s^-1 ratio Omega0=1.012e+04
+gamma cand tau^2=1/Omega0^2: 5.0291e+30 ratio to req 1.023e+08 delta_r at Tc=9.306e+05
+gamma cand (lambda_chi/c)^2: 2.4901e+13 ratio to req 5.067e-10 delta_r at Tc=4.608e-12
+gamma cand (r0/c)^2(calib): 1.4153e+13 ratio to req 2.880e-10 delta_r at Tc=2.619e-12
+gamma cand (a_Fermi/c)^2 a=1e-26: 1.1127e-69 ratio to req 2.264e-92 delta_r at Tc=2.059e-94
+gamma cand 1/H0^2 H0=67.48km/s/Mpc: 2.0910e+35 ratio to req 4.255e+12 delta_r at Tc=3.869e+10
+strain L=a=1e-26: eps(Tc)=2.059e-94 dr/deps needed=4.417e+91 (natural 1..330)
+strain L=lambda: eps(Tc)=4.608e-12 dr/deps needed=1.974e+09 (natural 1..330)
+strain L=r0: eps(Tc)=2.619e-12 dr/deps needed=3.473e+09 (natural 1..330)
+L needed dr/deps=100: 6.646e+18 m=0.22 kpc; =1: 6.646e+19 m
+scalar elastic f0=0.0021: L required=3.175e+10 m=0.212 AU
+scalar elastic f0=0.1: L required=8.339e+10 m=0.557 AU
+scalar elastic f0=6.0: L required=2.321e+11 m=1.551 AU
+ gamma2 elastic L=lambda f0=0.0021: 8.731e+65 ratio req 4.931e+18
+ gamma2 elastic L=lambda f0=6.0: 3.056e+62 ratio req 1.726e+15
+ gamma2 elastic L=r0 f0=0.0021: 2.820e+65 ratio req 1.593e+18
+ gamma2 elastic L=r0 f0=6.0: 9.872e+61 ratio req 5.575e+14
+ gamma2 elastic L=1AU f0=0.0021: 8.731e+49 ratio req 4.931e+02
+ gamma2 elastic L=1AU f0=6.0: 3.056e+46 ratio req 1.726e-01
+rho_dyn(8kpc)=1.071e-21 kg/m3 rho c2=9.629e-05 J/m3; Delta(rA2)=1.776e-04 f0<<5.421e-01 for Delta u<<rho c2
+f0=0.0021: u_coup=1.194e-06 J/m3 E_dom=7.172e+39 J E/(Msun c2)=4.013e-08
+f0=6.0: u_coup=3.410e-03 J/m3 E_dom=2.049e+43 J E/(Msun c2)=1.147e-04
+tail/core linear p=1 (cutoff xmax=36.5): 10.80; scalar p=2: 1.00; mean ratio scalar/linear=0.170
+mean chi_gal scalar est = 0.0089*0.170 = 0.0015 (6033 linear mean, borderline vs 0.0101)
+PASS gamma req arithmetic 
+PASS gamma2 req arithmetic 
+PASS no natural gamma within factor 3 
+CHECKS 9/9
+--- large-s scan [111]/[110] (chi source needs S/S0=4) ---
+[110] s=5: S/S0=1.5718 x=[0.0, 0.01228, 0.01228, 0.0]
+[110] s=10: S/S0=2.6944 x=[0.0, 0.02105, 0.02105, 0.0]
+[110] s=20: S/S0=4.9398 x=[0.0, 0.03859, 0.03859, 0.0]
+[110] s=50: S/S0=11.6759 x=[0.0, 0.09122, 0.09122, 0.0]
+[111] s=5: S/S0=1.5811 x=[0.00076, 0.00798, 0.00798, 0.00798]
+[111] s=10: S/S0=2.4515 x=[0.00077, 0.01251, 0.01251, 0.01251]
+[111] s=20: S/S0=4.2369 x=[0.00103, 0.02172, 0.02172, 0.02172]
+[111] s=50: S/S0=9.6284 x=[0.00197, 0.04949, 0.04949, 0.04949]

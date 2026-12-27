@@ -1,0 +1,24 @@
+{
+  "C": 1.5520000000000003,
+  "Tc": 1.8503724515277974e-25,
+  "r_gal": -0.0030312500000000005,
+  "r_dom": -0.012125000000000002,
+  "dr": -0.009093750000000001,
+  "gamma_req": 4.914551117798777e+22,
+  "gamma2_req": 1.7706529348513878e+47,
+  "tail_lin": 10.795085671819912,
+  "tail_quad": 1.0,
+  "checks": [
+    "C 6028",
+    "Tc 6033",
+    "e [100]",
+    "e [110]",
+    "e [111]",
+    "trace zero all orientations",
+    "gamma req arithmetic",
+    "gamma2 req arithmetic",
+    "no natural gamma within factor 3"
+  ],
+  "npass": 9,
+  "ntot": 9
+}
