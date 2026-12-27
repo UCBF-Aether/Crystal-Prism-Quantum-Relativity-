@@ -1,0 +1,3 @@
+# Crew 6009C preregistration (written before script run)
+Task: minimal action from bridges GR/gauge/thermo/vortex, unified Lagrangian terms, coefficients, settings. Dimensional checks by script.
+Bars: (1) every term dimensionally energy density (SI) or mass^4 (natural units); (2) vortex term variation reproduces div(mu grad Phi)=4pi G rho with mu=x/(1+x), deep limit g=sqrt(gN a0), BTFR; (3) carrier kappa=2, gamma=1 consequence; (4) no double-counting hidden: layers that are UV origin vs IR effective must be separated; (5) every coefficient labeled derived/anchored/setting. SOLVED only if coefficients derived from architecture - not expected; honest grade otherwise.

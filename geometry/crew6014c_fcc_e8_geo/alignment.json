@@ -1,0 +1,753 @@
+{
+ "section": {
+  "triples": 56,
+  "roots_per_triple": 12,
+  "cos2_spectrum": {
+   "0": 12,
+   "1/4": 48,
+   "1": 6
+  },
+  "incidence": "112 D8 roots in 6 triples each; 128 spinor in 0; total 672"
+ },
+ "coordinate_projection": {
+  "image_points": 27,
+  "parity_points": {
+   "even": 19,
+   "odd": 8
+  },
+  "parity_roots": {
+   "('even', 'D8')": 112,
+   "('odd', 'spinor')": 128
+  },
+  "multiplicities": {
+   "1": 12,
+   "10": 6,
+   "16": 8,
+   "40": 1
+  }
+ },
+ "shell_spectra": {
+  "1": {
+   "positions": 8,
+   "distinct_cos2": 2,
+   "cos2_values": [
+    0.111111,
+    1.0
+   ],
+   "exact_match": [
+    "cube8"
+   ]
+  },
+  "2": {
+   "positions": 6,
+   "distinct_cos2": 2,
+   "cos2_values": [
+    0.0,
+    1.0
+   ],
+   "exact_match": [
+    "octahedron6"
+   ]
+  },
+  "3": {
+   "positions": 6,
+   "distinct_cos2": 2,
+   "cos2_values": [
+    0.0,
+    1.0
+   ],
+   "exact_match": [
+    "octahedron6"
+   ]
+  },
+  "4": {
+   "positions": 24,
+   "distinct_cos2": 6,
+   "cos2_values": [
+    0.002514,
+    0.140363,
+    0.225559,
+    0.639106,
+    0.809497,
+    1.0
+   ],
+   "exact_match": []
+  },
+  "5": {
+   "positions": 12,
+   "distinct_cos2": 3,
+   "cos2_values": [
+    0.0,
+    0.25,
+    1.0
+   ],
+   "exact_match": [
+    "cuboctahedron12_FCC_NN"
+   ]
+  },
+  "6": {
+   "positions": 6,
+   "distinct_cos2": 2,
+   "cos2_values": [
+    0.0,
+    1.0
+   ],
+   "exact_match": [
+    "octahedron6"
+   ]
+  },
+  "7": {
+   "positions": 24,
+   "distinct_cos2": 6,
+   "cos2_values": [
+    0.000735,
+    0.065935,
+    0.236629,
+    0.512819,
+    0.894505,
+    1.0
+   ],
+   "exact_match": []
+  },
+  "8": {
+   "positions": 24,
+   "distinct_cos2": 6,
+   "cos2_values": [
+    0.0,
+    0.076393,
+    0.2,
+    0.523607,
+    0.8,
+    1.0
+   ],
+   "exact_match": []
+  },
+  "9": {
+   "positions": 8,
+   "distinct_cos2": 2,
+   "cos2_values": [
+    0.111111,
+    1.0
+   ],
+   "exact_match": [
+    "cube8"
+   ]
+  },
+  "10": {
+   "positions": 12,
+   "distinct_cos2": 3,
+   "cos2_values": [
+    0.0,
+    0.25,
+    1.0
+   ],
+   "exact_match": [
+    "cuboctahedron12_FCC_NN"
+   ]
+  },
+  "11": {
+   "positions": 6,
+   "distinct_cos2": 2,
+   "cos2_values": [
+    0.0,
+    1.0
+   ],
+   "exact_match": [
+    "octahedron6"
+   ]
+  }
+ },
+ "alignment": {
+  "orthogonal_pairs": 258,
+  "frames": 136,
+  "score_distribution": {
+   "8": 24,
+   "16": 48,
+   "32": 64
+  },
+  "best_total": 32,
+  "best_frame_count": 64,
+  "best_by_type": {
+   "(1, 0, 0)": 12,
+   "(1, 1, 0)": 12,
+   "(1, 1, 1)": 8,
+   "(2, 1, 0)": 2,
+   "(2, 1, 1)": 0
+  },
+  "max_noncandidate_cos2": 0.9961726206057772,
+  "best_frames": [
+   {
+    "lines": [
+     0,
+     17,
+     18
+    ],
+    "shells": [
+     2,
+     2,
+     2
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     17,
+     19
+    ],
+    "shells": [
+     2,
+     2,
+     6
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     17,
+     20
+    ],
+    "shells": [
+     2,
+     2,
+     3
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     17,
+     21
+    ],
+    "shells": [
+     2,
+     2,
+     11
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     18,
+     32
+    ],
+    "shells": [
+     2,
+     2,
+     11
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     18,
+     29
+    ],
+    "shells": [
+     2,
+     2,
+     3
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     18,
+     24
+    ],
+    "shells": [
+     2,
+     2,
+     6
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     19,
+     32
+    ],
+    "shells": [
+     2,
+     6,
+     11
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     19,
+     29
+    ],
+    "shells": [
+     2,
+     6,
+     3
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   },
+   {
+    "lines": [
+     0,
+     19,
+     24
+    ],
+    "shells": [
+     2,
+     6,
+     6
+    ],
+    "by_type": {
+     "(1, 0, 0)": 12,
+     "(1, 1, 0)": 12,
+     "(1, 1, 1)": 8
+    }
+   }
+  ]
+ },
+ "identity_frame": {
+  "rational_positions": 64,
+  "rational_lines": 32,
+  "by_shell": {
+   "1": 8,
+   "2": 6,
+   "3": 6,
+   "5": 12,
+   "6": 6,
+   "9": 8,
+   "10": 12,
+   "11": 6
+  },
+  "fcc_coincidences": {
+   "(1, 0, 0)": 12,
+   "(1, 1, 0)": 12,
+   "(1, 1, 1)": 8
+  }
+ },
+ "subset_search": {
+  "E8_lines68": {
+   "n_lines": 68,
+   "cuboctahedron_subsets": 64,
+   "icosahedron_axes_subsets": 2,
+   "cube_diagonal_subsets": 16,
+   "examples": {
+    "cubocta": [
+     [
+      23,
+      25,
+      34,
+      36,
+      38,
+      40
+     ],
+     [
+      23,
+      25,
+      34,
+      36,
+      38,
+      66
+     ],
+     [
+      23,
+      25,
+      34,
+      36,
+      40,
+      64
+     ],
+     [
+      23,
+      25,
+      34,
+      36,
+      64,
+      66
+     ],
+     [
+      23,
+      25,
+      34,
+      38,
+      40,
+      60
+     ]
+    ],
+    "icosa": [
+     [
+      22,
+      26,
+      33,
+      41,
+      61,
+      63
+     ],
+     [
+      28,
+      30,
+      35,
+      39,
+      59,
+      65
+     ]
+    ],
+    "cube": [
+     [
+      6,
+      7,
+      10,
+      11
+     ],
+     [
+      6,
+      7,
+      10,
+      42
+     ],
+     [
+      6,
+      7,
+      11,
+      45
+     ],
+     [
+      6,
+      7,
+      42,
+      45
+     ],
+     [
+      6,
+      10,
+      11,
+      54
+     ]
+    ]
+   },
+   "example_shells": {
+    "cubocta": [
+     [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ],
+     [
+      10,
+      10,
+      10,
+      10,
+      10,
+      5
+     ],
+     [
+      10,
+      10,
+      10,
+      10,
+      10,
+      5
+     ],
+     [
+      10,
+      10,
+      10,
+      10,
+      5,
+      5
+     ],
+     [
+      10,
+      10,
+      10,
+      10,
+      10,
+      5
+     ]
+    ],
+    "icosa": [
+     [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ]
+    ],
+    "cube": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      9
+     ],
+     [
+      1,
+      1,
+      1,
+      9
+     ],
+     [
+      1,
+      1,
+      9,
+      9
+     ],
+     [
+      1,
+      1,
+      1,
+      9
+     ]
+    ]
+   }
+  },
+  "FCC_dirs_norm2<=6": {
+   "n_lines": 37,
+   "cuboctahedron_subsets": 1,
+   "icosahedron_axes_subsets": 0,
+   "cube_diagonal_subsets": 1,
+   "examples": {
+    "cubocta": [
+     [
+      2,
+      4,
+      13,
+      17,
+      19,
+      23
+     ]
+    ],
+    "icosa": [],
+    "cube": [
+     [
+      12,
+      14,
+      22,
+      24
+     ]
+    ]
+   }
+  },
+  "FCC_dirs_norm2<=10": {
+   "n_lines": 61,
+   "cuboctahedron_subsets": 1,
+   "icosahedron_axes_subsets": 0,
+   "cube_diagonal_subsets": 1,
+   "examples": {
+    "cubocta": [
+     [
+      3,
+      5,
+      20,
+      25,
+      27,
+      32
+     ]
+    ],
+    "icosa": [],
+    "cube": [
+     [
+      19,
+      21,
+      31,
+      33
+     ]
+    ]
+   }
+  }
+ },
+ "unique_directions": {
+  "n_unique": 49,
+  "multiplicity": {
+   "1": 36,
+   "2": 10,
+   "4": 3
+  },
+  "shell_compositions": {
+   "(2, 3, 6, 11)": 3,
+   "(7,)": 12,
+   "(4,)": 12,
+   "(1, 9)": 4,
+   "(8,)": 12,
+   "(5, 10)": 6
+  },
+  "frames": 10,
+  "score_distribution": {
+   "5": 9,
+   "13": 1
+  },
+  "best_total": 13,
+  "best_frame_count": 1,
+  "best_by_type": {
+   "(1, 0, 0)": 3,
+   "(1, 1, 0)": 6,
+   "(1, 1, 1)": 4,
+   "(2, 1, 0)": 2,
+   "(2, 1, 1)": 0
+  },
+  "max_noncandidate_cos2": 0.9961726206057772,
+  "identity_coincidences": {
+   "(1, 0, 0)": 3,
+   "(1, 1, 0)": 6,
+   "(1, 1, 1)": 4
+  },
+  "subsets": {
+   "cuboctahedron": 1,
+   "icosahedron_axes": 2,
+   "cube_diagonals": 1
+  },
+  "subset_example_shells": {
+   "cubocta": [
+    [
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      10
+     ]
+    ]
+   ],
+   "icosa": [
+    [
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ]
+    ],
+    [
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ],
+     [
+      8
+     ]
+    ]
+   ],
+   "cube": [
+    [
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      9
+     ]
+    ]
+   ]
+  }
+ }
+}
