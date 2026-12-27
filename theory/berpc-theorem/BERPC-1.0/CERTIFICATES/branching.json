@@ -1,0 +1,4115 @@
+{
+ "claims": {
+  "adjoint": 6,
+  "antitriplet": 81,
+  "singlet": 72,
+  "total": 240,
+  "triplet": 81
+ },
+ "conventions": "weight = (Gram(alpha,a)/4, Gram(alpha,b)/4) for the representative simple roots a,b below; sector table as in generate_certificates.py header of this section",
+ "roots": [
+  {
+   "root": [
+    -2,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "adjoint",
+   "weight": [
+    -2,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "adjoint",
+   "weight": [
+    -1,
+    2
+   ]
+  },
+  {
+   "root": [
+    -2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "adjoint",
+   "weight": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    -1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    -2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    -1,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    -2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    -2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    -2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    -2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    -2,
+    2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    -2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    -2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    -2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    -2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    0,
+    1
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "adjoint",
+   "weight": [
+    1,
+    1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "singlet",
+   "weight": [
+    0,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    2,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    0,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "adjoint",
+   "weight": [
+    1,
+    -2
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "antitriplet",
+   "weight": [
+    1,
+    -1
+   ]
+  },
+  {
+   "root": [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "triplet",
+   "weight": [
+    1,
+    0
+   ]
+  },
+  {
+   "root": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sector": "adjoint",
+   "weight": [
+    2,
+    -1
+   ]
+  }
+ ],
+ "schema": "BERPC-1.0/branching",
+ "simple_roots": {
+  "a": [
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "b": [
+   -2,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}
