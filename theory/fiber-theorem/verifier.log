@@ -1,0 +1,10 @@
+PASS manifest
+PASS roots lattice census
+PASS positions/fibers 137 = 60x1+64x2+13x4
+PASS shells 12, multiplicity constant per shell
+PASS fiber classification 12 rows
+PASS octahedral group 48, orbits = shells
+PASS incidence tensor 77x12x12, reciprocity, pair counts
+PASS association-scheme verdict: NOT a scheme, 70 of 77 relations nonconstant
+PASS orbitals 587 coherent configuration, intersection numbers constant
+ALL CHECKS PASS

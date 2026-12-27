@@ -1,0 +1,13 @@
+PASS positive control
+PASS rejected: dropped fiber root
+PASS rejected: altered multiplicity
+PASS rejected: altered shell member
+PASS rejected: altered fiber type count
+PASS rejected: altered incidence entry
+PASS rejected: fake association scheme
+PASS rejected: altered counterexample count
+PASS rejected: merged orbitals
+PASS rejected: altered orbital size
+PASS rejected: altered root
+PASS rejected: altered group perm
+12/12 adversarial tests pass
