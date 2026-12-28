@@ -1,0 +1,36 @@
+PASS 240 roots by lattice enumeration
+PASS certificate roots match
+PASS 960 distinct A8, 72 roots each
+PASS A8 orbit under all 240 reflections = certificate family
+PASS 1120 distinct E6, 72 roots each
+PASS 1120 A2 subsystems enumerated
+PASS E6 centralizers of all A2 = certificate family
+PASS root incidence 288 / 336
+PASS family sizes field
+PASS root incidence field
+PASS histogram exact
+PASS histogram field
+PASS total pairs
+PASS degrees per A8 regular
+PASS degrees per E6 regular
+PASS degree fields
+PASS distinct intersection counts
+PASS distinct field
+PASS pairs per distinct set
+PASS pairs-per-distinct field
+PASS types field
+PASS component patterns of every distinct intersection
+PASS component pattern field
+PASS representatives: membership, components, rank, closure, pair census
+PASS E8 simple system found by search
+PASS each cross relation is one W(E8) pair orbit
+PASS orbit sizes field
+PASS common A5 neighbours A8 side
+PASS common A5 neighbours E6 side
+PASS common neighbour fields
+PASS Gram eigenvalues A8 side
+PASS Gram eigenvalues E6 side
+PASS rank and nullities consistent
+PASS gram fields
+PASS 6048=144*42, 588=196*3 (singular values)
+35/35 PASS
