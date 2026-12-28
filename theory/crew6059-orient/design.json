@@ -1,0 +1,13 @@
+{
+ "crew": 6059,
+ "leg": "orientation anisotropy slope A, triple-immune null",
+ "estimator": "OLS winsorised log u on dB(s)(cos^2 phi-1/2), s=8-30 kAU, per-bin intercepts",
+ "dB_table_source": "Crew 6047 two-body B_par-B_perp at 5/10/15/30 kAU",
+ "A_screened_range": [-0.090, 0.057],
+ "A_unscreened_vin035_by_f": {"0.0": 0.614, "0.1": 0.481, "0.2": 0.471, "0.3": 0.395},
+ "sd_A_n14217_f02": 0.308,
+ "n_s8_30_for_3sigma_f02": 54777,
+ "placebos_unscreened_f02": {"A45": 0.001, "A90": -0.471, "A_shuffle": 0.047, "beta_ctrl": -0.028},
+ "decision": "A>0 3sigma + clean placebos kills screened independent of triple prior; A~0 kills unscreened only if sigma_A <= A_expected_attenuated/3",
+ "thresholds_unchanged": "angle-avg B>=1.10 kills screened; B<=1.03 kills unscreened (6041/6044/6047)"
+}

@@ -1,0 +1,48 @@
+screened_f0.0_vin0.2         A +0.057 sd 0.185  dlogmed -0.008 sd 0.023  n 14217  angavg +0.006
+screened_f0.0_vin0.35        A +0.057 sd 0.185  dlogmed -0.008 sd 0.023  n 14217  angavg +0.006
+screened_f0.0_vin0.525       A +0.057 sd 0.185  dlogmed -0.008 sd 0.023  n 14217  angavg +0.006
+screened_f0.1_vin0.2         A -0.020 sd 0.280  dlogmed -0.012 sd 0.032  n 14217  angavg +0.057
+screened_f0.1_vin0.35        A -0.024 sd 0.313  dlogmed -0.016 sd 0.032  n 14217  angavg +0.050
+screened_f0.1_vin0.525       A -0.090 sd 0.325  dlogmed -0.016 sd 0.031  n 14217  angavg +0.041
+screened_f0.2_vin0.2         A -0.046 sd 0.301  dlogmed -0.014 sd 0.028  n 14217  angavg +0.129
+screened_f0.2_vin0.35        A +0.019 sd 0.308  dlogmed -0.017 sd 0.024  n 14217  angavg +0.126
+screened_f0.2_vin0.525       A -0.026 sd 0.309  dlogmed -0.008 sd 0.025  n 14217  angavg +0.096
+screened_f0.3_vin0.2         A +0.026 sd 0.390  dlogmed -0.009 sd 0.025  n 14217  angavg +0.202
+screened_f0.3_vin0.35        A -0.023 sd 0.423  dlogmed -0.016 sd 0.033  n 14217  angavg +0.220
+screened_f0.3_vin0.525       A -0.075 sd 0.422  dlogmed -0.016 sd 0.037  n 14217  angavg +0.183
+unscreened_f0.0_vin0.2       A +0.614 sd 0.188  dlogmed +0.035 sd 0.024  n 14217  angavg +0.089
+unscreened_f0.0_vin0.35      A +0.614 sd 0.188  dlogmed +0.035 sd 0.024  n 14217  angavg +0.089
+unscreened_f0.0_vin0.525     A +0.614 sd 0.188  dlogmed +0.035 sd 0.024  n 14217  angavg +0.089
+unscreened_f0.1_vin0.2       A +0.496 sd 0.279  dlogmed +0.030 sd 0.030  n 14217  angavg +0.140
+unscreened_f0.1_vin0.35      A +0.481 sd 0.306  dlogmed +0.027 sd 0.030  n 14217  angavg +0.135
+unscreened_f0.1_vin0.525     A +0.411 sd 0.318  dlogmed +0.027 sd 0.033  n 14217  angavg +0.124
+unscreened_f0.2_vin0.2       A +0.427 sd 0.302  dlogmed +0.024 sd 0.028  n 14217  angavg +0.204
+unscreened_f0.2_vin0.35      A +0.471 sd 0.304  dlogmed +0.025 sd 0.023  n 14217  angavg +0.208
+unscreened_f0.2_vin0.525     A +0.418 sd 0.301  dlogmed +0.029 sd 0.025  n 14217  angavg +0.182
+unscreened_f0.3_vin0.2       A +0.474 sd 0.383  dlogmed +0.029 sd 0.023  n 14217  angavg +0.276
+unscreened_f0.3_vin0.35      A +0.395 sd 0.410  dlogmed +0.024 sd 0.034  n 14217  angavg +0.303
+unscreened_f0.3_vin0.525     A +0.329 sd 0.407  dlogmed +0.026 sd 0.035  n 14217  angavg +0.270
+screened {'A45': -0.001, 'A90': -0.019, 'A_shuffle': 0.049, 'A_ctrl': -0.02}
+unscreened {'A45': 0.001, 'A90': -0.471, 'A_shuffle': 0.047, 'A_ctrl': -0.028}
+{
+ "bar1_null_immunity": true,
+ "bar2_signal_f_le_02": true,
+ "bar3_placebos": true,
+ "bar4_power": {
+  "A_attenuated_f02": 0.4712423200145839,
+  "n_s8_30_for_3sigma": 54777,
+  "n_sim": 14217,
+  "pass_": true,
+  "sd_A_at_sim_n": 0.30832994297463295
+ },
+ "bar5_comparator": {
+  "pass_": true,
+  "screened_angleavg_by_f": [
+   0.006363102132365017,
+   0.04970922989680626,
+   0.1257367550968762,
+   0.2200019656584397
+  ]
+ }
+}
+wrote summary.json
