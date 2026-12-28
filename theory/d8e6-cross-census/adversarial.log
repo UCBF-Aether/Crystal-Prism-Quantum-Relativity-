@@ -1,0 +1,27 @@
+positive control: accepted
+PASS corruption rejected: drop a D8 subsystem
+PASS corruption rejected: duplicate a D8 subsystem
+PASS corruption rejected: alter a D8 simple root
+PASS corruption rejected: drop an E6 centralizer
+PASS corruption rejected: duplicate an E6 centralizer
+PASS corruption rejected: alter an E6 A2 simple
+PASS corruption rejected: corrupt a root
+PASS corruption rejected: fake histogram
+PASS corruption rejected: swap histogram entries
+PASS corruption rejected: fake total pairs
+PASS corruption rejected: fake type label
+PASS corruption rejected: fake degrees D8
+PASS corruption rejected: fake degrees E6
+PASS corruption rejected: fake distinct count
+PASS corruption rejected: fake pairs per distinct
+PASS corruption rejected: fake component pattern
+PASS corruption rejected: alter representative root
+PASS corruption rejected: fake representative rank
+PASS corruption rejected: fake orbit size
+PASS corruption rejected: fake common neighbours D8
+PASS corruption rejected: fake common neighbours E6
+PASS corruption rejected: fake gram eigenvalue
+PASS corruption rejected: fake rank
+PASS corruption rejected: fake nullity
+PASS corruption rejected: fake family size
+26/26 adversarial PASS
