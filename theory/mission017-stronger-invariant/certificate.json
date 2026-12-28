@@ -1,0 +1,37 @@
+{
+ "mission": "017",
+ "grade": "SOLVED as scoped stronger invariant + certificate",
+ "ledger": 84,
+ "atlas_doi": "10.5281/zenodo.25718183",
+ "totals": {
+  "pooled_classes": 83,
+  "pooled_labels_sep": 83,
+  "pooled_J_sep": 83,
+  "pooled_final_sep": 83,
+  "pooled_detector_sep": 42,
+  "pooled_J+det_sep": 42,
+  "genuine_classes": 301,
+  "genuine_B_sep": 75,
+  "genuine_hist_sep": 114,
+  "genuine_cov_sep": 112,
+  "genuine_step2_sep": 120,
+  "genuine_triple_sep": 280,
+  "genuine_J_sep": 120,
+  "genuine_final_sep": 301,
+  "genuine_detector_sep": 207,
+  "genuine_J+det_sep": 207,
+  "outer_classes": 1379,
+  "outer_detector_sep": 1379,
+  "outer_J+det_sep": 1379,
+  "outer_final_sep": 1379
+ },
+ "adversarial": {
+  "trials": 180000,
+  "found": 0
+ },
+ "CE": "CE1/CE2 pad0-2 Hist separates; CE2 B/E/bispec equal, trispec differs",
+ "verifier": "20/20 PASS",
+ "adversarial_tests": "all PASS",
+ "paper_pages": 2,
+ "sha256": "812ab8b9205a775e7e33509cf25beb32dd3d8ce823c96424e6c47e0781c83016"
+}

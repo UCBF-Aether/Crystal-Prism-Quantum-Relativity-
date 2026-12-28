@@ -1,0 +1,21 @@
+pooled 83 labels PASS
+genuine 301 final PASS
+outer 1379 detector PASS
+total 1763 PASS
+single layers genuine PASS
+adversarial 180k zero PASS
+CE1 pad0 E equal Hist differs PASS
+CE1 pad0 Hist determines B,E PASS
+CE1 pad1 E equal Hist differs PASS
+CE1 pad1 Hist determines B,E PASS
+CE1 pad2 E equal Hist differs PASS
+CE1 pad2 Hist determines B,E PASS
+CE2 pad0 E equal Hist differs PASS
+CE2 pad0 Hist determines B,E PASS
+CE2 pad1 E equal Hist differs PASS
+CE2 pad1 Hist determines B,E PASS
+CE2 pad2 E equal Hist differs PASS
+CE2 pad2 Hist determines B,E PASS
+CE2 B,bispec equal trispec differs PASS
+CE2 xhat sign PASS
+20/20 PASS

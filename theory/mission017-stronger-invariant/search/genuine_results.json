@@ -1,0 +1,685 @@
+{
+ "records": [
+  {
+   "config_id": 0,
+   "system": "D8",
+   "roles": [
+    "D7",
+    "A7_pool",
+    "D4+D4",
+    "A7_pool"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 20,
+    "pooled_labels_sep": 20,
+    "pooled_J_sep": 20,
+    "pooled_final_sep": 20
+   },
+   "fails": []
+  },
+  {
+   "config_id": 3,
+   "system": "D8",
+   "roles": [
+    "D7",
+    "A7_pool",
+    "D4+D4",
+    "D5+A3"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 7,
+    "pooled_labels_sep": 7,
+    "pooled_J_sep": 7,
+    "pooled_final_sep": 7
+   },
+   "fails": []
+  },
+  {
+   "config_id": 9,
+   "system": "D8",
+   "roles": [
+    "D7",
+    "A7_pool",
+    "D4+D4",
+    "D4+D4"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 4,
+    "pooled_labels_sep": 4,
+    "pooled_J_sep": 4,
+    "pooled_final_sep": 4
+   },
+   "fails": []
+  },
+  {
+   "config_id": 13,
+   "system": "D8",
+   "roles": [
+    "D7",
+    "A7_pool",
+    "D4+D4",
+    "D6+A1+A1"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 5,
+    "pooled_labels_sep": 5,
+    "pooled_J_sep": 5,
+    "pooled_final_sep": 5
+   },
+   "fails": []
+  },
+  {
+   "config_id": 15,
+   "system": "D8",
+   "roles": [
+    "D7",
+    "A7_pool",
+    "D4+D4",
+    "D7"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 3,
+    "pooled_labels_sep": 3,
+    "pooled_J_sep": 3,
+    "pooled_final_sep": 3
+   },
+   "fails": []
+  },
+  {
+   "config_id": 17,
+   "system": "D6",
+   "roles": [
+    "D5",
+    "A5_pool",
+    "D4+A1+A1",
+    "A5_pool"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 22,
+    "pooled_labels_sep": 22,
+    "pooled_J_sep": 22,
+    "pooled_detector_sep": 22,
+    "pooled_J+det_sep": 22,
+    "pooled_final_sep": 22
+   },
+   "fails": []
+  },
+  {
+   "config_id": 19,
+   "system": "D6",
+   "roles": [
+    "D5",
+    "A5_pool",
+    "D4+A1+A1",
+    "D4+A1+A1"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 9,
+    "pooled_labels_sep": 9,
+    "pooled_J_sep": 9,
+    "pooled_detector_sep": 9,
+    "pooled_J+det_sep": 9,
+    "pooled_final_sep": 9
+   },
+   "fails": []
+  },
+  {
+   "config_id": 21,
+   "system": "D6",
+   "roles": [
+    "D5",
+    "A5_pool",
+    "D4+A1+A1",
+    "A3+A3"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 5,
+    "pooled_labels_sep": 5,
+    "pooled_J_sep": 5,
+    "pooled_detector_sep": 5,
+    "pooled_J+det_sep": 5,
+    "pooled_final_sep": 5
+   },
+   "fails": []
+  },
+  {
+   "config_id": 23,
+   "system": "D6",
+   "roles": [
+    "D5",
+    "A5_pool",
+    "D4+A1+A1",
+    "D5"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 6,
+    "pooled_labels_sep": 6,
+    "pooled_J_sep": 6,
+    "pooled_detector_sep": 6,
+    "pooled_J+det_sep": 6,
+    "pooled_final_sep": 6
+   },
+   "fails": []
+  },
+  {
+   "config_id": 24,
+   "system": "E6",
+   "roles": [
+    "A5+A1",
+    "A2+A2+A2",
+    "D5",
+    "D5",
+    "A5"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 3,
+    "genuine_B_sep": 3,
+    "genuine_hist_sep": 3,
+    "genuine_cov_sep": 3,
+    "genuine_step2_sep": 3,
+    "genuine_triple_sep": 3,
+    "genuine_J_sep": 3,
+    "genuine_final_sep": 3
+   },
+   "fails": []
+  },
+  {
+   "config_id": 25,
+   "system": "E6",
+   "roles": [
+    "A5+A1",
+    "A5+A1",
+    "A2+A2+A2",
+    "D5",
+    "D5"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 19,
+    "genuine_B_sep": 19,
+    "genuine_hist_sep": 19,
+    "genuine_cov_sep": 19,
+    "genuine_step2_sep": 19,
+    "genuine_triple_sep": 19,
+    "genuine_J_sep": 19,
+    "genuine_final_sep": 19
+   },
+   "fails": []
+  },
+  {
+   "config_id": 26,
+   "system": "E6",
+   "roles": [
+    "A5+A1",
+    "A2+A2+A2",
+    "D5",
+    "D5",
+    "D5"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 25,
+    "genuine_B_sep": 25,
+    "genuine_hist_sep": 25,
+    "genuine_cov_sep": 25,
+    "genuine_step2_sep": 25,
+    "genuine_triple_sep": 25,
+    "genuine_J_sep": 25,
+    "genuine_final_sep": 25
+   },
+   "fails": []
+  },
+  {
+   "config_id": 48,
+   "system": "D6",
+   "roles": [
+    "D4+A1+A1",
+    "A3+A2",
+    "A3+A1+A1",
+    "A5_a",
+    "A5_b"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 6,
+    "genuine_B_sep": 6,
+    "genuine_hist_sep": 6,
+    "genuine_cov_sep": 6,
+    "genuine_step2_sep": 6,
+    "genuine_triple_sep": 6,
+    "genuine_J_sep": 6,
+    "genuine_detector_sep": 6,
+    "genuine_J+det_sep": 6,
+    "genuine_final_sep": 6
+   },
+   "fails": []
+  },
+  {
+   "config_id": 49,
+   "system": "D6",
+   "roles": [
+    "D5",
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1",
+    "A5_a"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 7,
+    "genuine_B_sep": 7,
+    "genuine_hist_sep": 7,
+    "genuine_cov_sep": 7,
+    "genuine_step2_sep": 7,
+    "genuine_triple_sep": 7,
+    "genuine_J_sep": 7,
+    "genuine_detector_sep": 7,
+    "genuine_J+det_sep": 7,
+    "genuine_final_sep": 7
+   },
+   "fails": []
+  },
+  {
+   "config_id": 50,
+   "system": "D6",
+   "roles": [
+    "D5",
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1",
+    "A5_b"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 7,
+    "genuine_B_sep": 7,
+    "genuine_hist_sep": 7,
+    "genuine_cov_sep": 7,
+    "genuine_step2_sep": 7,
+    "genuine_triple_sep": 7,
+    "genuine_J_sep": 7,
+    "genuine_detector_sep": 7,
+    "genuine_J+det_sep": 7,
+    "genuine_final_sep": 7
+   },
+   "fails": []
+  },
+  {
+   "config_id": 51,
+   "system": "D6",
+   "roles": [
+    "D4+A1+A1",
+    "D5",
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "outer_classes": 657,
+    "outer_detector_sep": 657,
+    "outer_J+det_sep": 657,
+    "outer_final_sep": 657,
+    "genuine_classes": 90,
+    "genuine_triple_sep": 90,
+    "genuine_detector_sep": 90,
+    "genuine_J+det_sep": 90,
+    "genuine_final_sep": 90
+   },
+   "fails": []
+  },
+  {
+   "config_id": 52,
+   "system": "D6",
+   "roles": [
+    "A3+A3",
+    "A3+A2",
+    "A3+A1+A1",
+    "A5_a",
+    "A5_b"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 4,
+    "genuine_B_sep": 4,
+    "genuine_hist_sep": 4,
+    "genuine_cov_sep": 4,
+    "genuine_step2_sep": 4,
+    "genuine_triple_sep": 4,
+    "genuine_J_sep": 4,
+    "genuine_detector_sep": 4,
+    "genuine_J+det_sep": 4,
+    "genuine_final_sep": 4
+   },
+   "fails": []
+  },
+  {
+   "config_id": 53,
+   "system": "D6",
+   "roles": [
+    "A3+A3",
+    "D5",
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "outer_classes": 416,
+    "outer_detector_sep": 416,
+    "outer_J+det_sep": 416,
+    "outer_final_sep": 416,
+    "genuine_classes": 60,
+    "genuine_triple_sep": 60,
+    "genuine_detector_sep": 60,
+    "genuine_J+det_sep": 60,
+    "genuine_final_sep": 60
+   },
+   "fails": []
+  },
+  {
+   "config_id": 63,
+   "system": "E6",
+   "roles": [
+    "A5+A1",
+    "A2+A2+A2",
+    "A5",
+    "A2+A2+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 2,
+    "genuine_B_sep": 2,
+    "genuine_hist_sep": 2,
+    "genuine_step2_sep": 2,
+    "genuine_triple_sep": 2,
+    "genuine_J_sep": 2,
+    "genuine_final_sep": 2,
+    "genuine_cov_sep": 1
+   },
+   "fails": []
+  },
+  {
+   "config_id": 79,
+   "system": "D6",
+   "roles": [
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1",
+    "A5_a"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 1,
+    "genuine_B_sep": 1,
+    "genuine_hist_sep": 1,
+    "genuine_cov_sep": 1,
+    "genuine_step2_sep": 1,
+    "genuine_triple_sep": 1,
+    "genuine_J_sep": 1,
+    "genuine_detector_sep": 1,
+    "genuine_J+det_sep": 1,
+    "genuine_final_sep": 1
+   },
+   "fails": []
+  },
+  {
+   "config_id": 80,
+   "system": "D6",
+   "roles": [
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1",
+    "A5_b"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 1,
+    "genuine_B_sep": 1,
+    "genuine_hist_sep": 1,
+    "genuine_cov_sep": 1,
+    "genuine_step2_sep": 1,
+    "genuine_triple_sep": 1,
+    "genuine_J_sep": 1,
+    "genuine_detector_sep": 1,
+    "genuine_J+det_sep": 1,
+    "genuine_final_sep": 1
+   },
+   "fails": []
+  },
+  {
+   "config_id": 81,
+   "system": "D6",
+   "roles": [
+    "D4+A1+A1",
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "outer_classes": 133,
+    "outer_detector_sep": 133,
+    "outer_J+det_sep": 133,
+    "outer_final_sep": 133,
+    "genuine_classes": 15,
+    "genuine_triple_sep": 15,
+    "genuine_detector_sep": 15,
+    "genuine_J+det_sep": 15,
+    "genuine_final_sep": 15
+   },
+   "fails": []
+  },
+  {
+   "config_id": 82,
+   "system": "D6",
+   "roles": [
+    "A3+A3",
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "outer_classes": 83,
+    "outer_detector_sep": 83,
+    "outer_J+det_sep": 83,
+    "outer_final_sep": 83,
+    "genuine_classes": 10,
+    "genuine_triple_sep": 10,
+    "genuine_detector_sep": 10,
+    "genuine_J+det_sep": 10,
+    "genuine_final_sep": 10
+   },
+   "fails": []
+  },
+  {
+   "config_id": 86,
+   "system": "D6",
+   "roles": [
+    "D5",
+    "D4+A1",
+    "A3+A2",
+    "A3+A1+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "outer_classes": 66,
+    "outer_detector_sep": 66,
+    "outer_J+det_sep": 66,
+    "outer_final_sep": 66,
+    "genuine_classes": 6,
+    "genuine_triple_sep": 6,
+    "genuine_detector_sep": 6,
+    "genuine_J+det_sep": 6,
+    "genuine_final_sep": 6
+   },
+   "fails": []
+  },
+  {
+   "config_id": 89,
+   "system": "D6",
+   "roles": [
+    "D4+A1+A1",
+    "A3+A3",
+    "A3+A2",
+    "A3+A1+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "outer_classes": 24,
+    "outer_detector_sep": 24,
+    "outer_J+det_sep": 24,
+    "outer_final_sep": 24
+   },
+   "fails": []
+  },
+  {
+   "config_id": 166,
+   "system": "D10",
+   "roles": [
+    "D9",
+    "A9_pool",
+    "D8+A1+A1"
+   ],
+   "pooled": true,
+   "stats": {
+    "pooled_classes": 2,
+    "pooled_labels_sep": 2,
+    "pooled_J_sep": 2,
+    "pooled_final_sep": 2
+   },
+   "fails": []
+  },
+  {
+   "config_id": 168,
+   "system": "E6",
+   "roles": [
+    "b:A2+A1+A1",
+    "b:A2+A2",
+    "b:A3+A1+A1"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 25,
+    "genuine_hist_sep": 22,
+    "genuine_cov_sep": 21,
+    "genuine_step2_sep": 25,
+    "genuine_J_sep": 25,
+    "genuine_final_sep": 25,
+    "genuine_triple_sep": 16
+   },
+   "fails": []
+  },
+  {
+   "config_id": 169,
+   "system": "E6",
+   "roles": [
+    "b:A4",
+    "b:A2+A1+A1",
+    "b:D4"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 14,
+    "genuine_hist_sep": 11,
+    "genuine_cov_sep": 11,
+    "genuine_step2_sep": 14,
+    "genuine_triple_sep": 6,
+    "genuine_J_sep": 14,
+    "genuine_final_sep": 14
+   },
+   "fails": []
+  },
+  {
+   "config_id": 172,
+   "system": "E7",
+   "roles": [
+    "b:A5_b",
+    "b:A5_b",
+    "b:A5_b"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 1,
+    "genuine_hist_sep": 1,
+    "genuine_cov_sep": 1,
+    "genuine_step2_sep": 1,
+    "genuine_J_sep": 1,
+    "genuine_final_sep": 1
+   },
+   "fails": []
+  },
+  {
+   "config_id": 174,
+   "system": "D8",
+   "roles": [
+    "b:D4+A1+A1",
+    "b:D5+A1+A1",
+    "b:D4+A3"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 2,
+    "genuine_hist_sep": 2,
+    "genuine_cov_sep": 2,
+    "genuine_step2_sep": 2,
+    "genuine_J_sep": 2,
+    "genuine_final_sep": 2
+   },
+   "fails": []
+  },
+  {
+   "config_id": 180,
+   "system": "A8",
+   "roles": [
+    "b:A5+A1",
+    "b:A4+A2",
+    "b:A2+A2+A2"
+   ],
+   "pooled": false,
+   "stats": {
+    "genuine_classes": 3,
+    "genuine_hist_sep": 3,
+    "genuine_cov_sep": 3,
+    "genuine_step2_sep": 3,
+    "genuine_triple_sep": 2,
+    "genuine_J_sep": 3,
+    "genuine_final_sep": 3
+   },
+   "fails": []
+  }
+ ],
+ "totals": {
+  "pooled_classes": 83,
+  "pooled_labels_sep": 83,
+  "pooled_J_sep": 83,
+  "pooled_final_sep": 83,
+  "pooled_detector_sep": 42,
+  "pooled_J+det_sep": 42,
+  "genuine_classes": 301,
+  "genuine_B_sep": 75,
+  "genuine_hist_sep": 114,
+  "genuine_cov_sep": 112,
+  "genuine_step2_sep": 120,
+  "genuine_triple_sep": 280,
+  "genuine_J_sep": 120,
+  "genuine_final_sep": 301,
+  "genuine_detector_sep": 207,
+  "genuine_J+det_sep": 207,
+  "outer_classes": 1379,
+  "outer_detector_sep": 1379,
+  "outer_J+det_sep": 1379,
+  "outer_final_sep": 1379
+ }
+}

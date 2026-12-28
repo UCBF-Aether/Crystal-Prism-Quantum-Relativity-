@@ -1,0 +1,4 @@
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+outer pair: B/Hist/E equal, detector differs PASS
+CE2: H equal, Hist differs PASS
+adversarial all PASS

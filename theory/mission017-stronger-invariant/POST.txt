@@ -1,0 +1,9 @@
+We went hunting for a stronger fingerprint, and it separates every collision class we know.
+
+Energy fell at four subsystems. The hybrid fell at three, blind to a Fourier sign. Mission 017 built J*: Weyl-class labels, the full histogram distribution instead of just its mean and variance, two-step Weisfeiler-Leman data, triple Gram traces, and a detector chirality that can see outer-automorphism fusion.
+
+The receipts: all 1,763 Mission 015 collision classes separated — 83 pooled by labels, 301 genuine jointly by histogram, step-two and triple data, and 1,379 outer-fused classes by the detector. CE1 and CE2 separate too, and the trispectrum recovers the Fourier sign the bispectrum cannot see. An adversarial search over 180,000 random partition tables found no histogram collision.
+
+Completeness in general is still open, and we say so plainly. But every known collision now has a fingerprint that tells the configurations apart. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission017-stronger-invariant

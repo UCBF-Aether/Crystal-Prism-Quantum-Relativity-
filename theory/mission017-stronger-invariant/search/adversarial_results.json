@@ -1,0 +1,22 @@
+{
+ "trials": 180000,
+ "summary": {
+  "k3_N16": {
+   "trials": 60000,
+   "distinct": 29325
+  },
+  "k4_N16": {
+   "trials": 60000,
+   "distinct": 59897
+  },
+  "k5_N24": {
+   "trials": 30000,
+   "distinct": 30000
+  },
+  "k4_N24": {
+   "trials": 30000,
+   "distinct": 30000
+  }
+ },
+ "found": []
+}
