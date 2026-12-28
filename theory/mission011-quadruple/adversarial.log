@@ -1,0 +1,18 @@
+PASS cross-parent reconstruction 66/66 (no parent label supplied)
+PASS Weyl-transformed cross-parent reconstruction 66/66, key invariant
+PASS minimal key 4453 distinct across all parents/families
+PASS complete profile 4453 distinct
+PASS sole collision 3064/3066 without degree_sequence, separated by minimal key
+PASS reconstruct sole-collision representative
+PASS degree_sequence necessary in complete profile (1 collision on removal)
+PASS all other complete-profile blocks redundant given degree_sequence
+PASS color_energy_nox sufficient alone; color_energy_x not
+PASS reject duplicate roots
+PASS reject wrong count
+PASS reject non-member fourth
+PASS reject bad family
+PASS reject out of range
+PASS reject wrong fourth family label
+PASS tampered size breaks family sum
+PASS tampered minimal key creates duplicate
+17/17 adversarial PASS

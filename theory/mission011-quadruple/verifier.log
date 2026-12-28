@@ -1,0 +1,32 @@
+PASS totals 4453 = 1761+488+2204
+PASS complete+minimal distinct 4453
+parent 1 gram True stab True order 32
+parent 2 gram True stab True order 144
+parent 3 gram True stab True order 96
+parent 4 gram True stab True order 24
+parent 5 gram True stab True order 48
+parent 6 gram True stab True order 96
+parent 7 gram True stab True order 48
+parent 8 gram True stab True order 96
+parent 9 gram True stab True order 960
+parent 10 gram True stab True order 96
+parent 11 gram True stab True order 96
+parent 12 gram True stab True order 192
+parent 13 gram True stab True order 144
+parent 14 gram True stab True order 192
+parent 15 gram True stab True order 576
+parent 16 gram True stab True order 1440
+parent 17 gram True stab True order 288
+parent 18 gram True stab True order 192
+parent 19 gram True stab True order 480
+parent 20 gram True stab True order 480
+parent 21 gram True stab True order 2880
+parent 22 gram True stab True order 1440
+PASS all 66 censuses: generators, orders, partitions, representatives, block hashes
+PASS minimal key globally unique across 22 parents x 3 families (cross-parent)
+PASS complete profile globally unique
+PASS leave-one-out ablation recount
+PASS single-block ablation recount
+PASS color-energy nox8 unique, x8 not
+PASS sole leave-degree-out collision witness 3064/3066
+ALL CHECKS PASS

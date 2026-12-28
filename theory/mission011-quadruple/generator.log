@@ -1,0 +1,44 @@
+blocks 500
+blocks 1000
+blocks 1500
+blocks 2000
+blocks 2500
+blocks 3000
+blocks 3500
+blocks 4000
+{
+  "extension_orbits": 4453,
+  "by_family": {
+    "A": 1761,
+    "D": 488,
+    "E": 2204
+  },
+  "complete_profile_distinct": 4453,
+  "minimal_key_block": "color_energy_nox",
+  "minimal_key_distinct": 4453
+}
+leave-one-out collisions: {'parent_signature': 0, 'parent_type': 0, 'parent_bit': 0, 'fourth_family': 0, 'intersections': 0, 'pair_patterns': 0, 'pair_types': 0, 'triple_patterns': 0, 'triple_types': 0, 'quad_pattern': 0, 'quad_type': 0, 'venn_region': 0, 'adjacency': 0, 'degree_sequence': 1}
+sufficient alone: ['degree_sequence', 'degseq_no_color', 'degseq_plus', 'degseq_minus', 'color_energy', 'color_energy_nox']
+entry: 4 14 [[1, 2, 4, 6], [1, 3, 4, 6]]
+blocks 500
+blocks 1000
+blocks 1500
+blocks 2000
+blocks 2500
+blocks 3000
+blocks 3500
+blocks 4000
+{
+  "extension_orbits": 4453,
+  "by_family": {
+    "A": 1761,
+    "D": 488,
+    "E": 2204
+  },
+  "complete_profile_distinct": 4453,
+  "minimal_key_block": "color_energy_nox",
+  "minimal_key_distinct": 4453
+}
+leave-one-out collisions: {'parent_signature': 0, 'parent_type': 0, 'parent_bit': 0, 'fourth_family': 0, 'intersections': 0, 'pair_patterns': 0, 'pair_types': 0, 'triple_patterns': 0, 'triple_types': 0, 'quad_pattern': 0, 'quad_type': 0, 'venn_region': 0, 'adjacency': 0, 'degree_sequence': 1}
+sufficient alone: ['degree_sequence', 'degseq_no_color', 'degseq_plus', 'degseq_minus', 'color_energy', 'color_energy_nox']
+entry: 4 14 [[1, 2, 4, 6], [1, 3, 4, 6]]
