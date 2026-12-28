@@ -1,0 +1,20 @@
+PASS positive control accepted
+PASS rejected: dropped A5 root
+PASS rejected: altered A5 simple
+PASS rejected: swapped complement simple
+PASS rejected: dropped sector root
+PASS rejected: sector root moved 72->90
+PASS rejected: altered joint label
+PASS rejected: altered weight
+PASS rejected: dropped fiber root
+PASS rejected: fake dominant label
+PASS rejected: fake weight census
+PASS rejected: fake sector census
+PASS rejected: fake branching shadow
+PASS rejected: fake chain count
+PASS rejected: fake subsystem count
+PASS rejected: fake orbit hash
+PASS rejected: fake intersection distribution
+PASS rejected: fake intersection split
+PASS rejected: fake intersection type
+19/19 adversarial tests pass

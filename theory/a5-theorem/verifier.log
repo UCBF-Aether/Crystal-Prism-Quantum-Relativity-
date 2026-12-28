@@ -1,0 +1,33 @@
+PASS 240 lattice roots
+PASS all roots norm^2=8
+PASS root dot spectrum
+PASS simples are roots
+PASS A5 simple Gram = path
+PASS factor spans pairwise orthogonal
+PASS A5 roots = reflection closure of simples, 30
+PASS A2+A1 roots = closures, 6+2
+PASS orthogonal complement of A5 is exactly A2+A1 (8 roots)
+PASS 202 mixed roots
+PASS A5 pair census
+PASS complement pair census
+PASS sector projection norm triples (10/3,8/3,2)/(16/3,8/3,0)/(6,0,2)
+PASS sectors partition the 202 mixed roots
+PASS joint Dynkin labels match roots and are bijective per sector
+PASS chirality correlation (6,3,2)+(6bar,3bar,2) / (15,3bar,1)+(15bar,3,1) / (20,1,2)
+PASS A5 weights 12/30/20, fibers 6/3/2, dominant labels
+PASS weight pair/difference/sum censuses
+PASS sector internal/cross/incidence pair censuses
+PASS Bourbaki simples are roots with E8 Gram
+PASS reflections act transitively on the 240 roots
+PASS brute chains from a fixed root = 241,920
+PASS ordered A5 chains = 58,060,800
+PASS canonical ordered bases 1,440, 48 from each root
+PASS Weyl orbit of canonical A5 has 40,320 members
+PASS orbit x bases = all chains (orbit = all A5 subsystems)
+PASS orbit hash matches certificate
+PASS each root in exactly 5,040 subsystems
+PASS intersection size distribution
+PASS intersection typed censuses (6=A2+3A1, 12=A3+A2xA2 splits)
+PASS intersection type labels
+31/31 PASS
+ALL CHECKS PASS
