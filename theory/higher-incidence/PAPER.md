@@ -26,10 +26,8 @@ two-point coherent configuration algebra, with exact Gram spectra
 computed from the family eigenmatrices. The A8-D8 and D8-E6 flattenings
 all have rank 85, the A8-E6 flattenings have rank 785 for nine types
 and rank 85 for A3+A1, whose 700-dimensional constituent eigenvalue
-vanishes. The shared 1+84 component therefore persists at third order
-in every flattening. The smallest exact structure capturing what the
-pairwise atlas cannot see is the 22-class Schurian ternary orbital
-partition of A8 × D8 × E6.
+vanishes. Isomorphic trivial and 84-dimensional constituents therefore
+persist at third order in every flattening. The 22 W-orbits form the coarsest W-invariant partition of A×D×E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open.
 
 ## 1. Introduction
 
@@ -92,29 +90,22 @@ rank-26 two-point algebra; no flattening sees the orbit split. Their
 Gram matrices are constant on family relations, so their spectra are
 exact linear forms in the family eigenmatrices. The A8-D8 and D8-E6
 flattenings all have rank 85. The A8-E6 flattenings have rank 785,
-which is 85 plus the 700-dimensional constituent shared by A8 and E6
-alone, for nine of the ten types. The exception is A3+A1, whose
+which is 85 plus isomorphic 700-dimensional constituents in the A8 and
+E6 modules, for nine of the ten types. The exception is A3+A1, whose
 A8-E6 flattening has Gram eigenvalues 348,364,800 once, 2,764,800
 with multiplicity 84, and zero on both the 175 and 700 constituents,
-hence rank exactly 85. The shared 1+84 component therefore persists
-at third order in all thirty flattenings; it never splits and never
+hence rank exactly 85. Isomorphic trivial and 84-dimensional
+constituents therefore persist at third order in all thirty
+flattenings; they never split and never
 disappears, while the extra 700 appears only across the A8-E6 bridge
 and is annihilated by exactly one triple type.
 
-## 5. The smallest exact structure
+## 5. The 22-orbit partition
 
-These results identify the higher-order object precisely. It is not
-an association scheme and not an extension of the rank-26 algebra by
-new pair operators, because every pair operator the triple layer
-defines is already in that algebra. The new information is genuinely
-ternary, and its atoms are the 22 Weyl orbits on triples: a Schurian
-ternary orbital partition of A8 × D8 × E6, refining the 20-class
-signature-and-type partition, with explicit stabilizers and a
-complete elementary invariant. Anything coarser that is Weyl-invariant
-merges distinct orbits; anything defined on pairs alone cannot
-separate the split classes at all. That 22-class partition is the
-smallest exact mathematical structure capturing everything the
-pairwise E8 atlas cannot see.
+The 22 W-orbits form the coarsest W-invariant partition of A×D×E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open. The 22 W-orbits refine the 20-class signature-and-type
+partition, with explicit stabilizers and a complete elementary
+invariant. Anything coarser that is W-invariant merges distinct
+orbits.
 
 ## 6. Verification and scope
 

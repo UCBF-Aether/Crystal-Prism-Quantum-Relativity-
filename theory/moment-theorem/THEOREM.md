@@ -6,7 +6,10 @@ verifier. Novelty conditional; no physics claim; ledger untouched.**
 ## Definitions
 E8 roots at norm^2=2 (112 D8 roots ±e_i±e_j; 128 spinor roots
 (±1/2)^8, even minus count), stored x2 as integers.
-P(x)_k=(x_k+φx_{k+4})/√(2+φ), k=0,1,2; dropped pair (3,7).
+Coordinate-pair golden-ratio projection P (octahedral symmetry),
+distinct from the classical E8→H4 icosahedral projection of
+Elser–Sloane and Moody–Patera: P(x)_k=(x_k+φx_{k+4})/√(2+φ),
+k=0,1,2; dropped pair (3,7).
 Positions are the 137 distinct P-values, multiplicity m = fiber size
 (60×1+64×2+13×4, Crew 6031). Weighted moments
 M_k = Σ_{p<q} m_p m_q d²(p,q)^k, d²=|p−q|².

@@ -1,7 +1,7 @@
 # E8–E6 association scheme — reproducible package
 
-The rank-5 (4-class) association scheme of the 1,120 E6
-centralizers in E8: relations by intersection type
+The rank-5 association scheme (4-class in Bannai–Ito convention) of the 1,120 E6
+centralizers in E8 (an E6 centralizer = roots orthogonal to an A2 subsystem): relations by intersection type
 (E6 / D5 / D4 / A4 / A2 ⊕ A2), valencies (1, 81, 270, 648, 120),
 complete intersection matrices, eigenmatrices, Krein parameters,
 unique nontrivial fusion {R1, R3} | {R2, R4}, primitivity, and
@@ -9,7 +9,8 @@ W(E8) orbital (Schurian) structure. Author of the research
 programme: Cory Brent. Construction and initial tables: pasted
 external claim (ChatGPT collaboration relayed by Cory Brent,
 2026-12-27), first reproduced by Crew 6063. No priority claim —
-see literature_review.md. No physics claim — see PAPER.md §14.
+see literature_review.md. Totaro's theorem concerns a splitting degree dividing 2880; the 1,120 count is Douglass–Pfeiffer–Röhrle, Table 5. The five orbitals were stated publicly before (TFPT Knowledge Atlas, 2026-10-24); novelty is conditional and no priority is claimed for them.
+Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics. See PAPER.md §14.
 
 ## Reproduce
 

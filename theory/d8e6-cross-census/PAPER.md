@@ -16,14 +16,17 @@ D8, and E6 subsystem families.
 We classify every intersection between the 135 D8 root subsystems
 of E8 and the 1,120 E6 centralizers. Of the 151,200 cross pairs,
 exactly 30,240 meet in a D5 root system with 40 roots and exactly
-120,960 meet in an A5+A1 root system with 32 roots, and no other
+120,960 meet in an A5+A1' root system with 32 roots (the
+40,320-member A5+A1 class: 40,320 of the 161,280 A5+A1 subsystems
+of E8, the other class A5+A1'' having 120,960;
+Douglass–Pfeiffer–Röhrle 2013, Table 5), and no other
 intersection occurs. The classification is by connected-component
 geometry, exact rank, reflection closure, and pair-dot census,
 never by cardinality alone. Degrees are perfectly regular: each
 D8 meets 224 E6 centralizers in a D5 and 896 in an A5+A1, while
 each E6 meets 27 D8 subsystems in a D5 and 108 in an A5+A1. The
 D5 intersections realise all 7,560 D5 subsystems, each from
-exactly four pairs, and the A5+A1 intersections take 40,320
+exactly four pairs, and the A5+A1' intersections take 40,320
 distinct root sets, each from exactly three pairs. Each relation
 is a single orbit of the Weyl group W(E8) on cross pairs. The
 D5-incidence operator has rank 85, Gram eigenvalues 6048 and 288
@@ -133,8 +136,10 @@ ranks and pair-dot censuses, orbit sizes, common-neighbour
 counts, and the Gram data. It regenerates byte-identically. The
 independent verifier shares no code with the generator: it
 enumerates the roots from the lattice definition, rebuilds the
-D8 family from the certificate simples and proves completeness
-by orbit under all 240 root reflections, rebuilds the E6 family
+D8 family from the certificate simples by orbit under all 240
+root reflections (completeness rests on the chain-counting
+identity; the orbit computation proves transitivity), rebuilds
+the E6 family
 by enumerating every A2 subsystem, recounts all 151,200 pairs,
 reclassifies every distinct intersection by adjacency breadth
 first search, and passes 35 of 35 checks. An adversarial suite
@@ -155,9 +160,13 @@ this third bridge the three families of the atlas are pairwise
 connected by exact, independently verifiable incidence censuses,
 and the natural next step is the triple intersections
 A8∩D8∩E6, where the three bridges meet. The rooms of E8 are
-counted, and now every road between the three largest families
-is drawn, measured, and locked down with receipts anyone can
-rerun.
+counted, and now every pairwise bridge among the A8, D8, and E6 families in this programme
+in this programme is drawn, measured, and locked down with
+receipts anyone can rerun. Cross-incidence tables for the A8,
+D8, and E6 families, first computed in this programme; not
+located in the searched literature, novelty conditional. (The
+E7xA1 and A4xA4 families lie outside this three-family
+programme.)
 
 ## References
 
@@ -176,3 +185,31 @@ rerun.
    Springer. Root systems and subsystems.
 7. E. Bannai and T. Ito, Algebraic Combinatorics I, Benjamin/
    Cummings, 1984. Association schemes.
+8. A. Borel and J. de Siebenthal, Les sous-groupes fermés de rang
+   maximum des groupes de Lie clos, Comment. Math. Helv. 23
+   (1949), 200–221. Maximal-rank subsystems of E8, including D8
+   and E6xA2.
+9. Dynkin (1952), classification of regular/maximal semisimple
+   subalgebras; the E8 list (including D8, A8, A7+A1, A5+A2+A1,
+   2A4, D5+A3, E6+A2, E7+A1) as reproduced in arXiv:1003.5823,
+   appendix; see also de Graaf, arXiv:1004.1972, on Dynkin's
+   classification and its corrections.
+10. R. W. Carter, Conjugacy classes in the Weyl group,
+    Compositio Math. 25 (1972), 1–59. Conjugacy classes and
+    character table of W(E8) (Frame).
+11. J. M. Douglass, G. Pfeiffer, and G. Röhrle, On reflection
+    subgroups of finite Coxeter groups, Communications in
+    Algebra 41(7) (2013), 2574–2592,
+    doi:10.1080/00927872.2012.661005; arXiv:1101.5893. Table 5
+    (W(E8)) already contains the family counts (D8 135, E6
+    1,120) and the distinct-intersection class sizes (D5 7,560,
+    A5+A1' 40,320), credited here, not claimed.
+12. R. Lawther, M. W. Liebeck, and G. M. Seitz, Fixed point
+    spaces in actions of exceptional algebraic groups, Pacific
+    J. Math. 205(2) (2002). Maximal subsystem subgroups of E8
+    (Prop. 1.1), order-3 centralizers A8 and A2E6 (Prop. 1.2),
+    and double-coset framing for relative position (Prop. 1.3).
+13. M. W. Liebeck and G. M. Seitz, The maximal subgroups of
+    positive dimension in exceptional algebraic groups, Mem.
+    Amer. Math. Soc. 169, no. 802 (2004). Maximal maximal-rank
+    subgroups of E8, including D8 and A2E6.

@@ -20,10 +20,10 @@ witnesses. Cycle operators checked constant on relations for all pairs
 Results: ten triple types A5 / A4+A1 / A4 / A2+A2+A1 / A3+A1 / A2+A2 /
 A3 / A2+A1+A1 / A2+A1 / A1+A1+A1 with global counts summing to
 145,152,000; one Weyl orbit per type; constant triples-per-distinct-set.
-Cycle compositions all rank 85, eigenvalues 145,152^1, 4,032^84, 0 else:
-the three-family architecture carries exactly the shared 1+84 invariant
-subspace around the full cycle, even though the A8-E6 bridge alone
-carries 785 dimensions. Answer to the mission question: yes, one
+Cycle compositions all rank 85, eigenvalues 145,152^1, 4,032^84, 0 else.
+Each family permutation module contains a common irreducible constituent of dimension 84 (label to be supplied) plus the trivial constituent; commonality is proved by the nonzero equivariant bridge operators, not by dimension lists. The isomorphic trivial and 84-dimensional constituents persist
+around the full cycle, even though the A8-E6 bridge alone carries 785
+dimensions. Bridge ranks are at most 85/85/785 once constituents are identified by label; the computed operators attain the bounds. Answer to the mission question: yes, one
 coherent three-way architecture, but pairwise signatures do not
 determine triple geometry — the triple layer carries information the
 three bridges separately do not fix.

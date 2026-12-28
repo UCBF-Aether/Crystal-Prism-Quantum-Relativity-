@@ -3,8 +3,9 @@ Grade: SOLVED as scoped (exact finite theorem, certificate +
 independent verifier + adversarial suite). Ledger untouched (84,
 parent grades). Source: pasted external claim (ChatGPT text relayed
 by Cory 2026-12-27), unverified until reproduced here; every pasted
-number reproduced exactly. Totaro E8-torsors index-1120 subgroup
-credited; novelty of explicit tables conditional; no physics claim.
+number reproduced exactly. Totaro's theorem concerns a splitting degree dividing 2880; the 1,120 count is Douglass–Pfeiffer–Röhrle, Table 5.
+The five orbitals were stated publicly before (TFPT Knowledge Atlas, 2026-10-24); novelty is conditional and no priority is claimed for them. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.
+Terminology: an E6 centralizer = roots orthogonal to an A2 subsystem; the scheme is a rank-5 association scheme (4-class in Bannai–Ito convention).
 
 Results: 1120 A2 subsystems, 1120 distinct E6 centralizers (72 roots
 each). Intersection sizes only {72,40,24,20,12} = I/D5/D4/A4/A2+A2

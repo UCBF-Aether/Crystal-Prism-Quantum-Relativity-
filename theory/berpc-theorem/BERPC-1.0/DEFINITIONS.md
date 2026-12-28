@@ -9,6 +9,9 @@ s_r(v) = v - (G(v,r)/4) * r in scaled coordinates (exact division
 asserted).
 
 ## Projection
+Coordinate-pair golden-ratio projection pi (octahedral symmetry),
+distinct from the classical E8 to H4 icosahedral projection of
+Elser-Sloane and Moody-Patera:
 pi(x) = (x1+phi x5, x2+phi x6, x3+phi x7)/sqrt(2+phi), x unscaled,
 phi=(1+sqrt5)/2. Coordinate pair (x_{k+4}, x_8) is dropped: this is a
 convention of the construction, stated, not derived. Projected-point

@@ -26,9 +26,11 @@ A5-incidence operator has rank 785 with Gram eigenvalues
   classification of all 327,040 distinct intersection sets,
   union-find pair orbits. Certificate 46,014 bytes, sha256
   5bf38dbc…, regeneration byte-identical (verified by cmp).
-- Independent verifier: lattice-enumerated roots, A8 completeness
-  by orbit under all 240 root reflections, E6 completeness by
-  enumerating every A2, adjacency-bitmask component BFS, Fraction
+- Independent verifier: lattice-enumerated roots, A8 family rebuilt
+  by orbit under all 240 root reflections, E6 family by enumerating
+  every A2 (completeness rests on the chain-counting identity and
+  the imported A2-centralizer census; the orbit computation proves
+  transitivity), adjacency-bitmask component BFS, Fraction
   ranks, pair orbits by BFS under a backtracking-found simple
   system. 35/35 PASS in ~13 s. Never reads the manifest. (First
   verifier draft was too slow for the adversarial suite; it was

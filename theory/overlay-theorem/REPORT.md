@@ -51,6 +51,8 @@ Reproduce: `python3 generate_certificate.py` (byte-identical),
 
 Exact geometry of known root systems overlaid in one ambient E8.
 CPQR content is the staircase identification/convention (incl.
-E1=U1, E2=U1xU1 span-vs-algebra distinction). The 19,033 overlay
+CPQR-convention abelian steps E1/E2 (not Seiberg E1/E2):
+E1=U1, E2=U1xU1 span-vs-algebra distinction). The E_n staircase
+is already mapped in del Pezzo, M-theory, and GUT contexts. The 19,033 overlay
 chord ledger of Crew 6013B is a different count and is not
 asserted here. No step coupling, no physical claim.

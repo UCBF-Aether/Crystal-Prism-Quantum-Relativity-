@@ -9,7 +9,9 @@ independent verifier. Novelty conditional; no physics claim.**
   ±e_i ± e_j and the 128 spinor roots (±1/2)⁸ with an even number of
   minus signs. The certificate stores roots ×2 as integers.
 - φ = (1+√5)/2, φ′ = 1−φ its Galois conjugate.
-- Projection P(x)_k = (x_k + φ·x_{k+4}) / √(2+φ), k = 0,1,2
+- Coordinate-pair golden-ratio projection P (octahedral symmetry),
+  distinct from the classical E8→H4 icosahedral projection of
+  Elser–Sloane and Moody–Patera: P(x)_k = (x_k + φ·x_{k+4}) / √(2+φ), k = 0,1,2
   (coordinate pair (3,7) dropped). A *position* is a distinct value
   of P on roots; its *multiplicity* m is its fiber size.
 - d²(p,q) = |p−q|² ∈ Q(φ), stored as [a,b] meaning a + bφ.

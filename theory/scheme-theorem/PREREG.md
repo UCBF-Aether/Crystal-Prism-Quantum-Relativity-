@@ -3,12 +3,12 @@ Frozen before compute, 2026-12-27. Source: a pasted external claim
 (ChatGPT collaboration text relayed by Cory), UNVERIFIED until this
 crew's scripts run. Credit: the claim and tables originate from that
 pasted source; this crew independently verifies or refutes them.
-Prior art named in the paste: Burt Totaro, "Splitting Fields for
-E8-Torsors" (index-1120 maximal subgroup preserving an A2 subsystem).
-No first/novelty claim; absence in searched sources is not proof.
+Correction (2026-12-28): the paste named Burt Totaro for the
+1,120 count; that attribution was wrong. Totaro's theorem concerns a splitting degree dividing 2880; the 1,120 count is Douglass–Pfeiffer–Röhrle, Table 5.
+No first/novelty claim. The five orbitals were stated publicly before (TFPT Knowledge Atlas, 2026-10-24); novelty is conditional and no priority is claimed for them. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.
 
-Construction to test: vertices = 1120 E6 centralizers in E8 (roots
-orthogonal to an A2 subsystem); relations by intersection root system
+Construction to test: vertices = 1120 E6 centralizers in E8
+(E6 centralizer = roots orthogonal to an A2 subsystem); the relations form a rank-5 association scheme (4-class in Bannai–Ito convention); relations by intersection root system
 R0=I, R1=D5 (40 roots), R2=D4 (24), R3=A4 (20), R4=A2+A2 (12).
 
 Bars (all must pass for SOLVED as scoped):

@@ -20,7 +20,10 @@ named lemmas and rechecked arithmetically).
    intersection A ∩ D is a root subsystem of exactly one of two types,
    typed by connected components of the non-orthogonality graph and
    exact rank, never by size alone:
-   - **A7** (56 roots, one component, rank 7): 8,640 pairs;
+   - **A7''** (56 roots, one component, rank 7; the 8,640-member
+     A7 class, 8,640 of the 12,960 A7 subsystems of E8, the other
+     class A7' having 4,320; Douglass–Pfeiffer–Röhrle 2013,
+     Table 5): 8,640 pairs;
    - **A4 + A3** (32 roots, components 20 + 12, rank 7): 120,960 pairs.
    No other size, component shape, or type occurs. Both types have
    rank 7: every A8 room meets every D8 room in a rank-7 subsystem.
@@ -30,7 +33,7 @@ named lemmas and rechecked arithmetically).
    exactly 64 A7 partners and 896 A4+A3 partners among the A8
    subsystems. Every root lies in 288 A8 and 63 D8 subsystems.
 
-3. **Uniqueness.** The 8,640 A7 intersection sets are pairwise
+3. **Uniqueness.** The 8,640 A7'' intersection sets are pairwise
    distinct, and so are the 120,960 A4+A3 intersection sets: an
    intersection set determines its (A8, D8) pair uniquely.
 
@@ -106,5 +109,7 @@ here.
   and the two within-family eigenmatrices (same crews).
 - [CONDITIONAL] Novelty of the assembled package. No priority claim.
 - No claim about Crystal Prism physics, constants, or cosmology. This
-  is Mission 001 of the E8 Structural Atlas: the first cross-incidence
-  census connecting two previously separate room censuses.
+  is Mission 001 of the E8 Structural Atlas: a cross-incidence
+  census connecting two previously separate room censuses, first
+  computed in this programme; not located in the searched
+  literature, novelty conditional.

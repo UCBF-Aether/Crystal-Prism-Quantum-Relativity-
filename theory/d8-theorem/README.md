@@ -35,5 +35,4 @@ in manifest.sha256). The verifier never reads the manifest.
 - `generator.log`, `verifier.log`, `adversarial.log` — run logs.
 
 Classical D8/spinor branching (248 = 120 + 128) is prior art,
-credited in THEOREM.md; novelty of the assembled census package is
-conditional. No physical claim is made.
+credited in THEOREM.md. Candidate-new only as an assembled, machine-verified census package and in the spinor-recovery/triple-census formulations; the count 135, the scheme and SRG(135,64,28,32) are known. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.

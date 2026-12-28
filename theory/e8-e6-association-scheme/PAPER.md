@@ -18,17 +18,19 @@ physical claim (see §14).
 
 ## Abstract
 
-Let X be the set of E6 centralizers in the E8 root system: for each
-A2 root subsystem S, the set of roots orthogonal to S. There are
+This paper gives the rank-5 association scheme (4-class in Bannai–Ito convention) on the
+1,120 E6 centralizers in E8, where an E6 centralizer = roots orthogonal to an A2 subsystem.
+Let X be that set: for each A2 root subsystem S, the set of roots
+orthogonal to S. There are
 exactly 1,120 such centralizers, each of type E6 with orthogonal
 complement A2. For E, F ∈ X the intersection E ∩ F is a root
 subsystem of type E6, D5, D4, A4, or A2 ⊕ A2, and these five
 possibilities define relations R0, …, R4 with valencies
 1, 81, 270, 648, 120. We prove computationally, with an exact
 certificate and an independent verifier sharing no code, that the
-relations form a symmetric association scheme of rank 5 (4-class
-in the Bannai–Ito convention, which excludes the identity from the
-class count; "five-class" in the title counts it). We give the
+relations form a symmetric rank-5 association scheme (4-class in Bannai–Ito convention)
+(the Bannai–Ito convention excludes the identity from the class
+count; "five-class" in the title counts it). We give the
 complete intersection matrices, first and second eigenmatrices,
 multiplicities (1, 35, 84, 700, 300), Krein parameters, the unique
 nontrivial fusion {R1, R3} | {R2, R4}, and primitivity. The
@@ -111,7 +113,7 @@ one pair, and the D5 incidence is 27 per centralizer, 4
 centralizers per D5, 30,240 flags — the Paper 11 incidence,
 recovered from the relation R1 alone.
 
-## 5. Five-class association scheme
+## 5. Rank-5 association scheme (4-class in Bannai–Ito convention)
 
 Relations R0, …, R4 by intersection type partition X × X, R0 is
 equality, and each relation is symmetric. Intersection numbers
@@ -121,7 +123,7 @@ generator, from representative pairs plus pair-orbital transitivity
 1,254,400 ordered pairs. Commutativity p^k_ij = p^k_ji and the
 standard triple-count identities hold exactly. The five matrices
 P^(k) are displayed in THEOREM.md §4. In Bannai–Ito terminology
-this is a 4-class, rank-5 symmetric association scheme.
+this is a rank-5 association scheme (4-class in Bannai–Ito convention).
 
 ## 6. Intersection matrices
 
@@ -214,6 +216,7 @@ that is a statement about the search, not proof of firstness. An
 attribution in earlier programme packages to Totaro's E8-torsor
 work for an "index-1120 subgroup" was incorrect — Totaro's theorem
 concerns splitting degree dividing 2880 — and is corrected here.
+Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics. The five orbitals were stated publicly before (TFPT Knowledge Atlas, 2026-10-24); novelty is conditional and no priority is claimed for them.
 At most, this package's contribution is an explicit, independently
 verifiable presentation: complete tables, fusion and primitivity
 analysis, and a certificate/verifier/adversarial standard that
@@ -285,8 +288,7 @@ object that stands whether or not the interpretation survives.
 
 ## 16. Conclusion
 
-The 1,120 E6 centralizers in E8 are wired together by a rank-5
-association scheme with completely explicit intersection,
+The 1,120 E6 centralizers in E8 are wired together by a rank-5 association scheme (4-class in Bannai–Ito convention) with completely explicit intersection,
 spectral, Krein, and fusion data, realising the orbitals of W(E8).
 The object is classical in its ingredients, was stated publicly
 before this package in its orbital outline, and is presented here
@@ -297,6 +299,14 @@ far the theory can go.
 
 ## References
 
+- A. Borel, J. de Siebenthal, *Les sous-groupes fermés de rang
+  maximum des groupes de Lie clos*, Comment. Math. Helv. 23 (1949),
+  200–221. Maximal-rank subsystems; E8 types include E6×A2, D8, A8.
+- Dynkin (1952), regular/maximal semisimple subalgebras (E8 list
+  includes E6+A2, D8, A8), as attributed in arXiv:1003.5823, appendix.
+- R. W. Carter, *Conjugacy classes in the Weyl group*, Compositio
+  Math. 25 (1972), 1–59. W(E6)/W(E7)/W(E8) classes and character
+  tables (Frame).
 - E. Bannai, T. Ito, *Algebraic Combinatorics I: Association
   Schemes*, Benjamin/Cummings, 1984.
 - E. Bannai, S.-Y. Song, "Character tables of fission schemes and
@@ -317,6 +327,12 @@ far the theory can go.
   irreducible components," fixpoint-theory.com, source path dated
   2026-10-24, accessed 2026-12-27. Non-peer-reviewed; prior public
   statement, see §11.
+- R. Lawther, M. W. Liebeck, G. M. Seitz, *Fixed point spaces in
+  actions of exceptional algebraic groups*, Pacific J. Math. 205(2)
+  (2002). Maximal subsystem subgroups of E8 include A2E6, D8, A8.
+- M. W. Liebeck, G. M. Seitz, *The maximal subgroups of positive
+  dimension in exceptional algebraic groups*, Mem. Amer. Math. Soc.
+  169, no. 802 (2004).
 - Paper 11, BERPC signature census theorem, this programme,
   `theory/berpc-paper/` in the repository above; Academia
   https://www.academia.edu/185005297/ (Paper 11).

@@ -4,7 +4,8 @@
 
 SOLVED as scoped: exact cross-incidence census of the 960 A8 and 135
 D8 subsystems of E8. All 129,600 cross pairs intersect in exactly one
-of two types — A7 (56 roots, 8,640 pairs) or A4+A3 (32 roots,
+of two types — A7'' (56 roots, 8,640 pairs; 8,640 of the 12,960
+A7 subsystems of E8, the other class A7' having 4,320) or A4+A3 (32 roots,
 120,960 pairs) — both of rank 7. Degrees are perfectly regular
 (9/126 per A8, 64/896 per D8), every intersection set is distinct,
 each type is a single W(E8) pair-orbit, common A7-neighbour counts
@@ -36,8 +37,10 @@ the A8 and D8 association schemes of Crews 6065/6064.
 
 ## Why it matters for the Atlas
 
-The A8 and D8 censuses were separate room lists. This is the first
-proved connection between two room families: a two-relation Schurian
+The A8 and D8 censuses were separate room lists. This is a proved
+connection between two room families, first computed in this
+programme; not located in the searched literature, novelty
+conditional: a two-relation Schurian
 cross-structure whose incidence operator maps one family's scheme
 into the other's and kills exactly the eigenspaces the other family
 cannot see (175+700 on the A8 side, 50 on the D8 side). The same

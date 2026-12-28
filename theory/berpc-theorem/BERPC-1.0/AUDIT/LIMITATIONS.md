@@ -34,9 +34,11 @@ constraint on the paper/README until closed.
   strategy, two implementations. Kit Cosby's independent recomputation
   (2026-12-23/24) is external corroboration but is not packaged as a
   verifier artefact; do not present the shipped verifier as third-party.
-- **L8 — No novelty claim.** E8→icosahedral projection, golden-ratio
-  shells and quasicrystal constructions are established literature
-  (e.g. Moody–Patera 1993; Dechant 2016). Any contribution claim must be
+- **L8 — No novelty claim.** The classical E8→H4 icosahedral
+  projection and quasicrystal constructions are established
+  literature (e.g. Moody–Patera 1993; Dechant 2016). The projection
+  π used here is the coordinate-pair golden-ratio projection
+  (octahedral symmetry), distinct from that classical projection. Any contribution claim must be
   scoped to the exact census under the stated definitions and backed by
   a documented prior-art search.
 - **L9 — No physics.** The census constrains nothing physical by itself:

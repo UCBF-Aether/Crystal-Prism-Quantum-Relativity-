@@ -1,4 +1,4 @@
-# Theorem — the rank-5 association scheme of E6 centralizers in E8
+# Theorem — the rank-5 association scheme (4-class in Bannai–Ito convention) of E6 centralizers in E8
 
 Author of the research programme: Cory Brent (Crystal Prism
 Quantum Relativity). Source credit: the construction and initial
@@ -10,16 +10,14 @@ intersection, D5 incidence, second eigenmatrix, Krein parameters,
 fusion classification, primitivity, automorphism scope, literature
 audit). Conventions are in DEFINITIONS.md; proof structure in
 PROOF.md; priority discussion in literature_review.md. **No
-priority or "first" claim is made**: the 1,120 count is classical
-and tabulated, and an exact public statement of the orbital
-decomposition predates this package (see literature_review.md
-§4). No physics claim is made by the theorem.
+priority or "first" claim is made**: Totaro's theorem concerns a splitting degree dividing 2880; the 1,120 count is Douglass–Pfeiffer–Röhrle, Table 5.
+The five orbitals were stated publicly before (TFPT Knowledge Atlas, 2026-10-24); novelty is conditional and no priority is claimed for them. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.
 
 ## Statement
 
-Let `X` be the set of E6 centralizers in E8: for each A2 root
-subsystem `S` of E8, `E(S)` is the set of E8 roots orthogonal to
-`S`. Then:
+Let `X` be the set of E6 centralizers in E8 (an E6 centralizer = roots orthogonal to an A2 subsystem):
+for each A2 root subsystem `S` of E8, `E(S)` is the set of E8
+roots orthogonal to `S`. Then:
 
 **(1) Vertices.** There are exactly 1,120 A2 subsystems and
 exactly 1,120 distinct E6 centralizers, in bijection, each with
@@ -49,8 +47,7 @@ E6 centralizer; each D5 in exactly 4 E6 centralizers; 30,240
 incidence flags.
 
 **(4) Association scheme.** `R0, …, R4` form a symmetric
-association scheme of rank 5 (4-class in the Bannai–Ito
-convention). Intersection numbers `P^(k) = (p^k_ij)`:
+rank-5 association scheme (4-class in Bannai–Ito convention). Intersection numbers `P^(k) = (p^k_ij)`:
 
     P^(0) = diag(1, 81, 270, 648, 120)
 

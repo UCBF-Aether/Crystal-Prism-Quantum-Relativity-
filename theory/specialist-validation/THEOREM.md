@@ -54,8 +54,7 @@ Under H1-H3:
 4. Minimality: any W-invariant partition has blocks that are unions
    of orbits, so no complete invariant partition has fewer than 22
    classes. The 20-class (sig,type) partition is invariant but
-   incomplete; the 22-class ternary orbital partition is the smallest
-   exact structure capturing the triple layer.
+   incomplete. The 22 W-orbits form the coarsest W-invariant partition of A x D x E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open.
 5. Stabilizers: for every orbit, |orbit| x |stabilizer| = |W|
    (checked for all 22 rows by validate.py, bar V3).
 
@@ -63,10 +62,11 @@ Under H1-H4 additionally:
 6. Flattenings: for each of the ten types, the A8-D8, A8-E6, D8-E6
    counting matrices are constant on pair relations, hence lie in
    the rank-26 two-point coherent-configuration algebra (Mission 005);
-   no pair operator sees the split. Ranks: AD and DE all 85
-   (= 1+84); AE rank 785 (= 85+700) for nine types, and 85 for
-   A3+A1, whose 700-constituent Gram eigenvalue is exactly 0. The
-   shared 1+84 component persists at third order everywhere.
+   no W-invariant pair operator separates the split classes. Ranks: AD
+   and DE all 85 (= 1+84); AE rank 785 (= 85+700) for nine types, and
+   85 for A3+A1, whose 700-constituent Gram eigenvalue is exactly 0.
+   Isomorphic trivial and 84-dimensional constituents persist at third
+   order everywhere.
 
 ## Proof structure (where each step lives)
 - Transitivity reduction: by H1 every global orbit meets the fixed-a0
@@ -88,5 +88,4 @@ Under H1-H4 additionally:
 No priority/novelty claim (conditional, see ASSUMPTIONS.md A6). No
 physical claim: this is E8 mathematics, evaluable independently of
 Crystal Prism. No claim that inv is canonical or unique — it is one
-complete separator; others may exist. No association-scheme extension:
-the ternary partition is genuinely higher-order (statement 6).
+complete separator; others may exist. The 22 W-orbits form the coarsest W-invariant partition of A x D x E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open.

@@ -27,5 +27,8 @@ additionally uses matplotlib). No network, no floats, no RNG.
 
 Published copy: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-
 under `theory/berpc-theorem`. Status: preprint, not peer reviewed.
-Novelty conditional; known Lie counts and projection geometry credited
-in the paper. No physical claim is made by the theorem.
+Novelty conditional; known Lie counts credited in the paper. The
+projection is the coordinate-pair golden-ratio projection pi
+(octahedral symmetry), distinct from the classical E8 to H4
+icosahedral projection of Elser-Sloane and Moody-Patera.
+Mathematics only; no physical claim is made by the theorem.

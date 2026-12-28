@@ -3,9 +3,8 @@
 Exact finite theorem inside E8, with certificate, independent
 verifier, and adversarial suite. Roots are x2-scaled (norm^2 = 8;
 unscaled inner product = scaled/4). Classical D8 maximal-subsystem
-and spinor branching theory is credited; novelty of the assembled
-census package is conditional (absence in searched sources is not
-proof of being first). No physics claim is made.
+and spinor branching theory is credited. Candidate-new only as an assembled, machine-verified census package and in the spinor-recovery/triple-census formulations; the count 135, the scheme and SRG(135,64,28,32) are known.
+Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.
 
 ## Statement
 
@@ -96,9 +95,9 @@ D8 subsystem exists.
 This is exact finite mathematics about E8 root subsystems. It does
 not by itself establish any physical claim of Crystal Prism Quantum
 Relativity, and the classical D8/spinor branching is prior art,
-credited plainly. The candidate-new layer is the assembled,
-machine-verified census package: spinor difference/sum censuses
-recovering D8, the chain/orbit global count with no imported lemma,
-the two-type pair-intersection classification with triple census,
-and the rank-3 scheme / SRG(135,64,28,32) package. Ledger
+credited plainly. Candidate-new only as an assembled, machine-verified census package and in the spinor-recovery/triple-census formulations; the count 135, the scheme and SRG(135,64,28,32) are known. The package comprises spinor
+difference/sum censuses recovering D8, the chain/orbit global count
+with no imported lemma, the two-type pair-intersection
+classification with triple census, and the rank-3 scheme /
+SRG(135,64,28,32) tables. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics. Ledger
 untouched; parent grades.

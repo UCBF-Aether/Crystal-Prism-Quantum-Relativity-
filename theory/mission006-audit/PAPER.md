@@ -28,7 +28,7 @@ into 14,515,200 and 7,257,600 with patterns (16, 6) and (12, 10).
 Signature, type, and invariant together form a complete invariant
 whose 22 classes coincide with the orbits in both directions, and 22
 is the smallest possible class count for a complete invariant
-partition. The full orbit table matches the Mission 006 certificate
+partition. The 22 W-orbits form the coarsest W-invariant partition of A×D×E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open. The full orbit table matches the Mission 006 certificate
 entry for entry. Flattening coefficients recomputed on fixed blocks
 also match, with ranks 85 for A8-D8 and D8-E6 flattenings and 785 for
 A8-E6 except type A3+A1 at rank 85. The one imported ingredient,
@@ -125,9 +125,9 @@ rather than re-deriving the eigenmatrices.
 
 Mission 006 survives the audit. Twenty classes, twenty-two orbits,
 two splits at one signature, one connectivity invariant separating
-both, completeness in both directions, and the shared 85 persisting
-at third order while the extra 700 is removed by exactly one triple
-type. The atlas has genuinely moved from describing which structures
+both, completeness in both directions, and isomorphic trivial and
+84-dimensional constituents persisting at third order while the extra
+700 is removed by exactly one triple type. The atlas has genuinely moved from describing which structures
 overlap to distinguishing configurations that every pairwise
 measurement treats as identical, and that distinction is now checked
 by a second, independent route from the roots up.

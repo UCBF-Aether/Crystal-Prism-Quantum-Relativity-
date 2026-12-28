@@ -11,7 +11,8 @@ x2 integer coordinates, norm^2=8, original inner product = scaled/4).
 Canonical nested chain by Bourbaki Dynkin node deletion:
 E8{1..8} > E7{1..7} > E6{1..6} > E5=D5{1..5} > E4=A4{1,3,4,5}
 > E3=A2xA1{1,3,5} > E2 span{1,5} > E1 span{1} > E0{}.
-E1/E2 are CPQR-convention abelian steps (U1, U1xU1, zero algebra
+E1/E2 are CPQR-convention abelian steps E1/E2 (not Seiberg E1/E2;
+U1, U1xU1, zero algebra
 roots); span-root counts 2 and 4 are never conflated with algebra
 root counts 0 and 0. Exact integer/Fraction arithmetic only.
 

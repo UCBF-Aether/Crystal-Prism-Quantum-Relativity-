@@ -10,11 +10,13 @@ No statement below uses any physical hypothesis.
 Phi(E8) = 240 roots in R^8, scaled x2 to integers: 112 roots
 (+-2,+-2,0,...) permutations + 128 roots (+-1)^8 with even number of
 minus signs. Scaled Gram G = 4*(alpha.beta); G(alpha,alpha)=8.
-Projection pi(x) = (x1+phi x5, x2+phi x6, x3+phi x7)/sqrt(2+phi)
+Coordinate-pair golden-ratio projection pi (octahedral symmetry),
+distinct from the classical E8 to H4 icosahedral projection of
+Elser-Sloane and Moody-Patera: pi(x) = (x1+phi x5, x2+phi x6, x3+phi x7)/sqrt(2+phi)
 on unscaled coordinates, phi=(1+sqrt5)/2. Equality of projected points
 and shell radii decided by exact Q(phi) keys.
 
-## T1. Projection census [CERTIFIED; construction KNOWN]
+## T1. Projection census [CERTIFIED]
 
 pi maps the 240 roots onto 136 nonzero positions; with the origin,
 137 positions. Squared radii take exactly 12 values (11 nonzero +
@@ -78,6 +80,9 @@ which shell condenses, physical scale, and dynamics are not determined
 
 ## Non-claims
 
-137 != derivation of alpha. Census != particle physics. Known
-E8/H4/quasicrystal geometry credited; novelty of the census package
+Mathematics only; no physical claim. 137 != derivation of alpha.
+Census != particle physics. Classical E8 to H4 icosahedral
+projection and quasicrystal geometry credited; pi is the distinct
+coordinate-pair golden-ratio projection (octahedral symmetry).
+Novelty of the census package
 is conditional on prior-art search, never asserted as first.

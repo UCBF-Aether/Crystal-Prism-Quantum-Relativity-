@@ -43,10 +43,13 @@ parameters.
 
 ## Honest scope
 
-- E8, its root system, E6 x A2 branching, icosahedral/H4 golden-ratio
-  projection, and quasicrystal geometry are established mathematics
-  (Elser-Sloane; Moody-Patera; Dechant; standard Lie theory). This
-  package claims no priority for those.
+- E8, its root system, E6 x A2 branching, and the classical
+  E8 to H4 icosahedral projection and quasicrystal geometry are
+  established mathematics (Elser-Sloane; Moody-Patera; Dechant;
+  standard Lie theory). The projection pi used here is the
+  coordinate-pair golden-ratio projection (octahedral symmetry),
+  distinct from that classical E8 to H4 icosahedral projection.
+  This package claims no priority for the established mathematics.
 - The candidate contribution is the exact census package itself: the
   45-signature classification, position distributions, unique
   19-position D5 signature (scope: within the stated E6 orbit), and
@@ -72,3 +75,23 @@ parameters.
 
 Layers 2-3 (certificates, adversarial verifier, DOI release) are not in
 this layer and are not claimed done.
+
+## Classical sources credited
+
+- A. Borel and J. de Siebenthal, *Les sous-groupes fermés de rang
+  maximum des groupes de Lie clos*, Comment. Math. Helv. 23 (1949),
+  200–221.
+- Dynkin (1952), classification of regular and maximal semisimple
+  subalgebras.
+- R. W. Carter, *Conjugacy classes in the Weyl group*, Compositio
+  Math. 25 (1972), 1–59.
+- J. M. Douglass, G. Pfeiffer and G. Röhrle, *On reflection
+  subgroups of finite Coxeter groups*, Communications in Algebra 41
+  (2013), no. 7, 2574–2592. DOI 10.1080/00927872.2012.661005;
+  arXiv:1101.5893. Table 5.
+- R. Lawther, M. W. Liebeck and G. M. Seitz, *Fixed point spaces in
+  actions of exceptional algebraic groups*, Pacific J. Math. 205(2)
+  (2002).
+- M. W. Liebeck and G. M. Seitz, *The maximal subgroups of positive
+  dimension in exceptional algebraic groups*, Mem. Amer. Math. Soc.
+  169, no. 802 (2004).

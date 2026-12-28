@@ -11,6 +11,9 @@ any exhaustive recount).
 
 ## 1. Roots and vertices
 
+Terminology: an E6 centralizer = roots orthogonal to an A2 subsystem; the relations below form a
+rank-5 association scheme (4-class in Bannai–Ito convention).
+
 Generator: standard construction, scaled ×2 — 112 roots
 `(±2, ±2, 0^6)` permutations plus 128 roots `(±1^8)` with an even
 number of minus signs; 240 roots, norm² 8. Verifier: bounded

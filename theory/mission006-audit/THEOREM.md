@@ -31,13 +31,14 @@ Theorem (audited).
    alone separates the two orbits.
 4. No coarser W(E8)-invariant partition distinguishes all orbits: any
    invariant partition's blocks are unions of orbits, so 22 is the
-   smallest class count of a complete invariant partition. The
-   20-class (sig,type) partition is invariant but incomplete.
+   smallest class count of a complete invariant partition. The 22 W-orbits form the coarsest W-invariant partition of A x D x E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open.
+   The 20-class (sig,type) partition is invariant but incomplete.
 5. Flattenings: coefficients recomputed on fixed blocks match Mission
    006; AD/DE ranks 85, AE rank 785 except A3+A1 rank 85 (700-eigenvalue
    zero), spectra passing trace/Frobenius/rank arithmetic against the
    recomputed coefficients. The eigenmatrix step remains the named
-   Mission 005 lemma; 85=1+84 persists, 785=85+700.
+   Mission 005 lemma; isomorphic trivial and 84-dimensional constituents
+   persist (85=1+84), 785=85+700.
 
 Proof structure. Seeds rebuilt independently (coordinate D8,
 A2-centralizer E6, A8 chain closure), families orbited under all 240

@@ -1,9 +1,8 @@
 # The A8 Census Theorem in E8 (Crew 6065, 2026-12-27)
 
 Exact finite theorem, proved by certificate with an independent
-verifier. Classical A8 branching theory is credited; novelty of the
-assembled census package is conditional (absence in searched sources
-is not proof of being first). No physical claim is made. The ledger
+verifier. Classical A8 branching theory is credited. Candidate-new only as an assembled, machine-verified census package and in the complement-recovery formulation; the count 960 and orbital scheme are known in substance.
+Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics. The ledger
 is untouched; the parent grades.
 
 Roots are x2-scaled: norm^2 = 8, unscaled inner product = scaled/4.
@@ -73,5 +72,5 @@ roots with that Gram pattern.
   multiplicities are recomputed from scratch by the generator and
   independently by the verifier (lattice-enumerated roots, different
   chain-count state, union-find pair orbits).
-- [CONDITIONAL] Novelty of the assembled package. No priority claim.
+- [CONDITIONAL] Candidate-new only as an assembled, machine-verified census package and in the complement-recovery formulation; the count 960 and orbital scheme are known in substance. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics. No priority claim.
 - No claim about Crystal Prism physics, constants, or cosmology.

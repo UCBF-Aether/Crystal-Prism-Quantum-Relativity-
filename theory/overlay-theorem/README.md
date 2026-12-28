@@ -1,6 +1,9 @@
 # Staircase Overlay Chord Theorem — Crew 6037
 
-Finite exact theorem: the E_n staircase (E0..E8) overlaid in one
+Finite exact theorem: the E_n staircase (E0..E8; E1/E2 are
+CPQR-convention abelian steps, not Seiberg E1/E2; the staircase
+is already mapped in del Pezzo, M-theory, and GUT contexts)
+overlaid in one
 ambient E8 — entry layers determined by simple-root coefficient
 support, full 28,680-chord census by entry layer and inner
 product, and the intersection classification of all 120 E7 and

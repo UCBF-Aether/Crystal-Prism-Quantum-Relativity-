@@ -48,9 +48,12 @@ Q1. Is leftover connectivity the natural invariant, or is there a
     canonical algebraic separator (e.g. a double-coset or
     stabilizer-representation invariant) explaining why exactly
     these two classes split?
-Q2. Does the 22-class ternary partition carry a coherent
+Q2. Whether the 22 W-orbits, which form the coarsest W-invariant
+    partition of A x D x E separating all triple orbits (22 classes,
+    best possible), extend to a ternary coherent configuration on
+    the full cube is open. Does that partition carry a coherent
     higher-order algebra (ternary coherent configuration axioms),
-    or is orbital partition the end of the structure?
+    or is the orbital partition the end of the structure?
 Q3. Why does A3+A1 alone annihilate the 700 constituent — is there
     a representation-theoretic reason visible before computation?
 Q4. Literature: are these orbit tables known? We claim correctness,

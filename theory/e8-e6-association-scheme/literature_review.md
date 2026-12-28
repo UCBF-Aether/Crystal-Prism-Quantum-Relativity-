@@ -22,8 +22,7 @@ The parameters supplied were:
 Two wording corrections matter for any write-up:
 
 1. **Class count.** With the identity relation included there are five
-   relations, so in the standard Bannai–Ito convention this is a
-   **4-class, rank-5** symmetric association scheme, not a “5-class” scheme.
+   relations, so this is a **rank-5 association scheme (4-class in Bannai–Ito convention)**, not a “5-class” scheme.
    If “5-class” is retained it must be explicitly defined as counting the
    identity.
 2. **What the 1120 objects are.** The clean Weyl-group statement is: $W(E_8)$
@@ -274,7 +273,7 @@ Groups, pp. 85–87 for $O_8^+(2)$) were not inspected page-by-page.
 
 ## 8. Recommended claim language
 
-Safe: “We give an explicit treatment of the rank-5 (4-class) orbital
+Safe: “We give an explicit treatment of the rank-5 association scheme (4-class in Bannai–Ito convention) orbital
 association scheme of $W(E_8)$ on its 1120 conjugate $E_6$ root subsystems
 (equivalently $A_2$ subsystems), with valencies $(1,81,270,648,120)$,
 multiplicities $(1,35,84,700,300)$, and eigenmatrix [as supplied]. The
@@ -304,3 +303,23 @@ identification with Bannai’s finite-orthogonal-group schemes.
    scheme, which this package leaves open.
 4. Search MathSciNet/zbMATH for “1120” + “association scheme” and for
    orbital schemes of exceptional Weyl groups, which web search may miss.
+
+## Classical sources added (2026-12-28 prior-art audit)
+
+Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics. The five orbitals were stated publicly before (TFPT Knowledge Atlas, 2026-10-24); novelty is conditional and no priority is claimed for them.
+
+- A. Borel, J. de Siebenthal, *Les sous-groupes fermés de rang maximum
+  des groupes de Lie clos*, Comment. Math. Helv. 23 (1949), 200–221.
+- Dynkin (1952), regular/maximal semisimple subalgebras (E8 list
+  includes D8, A8, E6+A2), as attributed in arXiv:1003.5823, appendix.
+- R. W. Carter, *Conjugacy classes in the Weyl group*, Compositio
+  Math. 25 (1972), 1–59.
+- J. M. Douglass, G. Pfeiffer, G. Röhrle, "On reflection subgroups of
+  finite Coxeter groups," *Communications in Algebra* 41 (2013),
+  2574–2592. DOI:10.1080/00927872.2012.661005; arXiv:1101.5893.
+- R. Lawther, M. W. Liebeck, G. M. Seitz, *Fixed point spaces in
+  actions of exceptional algebraic groups*, Pacific J. Math. 205(2)
+  (2002).
+- M. W. Liebeck, G. M. Seitz, *The maximal subgroups of positive
+  dimension in exceptional algebraic groups*, Mem. Amer. Math. Soc.
+  169, no. 802 (2004).

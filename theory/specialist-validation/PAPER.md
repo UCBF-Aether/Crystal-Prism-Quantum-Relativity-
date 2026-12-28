@@ -32,8 +32,8 @@ and (18, 6), and type A2+A1+A1 separating into 14,515,200 and
 invariant together form a complete invariant, and 22 is the smallest
 possible class count for a complete invariant partition. Flattening
 ranks are 85 for A8-D8 and D8-E6 and 785 for A8-E6 except type
-A3+A1 at rank 85, the shared 1+84 component persisting at third
-order. The claim offered is correctness and reproducibility, not
+A3+A1 at rank 85, isomorphic trivial and 84-dimensional constituents
+persisting at third order. The 22 W-orbits form the coarsest W-invariant partition of A×D×E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open. The claim offered is correctness and reproducibility, not
 priority, and not physics: the Atlas is a mathematical object that
 specialists can test independently.
 
@@ -50,8 +50,8 @@ computation; and the scrutiny guide, which tells a reviewer exactly
 what would refute each statement. The conceptual content is the
 hierarchy Mission 006 exposed: pairwise measurements see 20 classes,
 symmetry sees 22 orbits, and the difference is genuine third-order
-information that no pair operator can recover, because every
-flattening already lies in the rank-26 two-point algebra.
+information that no W-invariant pair operator can recover, because
+every flattening already lies in the rank-26 two-point algebra.
 
 ## 2. The formal theorem
 
@@ -64,7 +64,7 @@ split, both at signature (32, 22, 32), and signature, type, and
 leftover-connectivity invariant together coincide with the orbits in
 both directions. Minimality is immediate: invariant blocks are
 unions of orbits, so no complete invariant partition has fewer than
-22 classes. The invariant alone is not complete across classes —
+22 classes. The 22 W-orbits form the coarsest W-invariant partition of A×D×E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open. The invariant alone is not complete across classes —
 pattern (14, 8) occurs in two distinct orbits — and the theorem
 says so plainly. Flattening ranks (statement 6) additionally use
 the family eigenmatrices (H4); statements 1-5 do not.
@@ -104,8 +104,10 @@ statement cleanly. That refutability is the point.
 Four questions are posed in the scrutiny guide. Is leftover
 connectivity the natural separator, or is there a canonical
 algebraic invariant explaining why exactly these two classes split?
-Does the 22-class ternary partition carry a coherent higher-order
-algebra, or is the orbital partition the end of the structure? Why
+Whether the 22-orbit partition extends to a ternary coherent
+configuration on the full cube is open; does it carry a coherent
+higher-order algebra, or is the orbital partition the end of the
+structure? Why
 does A3+A1 alone annihilate the 700 constituent? And are these
 orbit tables known in the literature? We claim correctness, not
 priority, and pointers are welcome. The theory proposes a universe;

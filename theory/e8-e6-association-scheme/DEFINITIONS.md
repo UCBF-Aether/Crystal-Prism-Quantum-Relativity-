@@ -51,10 +51,10 @@ columns `j`). Note the index placement: some literature writes
 ## Class-count convention
 
 There are five relations including the identity. In the
-Bannai–Ito convention this is a **4-class, rank-5** symmetric
-association scheme. The directive's phrase "five-class" counts
-the identity; this package says "rank-5 (4-class)" except in the
-paper title, where the convention is stated in the abstract.
+Bannai–Ito convention this is a **rank-5 association scheme (4-class in Bannai–Ito convention)**. The directive's
+phrase "five-class" counts the identity; this package says
+"rank-5 association scheme (4-class in Bannai–Ito convention)" except in the paper title, where the convention is
+stated in the abstract.
 
 ## Spectral conventions
 

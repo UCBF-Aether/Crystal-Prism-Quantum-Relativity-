@@ -11,7 +11,9 @@ re-derivation; no bar changed, no assert constant corrected during
 the build.
 
 Headline: 135 D8 x 1,120 E6 = 151,200 pairs; intersections only
-D5 (40 roots, 30,240 pairs) or A5+A1 (32 roots, components 30+2,
+D5 (40 roots, 30,240 pairs) or A5+A1' (32 roots, components 30+2;
+40,320 of the 161,280 A5+A1 subsystems of E8, the other class
+A5+A1'' having 120,960),
 120,960 pairs), typed by component classification of all 47,880
 distinct intersection sets plus representative rank/closure/
 pair-dot census. Degrees 224/896 per D8, 27/108 per E6. Distinct
@@ -27,8 +29,10 @@ Verification: certificate 20,678 bytes, sha256
 f6cb8c7ce583536fdeee1d1d570a9f5f5e3356d56611e8825cfea55637744538,
 regeneration byte-identical (cmp-verified). Independent verifier
 shares no code with the generator — roots by bounded lattice
-enumeration, D8 completeness by orbit under all 240 root
-reflections, E6 completeness by enumerating every A2 subsystem,
+enumeration, D8 family rebuilt by orbit under all 240 root
+reflections (completeness rests on the chain-counting identity;
+the orbit computation proves transitivity), E6 family by
+enumerating every A2 subsystem,
 adjacency-bitmask components, Fraction ranks, pair orbits by BFS
 under a backtracking-found simple system — 35/35 PASS in ~5 s,
 never reads the manifest. Adversarial 26/26: positive control
@@ -39,7 +43,8 @@ identity), E6 completeness (Paper 11 / Crew 6023), within-family
 eigenmatrices (Crew 6064 D8 scheme; E6 association scheme
 package). Everything else is recomputed here from the roots.
 
-This is the third and final bridge of the E8 Structural Atlas
-three-family programme: Mission 001 A8xD8 (rank 85), Mission 002
+This is the third bridge of the E8 Structural Atlas three-family
+(A8, D8, E6) programme — the E7xA1 and A4xA4 families lie
+outside it: Mission 001 A8xD8 (rank 85), Mission 002
 A8xE6 (rank 785), Mission 003 D8xE6 (rank 85). Triple
 intersections A8∩D8∩E6 are the natural Phase 3 target.

@@ -36,5 +36,4 @@ in manifest.sha256). The verifier never reads the manifest.
 - `generator.log`, `verifier.log`, `adversarial.log` — run logs.
 
 Classical A8 branching (248 = 80 + 84 + 84bar) is prior art,
-credited in THEOREM.md; novelty of the assembled census package is
-conditional. No physical claim is made.
+credited in THEOREM.md. Candidate-new only as an assembled, machine-verified census package and in the complement-recovery formulation; the count 960 and orbital scheme are known in substance. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.

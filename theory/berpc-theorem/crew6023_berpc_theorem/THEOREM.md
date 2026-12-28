@@ -21,7 +21,9 @@ Phi(E8): 240 roots in R^8, stored scaled x2 as integers (112 roots
 Scaled Gram G(a,b)=4(a.b); G(a,a)=8. Canonical root order:
 lexicographic sort of scaled roots (certificate indices refer to it).
 
-Projection pi(x) = (x1+phi x5, x2+phi x6, x3+phi x7)/sqrt(2+phi),
+Coordinate-pair golden-ratio projection pi (octahedral symmetry),
+distinct from the classical E8 to H4 icosahedral projection of
+Elser-Sloane and Moody-Patera: pi(x) = (x1+phi x5, x2+phi x6, x3+phi x7)/sqrt(2+phi),
 x unscaled, phi=(1+sqrt5)/2 (dropped pair (x_{k+4},x8) is a stated
 convention of the construction). The 240 roots project onto 137
 positions (136 nonzero + origin fiber); squared radii take 12 exact
@@ -72,8 +74,10 @@ D5 root subsystems of E8 via an imported classification lemma.)
 
 Imported lemma [KNOWN]: the D5 reflection subgroups of W(E8) form a
 single conjugacy class of size 7,560, with 30,240 A2D5 flags
-(Douglass-Pfeiffer-Rohrle, reflection-subgroup classification,
-Table 5; arXiv:1101.5893). A D5 root set is recoverable from its 20
+(Douglass-Pfeiffer-Roehrle, *On reflection subgroups of finite
+Coxeter groups*, Communications in Algebra 41 (2013), no. 7,
+2574-2592, DOI 10.1080/00927872.2012.661005; arXiv:1101.5893;
+Table 5). A D5 root set is recoverable from its 20
 reflections, so the 7,560 distinct verified D5 subsystems of the
 theorem are all D5 root subsystems of E8, and statements 2-5 hold
 over all D5 root subsystems, not only those in an A2-centralizer E6.
@@ -81,9 +85,14 @@ Without this lemma the theorem stands exactly as scoped above; the
 lemma is the only imported step in the corollary. (The counts
 1,120 / 27 / 7,560 / 30,240 are likewise known: A2 count in print,
 27 = |W(E6)|/|W(D5)| = 51840/1920, the 27 lines. Agreement with
-known counts is a check, not a novelty claim. E8 icosahedral
-projection geometry is known since Elser-Sloane 1987 /
-Moody-Patera 1993; see Crew 6021 prior-art audit.)
+known counts is a check, not a novelty claim. The classical
+E8 to H4 icosahedral projection geometry is known since
+Elser-Sloane 1987 / Moody-Patera 1993; the coordinate-pair
+golden-ratio projection pi used here (octahedral symmetry) is
+distinct from it. Maximal-rank and maximal subsystem
+classification is classical (Borel-de Siebenthal; Dynkin;
+Lawther-Liebeck-Seitz; Liebeck-Seitz), as is Weyl-group conjugacy
+theory (Carter); see Crew 6021 prior-art audit and References.)
 
 ## Proof
 
@@ -142,10 +151,31 @@ signature is itself part of the check.
 
 ## Non-claims
 
-137 positions is a count, not a derivation of alpha. The census is
+Mathematics only; no physical claim. 137 positions is a count,
+not a derivation of alpha. The census is
 mathematics, not particle physics and not evidence for any physical
 lattice. Signature equality is a combinatorial equivalence, coarser
 than Weyl conjugacy; no conjugacy claim is made from it. Novelty:
 no precedent for this projection-relative signature census was
 located in the Crew 6021 audit; absence of a located precedent is
 not proof of first.
+
+## References (classical sources credited above)
+
+- A. Borel and J. de Siebenthal, *Les sous-groupes fermés de rang
+  maximum des groupes de Lie clos*, Comment. Math. Helv. 23 (1949),
+  200–221.
+- Dynkin (1952), classification of regular and maximal semisimple
+  subalgebras.
+- R. W. Carter, *Conjugacy classes in the Weyl group*, Compositio
+  Math. 25 (1972), 1–59.
+- J. M. Douglass, G. Pfeiffer and G. Röhrle, *On reflection
+  subgroups of finite Coxeter groups*, Communications in Algebra 41
+  (2013), no. 7, 2574–2592. DOI 10.1080/00927872.2012.661005;
+  arXiv:1101.5893. Table 5.
+- R. Lawther, M. W. Liebeck and G. M. Seitz, *Fixed point spaces in
+  actions of exceptional algebraic groups*, Pacific J. Math. 205(2)
+  (2002).
+- M. W. Liebeck and G. M. Seitz, *The maximal subgroups of positive
+  dimension in exceptional algebraic groups*, Mem. Amer. Math. Soc.
+  169, no. 802 (2004).

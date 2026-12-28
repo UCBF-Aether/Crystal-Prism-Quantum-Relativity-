@@ -16,14 +16,11 @@ Families: 960 A8, 135 D8, 1,120 E6 subsystems of E8; 145,152,000 triples.
    the rank-26 two-point coherent configuration algebra. Gram spectra
    exact via eigenmatrices. Ranks: AD all 85, DE all 85, AE 785 for
    nine types and 85 for A3+A1 (its 700-constituent eigenvalue is 0).
-   The shared 1+84 component persists at third order in every
-   flattening; the extra 700 appears only in AE and vanishes for A3+A1.
-5. Structure: smallest exact object capturing the triple layer is the
-   22-class Schurian ternary orbital partition of A8xD8xE6. It is not a
-   two-point association scheme extension: no operator on pairs sees
-   the split, because every flattening is already in the rank-26 algebra.
-   Pairwise signature + triple type (20 classes) is strictly coarser
-   than the orbit partition (22).
+   Isomorphic trivial and 84-dimensional constituents persist at third
+   order in every flattening; the extra 700 appears only in AE and
+   vanishes for A3+A1.
+5. Structure: The 22 W-orbits form the coarsest W-invariant partition of A x D x E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open. Pairwise signature + triple type (20 classes)
+   is strictly coarser than the orbit partition (22).
 Named lemmas: family completeness/eigenmatrices, Mission 004 distinct
 sets, Mission 005 rank-26 configuration. Novelty conditional; no
 physics claim; ledger untouched.

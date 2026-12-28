@@ -6,7 +6,10 @@ verifier. Novelty conditional; no physics claim; ledger untouched.**
 ## Definitions
 E8 roots at norm^2=2 (112 D8 roots ±e_i±e_j; 128 spinor roots
 (±1/2)^8, even minus count), stored x2 as integers.
-P(x)_k=(x_k+phi x_{k+4})/sqrt(2+phi), k=0,1,2; dropped pair (3,7).
+Coordinate-pair golden-ratio projection P (octahedral symmetry),
+distinct from the classical E8 to H4 icosahedral projection of
+Elser-Sloane and Moody-Patera: P(x)_k=(x_k+phi x_{k+4})/sqrt(2+phi),
+k=0,1,2; dropped pair (3,7).
 A position is a distinct P-value; its fiber is the set of roots above it;
 d2(p,q)=|p-q|^2 in Q(phi). Shells are radius^2 level sets, ordered by radius.
 
@@ -32,7 +35,7 @@ d2(p,q)=|p-q|^2 in Q(phi). Shells are radius^2 level sets, ordered by radius.
    12 shells; stabilizers 48/6/8/8/2/4/8/2/2/6/4/8.
 4. **Shell incidence tensor.** For each of the 76 nonzero d2 values
    (77 with diagonal) and shells s,t, the neighbour count A[d2][s][t]
-   per position is constant across s; reciprocity
+   per position is constant across positions in shell s; reciprocity
    N_s A[d2][s][t]=N_t A[d2][t][s]; row sums 136 (+1 diagonal);
    reconstruction 9,316 unweighted / 28,538 multiplicity-weighted pairs.
 5. **Association-scheme verdict: NO.** The 77 d2 relations do not form

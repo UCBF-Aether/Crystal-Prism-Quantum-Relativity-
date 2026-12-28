@@ -14,8 +14,11 @@ cardinality alone.
 1. **Two intersection types.** For every one of the
    135 x 1,120 = 151,200 cross pairs, the intersection D ∩ E is
    either a D5 root system (40 roots, rank 5, one component) for
-   exactly 30,240 pairs, or an A5+A1 root system (32 roots,
-   components 30+2, rank 6) for exactly 120,960 pairs. No other
+   exactly 30,240 pairs, or an A5+A1' root system (32 roots,
+   components 30+2, rank 6; the 40,320-member A5+A1 class,
+   40,320 of the 161,280 A5+A1 subsystems of E8, the other class
+   A5+A1'' having 120,960; Douglass–Pfeiffer–Röhrle 2013,
+   Table 5) for exactly 120,960 pairs. No other
    intersection occurs.
 
 2. **Regular degrees.** Every D8 meets exactly 224 E6 centralizers
@@ -26,7 +29,7 @@ cardinality alone.
 
 3. **Distinct intersections.** The 30,240 D5 intersections take
    exactly 7,560 distinct root sets — the full D5 census of Paper
-   11 — each arising from exactly 4 pairs. The 120,960 A5+A1
+   11 — each arising from exactly 4 pairs. The 120,960 A5+A1'
    intersections take exactly 40,320 distinct root sets, each
    arising from exactly 3 pairs.
 

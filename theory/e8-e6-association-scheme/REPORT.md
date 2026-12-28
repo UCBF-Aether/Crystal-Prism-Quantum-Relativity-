@@ -4,7 +4,9 @@ Grade: **SOLVED as scoped** — exact finite theorem with
 certificate, independent verifier (28/28), adversarial suite
 (31/31 including positive control), all preregistered bars B1–B10
 pass. Ledger untouched (84; parent grades). Novelty conditional
-and explicitly not claimed as priority; no physics claim. Push to
+and explicitly not claimed as priority; no physics claim.
+Terminology: an E6 centralizer = roots orthogonal to an A2 subsystem; the scheme is a rank-5 association scheme (4-class in Bannai–Ito convention).
+Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics. Push to
 GitHub under the standing solve rule at
 `theory/e8-e6-association-scheme/`.
 
@@ -60,16 +62,16 @@ eigenmatrix, orbitals). This package adds, all exact:
    index-1,120 subgroup. Totaro's theorem is splitting degree
    dividing 2880; no index-1120 statement exists there. Correct
    citation for 1,120: Douglass–Pfeiffer–Röhrle (2013) Table 5;
-   folklore status per Chenevier–Taïbi (2026). The original Crew
-   6063 files are left as audit history; this package supersedes
-   the attribution.
+   folklore status per Chenevier–Taïbi (2026). The Crew 6063
+   files were corrected in place on 2026-12-28 (prior-art audit
+   wording corrections); this package supersedes the attribution.
 2. **Prior public statement exists.** TFPT Knowledge Atlas
    (source path dated 2026-10-24) states the five orbitals,
    intersection types/sizes, commutativity, and idempotent ranks
    exactly. It is non-peer-reviewed and its full text was not
    retrieved, but it blocks any "first/new scheme" language.
    None is used.
-3. **Terminology fixed:** rank-5, 4-class (Bannai–Ito convention);
+3. **Terminology fixed:** rank-5 association scheme (4-class in Bannai–Ito convention);
    "E6 centralizer" = root-system orthogonal complement of A2;
    point stabilizer is the normalizer (622,080), not W(E6) or
    W(E6)×W(A2).

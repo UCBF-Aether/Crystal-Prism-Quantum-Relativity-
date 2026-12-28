@@ -19,7 +19,8 @@ deletion:
 E8{1..8} > E7{1..7} > E6{1..6} > E5=D5{1..5} > E4=A4{1,3,4,5}
 > E3=A2xA1{1,3,5} > E2 span{1,5} > E1 span{1} > E0{}.
 
-E1/E2 are the CPQR-convention abelian steps U1 / U1xU1 with zero
+E1/E2 are the CPQR-convention abelian steps E1/E2 (not Seiberg
+E1/E2), U1 / U1xU1 with zero
 algebra roots; their spans contain +-alpha_1 (and +-alpha_5), so
 span-root counts (2, 4) are never conflated with algebra root
 counts (0, 0). S_n = E8 roots in the span of step n's nodes;
@@ -126,16 +127,40 @@ control + 12 corruptions rejected mathematically).
 
 ## Prior art / honest scope
 
-Node-deletion staircase is classical del Pezzo geometry; E7/E6 as
-simple-root subsystems is textbook; 120 A1 / 1,120 A2 (hence E6)
-subsystem counts are published (Shi 1993; reflection-subgroup
-tables); minuscule dimensions 10/16/27/56 behind the entry
-increments are known; E_n low-end naming conventions differ in
-Seiberg's E_n theories (flagged in Crew 6014B, not harmonized).
+The E_n staircase is already mapped in del Pezzo, M-theory, and
+GUT contexts; node deletion is classical. E7/E6 as simple-root
+subsystems is textbook; 120 A1 / 1,120 A2 (hence E6) subsystem
+counts are published (Shi 1993; Douglass-Pfeiffer-Roehrle 2013,
+Table 5). Maximal-rank and maximal subsystem classification is
+classical (Borel-de Siebenthal; Dynkin; Lawther-Liebeck-Seitz;
+Liebeck-Seitz), as is Weyl-group conjugacy theory (Carter).
+Minuscule dimensions 10/16/27/56 behind the entry increments are
+known. E1/E2 here are CPQR-convention abelian steps E1/E2 (not
+Seiberg E1/E2).
 Crew 6014B first computed this overlay census in the CPQR record;
 Crew 6037 brings it to theorem standard and adds the T2 support
 mechanism and the T6 four-position classification. No exact
 matching entry-layer chord table or relative-position table was
 found in the sources searched by Crew 6014B; absence is not proof
-of novelty. No coupling between steps derived, no physical claim,
-ledger untouched by this crew (parent grades).
+of novelty. Mathematics only; no physical claim. No coupling
+between steps derived; ledger untouched by this crew (parent grades).
+
+## References (classical sources credited above)
+
+- A. Borel and J. de Siebenthal, *Les sous-groupes fermés de rang
+  maximum des groupes de Lie clos*, Comment. Math. Helv. 23 (1949),
+  200–221.
+- Dynkin (1952), classification of regular and maximal semisimple
+  subalgebras.
+- R. W. Carter, *Conjugacy classes in the Weyl group*, Compositio
+  Math. 25 (1972), 1–59.
+- J. M. Douglass, G. Pfeiffer and G. Röhrle, *On reflection
+  subgroups of finite Coxeter groups*, Communications in Algebra 41
+  (2013), no. 7, 2574–2592. DOI 10.1080/00927872.2012.661005;
+  arXiv:1101.5893. Table 5.
+- R. Lawther, M. W. Liebeck and G. M. Seitz, *Fixed point spaces in
+  actions of exceptional algebraic groups*, Pacific J. Math. 205(2)
+  (2002).
+- M. W. Liebeck and G. M. Seitz, *The maximal subgroups of positive
+  dimension in exceptional algebraic groups*, Mem. Amer. Math. Soc.
+  169, no. 802 (2004).

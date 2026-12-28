@@ -21,8 +21,11 @@ centralizers of all A2 subsystems), recounts all 1,075,200 pairs,
 component-classifies every distinct intersection set, and checks
 degrees, distinct counts, pair orbits, common-neighbour counts, and
 Gram eigenvalues. The verifier shares no code with the generator:
-roots by bounded lattice enumeration, A8 completeness by orbit under
-all 240 root reflections, E6 completeness by enumerating every A2,
+roots by bounded lattice enumeration, the A8 family rebuilt by orbit
+under all 240 root reflections, the E6 family by enumerating every
+A2 (completeness rests on the chain-counting identity and the
+imported A2-centralizer census; the orbit computation proves
+transitivity),
 components by adjacency-bitmask BFS, ranks by Fraction elimination,
 pair orbits by BFS under a simple system found by backtracking
 search. It never reads the manifest, so adversarial corruptions must

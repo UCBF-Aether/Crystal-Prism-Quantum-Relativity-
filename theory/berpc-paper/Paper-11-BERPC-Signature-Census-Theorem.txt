@@ -36,8 +36,10 @@ independent verifier that shares no code with the generator, uses
 different exact arithmetic, and re-derives the census by different
 enumeration routes. Adversarial corruptions of the certificate are
 rejected for mathematical reasons. The Lie-theoretic counts are
-known mathematics and are credited as such; the E8 icosahedral
-projection geometry is likewise known. Novelty of the
+known mathematics and are credited as such. The projection used
+here is the coordinate-pair golden-ratio projection pi (octahedral
+symmetry), distinct from the classical E8 to H4 icosahedral
+projection of Elser-Sloane and Moody-Patera. Novelty of the
 projection-relative signature census layer is conditional on prior
 art: no precedent was located in our audit, and absence of a
 located precedent is not proof of being first. No physical
@@ -49,13 +51,13 @@ is made by the theorem.
 The E8 root system is one of the most rigid objects in mathematics:
 240 roots in eight dimensions, a Weyl group of order 696,729,600,
 and a web of exceptional subgroups, among them E6 x A2 and the D5
-subsystems that sit inside E6. Separately, the golden ratio phi
-connects E8 to icosahedral symmetry: projecting the 240 roots along
-a suitable golden-ratio direction folds them onto a
-three-dimensional configuration with icosahedral character, a
-construction known since the quasicrystal literature of Elser and
-Sloane and of Moody and Patera. This paper joins those two
-classical ingredients and asks a finite, exact question. If every
+subsystems that sit inside E6. Separately, the classical
+E8 to H4 icosahedral projection of Elser-Sloane and Moody-Patera
+connects E8 to icosahedral symmetry in the quasicrystal literature.
+The projection used here is different: the coordinate-pair
+golden-ratio projection pi (octahedral symmetry), distinct from
+that classical E8 to H4 icosahedral projection. This paper asks a
+finite, exact question about pi. If every
 A2 subsystem, every E6 centralizer, and every D5 subsystem is
 labelled by how its roots occupy the shells of the projection, what
 does the complete census of those labels look like, and does any
@@ -96,7 +98,10 @@ adjacency are all decided in integers. The canonical root order is
 the lexicographic sort of the scaled roots; certificate indices
 refer to this order.
 
-The projection is pi(x) = (x1 + phi x5, x2 + phi x6, x3 + phi x7) /
+The projection is the coordinate-pair golden-ratio projection pi
+(octahedral symmetry), distinct from the classical E8 to H4
+icosahedral projection of Elser-Sloane and Moody-Patera:
+pi(x) = (x1 + phi x5, x2 + phi x6, x3 + phi x7) /
 sqrt(2 + phi), applied to unscaled coordinates x, where
 phi = (1 + sqrt(5)) / 2. The dropped coordinate pair is a stated
 convention of the construction, fixed once and used identically by
@@ -264,12 +269,18 @@ eight are rejected by the verifier for mathematical reasons.
 
 6. PRIOR ART AND NOVELTY
 
-The ingredients are classical and are credited plainly. E8 to
-icosahedral projection geometry and shell structure appear in
+The ingredients are classical and are credited plainly. The
+classical E8 to H4 icosahedral projection geometry and shell
+structure appear in
 Elser and Sloane (1987) on quasicrystal projection, in Moody and
 Patera (1993) on quasicrystals and icosians, in Sadoc and Mosseri
 (1993), and in Dechant (2016, arXiv:1602.05985) on the birth of E8
-from icosahedral spinors. The branching of E8 under E6 x A2,
+from icosahedral spinors. The coordinate-pair golden-ratio
+projection pi used here (octahedral symmetry) is distinct from
+that classical E8 to H4 icosahedral projection. Maximal-rank and
+maximal subsystem classification is classical (Borel-de Siebenthal;
+Dynkin; Lawther-Liebeck-Seitz; Liebeck-Seitz), as is Weyl-group
+conjugacy theory (Carter). The branching of E8 under E6 x A2,
 248 = (78, 1) + (1, 8) + (27, 3) + (27bar, 3bar), with root-weight
 count 240 = 72 + 6 + 81 + 81, is standard representation theory.
 The reflection-subgroup counts, including 1,120 A2 subsystems,
@@ -372,21 +383,43 @@ uniqueness, reproduce the census, and build on it or break it.
 REFERENCES
 
 [1] V. Elser and N. J. A. Sloane, A highly symmetric four-
-dimensional quasicrystal, Journal of Physics A 20 (1987).
+dimensional quasicrystal, Journal of Physics A 20 (1987) 6161.
+DOI 10.1088/0305-4470/20/18/016.
 
 [2] R. V. Moody and J. Patera, Quasicrystals and icosians, Journal
-of Physics A 26 (1993).
+of Physics A 26 (1993) 2829. DOI 10.1088/0305-4470/26/12/022.
 
 [3] J.-F. Sadoc and R. Mosseri, The E8 lattice and quasicrystals,
-Journal of Physics A 26 (1993).
+Journal of Physics A 26 (1993) 1789.
 
 [4] P.-P. Dechant, The birth of E8 out of the spinors of the
-icosahedron, arXiv:1602.05985 (2016).
+icosahedron, Proceedings of the Royal Society A 472 (2016) 2185.
+DOI 10.1098/rspa.2015.0504; arXiv:1602.05985.
 
-[5] J. M. Douglass, G. Pfeiffer and G. Rohrle, On reflection
-subgroups of finite Coxeter groups, arXiv:1101.5893; Table 5 gives
-the D5 class of size 7,560 and 30,240 A2D5 flags in W(E8).
+[5] J. M. Douglass, G. Pfeiffer and G. Roehrle, On reflection
+subgroups of finite Coxeter groups, Communications in Algebra 41
+(2013), no. 7, 2574-2592. DOI 10.1080/00927872.2012.661005;
+arXiv:1101.5893. Table 5 gives the A2 and E6 classes of size 1,120,
+the D5 class of size 7,560, and 30,240 A2D5 flags in W(E8).
 
 [6] C. S. Brent, BERPC-1.0 theorem package and Crew 6023 theorem
 certificate, Crystal Prism Quantum Relativity repository,
 theory/berpc-theorem (2026). Preprint material, not peer reviewed.
+
+[7] A. Borel and J. de Siebenthal, Les sous-groupes fermes de rang
+maximum des groupes de Lie clos, Commentarii Mathematici Helvetici
+23 (1949), 200-221.
+
+[8] Dynkin (1952), classification of regular and maximal semisimple
+subalgebras.
+
+[9] R. W. Carter, Conjugacy classes in the Weyl group, Compositio
+Mathematica 25 (1972), 1-59.
+
+[10] R. Lawther, M. W. Liebeck and G. M. Seitz, Fixed point spaces
+in actions of exceptional algebraic groups, Pacific Journal of
+Mathematics 205(2) (2002).
+
+[11] M. W. Liebeck and G. M. Seitz, The maximal subgroups of
+positive dimension in exceptional algebraic groups, Memoirs of the
+American Mathematical Society 169, no. 802 (2004).

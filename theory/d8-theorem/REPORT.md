@@ -3,7 +3,7 @@
 Grade: SOLVED as scoped (exact finite theorem, certificate +
 independent verifier + adversarial suite). Ledger untouched at 84;
 parent grades. Novelty conditional, classical D8/spinor branching
-credited, no physics claim.
+credited, no physics claim. Candidate-new only as an assembled, machine-verified census package and in the spinor-recovery/triple-census formulations; the count 135, the scheme and SRG(135,64,28,32) are known. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.
 
 Chosen target: the maximal D8 subsystem, the strongest E8 subsystem
 census not yet done in this programme (A2/E6, D5, A4, D4, A2xA2,

@@ -3,6 +3,7 @@
 Grade: **SOLVED as scoped** (exact finite theorem, 8/8 preregistered
 bars pass, novelty conditional, classical A8 branching credited, no
 physics claim, ledger untouched at 84 for the parent to grade).
+Candidate-new only as an assembled, machine-verified census package and in the complement-recovery formulation; the count 960 and orbital scheme are known in substance. Explicit finite tables, not located in the literature searched on 2026-12-28; novelty conditional. Subsystem counts and branching rules are classical (Douglass–Pfeiffer–Röhrle 2013, Table 5) and are credited, not claimed. No physics claim is proved by this mathematics.
 Preregistration sha256
 `3217dafc6e1e02e71e7b94f7f2432272a95a22b1bb9f6b12413bdab61d757046`,
 with exploratory scratch disclosed in PREREG.md.

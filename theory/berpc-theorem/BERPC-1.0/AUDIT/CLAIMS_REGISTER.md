@@ -22,7 +22,7 @@ No physical (Crystal Prism) claim is registered here — mathematics only.
 | C8 | Inside one fixed E6 centralizer, 27 D5 root subsystems; position distribution {17:6, 19:1, 27:16, 34:4}; 8 signatures with counts [1,2,2,3,3,4,6,6] | Seed D5 from exact backtrack on Dynkin adjacency, then BFS under E6 root reflections; asserted in verifier | CERTIFIED conditional on completeness argument L2 |
 | C9 | Unique 19-position D5, occupancy (4,0,0,0,0,0,24,0,0,0,12,0), signature count 1 | Same computation as C8 | CERTIFIED within C8's scope; uniqueness scope gap L2 |
 | C10 | Shell stabilizer order = 192 | Exact backtrack over images of a fixed 8-root basis (same shell + same Gram), full 240-root leaf check with exact rational coordinates; two recursion orders agree | CERTIFIED; group definition must be stated (L5) |
-| C11 | Novelty / priority of the census | No prior-art search artefact in the audited package. E8→icosahedral/quasicrystal geometry is established literature (Moody–Patera; Dechant) | NOT ESTABLISHED — do not claim |
+| C11 | Novelty / priority of the census | No prior-art search artefact in the audited package. Classical E8→H4 icosahedral/quasicrystal geometry is established literature (Moody–Patera; Dechant); π here is the distinct coordinate-pair golden-ratio projection (octahedral symmetry) | NOT ESTABLISHED — do not claim |
 | C12 | Any physical interpretation (particles, lattice, constants) | None in the exact package | OUT OF SCOPE for BERPC-1.0 mathematics |
 
 ## Five-gate verdicts
@@ -73,6 +73,8 @@ No physical (Crystal Prism) claim is registered here — mathematics only.
   the generator's strategy.
 - **G5:** Ship negative controls: corrupted certificate/count/signature
   inputs that the verifier must reject, with expected failure output.
-- **G6:** Prior-art statement crediting E8/icosahedral literature and
+- **G6:** Prior-art statement crediting classical E8→H4 icosahedral
+  literature, distinguishing π as the coordinate-pair golden-ratio
+  projection (octahedral symmetry), and
   scoping any novelty claim to the exact census as defined; no
   "first/never" wording without a documented search.

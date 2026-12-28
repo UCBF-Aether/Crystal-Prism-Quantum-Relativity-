@@ -55,10 +55,10 @@ D8 (112,56,48): (3584,1232,896);
 E6 (72,40,24,20,12): (432,208,96,124,180).
 Using the imported within-family eigenmatrices, each cycle operator has
 eigenvalues 145,152 (multiplicity 1), 4,032 (multiplicity 84), and 0
-otherwise; rank 85 and nullities 875 / 50 / 1,035 respectively. The
-three families share exactly the 1+84-dimensional invariant subspace
-through the full cycle; pairwise shared dims are 85 (A8-D8), 785 (A8-E6),
-85 (D8-E6) by the named Mission 001-003 lemmas.
+otherwise; rank 85 and nullities 875 / 50 / 1,035 respectively. Each family permutation module contains a common irreducible constituent of dimension 84 (label to be supplied) plus the trivial constituent; commonality is proved by the nonzero equivariant bridge operators, not by dimension lists.
+The isomorphic trivial and 84-dimensional constituents persist through the
+full cycle (rank 85); pairwise bridge ranks are 85 (A8-D8), 785 (A8-E6),
+85 (D8-E6) by the named Mission 001-003 lemmas. Bridge ranks are at most 85/85/785 once constituents are identified by label; the computed operators attain the bounds.
 
 Scope: classical subsystem theory credited; novelty of the explicit
 tables conditional (absence from searched sources is not proof of
