@@ -1,0 +1,11 @@
+Mission 014 asked for the general theorem, and the answer has a boundary drawn in exact ink.
+
+Full color energy separated every non-pooled domain we tested: 133 configurations, 3,108 orbit representatives, across A7, A8, D6, D7, D8, E6, and E7, including the omitted families. Zero collisions.
+
+But pooled outer-automorphism classes collide exactly two-to-one in D6 and D8. That is not a defect in the key. It is a theorem: energy is automorphism-invariant, so it cannot separate Weyl orbits an outer automorphism fuses. A parity label is necessary.
+
+We proved conditional reconstruction: individualize one root to break antipode symmetry, and discrete signed WL refinement with equal histograms rebuilds the configuration up to automorphism. We also proved sharpness: scalar energy alone cannot imply WL equality in general.
+
+So the general energy-separation statement remains a labelled conjecture, now with its exact obstruction and a much larger tested domain. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission014-general-theorem

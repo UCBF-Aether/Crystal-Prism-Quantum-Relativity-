@@ -1,0 +1,174 @@
+E6: roots=72 |W|=51840 families: D5=27, D5_pool=27, A5+A1=36, A5+A1_pool=36, A2+A2+A2=40, A5=36
+E7: roots=126 |W|=2903040 families: E6=28, D6+A1=63, A7=36, A5+A2=336, A3+A3+A1=630
+D8: roots=112 |W|=5160960 families: D7=8, A7_a=64, A7_b=64, A7_pool=128, D4+D4=35, D6+2A1=28, D5+A3=56
+A7: roots=56 |W|=40320 families: A6=8, A5+A1=28, A4+A2=56, A3+A3=35
+A8: roots=72 |W|=362880 families: A7=9, A6+A1=36, A5+A2=84, A4+A3=126
+D6: roots=60 |W|=23040 families: D5=6, A5_a=16, A5_b=16, A5_pool=32, D4+2A1=15, A3+A3=10, D4+A1=30
+D7: roots=84 |W|=322560 families: D6=7, A6=64, D5+2A1=21, D4+A3=35, D5+A1=42
+configs to run: 133, skipped over cap: 7
+  SKIPPED E7 ['E6', 'D6+A1', 'A5+A2', 'D6+A1'] 37340352
+  SKIPPED E7 ['E6', 'D6+A1', 'A5+A2', 'A5+A2'] 199148544
+  SKIPPED E7 ['E6', 'A7', 'A5+A2', 'A5+A2'] 113799168
+  SKIPPED E7 ['D6+A1', 'A7', 'A5+A2', 'D6+A1'] 48009024
+  SKIPPED E7 ['D6+A1', 'A7', 'A5+A2', 'A7'] 27433728
+  SKIPPED E7 ['D6+A1', 'A7', 'A5+A2', 'A5+A2'] 256048128
+  SKIPPED E7 ['E6', 'D6+A1', 'A7', 'A3+A3+A1'] 40007520
+[   0.8s] E6 D5|A5+A1|A2+A2+A2 states=38880 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[9,19] outer_diff=0
+[   1.1s] E6 D5|A5+A1|A2+A2+A2|D5 states=1049760 orbits=61 full_distinct=61 full_coll_classes=0 wl_pairdisc=4/61 wl_classes=[9,36] outer_diff=0
+[   1.5s] E6 D5|A5+A1|A2+A2+A2|A5+A1 states=1399680 orbits=77 full_distinct=77 full_coll_classes=0 wl_pairdisc=6/77 wl_classes=[9,36] outer_diff=0
+[   1.9s] E6 D5|A5+A1|A2+A2+A2|A2+A2+A2 states=1555200 orbits=66 full_distinct=66 full_coll_classes=0 wl_pairdisc=11/66 wl_classes=[9,36] outer_diff=0
+[   1.9s] E6 D5_pool|A5+A1_pool|A2+A2+A2 states=38880 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[9,19] outer_diff=0
+[   2.1s] E6 D5_pool|A5+A1_pool|A2+A2+A2|D5_pool states=1049760 orbits=61 full_distinct=61 full_coll_classes=0 wl_pairdisc=4/61 wl_classes=[9,36] outer_diff=0
+[   2.5s] E6 D5_pool|A5+A1_pool|A2+A2+A2|A5+A1_pool states=1399680 orbits=77 full_distinct=77 full_coll_classes=0 wl_pairdisc=6/77 wl_classes=[9,36] outer_diff=0
+[   2.8s] E6 D5_pool|A5+A1_pool|A2+A2+A2|A2+A2+A2 states=1555200 orbits=66 full_distinct=66 full_coll_classes=0 wl_pairdisc=11/66 wl_classes=[9,36] outer_diff=0
+[   2.8s] E6 D5|A5+A1|A5 states=34992 orbits=11 full_distinct=11 full_coll_classes=0 wl_pairdisc=0/11 wl_classes=[5,14] outer_diff=0
+[   2.8s] E6 D5|A2+A2+A2|A5 states=38880 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[9,19] outer_diff=0
+[   2.9s] E6 A5+A1|A2+A2+A2|A5 states=51840 orbits=11 full_distinct=11 full_coll_classes=0 wl_pairdisc=0/11 wl_classes=[5,17] outer_diff=0
+[   3.2s] E6 D5|A5+A1|A2+A2+A2|A5 states=1399680 orbits=77 full_distinct=77 full_coll_classes=0 wl_pairdisc=6/77 wl_classes=[9,36] outer_diff=0
+[   3.2s] E7 E6|D6+A1|A7 states=63504 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[5,11]
+[   3.4s] E7 E6|D6+A1|A5+A2 states=592704 orbits=13 full_distinct=13 full_coll_classes=0 wl_pairdisc=0/13 wl_classes=[8,23]
+[   3.5s] E7 E6|A7|A5+A2 states=338688 orbits=7 full_distinct=7 full_coll_classes=0 wl_pairdisc=0/7 wl_classes=[8,23]
+[   3.7s] E7 D6+A1|A7|A5+A2 states=762048 orbits=13 full_distinct=13 full_coll_classes=0 wl_pairdisc=0/13 wl_classes=[8,23]
+[   4.2s] E7 E6|D6+A1|A7|E6 states=1778112 orbits=27 full_distinct=27 full_coll_classes=0 wl_pairdisc=0/27 wl_classes=[5,23]
+[   5.5s] E7 E6|D6+A1|A7|D6+A1 states=4000752 orbits=49 full_distinct=49 full_coll_classes=0 wl_pairdisc=0/49 wl_classes=[5,23]
+[   6.2s] E7 E6|D6+A1|A7|A7 states=2286144 orbits=27 full_distinct=27 full_coll_classes=0 wl_pairdisc=0/27 wl_classes=[5,23]
+[  13.4s] E7 E6|D6+A1|A7|A5+A2 states=21337344 orbits=98 full_distinct=98 full_coll_classes=0 wl_pairdisc=0/98 wl_classes=[8,47]
+[  19.3s] E7 E6|D6+A1|A5+A2|E6 states=16595712 orbits=102 full_distinct=102 full_coll_classes=0 wl_pairdisc=0/102 wl_classes=[8,47]
+[  26.7s] E7 E6|D6+A1|A5+A2|A7 states=21337344 orbits=98 full_distinct=98 full_coll_classes=0 wl_pairdisc=0/98 wl_classes=[8,47]
+[  30.0s] E7 E6|A7|A5+A2|E6 states=9483264 orbits=52 full_distinct=52 full_coll_classes=0 wl_pairdisc=0/52 wl_classes=[8,47]
+[  37.0s] E7 E6|A7|A5+A2|D6+A1 states=21337344 orbits=98 full_distinct=98 full_coll_classes=0 wl_pairdisc=0/98 wl_classes=[8,47]
+[  41.2s] E7 E6|A7|A5+A2|A7 states=12192768 orbits=53 full_distinct=53 full_coll_classes=0 wl_pairdisc=0/53 wl_classes=[8,47]
+[  49.6s] E7 D6+A1|A7|A5+A2|E6 states=21337344 orbits=98 full_distinct=98 full_coll_classes=0 wl_pairdisc=0/98 wl_classes=[8,47]
+[  49.8s] E7 E6|D6+A1|A3+A3+A1 states=1111320 orbits=16 full_distinct=16 full_coll_classes=0 wl_pairdisc=0/16 wl_classes=[8,23]
+[  50.0s] E7 E6|A7|A3+A3+A1 states=635040 orbits=9 full_distinct=9 full_coll_classes=0 wl_pairdisc=0/9 wl_classes=[8,23]
+[  50.3s] E7 D6+A1|A7|A3+A3+A1 states=1428840 orbits=21 full_distinct=21 full_coll_classes=0 wl_pairdisc=0/21 wl_classes=[5,23]
+[  50.3s] D8 D7|A7_a|A7_b states=32768 orbits=4 full_distinct=4 full_coll_classes=0 wl_pairdisc=0/4 wl_classes=[4,10]
+[  50.3s] D8 D7|A7_a|D4+D4 states=17920 orbits=1 full_distinct=1 full_coll_classes=0 wl_pairdisc=0/1 wl_classes=[10,10]
+[  50.3s] D8 D7|A7_a|D6+2A1 states=14336 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[8,10]
+[  50.4s] D8 D7|A7_a|D5+A3 states=28672 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,10]
+[  50.4s] D8 D7|A7_b|D4+D4 states=17920 orbits=1 full_distinct=1 full_coll_classes=0 wl_pairdisc=0/1 wl_classes=[10,10]
+[  50.4s] D8 D7|A7_b|D6+2A1 states=14336 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[8,10]
+[  50.4s] D8 D7|A7_b|D5+A3 states=28672 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,10]
+[  50.4s] D8 D7|D4+D4|D6+2A1 states=7840 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[8,12] outer_diff=0
+[  50.4s] D8 D7|D4+D4|D5+A3 states=15680 orbits=7 full_distinct=7 full_coll_classes=0 wl_pairdisc=0/7 wl_classes=[5,13] outer_diff=0
+[  50.4s] D8 D7|D6+2A1|D5+A3 states=12544 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[5,12] outer_diff=0
+[  50.4s] D8 A7_a|A7_b|D4+D4 states=143360 orbits=3 full_distinct=3 full_coll_classes=0 wl_pairdisc=0/3 wl_classes=[10,18]
+[  50.4s] D8 A7_a|A7_b|D6+2A1 states=114688 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[8,16]
+[  50.5s] D8 A7_a|A7_b|D5+A3 states=229376 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[6,18]
+[  50.5s] D8 A7_a|D4+D4|D6+2A1 states=62720 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,12]
+[  50.5s] D8 A7_a|D4+D4|D5+A3 states=125440 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,18]
+[  50.5s] D8 A7_a|D6+2A1|D5+A3 states=100352 orbits=3 full_distinct=3 full_coll_classes=0 wl_pairdisc=0/3 wl_classes=[10,16]
+[  50.6s] D8 A7_b|D4+D4|D6+2A1 states=62720 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,12]
+[  50.6s] D8 A7_b|D4+D4|D5+A3 states=125440 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,18]
+[  50.6s] D8 A7_b|D6+2A1|D5+A3 states=100352 orbits=3 full_distinct=3 full_coll_classes=0 wl_pairdisc=0/3 wl_classes=[10,16]
+[  50.6s] D8 D4+D4|D6+2A1|D5+A3 states=54880 orbits=14 full_distinct=14 full_coll_classes=0 wl_pairdisc=0/14 wl_classes=[8,17] outer_diff=0
+[  50.8s] D8 D7|A7_a|A7_b|D4+D4 states=1146880 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[10,26]
+[  50.9s] D8 D7|A7_a|A7_b|D6+2A1 states=917504 orbits=16 full_distinct=16 full_coll_classes=0 wl_pairdisc=0/16 wl_classes=[8,24]
+[  51.1s] D8 D7|A7_a|A7_b|D5+A3 states=1835008 orbits=19 full_distinct=19 full_coll_classes=0 wl_pairdisc=0/19 wl_classes=[10,26]
+[  51.2s] D8 D7|A7_a|D4+D4|D6+2A1 states=501760 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[16,24]
+[  51.3s] D8 D7|A7_a|D4+D4|D5+A3 states=1003520 orbits=7 full_distinct=7 full_coll_classes=0 wl_pairdisc=0/7 wl_classes=[10,26]
+[  51.4s] D8 D7|A7_a|D6+2A1|D5+A3 states=802816 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[10,24]
+[  51.5s] D8 D7|A7_b|D4+D4|D6+2A1 states=501760 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[16,24]
+[  51.6s] D8 D7|A7_b|D4+D4|D5+A3 states=1003520 orbits=7 full_distinct=7 full_coll_classes=0 wl_pairdisc=0/7 wl_classes=[10,26]
+[  51.7s] D8 D7|A7_b|D6+2A1|D5+A3 states=802816 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[10,24]
+[  51.8s] D8 D7|D4+D4|D6+2A1|D5+A3 states=439040 orbits=67 full_distinct=67 full_coll_classes=0 wl_pairdisc=0/67 wl_classes=[8,22] outer_diff=0
+[  52.7s] D8 A7_a|A7_b|D4+D4|D6+2A1 states=4014080 orbits=19 full_distinct=19 full_coll_classes=0 wl_pairdisc=0/19 wl_classes=[16,34]
+[  54.3s] D8 A7_a|A7_b|D4+D4|D5+A3 states=8028160 orbits=28 full_distinct=28 full_coll_classes=0 wl_pairdisc=0/28 wl_classes=[10,44]
+[  55.6s] D8 A7_a|A7_b|D6+2A1|D5+A3 states=6422528 orbits=36 full_distinct=36 full_coll_classes=0 wl_pairdisc=0/36 wl_classes=[10,34]
+[  56.4s] D8 A7_a|D4+D4|D6+2A1|D5+A3 states=3512320 orbits=14 full_distinct=14 full_coll_classes=0 wl_pairdisc=0/14 wl_classes=[16,34]
+[  57.3s] D8 A7_b|D4+D4|D6+2A1|D5+A3 states=3512320 orbits=14 full_distinct=14 full_coll_classes=0 wl_pairdisc=0/14 wl_classes=[16,34]
+[  57.3s] D8 D7|A7_a|D4+D4|D7 states=143360 orbits=3 full_distinct=3 full_coll_classes=0 wl_pairdisc=0/3 wl_classes=[10,16]
+[  57.5s] D8 D7|A7_a|D4+D4|A7_a states=1146880 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[10,26]
+[  57.6s] D8 D7|A7_a|D4+D4|A7_b states=1146880 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[10,26]
+[  57.7s] D8 D7|A7_a|D4+D4|D4+D4 states=627200 orbits=4 full_distinct=4 full_coll_classes=0 wl_pairdisc=0/4 wl_classes=[10,26]
+[  57.7s] D8 D7|A7_pool|D4+D4 states=35840 orbits=2 full_distinct=1 full_coll_classes=1 wl_pairdisc=0/2 wl_classes=[10,10] outer_diff=2
+[  57.7s] D8 D7|A7_pool|D4+D4|D7 states=286720 orbits=6 full_distinct=3 full_coll_classes=3 wl_pairdisc=0/6 wl_classes=[10,16] outer_diff=6
+[  58.4s] D8 D7|A7_pool|D4+D4|A7_pool states=4587520 orbits=40 full_distinct=20 full_coll_classes=20 wl_pairdisc=0/40 wl_classes=[10,26] outer_diff=40
+[  58.6s] D8 D7|A7_pool|D4+D4|D4+D4 states=1254400 orbits=8 full_distinct=4 full_coll_classes=4 wl_pairdisc=0/8 wl_classes=[10,26] outer_diff=8
+[  58.8s] D8 D7|A7_pool|D4+D4|D6+2A1 states=1003520 orbits=10 full_distinct=5 full_coll_classes=5 wl_pairdisc=0/10 wl_classes=[16,24] outer_diff=10
+[  59.0s] D8 D7|A7_pool|D4+D4|D5+A3 states=2007040 orbits=14 full_distinct=7 full_coll_classes=7 wl_pairdisc=0/14 wl_classes=[10,26] outer_diff=14
+[  59.0s] A7 A6|A5+A1|A4+A2 states=12544 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[5,12] outer_diff=0
+[  59.0s] A7 A6|A5+A1|A3+A3 states=7840 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[8,12] outer_diff=0
+[  59.0s] A7 A6|A4+A2|A3+A3 states=15680 orbits=7 full_distinct=7 full_coll_classes=0 wl_pairdisc=0/7 wl_classes=[5,13] outer_diff=0
+[  59.0s] A7 A5+A1|A4+A2|A3+A3 states=54880 orbits=14 full_distinct=14 full_coll_classes=0 wl_pairdisc=0/14 wl_classes=[8,17] outer_diff=0
+[  59.1s] A7 A6|A5+A1|A4+A2|A3+A3 states=439040 orbits=67 full_distinct=67 full_coll_classes=0 wl_pairdisc=0/67 wl_classes=[8,22] outer_diff=0
+[  59.2s] A7 A6|A5+A1|A4+A2|A6 states=100352 orbits=41 full_distinct=41 full_coll_classes=0 wl_pairdisc=0/41 wl_classes=[5,17] outer_diff=0
+[  59.2s] A7 A6|A5+A1|A4+A2|A5+A1 states=351232 orbits=85 full_distinct=85 full_coll_classes=0 wl_pairdisc=0/85 wl_classes=[5,22] outer_diff=0
+[  59.4s] A7 A6|A5+A1|A4+A2|A4+A2 states=702464 orbits=121 full_distinct=121 full_coll_classes=0 wl_pairdisc=0/121 wl_classes=[5,22] outer_diff=0
+[  59.4s] A8 A7|A6+A1|A5+A2 states=27216 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[5,12] outer_diff=0
+[  59.4s] A8 A7|A6+A1|A4+A3 states=40824 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[8,12] outer_diff=0
+[  59.4s] A8 A7|A5+A2|A4+A3 states=95256 orbits=14 full_distinct=14 full_coll_classes=0 wl_pairdisc=0/14 wl_classes=[5,13] outer_diff=0
+[  59.5s] A8 A6+A1|A5+A2|A4+A3 states=381024 orbits=29 full_distinct=29 full_coll_classes=0 wl_pairdisc=0/29 wl_classes=[6,18] outer_diff=0
+[  60.1s] A8 A7|A6+A1|A5+A2|A4+A3 states=3429216 orbits=140 full_distinct=140 full_coll_classes=0 wl_pairdisc=0/140 wl_classes=[8,23] outer_diff=0
+[  60.2s] A8 A7|A6+A1|A5+A2|A7 states=244944 orbits=41 full_distinct=41 full_coll_classes=0 wl_pairdisc=0/41 wl_classes=[5,17] outer_diff=0
+[  60.3s] A8 A7|A6+A1|A5+A2|A6+A1 states=979776 orbits=85 full_distinct=85 full_coll_classes=0 wl_pairdisc=0/85 wl_classes=[5,22] outer_diff=0
+[  60.7s] A8 A7|A6+A1|A5+A2|A5+A2 states=2286144 orbits=122 full_distinct=122 full_coll_classes=0 wl_pairdisc=0/122 wl_classes=[5,23] outer_diff=0
+[  60.7s] D6 D5|A5_a|D4+2A1 states=1440 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[8,10]
+[  60.7s] D6 D5|A5_a|A3+A3 states=960 orbits=1 full_distinct=1 full_coll_classes=0 wl_pairdisc=0/1 wl_classes=[10,10]
+[  60.7s] D6 D5|A5_a|D4+A1 states=2880 orbits=4 full_distinct=4 full_coll_classes=0 wl_pairdisc=0/4 wl_classes=[8,10]
+[  60.7s] D6 D5|D4+2A1|A3+A3 states=900 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[5,11] outer_diff=0
+[  60.7s] D6 D5|D4+2A1|D4+A1 states=2700 orbits=9 full_distinct=9 full_coll_classes=0 wl_pairdisc=0/9 wl_classes=[5,12] outer_diff=0
+[  60.7s] D6 D5|A3+A3|D4+A1 states=1800 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[6,12] outer_diff=0
+[  60.7s] D6 A5_a|D4+2A1|A3+A3 states=2400 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,10]
+[  60.7s] D6 A5_a|D4+2A1|D4+A1 states=7200 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[6,14]
+[  60.7s] D6 A5_a|A3+A3|D4+A1 states=4800 orbits=4 full_distinct=4 full_coll_classes=0 wl_pairdisc=0/4 wl_classes=[10,10]
+[  60.7s] D6 D4+2A1|A3+A3|D4+A1 states=4500 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[6,12] outer_diff=0
+[  60.7s] D6 D5|A5_a|D4+2A1|A3+A3 states=14400 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[10,22]
+[  60.7s] D6 D5|A5_a|D4+2A1|D4+A1 states=43200 orbits=18 full_distinct=18 full_coll_classes=0 wl_pairdisc=0/18 wl_classes=[8,22]
+[  60.8s] D6 D5|A5_a|A3+A3|D4+A1 states=28800 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[10,22]
+[  60.8s] D6 D5|D4+2A1|A3+A3|D4+A1 states=27000 orbits=39 full_distinct=39 full_coll_classes=0 wl_pairdisc=0/39 wl_classes=[6,16] outer_diff=0
+[  60.8s] D6 A5_a|D4+2A1|A3+A3|D4+A1 states=72000 orbits=20 full_distinct=20 full_coll_classes=0 wl_pairdisc=0/20 wl_classes=[10,22]
+[  60.8s] D6 D5|A5_a|D4+2A1|D5 states=8640 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[8,16]
+[  60.8s] D6 D5|A5_a|D4+2A1|A5_a states=23040 orbits=11 full_distinct=11 full_coll_classes=0 wl_pairdisc=0/11 wl_classes=[8,22]
+[  60.8s] D6 D5|A5_a|D4+2A1|D4+2A1 states=21600 orbits=9 full_distinct=9 full_coll_classes=0 wl_pairdisc=0/9 wl_classes=[8,22]
+[  60.8s] D6 D5|A5_b|D4+2A1 states=1440 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[8,10]
+[  60.8s] D6 D5|A5_b|D4+2A1|A3+A3 states=14400 orbits=5 full_distinct=5 full_coll_classes=0 wl_pairdisc=0/5 wl_classes=[10,22]
+[  60.8s] D6 D5|A5_pool|D4+2A1 states=2880 orbits=4 full_distinct=2 full_coll_classes=2 wl_pairdisc=0/4 wl_classes=[8,10] outer_diff=4
+[  60.8s] D6 D5|A5_pool|D4+2A1|D5 states=17280 orbits=12 full_distinct=6 full_coll_classes=6 wl_pairdisc=0/12 wl_classes=[8,16] outer_diff=12
+[  60.9s] D6 D5|A5_pool|D4+2A1|A5_pool states=92160 orbits=44 full_distinct=22 full_coll_classes=22 wl_pairdisc=0/44 wl_classes=[8,22] outer_diff=44
+[  60.9s] D6 D5|A5_pool|D4+2A1|D4+2A1 states=43200 orbits=18 full_distinct=9 full_coll_classes=9 wl_pairdisc=0/18 wl_classes=[8,22] outer_diff=18
+[  60.9s] D6 D5|A5_pool|D4+2A1|A3+A3 states=28800 orbits=10 full_distinct=5 full_coll_classes=5 wl_pairdisc=0/10 wl_classes=[10,22] outer_diff=10
+[  60.9s] D7 D6|A6|D5+2A1 states=9408 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[8,10] outer_diff=0
+[  60.9s] D7 D6|A6|D4+A3 states=15680 orbits=2 full_distinct=2 full_coll_classes=0 wl_pairdisc=0/2 wl_classes=[10,10] outer_diff=0
+[  60.9s] D7 D6|A6|D5+A1 states=18816 orbits=4 full_distinct=4 full_coll_classes=0 wl_pairdisc=0/4 wl_classes=[8,10] outer_diff=0
+[  60.9s] D7 D6|D5+2A1|D4+A3 states=5145 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[5,12] outer_diff=0
+[  60.9s] D7 D6|D5+2A1|D5+A1 states=6174 orbits=9 full_distinct=9 full_coll_classes=0 wl_pairdisc=0/9 wl_classes=[5,12] outer_diff=0
+[  60.9s] D7 D6|D4+A3|D5+A1 states=10290 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[6,13] outer_diff=0
+[  60.9s] D7 A6|D5+2A1|D4+A3 states=47040 orbits=3 full_distinct=3 full_coll_classes=0 wl_pairdisc=0/3 wl_classes=[10,16] outer_diff=0
+[  60.9s] D7 A6|D5+2A1|D5+A1 states=56448 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[6,14] outer_diff=0
+[  61.0s] D7 A6|D4+A3|D5+A1 states=94080 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[10,16] outer_diff=0
+[  61.0s] D7 D5+2A1|D4+A3|D5+A1 states=30870 orbits=19 full_distinct=19 full_coll_classes=0 wl_pairdisc=0/19 wl_classes=[6,17] outer_diff=0
+[  61.1s] D7 D6|A6|D5+2A1|D4+A3 states=329280 orbits=10 full_distinct=10 full_coll_classes=0 wl_pairdisc=0/10 wl_classes=[10,24] outer_diff=0
+[  61.3s] D7 D6|A6|D5+2A1|D5+A1 states=395136 orbits=18 full_distinct=18 full_coll_classes=0 wl_pairdisc=0/18 wl_classes=[8,22] outer_diff=0
+[  61.5s] D7 D6|A6|D4+A3|D5+A1 states=658560 orbits=20 full_distinct=20 full_coll_classes=0 wl_pairdisc=0/20 wl_classes=[10,24] outer_diff=0
+[  61.7s] D7 D6|D5+2A1|D4+A3|D5+A1 states=216090 orbits=84 full_distinct=84 full_coll_classes=0 wl_pairdisc=0/84 wl_classes=[6,22] outer_diff=0
+[  62.0s] D7 A6|D5+2A1|D4+A3|D5+A1 states=1975680 orbits=38 full_distinct=38 full_coll_classes=0 wl_pairdisc=0/38 wl_classes=[10,32] outer_diff=0
+[  62.1s] D7 D6|A6|D5+2A1|D6 states=65856 orbits=6 full_distinct=6 full_coll_classes=0 wl_pairdisc=0/6 wl_classes=[8,16] outer_diff=0
+[  62.3s] D7 D6|A6|D5+2A1|A6 states=602112 orbits=27 full_distinct=27 full_coll_classes=0 wl_pairdisc=0/27 wl_classes=[8,24] outer_diff=0
+[  62.4s] D7 D6|A6|D5+2A1|D5+2A1 states=197568 orbits=9 full_distinct=9 full_coll_classes=0 wl_pairdisc=0/9 wl_classes=[8,22] outer_diff=0
+POOLED E6 m013 base, fourth in base: orbits=204 full16_distinct=204 full16_coll=0 outside8_distinct=202 outside8_coll=2
+POOLED E6 pooled-outer base, fourth in base: orbits=204 full16_distinct=204 full16_coll=0 outside8_distinct=202 outside8_coll=2
+POOLED E7 m013 base, fourth in base+A5+A2: orbits=201 full16_distinct=201 full16_coll=0 outside8_distinct=197 outside8_coll=2
+POOLED D8 m013 base, fourth in all six families: orbits=39 full16_distinct=39 full16_coll=0 outside8_distinct=39 outside8_coll=0
+POOLED D8 pooled-A7 base, fourth varies: orbits=78 full16_distinct=39 full16_coll=39 outside8_distinct=39 outside8_coll=39
+POOLED A7 base ['A6', 'A5+A1', 'A4+A2'], fourth varies: orbits=314 full16_distinct=314 full16_coll=0 outside8_distinct=309 outside8_coll=5
+POOLED A8 base ['A7', 'A6+A1', 'A5+A2'], fourth varies: orbits=388 full16_distinct=388 full16_coll=0 outside8_distinct=385 outside8_coll=3
+POOLED D6 base, fourth varies: orbits=49 full16_distinct=49 full16_coll=0 outside8_distinct=49 outside8_coll=0
+POOLED D6 pooled-A5 base, fourth varies: orbits=84 full16_distinct=42 full16_coll=42 outside8_distinct=42 outside8_coll=42
+POOLED D7 base, fourth varies: orbits=70 full16_distinct=70 full16_coll=0 outside8_distinct=70 outside8_coll=0
+SYSTEM-WIDE E6 k=3: orbit-rows=34 distinct=34 coll_classes=0
+SYSTEM-WIDE E6 k=4: orbit-rows=281 distinct=281 coll_classes=0
+SYSTEM-WIDE E7 k=3: orbit-rows=84 distinct=84 coll_classes=0
+SYSTEM-WIDE E7 k=4: orbit-rows=702 distinct=702 coll_classes=0
+SYSTEM-WIDE D8 k=3: orbit-rows=78 distinct=66 coll_classes=12
+SYSTEM-WIDE D8 k=4: orbit-rows=294 distinct=258 coll_classes=36
+SYSTEM-WIDE A7 k=3: orbit-rows=36 distinct=36 coll_classes=0
+SYSTEM-WIDE A7 k=4: orbit-rows=314 distinct=314 coll_classes=0
+SYSTEM-WIDE A8 k=3: orbit-rows=63 distinct=63 coll_classes=0
+SYSTEM-WIDE A8 k=4: orbit-rows=388 distinct=388 coll_classes=0
+SYSTEM-WIDE D6 k=3: orbit-rows=50 distinct=48 coll_classes=2
+SYSTEM-WIDE D6 k=4: orbit-rows=123 distinct=118 coll_classes=5
+SYSTEM-WIDE D7 k=3: orbit-rows=71 distinct=71 coll_classes=0
+SYSTEM-WIDE D7 k=4: orbit-rows=212 distinct=212 coll_classes=0
+M013 validation: all orbit counts match, full energy separates
+wrote /home/hatch/workspace/theory/vortex_mechanics/crew6083_mission014_general_theorem/search/results.json (1.57 MB) in 62.37s

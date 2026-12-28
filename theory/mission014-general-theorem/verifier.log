@@ -1,0 +1,15 @@
+PASS search hash
+PASS config count
+PASS row count
+PASS nonpooled zero full collisions
+PASS pooled collisions all pairs
+PASS pooled only D6 D8
+PASS skipped seven E7
+PASS wl pair discrete count
+PASS wl pair discrete only E6
+PASS D8 pooled base 78->39
+PASS D6 pooled base 84->42
+PASS E7 A5+A2 fourth pooled 201
+PASS outside fails A7 A8
+PASS m013 validation 12
+14/14 PASS

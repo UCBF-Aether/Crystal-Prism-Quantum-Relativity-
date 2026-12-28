@@ -1,0 +1,5 @@
+PASS scalar energy counterexample K1,3 vs K3+K1 both 12
+PASS WL histogram without discreteness C6 vs 2K3
+PASS tamper changes certificate
+PASS pooled collisions exactly pairs, count 84
+4/4 PASS
