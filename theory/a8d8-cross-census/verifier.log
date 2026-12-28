@@ -1,0 +1,28 @@
+PASS roots are exactly the 240 lattice roots
+PASS canonical A8 simples Gram/closure; all-reflection orbit = 960
+PASS canonical D8 simples Gram/closure; all-reflection orbit = 135
+PASS certificate A8 list = rebuilt orbit, sizes 72, simples close correctly
+PASS certificate D8 list = rebuilt orbit, sizes 112, simples close correctly
+PASS family counts/sizes/incidences in certificate
+PASS chain identities (named Crew 6065/6064 completeness lemmas)
+PASS orbit hashes match subsystem lists
+PASS all 129,600 cross pairs: only (56,(56,)) and (32,(20,12))
+PASS row distribution: every A8 has 9 A7 + 126 A4+A3 partners
+PASS column distribution: every D8 has 64 A7 + 896 A4+A3 partners
+PASS distinct intersection sets: 8,640 and 120,960 (pair determined)
+PASS certificate distribution fields
+PASS example 56: roots/components/rank exact
+PASS example 32: roots/components/rank exact
+PASS A7 pairs form one W(E8) orbit of 8,640, exactly the A7 pairs
+PASS A4+A3 pairs form one W(E8) orbit of 120,960, exactly those pairs
+PASS certificate pair orbit sizes
+PASS common A7-neighbours of A8 pairs: 3/1/0 by type 36/24/18
+PASS common A7-neighbours of D8 pairs: 8/0 by type 56/48
+PASS certificate common-neighbour fields
+PASS incidence degrees and Gram formulas
+PASS BBt eigenvalues from D8 spectrum: 576^1, 96^84, 0^50
+PASS BtB eigenvalues from A8 spectrum: 576^1, 96^84, 0^(175+700)
+PASS certificate operator spectrum/rank/nullities
+PASS fixed-A8 partner pair census (9 A7 partners pairwise A7)
+PASS fixed-D8 partner pair census
+ALL CHECKS PASS (27/27)
