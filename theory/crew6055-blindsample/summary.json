@@ -1,0 +1,108 @@
+{
+ "all_bars_pass": false,
+ "aperture_ratio_iqr": [
+  0.909,
+  1.183
+ ],
+ "bars": {
+  "clusters_ge_15": true,
+  "direct_wl_clean": true,
+  "gas_errors_tabulated": false,
+  "groups_ge_40": false,
+  "median_sig_lnM_le_0p40": false,
+  "n_ge_90": false,
+  "same_aperture_median_in_0p9_1p1": true,
+  "transition_ge_35": false,
+  "unseen_clean": true
+ },
+ "bins": {
+  "clusters_ge_3": 43,
+  "groups_m14_lt_1": 7,
+  "transition_1_to_3": 31
+ },
+ "crew": 6055,
+ "fgas_audit_gt_cosmic_0p157": 15,
+ "fgas_audit_median": 0.089,
+ "log": [
+  "gas-join-fail okabe2025 J085230.8+002509 nearest_arcmin=0.0",
+  "gas-join-fail okabe2025 J115208.5-004726 nearest_arcmin=0.0",
+  "gas-join-fail meneacs2020 A7 nearest_arcmin=5117.6",
+  "gas-join-fail meneacs2020 A21 nearest_arcmin=5913.8",
+  "gas-join-fail meneacs2020 A85 nearest_arcmin=2083.7",
+  "gas-join-fail meneacs2020 A119 nearest_arcmin=2369.2",
+  "gas-join-fail meneacs2020 A133 nearest_arcmin=492.3",
+  "gas-join-fail meneacs2020 A646 nearest_arcmin=1000000000.0",
+  "gas-join-fail meneacs2020 A655 nearest_arcmin=1000000000.0",
+  "gas-join-fail meneacs2020 A754 nearest_arcmin=11.7",
+  "gas-join-fail meneacs2020 A990 nearest_arcmin=1000000000.0",
+  "gas-join-fail meneacs2020 A1068 nearest_arcmin=663.6",
+  "gas-join-fail meneacs2020 A1132 nearest_arcmin=1000000000.0",
+  "gas-join-fail meneacs2020 A1361 nearest_arcmin=1000000000.0",
+  "gas-join-fail meneacs2020 A1781 nearest_arcmin=969.1",
+  "gas-join-fail meneacs2020 A1795 nearest_arcmin=982.1",
+  "gas-join-fail meneacs2020 A1927 nearest_arcmin=1245.8",
+  "gas-join-fail meneacs2020 A1991 nearest_arcmin=1062.4",
+  "gas-join-fail meneacs2020 A2029 nearest_arcmin=562.9",
+  "gas-join-fail meneacs2020 A2033 nearest_arcmin=462.3",
+  "gas-join-fail meneacs2020 A2050 nearest_arcmin=359.8",
+  "gas-join-fail meneacs2020 A2055 nearest_arcmin=610.3",
+  "gas-join-fail meneacs2020 A2064 nearest_arcmin=1000000000.0",
+  "gas-join-fail meneacs2020 A2065 nearest_arcmin=2105.6",
+  "gas-join-fail meneacs2020 A2069 nearest_arcmin=2258.7",
+  "gas-join-fail meneacs2020 A2142 nearest_arcmin=2598.9",
+  "gas-join-fail meneacs2020 A2420 nearest_arcmin=5982.4",
+  "gas-join-fail meneacs2020 A2426 nearest_arcmin=5876.7",
+  "gas-join-fail meneacs2020 A2440 nearest_arcmin=6464.2",
+  "gas-join-fail meneacs2020 A2443 nearest_arcmin=7453.8",
+  "gas-join-fail meneacs2020 A2495 nearest_arcmin=7708.2",
+  "gas-join-fail meneacs2020 A2597 nearest_arcmin=7082.9",
+  "gas-join-fail meneacs2020 A2627 nearest_arcmin=8653.0",
+  "gas-join-fail meneacs2020 A2670 nearest_arcmin=7347.3",
+  "gas-join-fail meneacs2020 A2703 nearest_arcmin=6556.3",
+  "gas-join-fail meneacs2020 MKW3S nearest_arcmin=789.7",
+  "gas-join-fail meneacs2020 RXJ0132 nearest_arcmin=960.3",
+  "gas-join-fail meneacs2020 RXJ0736 nearest_arcmin=95.4",
+  "gas-join-fail meneacs2020 RXJ2344 nearest_arcmin=7618.6"
+ ],
+ "median_aperture_ratio": 1.0276,
+ "median_sig_lnM": 0.4964,
+ "n_assembled": 81,
+ "note": "assembly/audit only; no SGD/GD/B q/A/loglik computed",
+ "pools": {
+  "amalgam2026": {
+   "gas_join": "blocked_no_chexmate_mgas_table",
+   "n_assembled": 0,
+   "n_pool": 41
+  },
+  "meneacs2020": {
+   "dz_flag_gt_0p05": 0,
+   "n_assembled": 11,
+   "n_dedupe_excluded": 0,
+   "n_gas_join_fail": 37,
+   "n_misassoc_excluded": 0,
+   "n_no_mass": 0,
+   "n_pool": 48,
+   "n_poor_fit_assembled": 0,
+   "n_seen_excluded": 0
+  },
+  "okabe2025": {
+   "dz_flag_gt_0p05": 1,
+   "n_assembled": 70,
+   "n_dedupe_excluded": 0,
+   "n_gas_join_fail": 2,
+   "n_misassoc_excluded": 3,
+   "n_no_mass": 3,
+   "n_pool": 78,
+   "n_poor_fit_assembled": 8,
+   "n_seen_excluded": 0
+  }
+ },
+ "sample_sha256": "6c6b1f0aa19f79dbfc2d600b982c2a025c58859dfcaa2897462a2e1f9002e67e",
+ "scored": false,
+ "shortfalls": {
+  "clusters": 0,
+  "groups": 33,
+  "n": 9,
+  "transition": 4
+ }
+}

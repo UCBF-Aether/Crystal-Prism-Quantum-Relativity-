@@ -1,0 +1,58 @@
+{
+ "pools": {
+  "okabe2025": {
+   "n_pool": 78,
+   "n_misassoc_excluded": 3,
+   "n_no_mass": 3,
+   "n_gas_join_fail": 2,
+   "n_seen_excluded": 0,
+   "n_dedupe_excluded": 0,
+   "n_assembled": 70,
+   "n_poor_fit_assembled": 8,
+   "dz_flag_gt_0p05": 1
+  },
+  "amalgam2026": {
+   "n_pool": 41,
+   "gas_join": "blocked_no_chexmate_mgas_table",
+   "n_assembled": 0
+  },
+  "meneacs2020": {
+   "n_pool": 48,
+   "n_misassoc_excluded": 0,
+   "n_no_mass": 0,
+   "n_gas_join_fail": 37,
+   "n_seen_excluded": 0,
+   "n_dedupe_excluded": 0,
+   "n_assembled": 11,
+   "n_poor_fit_assembled": 0,
+   "dz_flag_gt_0p05": 0
+  }
+ },
+ "n_assembled": 81,
+ "bins": {
+  "groups_m14_lt_1": 7,
+  "transition_1_to_3": 31,
+  "clusters_ge_3": 43
+ },
+ "median_sig_lnM": 0.4964,
+ "median_aperture_ratio": 1.0276,
+ "bars": {
+  "n_ge_90": false,
+  "groups_ge_40": false,
+  "transition_ge_35": false,
+  "clusters_ge_15": true,
+  "median_sig_lnM_le_0p40": false,
+  "direct_wl_clean": true,
+  "same_aperture_median_in_0p9_1p1": true,
+  "unseen_clean": true,
+  "gas_errors_tabulated": false
+ },
+ "all_bars_pass": false,
+ "shortfalls": {
+  "n": 9,
+  "groups": 33,
+  "transition": 4,
+  "clusters": 0
+ },
+ "sample_sha256": "6c6b1f0aa19f79dbfc2d600b982c2a025c58859dfcaa2897462a2e1f9002e67e"
+}
