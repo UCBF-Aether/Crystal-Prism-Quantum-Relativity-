@@ -1,0 +1,17 @@
+positive control PASS
+relation size +1 REJECTED
+drop relation REJECTED
+orbit size shrunk REJECTED
+invariance false REJECTED
+bridge rank 86 REJECTED
+gram eigenvalue altered REJECTED
+gram multiplicity altered REJECTED
+cycle rank 84 REJECTED
+cycle eigenvalue altered REJECTED
+dimension 27 REJECTED
+multiplicity 84->85 REJECTED
+shared 700 dropped REJECTED
+shared dim 786 REJECTED
+triple determined true REJECTED
+points 2216 REJECTED
+16 cases, overall PASS

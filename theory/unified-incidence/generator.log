@@ -1,0 +1,2 @@
+relations 26 dim 26 bridges {'A8-D8': 85, 'A8-E6': 785, 'D8-E6': 85} cycles {'A8': 85, 'D8': 85, 'E6': 85}
+sha256 7393dc32a940e7f1b4afc3c8be6931d650304bf52130af130a1f0d79a04ff581

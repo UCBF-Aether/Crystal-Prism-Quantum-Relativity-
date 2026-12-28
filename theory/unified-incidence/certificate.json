@@ -1,0 +1,441 @@
+{
+ "ambiguous_pairwise_signatures_by_triple_size": {
+  "(32, 18, 32)": [
+   6,
+   14
+  ],
+  "(32, 22, 32)": [
+   8,
+   10,
+   14,
+   22
+  ],
+  "(32, 22, 40)": [
+   10,
+   12,
+   14
+  ],
+  "(32, 30, 32)": [
+   12,
+   14
+  ],
+  "(32, 30, 40)": [
+   14,
+   20
+  ],
+  "(56, 22, 32)": [
+   14,
+   22
+  ]
+ },
+ "bridges": {
+  "A8-D8": {
+   "frobenius_sq": 1105920,
+   "gram_eigenvalues": [
+    [
+     576,
+     1
+    ],
+    [
+     96,
+     84
+    ]
+   ],
+   "rank": 85,
+   "trace": 8640,
+   "trace_cube": 265420800
+  },
+  "A8-E6": {
+   "frobenius_sq": 66528000,
+   "gram_eigenvalues": [
+    [
+     6048,
+     1
+    ],
+    [
+     588,
+     84
+    ],
+    [
+     36,
+     700
+    ]
+   ],
+   "rank": 785,
+   "trace": 80640,
+   "trace_cube": 238335229440
+  },
+  "D8-E6": {
+   "frobenius_sq": 43545600,
+   "gram_eigenvalues": [
+    [
+     6048,
+     1
+    ],
+    [
+     288,
+     84
+    ]
+   ],
+   "rank": 85,
+   "trace": 30240,
+   "trace_cube": 223232163840
+  }
+ },
+ "centralizer_dimension": 26,
+ "coherent_configuration": "Schurian: relations are exactly the W(E8) pair orbitals on the disjoint union (invariance + transitivity verified per relation); orbital relations of a group action form a coherent configuration (standard theorem).",
+ "cycles": {
+  "A8": {
+   "eigenvalues": [
+    [
+     145152,
+     1
+    ],
+    [
+     4032,
+     84
+    ],
+    [
+     0,
+     875
+    ]
+   ],
+   "rank": 85,
+   "trace": 483840
+  },
+  "D8": {
+   "eigenvalues": [
+    [
+     145152,
+     1
+    ],
+    [
+     4032,
+     84
+    ],
+    [
+     0,
+     50
+    ]
+   ],
+   "rank": 85,
+   "trace": 483840
+  },
+  "E6": {
+   "eigenvalues": [
+    [
+     145152,
+     1
+    ],
+    [
+     4032,
+     84
+    ],
+    [
+     0,
+     1035
+    ]
+   ],
+   "rank": 85,
+   "trace": 483840
+  }
+ },
+ "families": {
+  "A8": 960,
+  "D8": 135,
+  "E6": 1120
+ },
+ "family_multiplicities": {
+  "A8": [
+   1,
+   84,
+   175,
+   700
+  ],
+  "D8": [
+   1,
+   84,
+   50
+  ],
+  "E6": [
+   1,
+   35,
+   84,
+   700,
+   300
+  ]
+ },
+ "points": 2215,
+ "relation_count": 26,
+ "relations": [
+  {
+   "col": "A8",
+   "inter": 72,
+   "invariant": true,
+   "name": "A8-A8:72",
+   "orbit_size": 960,
+   "row": "A8",
+   "size": 960
+  },
+  {
+   "col": "A8",
+   "inter": 36,
+   "invariant": true,
+   "name": "A8-A8:36",
+   "orbit_size": 80640,
+   "row": "A8",
+   "size": 80640
+  },
+  {
+   "col": "A8",
+   "inter": 24,
+   "invariant": true,
+   "name": "A8-A8:24",
+   "orbit_size": 302400,
+   "row": "A8",
+   "size": 302400
+  },
+  {
+   "col": "A8",
+   "inter": 18,
+   "invariant": true,
+   "name": "A8-A8:18",
+   "orbit_size": 537600,
+   "row": "A8",
+   "size": 537600
+  },
+  {
+   "col": "D8",
+   "inter": 112,
+   "invariant": true,
+   "name": "D8-D8:112",
+   "orbit_size": 135,
+   "row": "D8",
+   "size": 135
+  },
+  {
+   "col": "D8",
+   "inter": 56,
+   "invariant": true,
+   "name": "D8-D8:56",
+   "orbit_size": 8640,
+   "row": "D8",
+   "size": 8640
+  },
+  {
+   "col": "D8",
+   "inter": 48,
+   "invariant": true,
+   "name": "D8-D8:48",
+   "orbit_size": 9450,
+   "row": "D8",
+   "size": 9450
+  },
+  {
+   "col": "E6",
+   "inter": 72,
+   "invariant": true,
+   "name": "E6-E6:72",
+   "orbit_size": 1120,
+   "row": "E6",
+   "size": 1120
+  },
+  {
+   "col": "E6",
+   "inter": 40,
+   "invariant": true,
+   "name": "E6-E6:40",
+   "orbit_size": 90720,
+   "row": "E6",
+   "size": 90720
+  },
+  {
+   "col": "E6",
+   "inter": 24,
+   "invariant": true,
+   "name": "E6-E6:24",
+   "orbit_size": 302400,
+   "row": "E6",
+   "size": 302400
+  },
+  {
+   "col": "E6",
+   "inter": 20,
+   "invariant": true,
+   "name": "E6-E6:20",
+   "orbit_size": 725760,
+   "row": "E6",
+   "size": 725760
+  },
+  {
+   "col": "E6",
+   "inter": 12,
+   "invariant": true,
+   "name": "E6-E6:12",
+   "orbit_size": 134400,
+   "row": "E6",
+   "size": 134400
+  },
+  {
+   "col": "D8",
+   "inter": 56,
+   "invariant": true,
+   "name": "A8-D8:56",
+   "orbit_size": 8640,
+   "row": "A8",
+   "size": 8640
+  },
+  {
+   "col": "A8",
+   "inter": 56,
+   "invariant": true,
+   "name": "D8-A8:56",
+   "orbit_size": 8640,
+   "row": "D8",
+   "size": 8640
+  },
+  {
+   "col": "D8",
+   "inter": 32,
+   "invariant": true,
+   "name": "A8-D8:32",
+   "orbit_size": 120960,
+   "row": "A8",
+   "size": 120960
+  },
+  {
+   "col": "A8",
+   "inter": 32,
+   "invariant": true,
+   "name": "D8-A8:32",
+   "orbit_size": 120960,
+   "row": "D8",
+   "size": 120960
+  },
+  {
+   "col": "E6",
+   "inter": 30,
+   "invariant": true,
+   "name": "A8-E6:30",
+   "orbit_size": 80640,
+   "row": "A8",
+   "size": 80640
+  },
+  {
+   "col": "A8",
+   "inter": 30,
+   "invariant": true,
+   "name": "E6-A8:30",
+   "orbit_size": 80640,
+   "row": "E6",
+   "size": 80640
+  },
+  {
+   "col": "E6",
+   "inter": 22,
+   "invariant": true,
+   "name": "A8-E6:22",
+   "orbit_size": 725760,
+   "row": "A8",
+   "size": 725760
+  },
+  {
+   "col": "A8",
+   "inter": 22,
+   "invariant": true,
+   "name": "E6-A8:22",
+   "orbit_size": 725760,
+   "row": "E6",
+   "size": 725760
+  },
+  {
+   "col": "E6",
+   "inter": 18,
+   "invariant": true,
+   "name": "A8-E6:18",
+   "orbit_size": 268800,
+   "row": "A8",
+   "size": 268800
+  },
+  {
+   "col": "A8",
+   "inter": 18,
+   "invariant": true,
+   "name": "E6-A8:18",
+   "orbit_size": 268800,
+   "row": "E6",
+   "size": 268800
+  },
+  {
+   "col": "E6",
+   "inter": 40,
+   "invariant": true,
+   "name": "D8-E6:40",
+   "orbit_size": 30240,
+   "row": "D8",
+   "size": 30240
+  },
+  {
+   "col": "D8",
+   "inter": 40,
+   "invariant": true,
+   "name": "E6-D8:40",
+   "orbit_size": 30240,
+   "row": "E6",
+   "size": 30240
+  },
+  {
+   "col": "E6",
+   "inter": 32,
+   "invariant": true,
+   "name": "D8-E6:32",
+   "orbit_size": 120960,
+   "row": "D8",
+   "size": 120960
+  },
+  {
+   "col": "D8",
+   "inter": 32,
+   "invariant": true,
+   "name": "E6-D8:32",
+   "orbit_size": 120960,
+   "row": "E6",
+   "size": 120960
+  }
+ ],
+ "shared_constituents": {
+  "1": [
+   "A8",
+   "D8",
+   "E6"
+  ],
+  "175": [
+   "A8"
+  ],
+  "300": [
+   "E6"
+  ],
+  "35": [
+   "E6"
+  ],
+  "50": [
+   "D8"
+  ],
+  "700": [
+   "A8",
+   "E6"
+  ],
+  "84": [
+   "A8",
+   "D8",
+   "E6"
+  ]
+ },
+ "shared_subspace_dims": {
+  "A8-D8": 85,
+  "A8-E6": 785,
+  "D8-E6": 85,
+  "triple_cycle": 85
+ },
+ "triple_types_determined_by_pairwise": false
+}

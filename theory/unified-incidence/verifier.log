@@ -1,0 +1,29 @@
+PASS 240 roots
+PASS A8 960
+PASS D8 135
+PASS E6 1120
+PASS 26 relations
+PASS relation sizes match
+PASS partition 2215^2
+PASS orbit sizes = relation sizes
+PASS A8-D8 trace
+PASS A8-D8 frobenius
+PASS A8-D8 rank field
+PASS A8-E6 trace
+PASS A8-E6 frobenius
+PASS A8-E6 rank field
+PASS D8-E6 trace
+PASS D8-E6 frobenius
+PASS D8-E6 rank field
+PASS A8-D8 annihilation
+PASS D8-E6 annihilation
+PASS cycle D8 trace
+PASS cycle D8 annihilation
+PASS cycle ranks 85
+PASS cycle eigenvalues
+PASS multiplicities sum to family sizes
+PASS centralizer dimension 26
+PASS shared constituents
+PASS shared dims
+PASS pairwise does not determine triple
+FAILURES none
