@@ -1,0 +1,18 @@
+screened_f0.0      CAL 0.994 (bias -0.006) FWD 1.000 (bias +0.000, sd 0.009, f_fit 0.00) FWDfwrong bias -0.050 FWDvinwrong bias +0.000 n[7574, 6838, 7452]
+screened_f0.1      CAL 1.061 (bias +0.061) FWD 1.000 (bias +0.000, sd 0.018, f_fit 0.10) FWDfwrong bias +0.025 FWDvinwrong bias +0.087 n[7573, 6840, 7360]
+screened_f0.2      CAL 1.116 (bias +0.116) FWD 1.000 (bias +0.000, sd 0.029, f_fit 0.20) FWDfwrong bias +0.050 FWDvinwrong bias +0.125 n[7606, 6808, 7361]
+screened_f0.3      CAL 1.167 (bias +0.167) FWD 0.975 (bias -0.025, sd 0.019, f_fit 0.30) FWDfwrong bias -0.050 FWDvinwrong bias +0.025 n[7581, 6852, 7417]
+unscreened_f0.0    CAL 1.096 (bias -0.024) FWD 1.113 (bias -0.008, sd 0.013, f_fit 0.00) FWDfwrong bias -0.145 FWDvinwrong bias -0.008 n[7604, 6851, 7317]
+unscreened_f0.1    CAL 1.147 (bias +0.027) FWD 1.125 (bias +0.005, sd 0.012, f_fit 0.10) FWDfwrong bias -0.095 FWDvinwrong bias +0.105 n[7593, 6813, 7391]
+unscreened_f0.2    CAL 1.215 (bias +0.095) FWD 1.100 (bias -0.020, sd 0.023, f_fit 0.20) FWDfwrong bias -0.070 FWDvinwrong bias +0.105 n[7555, 6805, 7419]
+unscreened_f0.3    CAL 1.279 (bias +0.159) FWD 1.100 (bias -0.020, sd 0.031, f_fit 0.30) FWDfwrong bias -0.170 FWDvinwrong bias +0.105 n[7664, 6825, 7377]
+{
+ "bar1_fwd_recovery_pm003": true,
+ "bar2_cal_bias_screened_f02": 0.11623463442470694,
+ "bar2_pass": true,
+ "max_abs_bias_fwd_fwrong": 0.17000000000000015,
+ "max_abs_bias_fwd_vinwrong": 0.125,
+ "sigma_b_fwd_max": 0.031160586368955624,
+ "sigma_b_fwd_median": 0.018287946590062526
+}
+wrote summary.json
