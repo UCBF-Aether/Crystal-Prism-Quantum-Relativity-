@@ -1,0 +1,483 @@
+{
+ "color_energy_entries": {
+  "full16_distinct": 4453,
+  "leave_one_entry_out_nox8": {
+   "0": {
+    "collision_classes": 0,
+    "distinct": 4453,
+    "witness_orbits": null
+   },
+   "1": {
+    "collision_classes": 0,
+    "distinct": 4453,
+    "witness_orbits": null
+   },
+   "2": {
+    "collision_classes": 0,
+    "distinct": 4453,
+    "witness_orbits": null
+   },
+   "3": {
+    "collision_classes": 0,
+    "distinct": 4453,
+    "witness_orbits": null
+   },
+   "4": {
+    "collision_classes": 0,
+    "distinct": 4453,
+    "witness_orbits": null
+   },
+   "5": {
+    "collision_classes": 0,
+    "distinct": 4453,
+    "witness_orbits": null
+   },
+   "6": {
+    "collision_classes": 1,
+    "distinct": 4452,
+    "witness_orbits": [
+     4166,
+     4168
+    ]
+   },
+   "7": {
+    "collision_classes": 0,
+    "distinct": 4453,
+    "witness_orbits": null
+   }
+  },
+  "min_entry_subset_size": 4,
+  "min_entry_subsets_16": [
+   [
+    0,
+    2,
+    6,
+    8
+   ],
+   [
+    0,
+    3,
+    6,
+    8
+   ],
+   [
+    0,
+    4,
+    6,
+    8
+   ],
+   [
+    0,
+    4,
+    8,
+    10
+   ],
+   [
+    0,
+    6,
+    8,
+    10
+   ],
+   [
+    0,
+    6,
+    8,
+    11
+   ],
+   [
+    0,
+    6,
+    8,
+    12
+   ],
+   [
+    0,
+    8,
+    10,
+    12
+   ],
+   [
+    1,
+    2,
+    4,
+    6
+   ],
+   [
+    1,
+    2,
+    4,
+    10
+   ],
+   [
+    1,
+    3,
+    4,
+    6
+   ],
+   [
+    2,
+    4,
+    8,
+    10
+   ],
+   [
+    2,
+    6,
+    8,
+    15
+   ],
+   [
+    3,
+    6,
+    8,
+    15
+   ]
+  ],
+  "min_entry_subsets_nox8": [
+   [
+    1,
+    2,
+    4,
+    6
+   ],
+   [
+    1,
+    3,
+    4,
+    6
+   ]
+  ],
+  "nox8_avg_bytes": 42.2,
+  "nox8_distinct": 4453,
+  "x8_distinct": 4355
+ },
+ "complete_profile": {
+  "avg_bytes": 5614.8,
+  "blocks": [
+   "parent_signature",
+   "parent_type",
+   "parent_bit",
+   "fourth_family",
+   "intersections",
+   "pair_patterns",
+   "pair_types",
+   "triple_patterns",
+   "triple_types",
+   "quad_pattern",
+   "quad_type",
+   "venn_region",
+   "adjacency",
+   "degree_sequence"
+  ],
+  "collision_classes": 0,
+  "distinct": 4453
+ },
+ "description": "Mission 011 ablation summary over the 4453 extension orbits. necessary_block = the only complete-profile block whose removal creates a collision. minimal_key = color_energy_nox, the first eight color_energy entries (eight-integer key).",
+ "hierarchy_global": {
+  "P0": {
+   "avg_bytes": 112.0,
+   "collision_classes": 985,
+   "distinct": 1708,
+   "orbits_in_collisions": 3730
+  },
+  "P1": {
+   "avg_bytes": 189.1,
+   "collision_classes": 1008,
+   "distinct": 2174,
+   "orbits_in_collisions": 3287
+  },
+  "P2": {
+   "avg_bytes": 1249.2,
+   "collision_classes": 1,
+   "distinct": 4452,
+   "orbits_in_collisions": 2
+  },
+  "P3": {
+   "avg_bytes": 5614.8,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0
+  }
+ },
+ "leave_one_out": {
+  "adjacency": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "degree_sequence": {
+   "collision_classes": 1,
+   "distinct": 4452,
+   "orbits_in_collisions": 2,
+   "witness_orbits": [
+    3064,
+    3066
+   ]
+  },
+  "fourth_family": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "intersections": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "pair_patterns": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "pair_types": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "parent_bit": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "parent_signature": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "parent_type": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "quad_pattern": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "quad_type": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "triple_patterns": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "triple_types": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  },
+  "venn_region": {
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "witness_orbits": null
+  }
+ },
+ "minimal_key": {
+  "block": "color_energy_nox",
+  "complete_profile_distinct": 4453,
+  "definition": "first eight entries of color_energy",
+  "distinct": 4453
+ },
+ "necessary_block": [
+  "degree_sequence"
+ ],
+ "single_block": {
+  "adjacency": {
+   "avg_bytes": 1060.2,
+   "collision_classes": 1,
+   "distinct": 4452,
+   "orbits_in_collisions": 2,
+   "sufficient_alone": false
+  },
+  "adjacency_minus": {
+   "avg_bytes": 394.6,
+   "collision_classes": 1,
+   "distinct": 4452,
+   "orbits_in_collisions": 2,
+   "sufficient_alone": false
+  },
+  "adjacency_plus": {
+   "avg_bytes": 394.6,
+   "collision_classes": 1,
+   "distinct": 4452,
+   "orbits_in_collisions": 2,
+   "sufficient_alone": false
+  },
+  "color_energy": {
+   "avg_bytes": 79.6,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "sufficient_alone": true
+  },
+  "color_energy_nox": {
+   "avg_bytes": 42.2,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "sufficient_alone": true
+  },
+  "color_energy_x": {
+   "avg_bytes": 38.4,
+   "collision_classes": 98,
+   "distinct": 4355,
+   "orbits_in_collisions": 196,
+   "sufficient_alone": false
+  },
+  "degree_sequence": {
+   "avg_bytes": 4343.9,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "sufficient_alone": true
+  },
+  "degseq_class_sizes": {
+   "avg_bytes": 106.1,
+   "collision_classes": 671,
+   "distinct": 3473,
+   "orbits_in_collisions": 1651,
+   "sufficient_alone": false
+  },
+  "degseq_minus": {
+   "avg_bytes": 2530.2,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "sufficient_alone": true
+  },
+  "degseq_no_color": {
+   "avg_bytes": 4214.8,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "sufficient_alone": true
+  },
+  "degseq_plus": {
+   "avg_bytes": 2530.2,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0,
+   "sufficient_alone": true
+  },
+  "fourth_family": {
+   "avg_bytes": 3.0,
+   "collision_classes": 3,
+   "distinct": 3,
+   "orbits_in_collisions": 4453,
+   "sufficient_alone": false
+  },
+  "intersections": {
+   "avg_bytes": 10.0,
+   "collision_classes": 64,
+   "distinct": 66,
+   "orbits_in_collisions": 4451,
+   "sufficient_alone": false
+  },
+  "pair_patterns": {
+   "avg_bytes": 21.2,
+   "collision_classes": 64,
+   "distinct": 66,
+   "orbits_in_collisions": 4451,
+   "sufficient_alone": false
+  },
+  "pair_types": {
+   "avg_bytes": 23.4,
+   "collision_classes": 64,
+   "distinct": 66,
+   "orbits_in_collisions": 4451,
+   "sufficient_alone": false
+  },
+  "parent_bit": {
+   "avg_bytes": 1.0,
+   "collision_classes": 2,
+   "distinct": 2,
+   "orbits_in_collisions": 4453,
+   "sufficient_alone": false
+  },
+  "parent_signature": {
+   "avg_bytes": 10.0,
+   "collision_classes": 11,
+   "distinct": 11,
+   "orbits_in_collisions": 4453,
+   "sufficient_alone": false
+  },
+  "parent_type": {
+   "avg_bytes": 7.7,
+   "collision_classes": 10,
+   "distinct": 10,
+   "orbits_in_collisions": 4453,
+   "sufficient_alone": false
+  },
+  "quad_pattern": {
+   "avg_bytes": 4.3,
+   "collision_classes": 14,
+   "distinct": 14,
+   "orbits_in_collisions": 4453,
+   "sufficient_alone": false
+  },
+  "quad_type": {
+   "avg_bytes": 6.0,
+   "collision_classes": 14,
+   "distinct": 14,
+   "orbits_in_collisions": 4453,
+   "sufficient_alone": false
+  },
+  "triple_patterns": {
+   "avg_bytes": 20.9,
+   "collision_classes": 566,
+   "distinct": 803,
+   "orbits_in_collisions": 4216,
+   "sufficient_alone": false
+  },
+  "triple_types": {
+   "avg_bytes": 26.2,
+   "collision_classes": 566,
+   "distinct": 803,
+   "orbits_in_collisions": 4216,
+   "sufficient_alone": false
+  },
+  "venn_region": {
+   "avg_bytes": 77.0,
+   "collision_classes": 1008,
+   "distinct": 2174,
+   "orbits_in_collisions": 3287,
+   "sufficient_alone": false
+  }
+ },
+ "source": "crew6080_mission011_quadruple/certificate.json",
+ "sufficient_alone_blocks": [
+  "color_energy",
+  "color_energy_nox",
+  "degree_sequence",
+  "degseq_minus",
+  "degseq_no_color",
+  "degseq_plus"
+ ],
+ "totals": {
+  "by_family": {
+   "A": 1761,
+   "D": 488,
+   "E": 2204
+  },
+  "complete_profile_distinct": 4453,
+  "extension_orbits": 4453,
+  "minimal_key_block": "color_energy_nox",
+  "minimal_key_distinct": 4453
+ }
+}

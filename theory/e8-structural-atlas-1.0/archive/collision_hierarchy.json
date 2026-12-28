@@ -1,0 +1,106 @@
+{
+ "collision_classes": {
+  "P0": 483,
+  "P1": 306,
+  "P2": 1,
+  "P3": 0
+ },
+ "description": "Collision hierarchy of the P0..P3 profile levels, counted within each (parent orbit, fourth family) census. A collision class is a set of >=2 extension orbits sharing the level's profile hash.",
+ "hierarchy_global": {
+  "P0": {
+   "avg_bytes": 112.0,
+   "collision_classes": 985,
+   "distinct": 1708,
+   "orbits_in_collisions": 3730
+  },
+  "P1": {
+   "avg_bytes": 189.1,
+   "collision_classes": 1008,
+   "distinct": 2174,
+   "orbits_in_collisions": 3287
+  },
+  "P2": {
+   "avg_bytes": 1249.2,
+   "collision_classes": 1,
+   "distinct": 4452,
+   "orbits_in_collisions": 2
+  },
+  "P3": {
+   "avg_bytes": 5614.8,
+   "collision_classes": 0,
+   "distinct": 4453,
+   "orbits_in_collisions": 0
+  }
+ },
+ "levels": {
+  "P0": {
+   "collision_classes": 483,
+   "collision_classes_by_family": {
+    "A": 173,
+    "D": 30,
+    "E": 280
+   },
+   "distinct_keys_within_parent_family": 3817,
+   "orbits_in_collisions": 1119,
+   "resolved_at_level": {
+    "1": 188,
+    "2": 294,
+    "3": 1
+   }
+  },
+  "P1": {
+   "collision_classes": 306,
+   "collision_classes_by_family": {
+    "A": 76,
+    "D": 4,
+    "E": 226
+   },
+   "distinct_keys_within_parent_family": 4101,
+   "orbits_in_collisions": 658,
+   "resolved_at_level": {
+    "2": 305,
+    "3": 1
+   }
+  },
+  "P2": {
+   "collision_classes": 1,
+   "collision_classes_by_family": {
+    "E": 1
+   },
+   "distinct_keys_within_parent_family": 4452,
+   "orbits_in_collisions": 2,
+   "resolved_at_level": {
+    "3": 1
+   }
+  },
+  "P3": {
+   "collision_classes": 0,
+   "collision_classes_by_family": {},
+   "distinct_keys_within_parent_family": 4453,
+   "orbits_in_collisions": 0,
+   "resolved_at_level": {}
+  }
+ },
+ "quadruple_source": "crew6080_mission011_quadruple/certificate.json",
+ "scope": "within (parent_orbit, fourth_family)",
+ "sole_P2_witness": {
+  "extension_orbits": [
+   3064,
+   3066
+  ],
+  "fourth_family": "E",
+  "parent_orbit": 11,
+  "quadruple_stabilizers": [
+   48,
+   48
+  ],
+  "resolved_at_level": 3,
+  "shared_base_profile": null,
+  "shared_profile_hash": "4511fbf12b42d0e6aa1ad016884c0d0ce7bf0da0b6271fe8f62e4c774796d199",
+  "sizes": [
+   2,
+   2
+  ]
+ },
+ "source": "crew6079_mission010_extension/certificate.json"
+}
