@@ -1,0 +1,13 @@
+PASS pattern swap between split orbits
+PASS pattern value corrupted
+PASS wrong leftover claimed as separator
+PASS signature collision forged
+PASS type collision forged
+PASS root removed from representative (edge/set flip)
+PASS root added to representative
+PASS orbit size corrupted
+PASS stabilizer corrupted
+PASS orbit row deleted
+PASS other-leftover separation forged
+PASS root vector corrupted (orthogonality flip)
+ADVERSARIAL 12/12 PASS

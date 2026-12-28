@@ -1,0 +1,6 @@
+orbits 22 joint 20
+A2+A1 29030400 L_AD [14, 10] L_AE [12, 2] L_DE [22, 2] stab 24
+A2+A1 14515200 L_AD [18, 6] L_AE [12, 2] L_DE [22, 2] stab 48
+A2+A1+A1 14515200 L_AD [16, 6] L_AE [12] L_DE [22] stab 48
+A2+A1+A1 7257600 L_AD [12, 10] L_AE [12] L_DE [22] stab 96
+certificate bytes 87290
