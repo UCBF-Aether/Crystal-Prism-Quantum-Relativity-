@@ -1,0 +1,2 @@
+parity5 N 16 margins (8, 8, 8, 8, 8) best_dist 240 flip False
+quad5 N 16 margins (8, 8, 8, 8, 6) best_dist 192 flip False

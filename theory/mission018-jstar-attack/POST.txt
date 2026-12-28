@@ -1,0 +1,9 @@
+We attacked our own stronger fingerprint, and it held everywhere we searched.
+
+Mission 017 built J* to separate every known collision class. Mission 018 tried to break it. No J* collision appeared in any searched domain. Instead we proved why it works on most partition configurations: if any membership pattern repeats, one histogram vector is literally a translate of the whole pattern table, so Hist recovers the configuration up to conjugacy in both A- and D-models, for every k.
+
+The exact remaining partition case is binary tables, and even there Hist is complete unless at least two margins are near-half. Exhaustive binary search through k=4, over ten million k=5 tables, and near-half searches found zero collisions. A new example, CE3, shows block counts, energy, bispectrum and trispectrum can all agree while Hist still separates. Across 190 outer pairs the detector never went blind, and 21,000 E6/E7 root trials produced no nonconjugate collision.
+
+General completeness is still open at the binary near-half locus, and we say so plainly. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission018-jstar-attack

@@ -1,0 +1,13 @@
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+D8 [('D6+A1+A1', 28), ('D5+A3', 56), ('D4+D4', 35), ('D7', 8), ('D6+A1', 56), ('D5+A2', 224), ('D4+A3', 560), ('A4+A3', 896), ('A5+A1+A1', 896), ('A7_a', 64), ('A7_b', 64)]
+D8 ['D7', 'D4+D4', 'D6+A1'] states 15680 orbits 5 outer_pairs 0 chirality_zero 0 0.0 s
+D8 ['D7', 'D4+D4', 'D6+A1', 'D5+A3'] states 878080 orbits 67 outer_pairs 0 chirality_zero 0 0.8 s
+D8 ['D4+D4', 'D4+D4', 'D4+D4', 'D4+D4'] states 1500625 orbits 152 outer_pairs 0 chirality_zero 0 1.1 s
+D8 ['D7', 'D4+D4', 'D6+A1', 'D5+A3', 'D4+D4'] states 30732800 orbits 929 outer_pairs 0 chirality_zero 0 35.6 s
+D10: roots=180 |W|=1857945600 maximal families: D8+A1+A1=45, D7+A3=120, D6+D4=210, D5+D5=126, D9=10, D8+A1=90, D7+A2=480, D6+A3=1680, D5+A4=4032, A5+D4=6720, A6+A3=7680, A7+A1+A1=5760, A9_a=256, A9_b=256
+D10 [('D8+A1+A1', 45), ('D7+A3', 120), ('D6+D4', 210), ('D5+D5', 126), ('D9', 10), ('D8+A1', 90), ('D7+A2', 480), ('D6+A3', 1680), ('D5+A4', 4032), ('A5+D4', 6720), ('A6+A3', 7680), ('A7+A1+A1', 5760), ('A9_a', 256), ('A9_b', 256)]
+D10 ['D9', 'D5+D5', 'D8+A1+A1'] states 56700 orbits 5 outer_pairs 0 chirality_zero 0 0.0 s
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6 [('D4+A1+A1', 15), ('A3+A3', 10), ('D5', 6), ('D4+A1', 30), ('A3+A2', 80), ('A3+A1+A1', 120), ('A5_a', 16), ('A5_b', 16)]
+D6 ['D5', 'D4+A1+A1', 'A3+A3', 'D5', 'A3+A1+A1', 'D4+A1'] states 19440000 orbits 3211 outer_pairs 187 chirality_zero 0 19.1 s
+done

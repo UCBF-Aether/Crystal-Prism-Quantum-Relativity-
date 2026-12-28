@@ -1,0 +1,276 @@
+[
+ {
+  "system": "D8",
+  "roles": [
+   "D7",
+   "D4+D4",
+   "D6+A1"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   8,
+   35,
+   56
+  ],
+  "states": 15680,
+  "orbits": 5,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 0.0
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "D7",
+   "D4+D4",
+   "D6+A1",
+   "D5+A3"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   8,
+   35,
+   56,
+   56
+  ],
+  "states": 878080,
+  "orbits": 67,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 1.3
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "D4+D4",
+   "D4+D4",
+   "D4+D4",
+   "D4+D4"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   35,
+   35,
+   35,
+   35
+  ],
+  "states": 1500625,
+  "orbits": 152,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 1.6
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "D7",
+   "D4+D4",
+   "D6+A1",
+   "D5+A3",
+   "D4+D4"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   8,
+   35,
+   56,
+   56,
+   35
+  ],
+  "states": 30732800,
+  "orbits": 929,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 44.3
+ },
+ {
+  "system": "D10",
+  "roles": [
+   "D9",
+   "D5+D5",
+   "D8+A1+A1"
+  ],
+  "probe": "A9_a",
+  "sizes": [
+   10,
+   126,
+   45
+  ],
+  "states": 56700,
+  "orbits": 5,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 0.0
+ },
+ {
+  "system": "D6",
+  "roles": [
+   "D5",
+   "D4+A1+A1",
+   "A3+A3",
+   "D5",
+   "A3+A1+A1",
+   "D4+A1"
+  ],
+  "probe": "A5_a",
+  "sizes": [
+   6,
+   15,
+   10,
+   6,
+   120,
+   30
+  ],
+  "states": 19440000,
+  "orbits": 3211,
+  "outer_pairs": 187,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 20.0
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "D7",
+   "D5+A2",
+   "A5+A1+A1"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   8,
+   224,
+   896
+  ],
+  "states": 1605632,
+  "orbits": 21,
+  "outer_pairs": 3,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 2.4
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "D5+A2",
+   "D5+A2",
+   "D5+A2"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   224,
+   224,
+   224
+  ],
+  "states": 11239424,
+  "orbits": 104,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 11.1
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "A4+A3",
+   "D4+D4",
+   "D7"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   896,
+   35,
+   8
+  ],
+  "states": 250880,
+  "orbits": 7,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 0.1
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "D5+A2",
+   "A4+A3",
+   "D4+D4"
+  ],
+  "probe": "A7_a",
+  "sizes": [
+   224,
+   896,
+   35
+  ],
+  "states": 7024640,
+  "orbits": 37,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 6.2
+ },
+ {
+  "system": "D10",
+  "roles": [
+   "D9",
+   "D7+A2",
+   "D5+D5"
+  ],
+  "probe": "A9_a",
+  "sizes": [
+   10,
+   480,
+   126
+  ],
+  "states": 604800,
+  "orbits": 7,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 0.7
+ },
+ {
+  "system": "D10",
+  "roles": [
+   "D7+A2",
+   "D7+A2",
+   "D9"
+  ],
+  "probe": "A9_a",
+  "sizes": [
+   480,
+   480,
+   10
+  ],
+  "states": 2304000,
+  "orbits": 20,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 3.2
+ },
+ {
+  "system": "D10",
+  "roles": [
+   "A7+A1+A1",
+   "D9",
+   "D5+D5"
+  ],
+  "probe": "A9_a",
+  "sizes": [
+   5760,
+   10,
+   126
+  ],
+  "states": 7257600,
+  "orbits": 5,
+  "outer_pairs": 0,
+  "chirality_zero": 0,
+  "zero_pairs": [],
+  "seconds": 6.4
+ }
+]

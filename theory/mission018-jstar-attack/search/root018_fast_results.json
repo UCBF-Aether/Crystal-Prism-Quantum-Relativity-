@@ -1,0 +1,87 @@
+[
+ {
+  "system": "E6",
+  "roles": [
+   "D5",
+   "D5",
+   "D5",
+   "D5",
+   "D5",
+   "D5"
+  ],
+  "trials": 3000,
+  "distinct_hist": 2650,
+  "hist_collision_pairs": 347,
+  "conjugate": 347,
+  "nonconjugate": [],
+  "seconds": 13.6
+ },
+ {
+  "system": "E6",
+  "roles": [
+   "D5",
+   "A5+A1",
+   "A2+A2+A2",
+   "D5",
+   "A5+A1",
+   "A2+A2+A2"
+  ],
+  "trials": 3000,
+  "distinct_hist": 2865,
+  "hist_collision_pairs": 135,
+  "conjugate": 135,
+  "nonconjugate": [],
+  "seconds": 8.0
+ },
+ {
+  "system": "E6",
+  "roles": [
+   "D5",
+   "D5",
+   "D5",
+   "D5",
+   "D5",
+   "D5",
+   "D5"
+  ],
+  "trials": 6000,
+  "distinct_hist": 5938,
+  "hist_collision_pairs": 62,
+  "conjugate": 62,
+  "nonconjugate": [],
+  "seconds": 23.0
+ },
+ {
+  "system": "E7",
+  "roles": [
+   "E6",
+   "E6",
+   "E6",
+   "E6",
+   "E6"
+  ],
+  "trials": 6000,
+  "distinct_hist": 185,
+  "hist_collision_pairs": 5815,
+  "conjugate": 5815,
+  "nonconjugate": [],
+  "seconds": 176.4
+ },
+ {
+  "system": "E7",
+  "roles": [
+   "E6",
+   "D6+A1",
+   "A7",
+   "E6",
+   "D6+A1",
+   "A7"
+  ],
+  "trials": 3000,
+  "distinct_hist": 2232,
+  "hist_collision_pairs": 768,
+  "conjugate": 768,
+  "nonconjugate": [],
+  "seconds": 43.1
+ }
+]

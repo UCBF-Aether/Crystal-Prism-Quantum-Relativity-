@@ -1,0 +1,17 @@
+PASS CE1 margins equal
+PASS CE1 E equal
+PASS CE1 Hist differ
+PASS CE2 margins equal
+PASS CE2 E equal
+PASS CE2 Hist differ
+PASS CE3 margins (20,20,20,20)
+PASS CE3 sizes/B/E equal
+PASS CE3 Hist differ
+PASS CE3 |xhat| equal, sign flip only at 1111
+PASS CE3 trispectrum equal
+PASS Recovery: d=0 histogram vectors are translates of x (200 random)
+PASS Binary k=4 exhaustive no-half: 36864 tables, 36864 distinct, dup 0
+PASS partition results: k4/k5 stages zero collisions
+PASS detector results: 190 outer pairs, 0 chirality-zero
+PASS root sampling E6/E7: zero nonconjugate Hist collisions
+16/16 PASS

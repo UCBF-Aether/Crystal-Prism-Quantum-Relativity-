@@ -1,0 +1,29 @@
+{
+ "mission": "018",
+ "grade": "SOLVED as scoped completeness theorem + boundary + zero-collision certificate",
+ "ledger": 84,
+ "atlas_doi": "10.5281/zenodo.25718183",
+ "theorems": [
+  "Hist recovery non-binary partition (A/D, every k)",
+  "binary complete unless >=2 near-half margins",
+  "CE3 Triple-blind sign flip k=4",
+  "detector families iff D2m"
+ ],
+ "search": {
+  "partition_k4_binary_nohalf": 36864,
+  "partition_k5_nohalf": 10417024,
+  "partition_k5_nearhalf_tables": 6998654,
+  "detector_configs": 13,
+  "detector_states": 82910861,
+  "detector_outer_pairs": 190,
+  "detector_chirality_zero": 0,
+  "root_trials_E6E7": 21000,
+  "root_hist_collision_pairs": 7127,
+  "root_nonconjugate": 0,
+  "jstar_collisions": 0
+ },
+ "verifier": "16/16 PASS",
+ "adversarial": "3/3 PASS",
+ "paper_pages": 2,
+ "sha256": "ae229fe35768481228202d34538e209b17c5c8a78aa40b4cefc668a7714a9f8b"
+}
