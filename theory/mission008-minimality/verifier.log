@@ -1,0 +1,7 @@
+PASS representatives, joint=20, joint+bit=22, graph stats
+PASS L and bit invariant under all 240 reflections x 22 representatives
+PASS exhaustive fixed-A8 block: 151200 triples, 20 joint, 22 joint+bit, counts match
+PASS Boolean separators: 4 functions, 2 up to complement
+PASS entropy H=(9/20)(log2 3-2/3)=0.413233125324520 bits uniform triples
+PASS simpler-statistic audit table
+ALL CHECKS PASS

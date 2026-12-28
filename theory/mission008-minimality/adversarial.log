@@ -1,0 +1,15 @@
+PASS reject bit flip exceptional
+PASS reject bit flip orbit row
+PASS reject pattern swap
+PASS reject threshold value tamper
+PASS reject entropy tamper
+PASS reject boolean list tamper
+PASS reject orbit size tamper
+PASS reject wrong leftover L_AE as L_AD
+PASS reject edge count tamper
+PASS reject degree sequence tamper
+PASS reject representative root flip
+PASS reject joint class count tamper
+PASS reject statistic verdict tamper
+PASS reject stabilizer tamper
+adversarial 14/14
