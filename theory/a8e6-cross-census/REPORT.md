@@ -23,7 +23,7 @@ A5-incidence operator has rank 785 with Gram eigenvalues
   were then re-derived from scratch; no bar changed.
 - Generator: integer+spinor roots, A8 Weyl-orbit BFS, E6 by
   enumerating all A2 centralizers, bitmask intersections, component
-  classification of all 327,360 distinct intersection sets,
+  classification of all 327,040 distinct intersection sets,
   union-find pair orbits. Certificate 46,014 bytes, sha256
   5bf38dbc…, regeneration byte-identical (verified by cmp).
 - Independent verifier: lattice-enumerated roots, A8 completeness

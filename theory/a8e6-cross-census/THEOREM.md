@@ -22,7 +22,7 @@ system X ∩ Y. Then:
    sets (each from exactly 6 pairs).
 4. **Schurian.** Each of the three cross relations is a single
    W(E8) orbit on cross pairs, of sizes 80,640 / 725,760 / 268,800.
-5. **Incidence operator.** Let B be the 960 × 1,120 A5-incidence
+5. **Incidence operator.** Let B be the 1,120 × 960 A5-incidence
    matrix. Common A5-neighbour counts are constant on within-family
    relations: on the A8 side 84 (diagonal), 21, 8, 3 for pair
    intersections of sizes 36, 24, 18; on the E6 side 72
