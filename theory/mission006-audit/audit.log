@@ -1,0 +1,14 @@
+seed sizes D,E,A: 112 72 72
+family sizes: 960 135 1120
+A1 PASS
+joint classes: 20
+A2 PASS
+block orbits: 22
+A3 PASS
+splits: {"((32, 22, 32), 'A2+A1+A1')": [((12, 10), 7257600, 96), ((16, 6), 14515200, 48)], "((32, 22, 32), 'A2+A1')": [((18, 6), 14515200, 48), ((14, 10), 29030400, 24)]}
+A4 PASS
+A5 PASS invariant classes == orbits, both directions
+flattening coefficients match certificate
+A6 PASS (spectra arithmetic vs recomputed coefficients; eigenmatrix step is named lemma)
+A7 PASS (corruption logic exercised; full suite in test_adversarial.py)
+AUDIT ALL PASS

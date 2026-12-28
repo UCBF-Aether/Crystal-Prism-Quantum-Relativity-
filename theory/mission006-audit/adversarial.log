@@ -1,0 +1,9 @@
+control PASS
+orbit count 21 rejected
+missing orbit rejected
+global size rejected
+stabilizer rejected
+merged invariant class rejected
+split signature moved rejected
+block size rejected
+ADVERSARIAL 7/7 PASS

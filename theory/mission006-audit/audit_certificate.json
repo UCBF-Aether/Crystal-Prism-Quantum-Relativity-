@@ -1,0 +1,364 @@
+{
+ "joint_classes": 20,
+ "orbit_table": [
+  {
+   "block_size": 22680,
+   "global_size": 21772800,
+   "invariant": [
+    16,
+    10
+   ],
+   "signature": [
+    32,
+    18,
+    32
+   ],
+   "stabilizer": 32,
+   "type": "A1+A1+A1"
+  },
+  {
+   "block_size": 5040,
+   "global_size": 4838400,
+   "invariant": [
+    12,
+    6
+   ],
+   "signature": [
+    32,
+    18,
+    32
+   ],
+   "stabilizer": 144,
+   "type": "A2+A2+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    14,
+    8
+   ],
+   "signature": [
+    32,
+    18,
+    40
+   ],
+   "stabilizer": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 30240,
+   "global_size": 29030400,
+   "invariant": [
+    14,
+    10
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 24,
+   "type": "A2+A1"
+  },
+  {
+   "block_size": 15120,
+   "global_size": 14515200,
+   "invariant": [
+    18,
+    6
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 48,
+   "type": "A2+A1"
+  },
+  {
+   "block_size": 15120,
+   "global_size": 14515200,
+   "invariant": [
+    16,
+    6
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 48,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    12,
+    10
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    10,
+    8
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 96,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 756,
+   "global_size": 725760,
+   "invariant": [
+    10
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 960,
+   "type": "A4+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    14,
+    8
+   ],
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "stabilizer": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    12,
+    8
+   ],
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "stabilizer": 96,
+   "type": "A3"
+  },
+  {
+   "block_size": 3780,
+   "global_size": 3628800,
+   "invariant": [
+    18
+   ],
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "stabilizer": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 5040,
+   "global_size": 4838400,
+   "invariant": [
+    14,
+    6
+   ],
+   "signature": [
+    32,
+    30,
+    32
+   ],
+   "stabilizer": 144,
+   "type": "A2+A2"
+  },
+  {
+   "block_size": 3780,
+   "global_size": 3628800,
+   "invariant": [
+    10,
+    8
+   ],
+   "signature": [
+    32,
+    30,
+    32
+   ],
+   "stabilizer": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 1260,
+   "global_size": 1209600,
+   "invariant": [
+    18
+   ],
+   "signature": [
+    32,
+    30,
+    40
+   ],
+   "stabilizer": 576,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 504,
+   "global_size": 483840,
+   "invariant": [
+    12
+   ],
+   "signature": [
+    32,
+    30,
+    40
+   ],
+   "stabilizer": 1440,
+   "type": "A4"
+  },
+  {
+   "block_size": 2520,
+   "global_size": 2419200,
+   "invariant": [
+    42
+   ],
+   "signature": [
+    56,
+    18,
+    32
+   ],
+   "stabilizer": 288,
+   "type": "A2+A2+A1"
+  },
+  {
+   "block_size": 3780,
+   "global_size": 3628800,
+   "invariant": [
+    42
+   ],
+   "signature": [
+    56,
+    22,
+    32
+   ],
+   "stabilizer": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 1512,
+   "global_size": 1451520,
+   "invariant": [
+    34
+   ],
+   "signature": [
+    56,
+    22,
+    32
+   ],
+   "stabilizer": 480,
+   "type": "A4+A1"
+  },
+  {
+   "block_size": 1512,
+   "global_size": 1451520,
+   "invariant": [
+    36
+   ],
+   "signature": [
+    56,
+    22,
+    40
+   ],
+   "stabilizer": 480,
+   "type": "A4"
+  },
+  {
+   "block_size": 252,
+   "global_size": 241920,
+   "invariant": [
+    26
+   ],
+   "signature": [
+    56,
+    30,
+    32
+   ],
+   "stabilizer": 2880,
+   "type": "A5"
+  },
+  {
+   "block_size": 504,
+   "global_size": 483840,
+   "invariant": [
+    36
+   ],
+   "signature": [
+    56,
+    30,
+    40
+   ],
+   "stabilizer": 1440,
+   "type": "A4"
+  }
+ ],
+ "orbits": 22,
+ "splits": {
+  "((32, 22, 32), 'A2+A1')": [
+   {
+    "global_size": 14515200,
+    "invariant": [
+     18,
+     6
+    ],
+    "stabilizer": 48
+   },
+   {
+    "global_size": 29030400,
+    "invariant": [
+     14,
+     10
+    ],
+    "stabilizer": 24
+   }
+  ],
+  "((32, 22, 32), 'A2+A1+A1')": [
+   {
+    "global_size": 7257600,
+    "invariant": [
+     12,
+     10
+    ],
+    "stabilizer": 96
+   },
+   {
+    "global_size": 14515200,
+    "invariant": [
+     16,
+     6
+    ],
+    "stabilizer": 48
+   }
+  ]
+ }
+}
