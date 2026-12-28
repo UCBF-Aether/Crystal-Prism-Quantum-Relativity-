@@ -1,0 +1,23 @@
+PASS 240 lattice roots
+PASS certificate roots = lattice roots
+PASS 1120 vertices, 72 roots each, all distinct
+PASS 1120 A2 subsystems total (completeness)
+PASS certificate vertices = all E6 centralizers
+PASS intersection size census
+PASS relations symmetric, diagonal R0
+PASS valencies at every vertex
+PASS pair counts
+PASS R1 intersection connected 40 (D5)
+PASS R2 intersection connected 24 (D4)
+PASS R3 intersection connected 20 (A4)
+PASS R4 intersection 6+6 (A2+A2)
+PASS intersection numbers constant, all 1254400 ordered pairs
+PASS 8 Weyl simples are roots
+PASS simple Gram = E8 Dynkin (degrees 1,1,1,2,2,2,2,3)
+PASS reflections permute vertices, preserve relations
+PASS vertex orbit 1120
+PASS pair orbits = relation sizes (Schurian)
+PASS eigenmatrix algebra P_ti P_tj = sum_k p_ij^k P_tk
+PASS multiplicity orthogonality, sum 1120
+PASS D5 graph spectrum 81^1 33^35 21^84 -3^1000
+ALL CHECKS PASS (22/22)

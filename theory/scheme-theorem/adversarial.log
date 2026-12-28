@@ -1,0 +1,16 @@
+positive control: PASS
+PASS rejects: dropped vertex
+PASS rejects: duplicated vertex
+PASS rejects: altered A2 simple
+PASS rejects: altered root
+PASS rejects: fake valency
+PASS rejects: fake pair count
+PASS rejects: altered p entry
+PASS rejects: swapped p matrices
+PASS rejects: fake census
+PASS rejects: altered Weyl simple
+PASS rejects: fake vertex orbit
+PASS rejects: fake pair orbit
+PASS rejects: altered eigen entry
+PASS rejects: altered multiplicity
+15/15 adversarial PASS
