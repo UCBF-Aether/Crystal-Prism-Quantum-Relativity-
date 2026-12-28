@@ -1,0 +1,30 @@
+PASS positive control accepted
+PASS rejected: dropped A8 root
+PASS rejected: altered A8 simple
+PASS rejected: complement root sign flipped
+PASS rejected: fake complement census
+PASS rejected: fake sector size
+PASS rejected: fake diff multiplicity
+PASS rejected: fake branching shadow
+PASS rejected: fake chain count
+PASS rejected: fake chain total by length
+PASS rejected: fake canonical bases
+PASS rejected: fake subsystem count
+PASS rejected: dropped subsystem
+PASS rejected: subsystem root swapped
+PASS rejected: subsystem simple altered
+PASS rejected: fake orbit hash
+PASS rejected: fake incidence
+PASS rejected: fake coincidence
+PASS rejected: fake pair distribution
+PASS rejected: fake intersection type
+PASS rejected: fake distinct intersections
+PASS rejected: fake triple census
+PASS rejected: fake valency
+PASS rejected: altered p matrix entry
+PASS rejected: swapped relation labels
+PASS rejected: fake eigenvalue
+PASS rejected: fake multiplicity
+PASS rejected: fake pair orbit size
+PASS rejected: fake primitivity
+29/29 adversarial tests pass

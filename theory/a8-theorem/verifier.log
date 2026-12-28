@@ -1,0 +1,28 @@
+PASS roots are exactly the 240 lattice roots
+PASS canonical simples have A8 Gram and close to the 72 A8 roots
+PASS complement is the other 168 roots, A8 orthogonal complement empty
+PASS complement splits into two 84 sectors, antipode swaps them
+PASS complement pair censuses match certificate
+PASS complement differences recover A8 roots with multiplicity 42
+PASS 960 distinct subsystems listed with simples
+PASS every subsystem is the reflection closure of its A8 simples
+PASS canonical A8 is among the subsystems
+PASS orbit sha256 matches subsystem list
+PASS every root lies in exactly 288 subsystems
+PASS co-incidence by inner product matches certificate
+PASS pair intersection sizes are only 36, 24, 18 with stated census
+PASS distinct intersection set counts match certificate
+PASS relation labels and valencies match, constant at every vertex
+PASS representative intersections type as A5+A2, A3+A3, A2+A2+A2
+PASS triple intersection censuses match certificate
+PASS intersection matrices recomputed from representatives match
+PASS eigenmatrix, multiplicities, orthogonality exact
+PASS every relation graph is connected (primitive)
+PASS E8 simple system has E8 Gram
+PASS Weyl orbit of canonical A8 is the full certificate set
+PASS each relation is a single Weyl pair-orbit (Schurian)
+PASS ordered bases inside canonical A8 number 725760
+PASS ordered A8 chains in E8 match certificate by length
+PASS orbit x bases = chains, so orbit is ALL A8 subsystems
+26/26 PASS
+ALL CHECKS PASS
