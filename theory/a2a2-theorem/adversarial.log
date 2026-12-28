@@ -1,0 +1,25 @@
+PASS positive control accepted
+PASS dropped factor root rejected
+PASS altered factor root rejected
+PASS altered simple rejected
+PASS swapped simples across factors rejected
+PASS fake decomposition rejected
+PASS fake split count rejected
+PASS dropped weight rejected
+PASS duplicated weight rejected
+PASS swapped + / - weight rejected
+PASS altered weight entry rejected
+PASS fake weight census rejected
+PASS fake pattern rejected
+PASS dropped sector root rejected
+PASS altered sector root rejected
+PASS swapped sector weight index rejected
+PASS moved root to conjugate sector rejected
+PASS fake sector census rejected
+PASS fake incidence rejected
+PASS fake chain count rejected
+PASS fake subsystem count rejected
+PASS fake orth pair count rejected
+PASS fake quadruple count rejected
+PASS fake completion count rejected
+24/24 PASS

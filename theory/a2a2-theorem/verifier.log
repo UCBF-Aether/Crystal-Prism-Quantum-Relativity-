@@ -1,0 +1,26 @@
+PASS manifest sha256
+PASS lattice roots = 240
+PASS simples A2 diagram + closure = factors, pairwise orthogonal
+PASS left A2xA2 and right A2xA2 exact orthogonal complements
+PASS decomposition field
+PASS mixed 216, left/right projection norm split 108+108
+PASS weight sets = mixed projections, norm^2 8/3
+PASS weight triangle factor 0 type +
+PASS weight triangle factor 0 type -
+PASS weight triangle factor 1 type +
+PASS weight triangle factor 1 type -
+PASS weight triangle factor 2 type +
+PASS weight triangle factor 2 type -
+PASS weight triangle factor 3 type +
+PASS weight triangle factor 3 type -
+PASS pattern list
+PASS 8 sectors x27, patterns, 3x3x3 bijection, projections sum to root
+PASS sector pair censuses (internal/conjugate/other)
+PASS incidence + single-factor complement 72 = 18 + 54
+PASS global ordered A2 chains = 13,440
+PASS canonical ordered bases = 12, A2 subsystems = 1,120, 28/root
+PASS 120 orthogonal partners per A2, 67,200 orthogonal pairs
+PASS 67,200 distinct A2xA2 root sets, unique decomposition
+PASS complement of every orthogonal pair = 12 roots, an A2xA2
+PASS 11,200 quadruples, unique pair completion, 40/A2, 1,120/root
+25/25 PASS
