@@ -1,0 +1,18 @@
+quad_all_k5: gen=65536 inloc=0 patterns=10 histcoll=0
+quad_all_k6: gen=4194304 inloc=0 patterns=11 histcoll=0
+sparse_monomial_k5_deg3_terms5: gen=83682 inloc=29697 distinct=29697 classes=13802 kerneldim={'0': 13802} minsupp=32 binflips=0 histcoll=0 (7.8s)
+sparse_monomial_k6_deg3_terms5: gen=974982 inloc=94960 distinct=94960 classes=61580 kerneldim={'0': 61580} minsupp=64 binflips=0 histcoll=0 (122.3s)
+sparse_monomial_k6_deg4_terms4: gen=425924 inloc=107615 distinct=107615 classes=83450 kerneldim={'0': 83450} minsupp=64 binflips=0 histcoll=0 (183.1s)
+sparse_monomial_k7_deg3_terms4: gen=679121 inloc=0 distinct=0 classes=0 kerneldim={} minsupp=None binflips=0 histcoll=0 (7.4s)
+sparse_monomial_k7_deg4_terms3: gen=161800 inloc=3395 distinct=3395 classes=3395 kerneldim={'0': 3395} minsupp=128 binflips=0 histcoll=0 (30.0s)
+subcube_product_k5_split2+3: gen=4096 inloc=32 distinct=32 classes=1 kerneldim={'1': 1} minsupp=20 binflips=0 histcoll=0 (0.0s)
+subcube_xorsum_k5_split2+3: gen=4096 inloc=1024 distinct=512 classes=16 kerneldim={'0': 16} minsupp=32 binflips=0 histcoll=0 (0.1s)
+subcube_or_k5_split2+3: gen=4096 inloc=32 distinct=32 classes=1 kerneldim={'1': 1} minsupp=20 binflips=0 histcoll=0 (0.0s)
+subcube_product_k6_split3+3: gen=65536 inloc=128 distinct=128 classes=2 kerneldim={'1': 2} minsupp=40 binflips=0 histcoll=0 (0.5s)
+subcube_xorsum_k6_split3+3: gen=65536 inloc=16128 distinct=8064 classes=126 kerneldim={'0': 126} minsupp=64 binflips=0 histcoll=0 (1.5s)
+subcube_or_k6_split3+3: gen=65536 inloc=128 distinct=128 classes=2 kerneldim={'1': 2} minsupp=40 binflips=0 histcoll=0 (0.4s)
+subcube_product_k6_split2+4: gen=1048576 inloc=16384 distinct=16384 classes=256 kerneldim={'0': 226, '1': 22, '4': 8} minsupp=36 binflips=0 histcoll=0 (9.1s)
+subcube_xorsum_k6_split2+4: gen=1048576 inloc=258816 distinct=129408 classes=2022 kerneldim={'0': 2022} minsupp=64 binflips=0 histcoll=0 (24.6s)
+subcube_or_k6_split2+4: gen=1048576 inloc=16384 distinct=16384 classes=256 kerneldim={'0': 226, '1': 22, '4': 8} minsupp=36 binflips=0 histcoll=0 (9.4s)
+mm_bent_k6_sample: gen=4000 inloc=0 distinct=0 classes=0 kerneldim={} minsupp=None binflips=0 histcoll=0 (0.2s)
+switching_k5: gen=155376 inloc=29936 distinct=27556 classes=25441 kerneldim={'0': 25254, '1': 170, '11': 17} minsupp=17 binflips=0 histcoll=0 (9.8s)

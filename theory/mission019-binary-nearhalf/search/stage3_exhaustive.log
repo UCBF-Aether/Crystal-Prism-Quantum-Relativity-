@@ -1,0 +1,7 @@
+k5 N4: subsets=35960 inloc=2560 cand_tables=0 exact_groups=0 pairs=0 translate=0 nontranslate=0 B_eq_nontrans=0 histcoll=0 (0.0s)
+k5 N28: subsets=35960 inloc=2560 cand_tables=0 exact_groups=0 pairs=0 translate=0 nontranslate=0 B_eq_nontrans=0 histcoll=0 (0.0s)
+k5 N6: subsets=906192 inloc=102176 cand_tables=27776 exact_groups=992 pairs=374976 translate=0 nontranslate=374976 B_eq_nontrans=0 histcoll=0 (0.8s)
+k5 N26: subsets=906192 inloc=102176 cand_tables=27776 exact_groups=992 pairs=374976 translate=0 nontranslate=374976 B_eq_nontrans=0 histcoll=0 (1.0s)
+k5 N8: subsets=10518300 inloc=1496640 cand_tables=483840 exact_groups=140160 pairs=648960 translate=0 nontranslate=648960 B_eq_nontrans=0 histcoll=0 (12.1s)
+k5 N24: subsets=10518300 inloc=1496640 cand_tables=483840 exact_groups=140160 pairs=648960 translate=0 nontranslate=648960 B_eq_nontrans=0 histcoll=0 (16.0s)
+k5 N10: subsets=64512240 inloc=10421376 cand_tables=6620416 exact_groups=2152032 pairs=23550336 translate=0 nontranslate=23550336 B_eq_nontrans=0 histcoll=0 (151.7s)

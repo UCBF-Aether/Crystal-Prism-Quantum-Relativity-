@@ -1,0 +1,6 @@
+PASS bad diagonal prod alpha !=0, half diagonal =0
+PASS per-bit flip same Hist (conjugacy, excluded)
+PASS non-binary repeated pattern gives d0 roots
+PASS binary d0 root fiber empty (a!=b same pattern none)
+PASS CE3 weight tables Hist differ
+5/5 PASS

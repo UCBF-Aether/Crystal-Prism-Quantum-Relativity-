@@ -1,0 +1,12 @@
+ALL CHECKS PASSED
+  D_histogram_2hA: 2192
+  D_multiplicity_2_per_ordered_pair: 20
+  L_eta: 40576
+  Q_formula: 1718
+  exhaustive_k3_keys: 128
+  histogram_formula: 2536
+  master_identity: 288
+  moment_hist_fiber_equals_root_sum: 144
+  near_half_random_pairs_hist_differs: 60
+  near_half_tables: 5
+  triangular_final: 71

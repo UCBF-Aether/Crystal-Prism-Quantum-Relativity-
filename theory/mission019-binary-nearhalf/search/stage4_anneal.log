@@ -1,0 +1,3 @@
+anneal_k5_N16_allbad: k5 margins=(7, 9, 7, 9, 7) supp=24 t3dim=0 binflips=0 best_hist_dist=210 (init randomized, ham 24) runs=2x60000 (75.9s)
+anneal_k5_N14_allbad: k5 margins=(6, 8, 6, 8, 6) supp=32 t3dim=0 binflips=0 best_hist_dist=160 (init randomized, ham 16) runs=2x60000 (62.6s)
+anneal_k5_N18_allbad: k5 margins=(8, 10, 8, 10, 8) supp=32 t3dim=0 binflips=0 best_hist_dist=272 (init randomized, ham 12) runs=2x60000 (92.0s)

@@ -1,0 +1,6 @@
+PASS histogram formula direct neighbor counting (1832 roots)
+PASS master moment identity Hist=aliasing (120 cases)
+PASS Q_I formula evaluated (1780 subsets, exact rationals)
+PASS exhaustive k=4 binary no-half Hist complete (36848 keys, 0 bad)
+PASS near-half tables flip-invariant Hist (400 tables)
+5/5 PASS

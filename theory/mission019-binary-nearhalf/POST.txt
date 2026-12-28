@@ -1,0 +1,9 @@
+The last partition case is closed, and the fingerprint needed no strengthening at all.
+
+Mission 018 left one exact hiding place: binary tables with at least two near-half margins, where the character-moment system lost rank. Mission 019 found the miss. We had fixed one subset of coordinates and varied exponents; instead, use every proper subset, exponent one throughout. The equations turn triangular, the diagonal is a product of margin imbalances, and near-half coordinates are exactly as good as any others. A flipped Fourier sign would force every large subcharacter to vanish, then contradict its own final equation.
+
+So Hist alone separates every binary partition table with no half margin, in both models, for every k. With the non-binary recovery theorem, Hist, and therefore J*, is complete on partition families with no half margin. The search agreed: over ten million structured tables, 16.8 million sign-flip spectra, and 87.4 million exhaustive k=5 subsets in the capped range, zero collisions.
+
+Half margins, general subsystem tuples, and detector chirality remain open, plainly stated. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission019-binary-nearhalf

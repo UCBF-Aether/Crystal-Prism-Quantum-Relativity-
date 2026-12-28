@@ -1,0 +1,66 @@
+{
+ "stage": 2,
+ "seed": 6089,
+ "substages": {
+  "spectrum_k5_T1": {
+   "k": 5,
+   "t_sizes": [
+    1
+   ],
+   "alpha_bound": 8,
+   "N_values": [
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+   ],
+   "min_t_weight": 3,
+   "alpha_vectors_tested": 140416,
+   "spectra_tested": 573440,
+   "binary_tables": 0,
+   "kernel_dim_hist": {},
+   "binary_flips_total": 0,
+   "hist_collisions": [],
+   "examples": [],
+   "seconds": 4.1
+  },
+  "spectrum_k5_T2": {
+   "k": 5,
+   "t_sizes": [
+    2
+   ],
+   "alpha_bound": 6,
+   "N_values": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26
+   ],
+   "min_t_weight": 3,
+   "alpha_vectors_tested": 46112,
+   "spectra_tested": 16189440,
+   "binary_tables": 0,
+   "kernel_dim_hist": {},
+   "binary_flips_total": 0,
+   "hist_collisions": [],
+   "examples": [],
+   "seconds": 34.5
+  }
+ }
+}

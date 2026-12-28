@@ -1,0 +1,514 @@
+{
+ "mission": "019 binary near-half search arm",
+ "locus": "binary x on {0,1}^k, >=2 bad |N-2s_i|=2, no half s_i=N/2",
+ "stages": {
+  "stage1_structured": {
+   "subfamilies": {
+    "quad_all_k5": {
+     "k": 5,
+     "generated": 65536,
+     "in_locus_generated": 0,
+     "distinct_in_locus": 0,
+     "translation_classes_analyzed": 0,
+     "kernel_dim_hist": {},
+     "support_size_min": null,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "quad_all_k6": {
+     "k": 6,
+     "generated": 4194304,
+     "in_locus_generated": 0,
+     "distinct_in_locus": 0,
+     "translation_classes_analyzed": 0,
+     "kernel_dim_hist": {},
+     "support_size_min": null,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "sparse_monomial_k5_deg3_terms5": {
+     "k": 5,
+     "generated": 83682,
+     "in_locus_generated": 29697,
+     "distinct_in_locus": 29697,
+     "translation_classes_analyzed": 13802,
+     "kernel_dim_hist": {
+      "0": 13802
+     },
+     "support_size_min": 32,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "sparse_monomial_k6_deg3_terms5": {
+     "k": 6,
+     "generated": 974982,
+     "in_locus_generated": 94960,
+     "distinct_in_locus": 94960,
+     "translation_classes_analyzed": 61580,
+     "kernel_dim_hist": {
+      "0": 61580
+     },
+     "support_size_min": 64,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "sparse_monomial_k6_deg4_terms4": {
+     "k": 6,
+     "generated": 425924,
+     "in_locus_generated": 107615,
+     "distinct_in_locus": 107615,
+     "translation_classes_analyzed": 83450,
+     "kernel_dim_hist": {
+      "0": 83450
+     },
+     "support_size_min": 64,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "sparse_monomial_k7_deg3_terms4": {
+     "k": 7,
+     "generated": 679121,
+     "in_locus_generated": 0,
+     "distinct_in_locus": 0,
+     "translation_classes_analyzed": 0,
+     "kernel_dim_hist": {},
+     "support_size_min": null,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "sparse_monomial_k7_deg4_terms3": {
+     "k": 7,
+     "generated": 161800,
+     "in_locus_generated": 3395,
+     "distinct_in_locus": 3395,
+     "translation_classes_analyzed": 3395,
+     "kernel_dim_hist": {
+      "0": 3395
+     },
+     "support_size_min": 128,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_product_k5_split2+3": {
+     "k": 5,
+     "generated": 4096,
+     "in_locus_generated": 32,
+     "distinct_in_locus": 32,
+     "translation_classes_analyzed": 1,
+     "kernel_dim_hist": {
+      "1": 1
+     },
+     "support_size_min": 20,
+     "flips_tested_total": 1,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_xorsum_k5_split2+3": {
+     "k": 5,
+     "generated": 4096,
+     "in_locus_generated": 1024,
+     "distinct_in_locus": 512,
+     "translation_classes_analyzed": 16,
+     "kernel_dim_hist": {
+      "0": 16
+     },
+     "support_size_min": 32,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_or_k5_split2+3": {
+     "k": 5,
+     "generated": 4096,
+     "in_locus_generated": 32,
+     "distinct_in_locus": 32,
+     "translation_classes_analyzed": 1,
+     "kernel_dim_hist": {
+      "1": 1
+     },
+     "support_size_min": 20,
+     "flips_tested_total": 1,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_product_k6_split3+3": {
+     "k": 6,
+     "generated": 65536,
+     "in_locus_generated": 128,
+     "distinct_in_locus": 128,
+     "translation_classes_analyzed": 2,
+     "kernel_dim_hist": {
+      "1": 2
+     },
+     "support_size_min": 40,
+     "flips_tested_total": 2,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_xorsum_k6_split3+3": {
+     "k": 6,
+     "generated": 65536,
+     "in_locus_generated": 16128,
+     "distinct_in_locus": 8064,
+     "translation_classes_analyzed": 126,
+     "kernel_dim_hist": {
+      "0": 126
+     },
+     "support_size_min": 64,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_or_k6_split3+3": {
+     "k": 6,
+     "generated": 65536,
+     "in_locus_generated": 128,
+     "distinct_in_locus": 128,
+     "translation_classes_analyzed": 2,
+     "kernel_dim_hist": {
+      "1": 2
+     },
+     "support_size_min": 40,
+     "flips_tested_total": 2,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_product_k6_split2+4": {
+     "k": 6,
+     "generated": 1048576,
+     "in_locus_generated": 16384,
+     "distinct_in_locus": 16384,
+     "translation_classes_analyzed": 256,
+     "kernel_dim_hist": {
+      "0": 226,
+      "1": 22,
+      "4": 8
+     },
+     "support_size_min": 36,
+     "flips_tested_total": 142,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_xorsum_k6_split2+4": {
+     "k": 6,
+     "generated": 1048576,
+     "in_locus_generated": 258816,
+     "distinct_in_locus": 129408,
+     "translation_classes_analyzed": 2022,
+     "kernel_dim_hist": {
+      "0": 2022
+     },
+     "support_size_min": 64,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "subcube_or_k6_split2+4": {
+     "k": 6,
+     "generated": 1048576,
+     "in_locus_generated": 16384,
+     "distinct_in_locus": 16384,
+     "translation_classes_analyzed": 256,
+     "kernel_dim_hist": {
+      "0": 226,
+      "1": 22,
+      "4": 8
+     },
+     "support_size_min": 36,
+     "flips_tested_total": 142,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "mm_bent_k6_sample": {
+     "k": 6,
+     "generated": 4000,
+     "in_locus_generated": 0,
+     "distinct_in_locus": 0,
+     "translation_classes_analyzed": 0,
+     "kernel_dim_hist": {},
+     "support_size_min": null,
+     "flips_tested_total": 0,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    },
+    "switching_k5": {
+     "k": 5,
+     "generated": 155376,
+     "in_locus_generated": 29936,
+     "distinct_in_locus": 27556,
+     "translation_classes_analyzed": 25441,
+     "kernel_dim_hist": {
+      "0": 25254,
+      "1": 170,
+      "11": 17
+     },
+     "support_size_min": 17,
+     "flips_tested_total": 34969,
+     "binary_flips_total": 0,
+     "hist_checked_total": 0
+    }
+   },
+   "scope_note": "capped at coordinator instruction: subfamilies listed are complete; switching_k6/k7, random prescribed-margin and random subset subfamilies not completed",
+   "totals": {
+    "generated": 10099349,
+    "in_locus_generated": 574659,
+    "translation_classes_analyzed": 190350,
+    "flips_tested": 35259,
+    "binary_flips": 0,
+    "hist_collisions": 0
+   }
+  },
+  "stage2_signflip": {
+   "substages": {
+    "spectrum_k5_T1": {
+     "k": 5,
+     "t_sizes": [
+      1
+     ],
+     "alpha_bound": 8,
+     "N_values": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28
+     ],
+     "min_t_weight": 3,
+     "alpha_vectors_tested": 140416,
+     "spectra_tested": 573440,
+     "binary_tables": 0,
+     "kernel_dim_hist": {},
+     "binary_flips_total": 0,
+     "seconds": 4.1
+    },
+    "spectrum_k5_T2": {
+     "k": 5,
+     "t_sizes": [
+      2
+     ],
+     "alpha_bound": 6,
+     "N_values": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+     ],
+     "min_t_weight": 3,
+     "alpha_vectors_tested": 46112,
+     "spectra_tested": 16189440,
+     "binary_tables": 0,
+     "kernel_dim_hist": {},
+     "binary_flips_total": 0,
+     "seconds": 34.5
+    }
+   },
+   "hist_collisions": 0,
+   "scope_note": "capped: spectrum_k5_T1/T2 complete; spectrum_k5_T3, k6/k7 spectrum and sparse-spectrum anneal not completed"
+  },
+  "stage3_exhaustive": {
+   "cases": {
+    "k5_N4": {
+     "k": 5,
+     "N": 4,
+     "subsets_total": 35960,
+     "in_locus": 2560,
+     "candidate_tables": 0,
+     "exact_key_groups": 0,
+     "candidate_pairs": 0,
+     "translate_pairs": 0,
+     "nontranslate_pairs": 0,
+     "bispectrum_equal_nontranslate_pairs": 0
+    },
+    "k5_N28": {
+     "k": 5,
+     "N": 28,
+     "subsets_total": 35960,
+     "in_locus": 2560,
+     "candidate_tables": 0,
+     "exact_key_groups": 0,
+     "candidate_pairs": 0,
+     "translate_pairs": 0,
+     "nontranslate_pairs": 0,
+     "bispectrum_equal_nontranslate_pairs": 0
+    },
+    "k5_N6": {
+     "k": 5,
+     "N": 6,
+     "subsets_total": 906192,
+     "in_locus": 102176,
+     "candidate_tables": 27776,
+     "exact_key_groups": 992,
+     "candidate_pairs": 374976,
+     "translate_pairs": 0,
+     "nontranslate_pairs": 374976,
+     "bispectrum_equal_nontranslate_pairs": 0
+    },
+    "k5_N26": {
+     "k": 5,
+     "N": 26,
+     "subsets_total": 906192,
+     "in_locus": 102176,
+     "candidate_tables": 27776,
+     "exact_key_groups": 992,
+     "candidate_pairs": 374976,
+     "translate_pairs": 0,
+     "nontranslate_pairs": 374976,
+     "bispectrum_equal_nontranslate_pairs": 0
+    },
+    "k5_N8": {
+     "k": 5,
+     "N": 8,
+     "subsets_total": 10518300,
+     "in_locus": 1496640,
+     "candidate_tables": 483840,
+     "exact_key_groups": 140160,
+     "candidate_pairs": 648960,
+     "translate_pairs": 0,
+     "nontranslate_pairs": 648960,
+     "bispectrum_equal_nontranslate_pairs": 0
+    },
+    "k5_N24": {
+     "k": 5,
+     "N": 24,
+     "subsets_total": 10518300,
+     "in_locus": 1496640,
+     "candidate_tables": 483840,
+     "exact_key_groups": 140160,
+     "candidate_pairs": 648960,
+     "translate_pairs": 0,
+     "nontranslate_pairs": 648960,
+     "bispectrum_equal_nontranslate_pairs": 0
+    },
+    "k5_N10": {
+     "k": 5,
+     "N": 10,
+     "subsets_total": 64512240,
+     "in_locus": 10421376,
+     "candidate_tables": 6620416,
+     "exact_key_groups": 2152032,
+     "candidate_pairs": 23550336,
+     "translate_pairs": 0,
+     "nontranslate_pairs": 23550336,
+     "bispectrum_equal_nontranslate_pairs": 0
+    }
+   },
+   "count_only": {},
+   "hist_collisions": 0,
+   "scope_note": "exhaustive only for listed (k,N); capped per coordinator nudge after k5 N10 (23.5M candidate pairs); k5 N22, k6, k7 exhaustive not completed"
+  },
+  "stage4_anneal": {
+   "runs": {
+    "anneal_k5_N16_allbad": {
+     "k": 5,
+     "margins": [
+      7,
+      9,
+      7,
+      9,
+      7
+     ],
+     "alpha": [
+      2,
+      -2,
+      2,
+      -2,
+      2
+     ],
+     "bad": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support_size": 24,
+     "t3_kernel_dim": 0,
+     "binary_flips": 0,
+     "best_hist_dist": 210
+    },
+    "anneal_k5_N14_allbad": {
+     "k": 5,
+     "margins": [
+      6,
+      8,
+      6,
+      8,
+      6
+     ],
+     "alpha": [
+      2,
+      -2,
+      2,
+      -2,
+      2
+     ],
+     "bad": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support_size": 32,
+     "t3_kernel_dim": 0,
+     "binary_flips": 0,
+     "best_hist_dist": 160
+    },
+    "anneal_k5_N18_allbad": {
+     "k": 5,
+     "margins": [
+      8,
+      10,
+      8,
+      10,
+      8
+     ],
+     "alpha": [
+      2,
+      -2,
+      2,
+      -2,
+      2
+     ],
+     "bad": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "support_size": 32,
+     "t3_kernel_dim": 0,
+     "binary_flips": 0,
+     "best_hist_dist": 272
+    }
+   },
+   "hist_collisions": 0,
+   "scope_note": "capped: k5 three all-bad targets complete (2x60000 steps each); k6 anneal not completed"
+  }
+ },
+ "total_hist_collisions": 0,
+ "verdict": "zero Hist collisions in all searched domains (scoped certificate only; no universality from search alone)"
+}

@@ -1,0 +1,36 @@
+Stage1 structured: generated=10099349 in_locus=574659 classes_analyzed=190350 flips_tested=35259 binary_flips=0 hist_collisions=0
+  quad_all_k5: gen=65536 inloc=0 classes=0 kerneldim={} minsupp=None binflips=0 histcoll=0
+  quad_all_k6: gen=4194304 inloc=0 classes=0 kerneldim={} minsupp=None binflips=0 histcoll=0
+  sparse_monomial_k5_deg3_terms5: gen=83682 inloc=29697 classes=13802 kerneldim={'0': 13802} minsupp=32 binflips=0 histcoll=0
+  sparse_monomial_k6_deg3_terms5: gen=974982 inloc=94960 classes=61580 kerneldim={'0': 61580} minsupp=64 binflips=0 histcoll=0
+  sparse_monomial_k6_deg4_terms4: gen=425924 inloc=107615 classes=83450 kerneldim={'0': 83450} minsupp=64 binflips=0 histcoll=0
+  sparse_monomial_k7_deg3_terms4: gen=679121 inloc=0 classes=0 kerneldim={} minsupp=None binflips=0 histcoll=0
+  sparse_monomial_k7_deg4_terms3: gen=161800 inloc=3395 classes=3395 kerneldim={'0': 3395} minsupp=128 binflips=0 histcoll=0
+  subcube_product_k5_split2+3: gen=4096 inloc=32 classes=1 kerneldim={'1': 1} minsupp=20 binflips=0 histcoll=0
+  subcube_xorsum_k5_split2+3: gen=4096 inloc=1024 classes=16 kerneldim={'0': 16} minsupp=32 binflips=0 histcoll=0
+  subcube_or_k5_split2+3: gen=4096 inloc=32 classes=1 kerneldim={'1': 1} minsupp=20 binflips=0 histcoll=0
+  subcube_product_k6_split3+3: gen=65536 inloc=128 classes=2 kerneldim={'1': 2} minsupp=40 binflips=0 histcoll=0
+  subcube_xorsum_k6_split3+3: gen=65536 inloc=16128 classes=126 kerneldim={'0': 126} minsupp=64 binflips=0 histcoll=0
+  subcube_or_k6_split3+3: gen=65536 inloc=128 classes=2 kerneldim={'1': 2} minsupp=40 binflips=0 histcoll=0
+  subcube_product_k6_split2+4: gen=1048576 inloc=16384 classes=256 kerneldim={'0': 226, '1': 22, '4': 8} minsupp=36 binflips=0 histcoll=0
+  subcube_xorsum_k6_split2+4: gen=1048576 inloc=258816 classes=2022 kerneldim={'0': 2022} minsupp=64 binflips=0 histcoll=0
+  subcube_or_k6_split2+4: gen=1048576 inloc=16384 classes=256 kerneldim={'0': 226, '1': 22, '4': 8} minsupp=36 binflips=0 histcoll=0
+  mm_bent_k6_sample: gen=4000 inloc=0 classes=0 kerneldim={} minsupp=None binflips=0 histcoll=0
+  switching_k5: gen=155376 inloc=29936 classes=25441 kerneldim={'0': 25254, '1': 170, '11': 17} minsupp=17 binflips=0 histcoll=0
+Stage2 signflip: hist_collisions=0
+  spectrum_k5_T1: alpha_vec=140416 spectra=573440 binary=0 binflips=0 histcoll=0
+  spectrum_k5_T2: alpha_vec=46112 spectra=16189440 binary=0 binflips=0 histcoll=0
+Stage3 exhaustive (capped): hist_collisions=0
+  k5_N4: subsets=35960 inloc=2560 cand=0 pairs=0 B_eq_nontrans=0 histcoll=0
+  k5_N28: subsets=35960 inloc=2560 cand=0 pairs=0 B_eq_nontrans=0 histcoll=0
+  k5_N6: subsets=906192 inloc=102176 cand=27776 pairs=374976 B_eq_nontrans=0 histcoll=0
+  k5_N26: subsets=906192 inloc=102176 cand=27776 pairs=374976 B_eq_nontrans=0 histcoll=0
+  k5_N8: subsets=10518300 inloc=1496640 cand=483840 pairs=648960 B_eq_nontrans=0 histcoll=0
+  k5_N24: subsets=10518300 inloc=1496640 cand=483840 pairs=648960 B_eq_nontrans=0 histcoll=0
+  k5_N10: subsets=64512240 inloc=10421376 cand=6620416 pairs=23550336 B_eq_nontrans=0 histcoll=0
+Stage4 anneal Hist: hist_collisions=0
+  anneal_k5_N16_allbad: margins=[7, 9, 7, 9, 7] supp=24 t3dim=0 binflips=0 best_hist_dist=210
+  anneal_k5_N14_allbad: margins=[6, 8, 6, 8, 6] supp=32 t3dim=0 binflips=0 best_hist_dist=160
+  anneal_k5_N18_allbad: margins=[8, 10, 8, 10, 8] supp=32 t3dim=0 binflips=0 best_hist_dist=272
+TOTAL hist_collisions=0
+zero Hist collisions in all searched domains (scoped certificate only; no universality from search alone)
