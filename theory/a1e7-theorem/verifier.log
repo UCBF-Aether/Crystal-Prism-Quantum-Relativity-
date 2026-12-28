@@ -1,0 +1,23 @@
+PASS lattice enumeration gives 240 roots
+PASS certificate roots = lattice roots as a set
+PASS all roots norm^2 = 8
+PASS 120 representatives, each a root
+PASS representatives cover all roots exactly once up to sign
+PASS every block = roots orthogonal to its representative
+PASS 120 distinct blocks of 126 roots
+PASS every block connected (126)
+PASS roots orthogonal to a block = its defining pair (bijection)
+PASS outside a block: dots {-8:1,-4:56,4:56,8:1}
+PASS Weyl orbit of one block = all 120
+PASS pair census matches certificate
+PASS pair census = 3780x(0,60) + 3360x(4,72), connected
+PASS per block: 63 orthogonal-kind + 56 dot-4-kind partners
+PASS each root in exactly 63 blocks
+PASS root-pair co-incidence matches certificate
+PASS co-incidence: antipodal 63, dot+-4 36, dot0 30
+PASS triple census matches certificate
+PASS triple sizes 26:37800 30:120960 40:120960 72:1120
+PASS completion formula w = u - sign(dot) v, block contains the 72-intersection
+PASS each dot-4 pair completed exactly once; 1120 triples
+21/21 PASS
+ALL CHECKS PASS

@@ -1,0 +1,23 @@
+PASS positive control accepted
+PASS rejected: dropped root
+PASS rejected: duplicated root
+PASS rejected: altered root coordinate
+PASS rejected: dropped representative
+PASS rejected: representative replaced by its antipode partner's neighbour
+PASS rejected: block member dropped
+PASS rejected: block member duplicated
+PASS rejected: blocks swapped
+PASS rejected: fake distinct count
+PASS rejected: fake block size
+PASS rejected: orthogonal complement altered
+PASS rejected: outside dots altered
+PASS rejected: pair census count altered
+PASS rejected: pair intersection altered
+PASS rejected: root incidence altered
+PASS rejected: co-incidence altered
+PASS rejected: triple census count altered
+PASS rejected: triple components altered
+PASS rejected: completion third block altered
+PASS rejected: completion dropped
+PASS rejected: completion duplicated
+22/22 adversarial tests pass
