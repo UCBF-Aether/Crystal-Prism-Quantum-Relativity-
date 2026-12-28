@@ -1,0 +1,23 @@
+PASS 4453 rows
+PASS energies match certificate
+PASS key distinct 4453
+PASS x half distinct 4355
+PASS sizes nox 2844
+PASS delete E0 distinct 4453
+PASS delete E1 distinct 4453
+PASS delete E2 distinct 4453
+PASS delete E3 distinct 4453
+PASS delete E4 distinct 4453
+PASS delete E5 distinct 4453
+PASS delete E6 distinct 4452
+PASS delete E7 distinct 4453
+PASS two sufficient 4-subsets
+PASS no sufficient <=3
+PASS feature summary
+PASS affine minors nonzero
+PASS affine ranks
+PASS plus degree 56
+PASS spectrum multiplicities sum240
+PASS trace A
+PASS trace A2
+22/22 PASS

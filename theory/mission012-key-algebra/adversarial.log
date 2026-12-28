@@ -1,0 +1,11 @@
+PASS tampered key collides/detected
+PASS E6 deletion witness exists
+PASS eight not minimal
+PASS affine independence minor
+PASS quotient alone fails
+PASS variance alone fails
+PASS block counts alone fail
+PASS paircounts alone fail
+PASS Atlas DOI recorded
+PASS no physics/first in theorem
+10/10 PASS

@@ -1,0 +1,11 @@
+Eight numbers separated 4,453 E8 quadruple orbits. Mission 012 asked what those numbers actually are.
+
+They are one-step Weisfeiler-Leman histogram energy: color every root by membership in the four subsystems, count plus-neighbors by color, square, and sum. Algebraically, each entry is a trace of a word in five generators — four diagonal subsystem projections and the E8 plus-relation matrix. That matrix has five distinct eigenvalues, so it generates the whole five-dimensional Bose-Mesner algebra of root relations.
+
+The separation lives in a sum. Quotient block-count energy alone gives 4,451 distinct values. Within-color variance alone gives 4,437. Block counts give 4,452. Internal pair counts give 4,408. Together, the eight-integer key gives all 4,453.
+
+And here is the twist: eight is not minimal. Only deleting E6 creates a collision, and two four-entry subsets already separate everything. Yet the eight values are affinely independent — no affine relation binds them. Minimality and independence are different properties, and now both are measured exactly.
+
+Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183. Mission 012 is the algebra underneath it. Structural proof beyond the finite census remains open; that honesty is part of the result.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission012-key-algebra
