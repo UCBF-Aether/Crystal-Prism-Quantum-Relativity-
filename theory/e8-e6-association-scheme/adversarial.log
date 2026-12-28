@@ -1,0 +1,32 @@
+positive control: PASS
+PASS rejects: dropped E6 centralizer
+PASS rejects: duplicated E6 centralizer
+PASS rejects: altered D5 containment (flags)
+PASS rejects: altered D5 containment (per E6)
+PASS rejects: altered intersection matrix entry
+PASS rejects: swapped relation labels (names)
+PASS rejects: swapped relation labels (matrices)
+PASS rejects: corrupted root
+PASS rejects: corrupted eigenvalue
+PASS rejects: corrupted multiplicity
+PASS rejects: false extra relation
+PASS rejects: merged relations {1,3}|{2,4} claimed as the scheme
+PASS rejects: split relation R1 into 40+41
+PASS rejects: altered orbital size
+PASS rejects: altered vertex orbit
+PASS rejects: altered A2 simple
+PASS rejects: altered Weyl simple
+PASS rejects: fake valency
+PASS rejects: fake pair count
+PASS rejects: fake intersection census
+PASS rejects: fake distinct D5 count
+PASS rejects: altered Krein parameter
+PASS rejects: negative Krein parameter
+PASS rejects: altered second eigenmatrix entry
+PASS rejects: fake fusion claimed valid
+PASS rejects: fusion eigenmatrix altered
+PASS rejects: primitivity denied
+PASS rejects: D5 spectrum altered
+PASS rejects: relation rank altered
+PASS rejects: component sizes altered
+31/31 adversarial PASS

@@ -1,0 +1,29 @@
+PASS schema and relation names
+PASS valencies sum to 1120, p^(0) diagonal
+PASS pair counts = valency * 1120
+PASS intersection-number identities (symmetry, row sums, triple counts)
+PASS eigenmatrix algebra and orthogonality, multiplicities sum to 1120
+PASS second eigenmatrix Q[t][i] = m_i P[i][t] / v_t
+PASS Krein parameters exact and nonnegative
+PASS Krein zero pattern
+PASS fusion classification (all 15 partitions)
+PASS D5 graph spectrum field
+PASS fusion blocks/valencies and automorphism arithmetic fields
+PASS orbital size fields consistent with pair counts
+PASS 240 lattice roots
+PASS certificate roots = lattice roots
+PASS 1120 vertices, 72 roots each, all distinct
+PASS 1120 A2 subsystems total (completeness)
+PASS certificate vertices = all E6 centralizers
+PASS intersection size census (ordered)
+PASS distinct intersection counts
+PASS relations symmetric, diagonal R0, valencies everywhere
+PASS representative intersection types E6/D5/D4/A4/A2+A2 (components, rank, reflection closure)
+PASS D5 incidence 7560 / 27 per E6 / 4 E6 per D5 / 30240 flags
+PASS primitive: all nontrivial relation graphs connected
+PASS 8 Weyl simples are roots with E8 Dynkin Gram graph
+PASS reflections permute vertices and preserve relations
+PASS vertex orbit 1120 (transitive)
+PASS pair orbits = relation sizes (Schurian orbitals)
+PASS intersection numbers constant, all 1254400 ordered pairs
+ALL CHECKS PASS (28/28)
