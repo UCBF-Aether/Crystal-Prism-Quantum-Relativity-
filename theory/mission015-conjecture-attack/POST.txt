@@ -1,0 +1,9 @@
+We attacked our own conjecture, and it fell exactly where it should.
+
+Mission 014 conjectured full Weisfeiler-Leman color energy separates maximal-subsystem configurations. Mission 015 tested fifth subsystems, larger A/D/E systems, omitted families, boundary families, and pooled outer classes: 184 configurations, 50,820 orbit representatives, 1.719 billion tuple states.
+
+In E6, ordered five-tuples A5+A1, A5+A1, A2+A2+A2, D5, D5 form 1,241 Weyl orbits but only 1,222 full-energy values. Nineteen collision classes, outer-fixed, while block counts separate all 1,241 and certify the colliding pairs are nonconjugate. The broad conjecture is falsified, even modulo outer automorphisms.
+
+The boundary is now sharper: larger A9/A10/D9/D10 and tested E8 triples stayed clean, parity resolves pooled outer fusion, and the refined maximal-rank four-subsystem conjecture remains open. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission015-conjecture-attack

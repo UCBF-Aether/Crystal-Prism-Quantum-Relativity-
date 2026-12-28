@@ -1,0 +1,2 @@
+# Mission 015 Report
+SOLVED as scoped falsification + boundary. Main 184 configs, 50,820 reps, 1,718,993,458 states; supplement 53 configs, 4,562 reps. Non-pooled collision configs 21, classes 1,680; genuine outer-fixed 274, genuine no-outer 1, outer-fused 1,379, outer-not-invariant 26. Clean E6 k5 maximal-rank: 1,241 orbits, 1,222 energies, 19 classes, block 1,241. Larger A9/A10/D9/D10/E8 triples clean. Parity resolves pooled. Skipped 42,918 listed. Refined maximal-rank k<=4 conjecture open. Ledger 84 unchanged.

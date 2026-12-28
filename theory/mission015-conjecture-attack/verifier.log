@@ -1,0 +1,16 @@
+PASS results hash
+PASS config count
+PASS orbit reps
+PASS clean roles maximal-rank E6 k5
+PASS clean orbits/distinct
+PASS block separates clean
+PASS E6 roots 72
+PASS row 416 energy recomputed
+PASS row 416 sizes recomputed
+PASS row 437 energy recomputed
+PASS row 437 sizes recomputed
+PASS collision energies equal
+PASS block counts differ => nonconjugate
+PASS outer fixed rows
+PASS skipped listed
+15/15 PASS

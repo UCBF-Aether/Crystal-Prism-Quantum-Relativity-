@@ -1,0 +1,6 @@
+PASS counterexample not pooled
+PASS genuine classes positive
+PASS no universality claim
+PASS skipped not hidden
+PASS block rescue scoped
+5/5 PASS

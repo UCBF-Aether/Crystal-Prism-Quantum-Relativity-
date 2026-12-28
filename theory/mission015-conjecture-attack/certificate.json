@@ -1,0 +1,37 @@
+{
+ "atlas_doi": "10.5281/zenodo.25718183",
+ "classification": {
+  "genuine_no_outer": 1,
+  "genuine_outer_fixed": 274,
+  "outer_fused": 1379,
+  "outer_not_invariant": 26
+ },
+ "clean_counterexample": {
+  "block_distinct": 1241,
+  "collision_classes": 19,
+  "full_distinct": 1222,
+  "k": 5,
+  "orbits": 1241,
+  "roles": [
+   "A5+A1",
+   "A5+A1",
+   "A2+A2+A2",
+   "D5",
+   "D5"
+  ],
+  "system": "E6"
+ },
+ "main_configs": 184,
+ "main_orbit_reps": 50820,
+ "main_states": 1718993458,
+ "mission": "015 conjecture attack",
+ "nonpooled_collision_classes": 1680,
+ "nonpooled_collision_configs": 21,
+ "results_sha256": "1e2a444db28bb28e7a8d5d4b090557e9da3264831ab2c4fac04b9431c9200218",
+ "skipped_configs": 42918,
+ "state_cap": 40000000,
+ "supplement_configs": 53,
+ "supplement_orbit_reps": 4562,
+ "supplement_sha256": "65574de4381ffe2c814a248a70911dca0fb1b794ef4a2fecbf74adaef66b5825",
+ "verdict": "broad conjecture falsified; maximal-rank k<=4 refinement remains open"
+}
