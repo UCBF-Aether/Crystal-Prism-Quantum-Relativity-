@@ -1,0 +1,38 @@
+deterministic lnq median/mean by bin (model B):
+ groups n=7 med=+0.6736 mean=+0.5943
+ transition n=31 med=+0.1402 mean=+0.1742
+ clusters n=43 med=-0.0509 mean=-0.0591
+knob a0: elasticity=+0.576 required x1.169868277365928 -> 1.2206896950712586e-10
+knob FS: elasticity=+0.239 required x1.4765510513078492 -> 0.027685332212022174
+knob FB: elasticity=+0.030 required xNone -> None
+knob w: elasticity=+0.033 required x5.019651806586833 -> 1.5560920600419184
+knob mgas_scale: elasticity=+0.154 required x1.5933461596729332 -> 1.5933461596729332
+knob mwl_scale: elasticity=-0.346 required x0.7726199056660579 -> 0.7726199056660579
+knob H0: elasticity=-0.768 required x0.8889908204115683 -> 62.22935742880978
+a0z_off {'groups': -0.0314, 'transition': -0.0621, 'clusters': -0.0668}
+a0_local_1.1375e-10 {'groups': 0.0472, 'transition': 0.0519, 'clusters': 0.0499}
+FS_double_ICL {'groups': 0.1451, 'transition': 0.1722, 'clusters': 0.1673}
+w_0.5 {'groups': 0.0, 'transition': 0.0171, 'clusters': 0.0197}
+w_1.0 {'groups': 0.0, 'transition': 0.0603, 'clusters': 0.0588}
+split z cut=0.326 lo=-0.019 hi=-0.107 diff=-0.089+-0.046
+split m14_wl cut=5.240 lo=+0.029 hi=-0.165 diff=-0.194+-0.039
+split fgas_audit_only cut=0.081 lo=-0.197 hi=+0.021 diff=+0.218+-0.034
+split aperture_ratio cut=0.979 lo=-0.211 hi=+0.031 diff=+0.241+-0.030
+split sig_lnM cut=0.389 lo=-0.060 hi=-0.016 diff=+0.043+-0.046
+pool meneacs2020 n=10 med=+0.029
+pool okabe2025 n=33 med=-0.060
+estimator sim truth=0: {'mu_mean': -0.0224, 'mu_sd': 0.0265, 'frac_below_minus_0p091': 0.005}
+a0E1.5 {'groups': 0.0158, 'transition': 0.0317, 'clusters': 0.0521}
+a0E2 {'groups': 0.0316, 'transition': 0.0654, 'clusters': 0.0775}
+FSgamma0.5 {'groups': -0.194, 'transition': -0.0385, 'clusters': 0.0463}
+FSgamma1 {'groups': -0.3206, 'transition': -0.0816, 'clusters': 0.1149}
+eddington a=1.0 {'groups': 0.8036, 'transition': 0.0992, 'clusters': 0.0705}
+eddington a=1.5 {'groups': 1.2915, 'transition': 0.1548, 'clusters': 0.1057}
+eddington a=2.0 {'groups': 1.8228, 'transition': 0.216, 'clusters': 0.1426}
+eddington a=2.5 {'groups': 2.3884, 'transition': 0.2792, 'clusters': 0.1792}
+eddington a=3.0 {'groups': 2.9816, 'transition': 0.3427, 'clusters': 0.2154}
+a0 required exponent p= 2.082
+aperture a=1.0 {'groups': -0.0863, 'transition': -0.0089, 'clusters': 0.0034}
+aperture a=1.5 {'groups': -0.1149, 'transition': -0.0133, 'clusters': 0.0052}
+aperture a=2.0 {'groups': -0.1424, 'transition': -0.0176, 'clusters': 0.0069}
+summary.json written
