@@ -1,0 +1,18 @@
+PASS wrong A count
+PASS wrong D count
+PASS duplicate index
+PASS index out of range
+PASS negative index
+PASS non-integer index
+PASS boolean index
+PASS non-member A set
+PASS non-member D set
+PASS A/D swapped
+PASS canonical reps reconstruct to own orbit (22/22)
+PASS Weyl-transformed reps keep orbit (88 cases)
+PASS constructive Weyl witness reaches canonical rep
+PASS tampered bit collides profiles (detected)
+PASS no profile collisions; 20 joint -> 22 profiles
+PASS CLI rejects malformed input with reason
+PASS CLI demo-orbit 22
+ADVERSARIAL 17/17 PASS

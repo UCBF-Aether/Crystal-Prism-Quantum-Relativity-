@@ -1,0 +1,6 @@
+PASS families 960/135/1120 via simple-reflection orbits
+PASS table 22 profiles injective, 20 joint classes
+PASS exhaustive block 151200, attainable profiles = table (total+surjective)
+PASS counts, canonical reps lex-min + admissible + profile match
+PASS exceptional splits separated by bit, sizes exact
+ALL CHECKS PASS
