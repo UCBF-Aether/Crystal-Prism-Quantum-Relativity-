@@ -1,0 +1,56 @@
+=== validation: anchors (6010C/6011B convention) ===
+mu1       beta=0.5663 k=0.5024 rms=0.0148 max=0.0238
+mu_3/2    beta=0.8524 k=1.2066 rms=0.0344 max=0.0550
+mu_pi/2   beta=0.8886 k=1.2694 rms=0.0363 max=0.0581
+mu2       beta=1.0817 k=1.5291 rms=0.0451 max=0.0728
+
+=== B1: cooperative P-coop-Z  m=mu1(x(1+12 m^2)) ===
+beta_eff=0.8973 (target 0.887+-0.02, diff +0.0103) k=r0/Ra0=3.0189 rms=0.0333 max=0.0522
+ local beta(u=0.10)=0.525 f=0.0877
+ local beta(u=0.30)=0.550 f=0.1520
+ local beta(u=1.00)=0.674 f=0.2866
+ local beta(u=2.99)=1.367 f=0.6216
+ local beta(u=10.00)=0.532 f=0.9465
+
+=== B2: exact asymptotics / Solar / EFE ===
+ x=0.001 m/x=0.999013 (m-x+x^2)/x^3=12.9514 -> 1+g=13
+ x=0.0001 m/x=0.999900 (m-x+x^2)/x^3=12.9951 -> 1+g=13
+ x=10000 (1-m)*x=0.076924 -> 1/(1+g)=0.076923  tail n=1 exact
+ x=1e+06 (1-m)*x=0.076923 -> 1/(1+g)=0.076923  tail n=1 exact
+ dgEarth=8.026e-12 m/s^2  (mu1 1.043e-10, mu_pi/2 2.492e-15, a0/13=8.026e-12)
+ EFE x_e=1.821 mu_e=0.9561 L_e=dlnmu/dlnx=0.0477 (mu1 L=0.3545, mu_pi/2 L=0.2806)
+ curvature d2lnmu/dlnx2 at x=1: coop=-0.1233 mu1=-0.2500 mu_pi/2=-0.3927 (6012A: -0.250 / -0.393)
+
+=== B3: stability / spinodal exact ===
+ p=2: g_c=27.000000 at m*=0.3333 x_c=0.1250
+ p=3: g_c=16.000000 at m*=0.5000 x_c=0.3333
+ p=4: g_c=12.860082 at m*=0.6000 x_c=0.5625
+ g=12<27: min dx/dm on (0,1) = 0.2007 >0 monotone, no hysteresis/jump
+
+=== B4: menu census p x natural g ===
+ p=1 g2:0.591 g3:0.596 g4:0.600 g6:0.603 g8:0.604 g12:0.601
+ p=2 g2:0.713 g3:0.747 g4:0.773 g6:0.815 g8:0.847 g12:0.897*
+ p=3 g2:0.778 g3:0.832 g4:0.876* g6:0.945 g8:1.003 g12:1.098
+ p=4 g2:0.816 g3:0.885* g4:0.941 g6:1.032 g8:1.109 g12:1.243
+ hits 3/24: [(2, 12, 0.8972800000000006), (3, 4, 0.8756800000000006), (4, 3, 0.8846400000000005)]
+
+=== B5: critical-gain (marginal stability) route ===
+ p=2 g_c=27.000 beta=1.0091 k=4.937 rms=0.0426 diff=+0.1221
+ p=3 g_c=16.000 beta=1.1808 k=2.471 rms=0.0503 diff=+0.2938
+ p=4 g_c=12.860 beta=1.2695 k=1.801 rms=0.0532 diff=+0.3825
+
+=== B7: sensitivity ===
+ p=2 g=10 beta=0.8739 k=2.709 rms=0.0309
+ p=2 g=11 beta=0.8860 k=2.867 rms=0.0322
+ p=2 g=12 beta=0.8973 k=3.019 rms=0.0333
+ p=2 g=13 beta=0.9079 k=3.166 rms=0.0344
+ p=2 g=14 beta=0.9179 k=3.310 rms=0.0353
+ beta=0.887 crossing gain g*=11.085 (Z=12 diff +0.915)
+
+=== B6: galaxy diagnostic (algebraic, CF4, cosmic a0, lab-seen NOT blind) ===
+-- sparc171.csv: gaslaw 11.92/18.30  mond_cosmic 11.83/19.21  coopZ12 19.73/22.93  mu1c 11.83/19.21  mupi2c 11.37/18.46
+-- oos.csv: gaslaw 16.10/25.50  mond_cosmic 16.23/26.85  coopZ12 23.40/28.94  mu1c 16.23/26.85  mupi2c 15.75/25.31
+-- wallaby188.csv: gaslaw 16.15/25.88  mond_cosmic 15.41/24.33  coopZ12 27.72/30.96  mu1c 15.41/24.33  mupi2c 17.41/25.31
+WALLABY shipped dual-bar loss stands; algebraic medians flattered (6012C PDE caveat).
+
+DONE
