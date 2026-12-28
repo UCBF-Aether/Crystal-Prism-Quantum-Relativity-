@@ -1,0 +1,19 @@
+PASS post <= 4000 chars
+PASS paper: no alpha derivation claim
+PASS paper: no first claim
+PASS paper: rhyme/fit verdict present
+PASS post: no alpha derivation claim
+PASS post: no first claim
+PASS post: rhyme/fit verdict present
+PASS report: no alpha derivation claim
+PASS report: no first claim
+PASS report: rhyme/fit verdict present
+PASS paper: circularity flagged
+PASS paper: null controls stated
+PASS paper: DOI frozen Atlas
+PASS prereg: amendment disclosed
+PASS report: ledger 84
+PASS report: no discovery verdict
+PASS 137+1/28 labelled rhyme
+
+ALL PASS

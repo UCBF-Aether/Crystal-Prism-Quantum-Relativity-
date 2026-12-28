@@ -1,0 +1,17 @@
+PASS atom count 96
+PASS T1 trials
+PASS T2 trials
+PASS T3 trials
+PASS all 72 expressions re-evaluate to certificate values
+PASS gas2 exact
+PASS gas3 exact
+PASS 137 rhyme err
+PASS 11/12 a0
+PASS no non-exact hit beats 99th pct null
+PASS null T3 median ~1e-7
+PASS null counts
+PASS random-atom T1 median same order as random-target
+PASS PSLQ no small relation
+PASS precision caps respected
+
+8/8 groups pass

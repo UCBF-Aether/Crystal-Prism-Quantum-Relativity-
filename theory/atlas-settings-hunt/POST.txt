@@ -1,0 +1,9 @@
+We went hunting for Crystal Prism settings hidden in Atlas numbers, with the rules written down before the search: 96 Atlas invariants, four grammar tiers, 256 million two-ratio combinations, holdout constants, and null controls with random targets and random atom sets.
+
+The seductive hits are real as arithmetic. 137 positions against alpha inverse, off by 0.0263 percent. 11/12 for the cosmic-to-local a0 ratio, off by 0.0703 percent. 45/66 for a gas-law coefficient, off by 0.0267 percent. Two-ratio expressions reach one part in ten million for beta, kappa, and Sigma.
+
+But the null controls say the grammar manufactures that closeness for free. Random targets get two-ratio hits at median relative error 1.27e-7, just like the real settings. Random atom sets perform statistically identically to the real Atlas atoms. About one in seven random targets of similar magnitude gets a simple-ratio hit as close as 137 to alpha inverse. And Sigma contains 136/240 because we defined it that way, which is construction, not discovery.
+
+So the verdict is honest: rhyme and fit, no derivation. That is not a failure. It prices exactly how much apparent meaning these numbers generate by chance, so when a real bridge between Atlas mathematics and Crystal Prism physics is built, we will know it is a bridge and not a mirage. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/atlas-settings-hunt
