@@ -1,0 +1,18 @@
+positive control PASS
+orbit count 21 REJECTED
+joint classes 22 REJECTED
+orbit size +960 REJECTED
+stabilizer altered REJECTED
+invariant altered REJECTED
+split class dropped REJECTED
+type total altered REJECTED
+distinct sets altered REJECTED
+coefficient altered REJECTED
+AE coefficient altered REJECTED
+rank 86 REJECTED
+A3+A1 rank 785 REJECTED
+gram eigenvalue altered REJECTED
+gram coeff altered REJECTED
+nullity altered REJECTED
+total triples altered REJECTED
+17 cases, overall PASS

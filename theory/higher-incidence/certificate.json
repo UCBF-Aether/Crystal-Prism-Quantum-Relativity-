@@ -1,0 +1,2171 @@
+{
+ "family_sizes": {
+  "A8": 960,
+  "D8": 135,
+  "E6": 1120
+ },
+ "flattening_coefficients": {
+  "A8-D8": {
+   "32": [
+    0,
+    6,
+    4,
+    40,
+    130,
+    40,
+    60,
+    300,
+    360,
+    180
+   ],
+   "56": [
+    28,
+    168,
+    224,
+    280,
+    420,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "A8-E6": {
+   "18": [
+    0,
+    0,
+    0,
+    27,
+    0,
+    0,
+    0,
+    27,
+    0,
+    81
+   ],
+   "22": [
+    0,
+    3,
+    2,
+    0,
+    20,
+    0,
+    10,
+    40,
+    60,
+    0
+   ],
+   "30": [
+    3,
+    0,
+    12,
+    0,
+    60,
+    60,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "D8-E6": {
+   "32": [
+    2,
+    18,
+    0,
+    60,
+    120,
+    40,
+    0,
+    180,
+    360,
+    180
+   ],
+   "40": [
+    0,
+    0,
+    80,
+    0,
+    160,
+    0,
+    240,
+    480,
+    0,
+    0
+   ]
+  }
+ },
+ "flattenings": {
+  "A8-D8": [
+   {
+    "coefficients": {
+     "32": 0,
+     "56": 28
+    },
+    "frobenius_sq": 6773760,
+    "gram_eigenvalues": [
+     [
+      451584,
+      1
+     ],
+     [
+      75264,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 0,
+     "24": 784,
+     "36": 2352,
+     "72": 7056
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 6773760,
+    "type": "A5"
+   },
+   {
+    "coefficients": {
+     "32": 6,
+     "56": 168
+    },
+    "frobenius_sq": 248209920,
+    "gram_eigenvalues": [
+     [
+      36578304,
+      1
+     ],
+     [
+      2519424,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 22356,
+     "24": 48600,
+     "36": 101088,
+     "72": 258552
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 248209920,
+    "type": "A4+A1"
+   },
+   {
+    "coefficients": {
+     "32": 4,
+     "56": 224
+    },
+    "frobenius_sq": 435456000,
+    "gram_eigenvalues": [
+     [
+      45158400,
+      1
+     ],
+     [
+      4646400,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 18000,
+     "24": 66400,
+     "36": 163200,
+     "72": 453600
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 435456000,
+    "type": "A4"
+   },
+   {
+    "coefficients": {
+     "32": 40,
+     "56": 280
+    },
+    "frobenius_sq": 870912000,
+    "gram_eigenvalues": [
+     [
+      406425600,
+      1
+     ],
+     [
+      5529600,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 388800,
+     "24": 446400,
+     "36": 561600,
+     "72": 907200
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 870912000,
+    "type": "A2+A2+A1"
+   },
+   {
+    "coefficients": {
+     "32": 130,
+     "56": 420
+    },
+    "frobenius_sq": 3568320000,
+    "gram_eigenvalues": [
+     [
+      2890137600,
+      1
+     ],
+     [
+      8073600,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 2960100,
+     "24": 3044200,
+     "36": 3212400,
+     "72": 3717000
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 3568320000,
+    "type": "A3+A1"
+   },
+   {
+    "coefficients": {
+     "32": 40,
+     "56": 0
+    },
+    "frobenius_sq": 193536000,
+    "gram_eigenvalues": [
+     [
+      180633600,
+      1
+     ],
+     [
+      153600,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 187200,
+     "24": 188800,
+     "36": 192000,
+     "72": 201600
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 193536000,
+    "type": "A2+A2"
+   },
+   {
+    "coefficients": {
+     "32": 60,
+     "56": 0
+    },
+    "frobenius_sq": 435456000,
+    "gram_eigenvalues": [
+     [
+      406425600,
+      1
+     ],
+     [
+      345600,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 421200,
+     "24": 424800,
+     "36": 432000,
+     "72": 453600
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 435456000,
+    "type": "A3"
+   },
+   {
+    "coefficients": {
+     "32": 300,
+     "56": 0
+    },
+    "frobenius_sq": 10886400000,
+    "gram_eigenvalues": [
+     [
+      10160640000,
+      1
+     ],
+     [
+      8640000,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 10530000,
+     "24": 10620000,
+     "36": 10800000,
+     "72": 11340000
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 10886400000,
+    "type": "A2+A1+A1"
+   },
+   {
+    "coefficients": {
+     "32": 360,
+     "56": 0
+    },
+    "frobenius_sq": 15676416000,
+    "gram_eigenvalues": [
+     [
+      14631321600,
+      1
+     ],
+     [
+      12441600,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 15163200,
+     "24": 15292800,
+     "36": 15552000,
+     "72": 16329600
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 15676416000,
+    "type": "A2+A1"
+   },
+   {
+    "coefficients": {
+     "32": 180,
+     "56": 0
+    },
+    "frobenius_sq": 3919104000,
+    "gram_eigenvalues": [
+     [
+      3657830400,
+      1
+     ],
+     [
+      3110400,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 3790800,
+     "24": 3823200,
+     "36": 3888000,
+     "72": 4082400
+    },
+    "nullity_cols": 50,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 3919104000,
+    "type": "A1+A1+A1"
+   }
+  ],
+  "A8-E6": [
+   {
+    "coefficients": {
+     "18": 0,
+     "22": 0,
+     "30": 3
+    },
+    "frobenius_sq": 725760,
+    "gram_eigenvalues": [
+     [
+      54432,
+      1
+     ],
+     [
+      5292,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      324,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 27,
+     "24": 72,
+     "36": 189,
+     "72": 756
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 725760,
+    "type": "A5"
+   },
+   {
+    "coefficients": {
+     "18": 0,
+     "22": 3,
+     "30": 0
+    },
+    "frobenius_sq": 6531840,
+    "gram_eigenvalues": [
+     [
+      4408992,
+      1
+     ],
+     [
+      972,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      2916,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 4617,
+     "24": 4536,
+     "36": 4617,
+     "72": 6804
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 6531840,
+    "type": "A4+A1"
+   },
+   {
+    "coefficients": {
+     "18": 0,
+     "22": 2,
+     "30": 12
+    },
+    "frobenius_sq": 14515200,
+    "gram_eigenvalues": [
+     [
+      5443200,
+      1
+     ],
+     [
+      97200,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      1296,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 5076,
+     "24": 6048,
+     "36": 8100,
+     "72": 15120
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 14515200,
+    "type": "A4"
+   },
+   {
+    "coefficients": {
+     "18": 27,
+     "22": 0,
+     "30": 0
+    },
+    "frobenius_sq": 195955200,
+    "gram_eigenvalues": [
+     [
+      48988800,
+      1
+     ],
+     [
+      874800,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      104976,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 46656,
+     "24": 52488,
+     "36": 72900,
+     "72": 204120
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 195955200,
+    "type": "A2+A2+A1"
+   },
+   {
+    "coefficients": {
+     "18": 0,
+     "22": 20,
+     "30": 60
+    },
+    "frobenius_sq": 580608000,
+    "gram_eigenvalues": [
+     [
+      348364800,
+      1
+     ],
+     [
+      2764800,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      0,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 345600,
+     "24": 374400,
+     "36": 432000,
+     "72": 604800
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 875,
+    "rank": 85,
+    "trace": 580608000,
+    "type": "A3+A1"
+   },
+   {
+    "coefficients": {
+     "18": 0,
+     "22": 0,
+     "30": 60
+    },
+    "frobenius_sq": 290304000,
+    "gram_eigenvalues": [
+     [
+      21772800,
+      1
+     ],
+     [
+      2116800,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      129600,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 10800,
+     "24": 28800,
+     "36": 75600,
+     "72": 302400
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 290304000,
+    "type": "A2+A2"
+   },
+   {
+    "coefficients": {
+     "18": 0,
+     "22": 10,
+     "30": 0
+    },
+    "frobenius_sq": 72576000,
+    "gram_eigenvalues": [
+     [
+      48988800,
+      1
+     ],
+     [
+      10800,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      32400,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 51300,
+     "24": 50400,
+     "36": 51300,
+     "72": 75600
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 72576000,
+    "type": "A3"
+   },
+   {
+    "coefficients": {
+     "18": 27,
+     "22": 40,
+     "30": 0
+    },
+    "frobenius_sq": 1357171200,
+    "gram_eigenvalues": [
+     [
+      1224720000,
+      1
+     ],
+     [
+      270000,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      156816,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 1275696,
+     "24": 1273608,
+     "36": 1282500,
+     "72": 1413720
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 1357171200,
+    "type": "A2+A1+A1"
+   },
+   {
+    "coefficients": {
+     "18": 0,
+     "22": 60,
+     "30": 0
+    },
+    "frobenius_sq": 2612736000,
+    "gram_eigenvalues": [
+     [
+      1763596800,
+      1
+     ],
+     [
+      388800,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      1166400,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 1846800,
+     "24": 1814400,
+     "36": 1846800,
+     "72": 2721600
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 2612736000,
+    "type": "A2+A1"
+   },
+   {
+    "coefficients": {
+     "18": 81,
+     "22": 0,
+     "30": 0
+    },
+    "frobenius_sq": 1763596800,
+    "gram_eigenvalues": [
+     [
+      440899200,
+      1
+     ],
+     [
+      7873200,
+      84
+     ],
+     [
+      0,
+      175
+     ],
+     [
+      944784,
+      700
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "18": 419904,
+     "24": 472392,
+     "36": 656100,
+     "72": 1837080
+    },
+    "nullity_cols": 335,
+    "nullity_rows": 175,
+    "rank": 785,
+    "trace": 1763596800,
+    "type": "A1+A1+A1"
+   }
+  ],
+  "D8-E6": [
+   {
+    "coefficients": {
+     "32": 2,
+     "40": 0
+    },
+    "frobenius_sq": 483840,
+    "gram_eigenvalues": [
+     [
+      387072,
+      1
+     ],
+     [
+      1152,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 3584,
+     "48": 2816,
+     "56": 2912
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 483840,
+    "type": "A5"
+   },
+   {
+    "coefficients": {
+     "32": 18,
+     "40": 0
+    },
+    "frobenius_sq": 39191040,
+    "gram_eigenvalues": [
+     [
+      31352832,
+      1
+     ],
+     [
+      93312,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 290304,
+     "48": 228096,
+     "56": 235872
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 39191040,
+    "type": "A4+A1"
+   },
+   {
+    "coefficients": {
+     "32": 0,
+     "40": 80
+    },
+    "frobenius_sq": 193536000,
+    "gram_eigenvalues": [
+     [
+      38707200,
+      1
+     ],
+     [
+      1843200,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 1433600,
+     "48": 204800,
+     "56": 358400
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 193536000,
+    "type": "A4"
+   },
+   {
+    "coefficients": {
+     "32": 60,
+     "40": 0
+    },
+    "frobenius_sq": 435456000,
+    "gram_eigenvalues": [
+     [
+      348364800,
+      1
+     ],
+     [
+      1036800,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 3225600,
+     "48": 2534400,
+     "56": 2620800
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 435456000,
+    "type": "A2+A2+A1"
+   },
+   {
+    "coefficients": {
+     "32": 120,
+     "40": 160
+    },
+    "frobenius_sq": 2515968000,
+    "gram_eigenvalues": [
+     [
+      2477260800,
+      1
+     ],
+     [
+      460800,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 18636800,
+     "48": 18329600,
+     "56": 18368000
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 2515968000,
+    "type": "A3+A1"
+   },
+   {
+    "coefficients": {
+     "32": 40,
+     "40": 0
+    },
+    "frobenius_sq": 193536000,
+    "gram_eigenvalues": [
+     [
+      154828800,
+      1
+     ],
+     [
+      460800,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 1433600,
+     "48": 1126400,
+     "56": 1164800
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 193536000,
+    "type": "A2+A2"
+   },
+   {
+    "coefficients": {
+     "32": 0,
+     "40": 240
+    },
+    "frobenius_sq": 1741824000,
+    "gram_eigenvalues": [
+     [
+      348364800,
+      1
+     ],
+     [
+      16588800,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 12902400,
+     "48": 1843200,
+     "56": 3225600
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 1741824000,
+    "type": "A3"
+   },
+   {
+    "coefficients": {
+     "32": 180,
+     "40": 480
+    },
+    "frobenius_sq": 10886400000,
+    "gram_eigenvalues": [
+     [
+      8709120000,
+      1
+     ],
+     [
+      25920000,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 80640000,
+     "48": 63360000,
+     "56": 65520000
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 10886400000,
+    "type": "A2+A1+A1"
+   },
+   {
+    "coefficients": {
+     "32": 360,
+     "40": 0
+    },
+    "frobenius_sq": 15676416000,
+    "gram_eigenvalues": [
+     [
+      12541132800,
+      1
+     ],
+     [
+      37324800,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 116121600,
+     "48": 91238400,
+     "56": 94348800
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 15676416000,
+    "type": "A2+A1"
+   },
+   {
+    "coefficients": {
+     "32": 180,
+     "40": 0
+    },
+    "frobenius_sq": 3919104000,
+    "gram_eigenvalues": [
+     [
+      3135283200,
+      1
+     ],
+     [
+      9331200,
+      84
+     ],
+     [
+      0,
+      50
+     ]
+    ],
+    "gram_relation_coefficients": {
+     "112": 29030400,
+     "48": 22809600,
+     "56": 23587200
+    },
+    "nullity_cols": 1035,
+    "nullity_rows": 50,
+    "rank": 85,
+    "trace": 3919104000,
+    "type": "A1+A1+A1"
+   }
+  ]
+ },
+ "joint_signature_type_classes": 20,
+ "named_lemmas": [
+  "family completeness/eigenmatrices Crews 6064/6065/Paper 11/E6 scheme",
+  "Mission 004 distinct-set census",
+  "Mission 005 rank-26 coherent configuration"
+ ],
+ "orbits": [
+  {
+   "block_orbit_size": 5040,
+   "global_orbit_size": 4838400,
+   "invariant_AD_minus_triple_pattern": [
+    12,
+    6
+   ],
+   "pattern": [
+    6,
+    6,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 110,
+    "triple_roots": [
+     0,
+     1,
+     89,
+     107,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     132,
+     150,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    18,
+    32
+   ],
+   "triple_stabilizer_order": 144,
+   "type": "A2+A2+A1"
+  },
+  {
+   "block_orbit_size": 22680,
+   "global_orbit_size": 21772800,
+   "invariant_AD_minus_triple_pattern": [
+    16,
+    10
+   ],
+   "pattern": [
+    2,
+    2,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 269,
+    "triple_roots": [
+     0,
+     99,
+     119,
+     120,
+     140,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    18,
+    32
+   ],
+   "triple_stabilizer_order": 32,
+   "type": "A1+A1+A1"
+  },
+  {
+   "block_orbit_size": 7560,
+   "global_orbit_size": 7257600,
+   "invariant_AD_minus_triple_pattern": [
+    14,
+    8
+   ],
+   "pattern": [
+    6,
+    2,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 111,
+    "triple_roots": [
+     0,
+     1,
+     75,
+     89,
+     119,
+     120,
+     150,
+     164,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    18,
+    40
+   ],
+   "triple_stabilizer_order": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_orbit_size": 756,
+   "global_orbit_size": 725760,
+   "invariant_AD_minus_triple_pattern": [
+    10
+   ],
+   "pattern": [
+    20,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 3,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     3,
+     87,
+     88,
+     89,
+     98,
+     99,
+     107,
+     117,
+     122,
+     132,
+     140,
+     141,
+     150,
+     151,
+     152,
+     236,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 960,
+   "type": "A4+A1"
+  },
+  {
+   "block_orbit_size": 7560,
+   "global_orbit_size": 7257600,
+   "invariant_AD_minus_triple_pattern": [
+    10,
+    8
+   ],
+   "pattern": [
+    12,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 16,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     77,
+     88,
+     89,
+     99,
+     140,
+     150,
+     151,
+     162,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 96,
+   "type": "A3+A1"
+  },
+  {
+   "block_orbit_size": 7560,
+   "global_orbit_size": 7257600,
+   "invariant_AD_minus_triple_pattern": [
+    12,
+    10
+   ],
+   "pattern": [
+    6,
+    2,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 71,
+    "triple_roots": [
+     0,
+     1,
+     89,
+     107,
+     117,
+     122,
+     132,
+     150,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_orbit_size": 15120,
+   "global_orbit_size": 14515200,
+   "invariant_AD_minus_triple_pattern": [
+    16,
+    6
+   ],
+   "pattern": [
+    6,
+    2,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 254,
+    "triple_roots": [
+     0,
+     99,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     140,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 48,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_orbit_size": 30240,
+   "global_orbit_size": 29030400,
+   "invariant_AD_minus_triple_pattern": [
+    14,
+    10
+   ],
+   "pattern": [
+    6,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 74,
+    "triple_roots": [
+     0,
+     1,
+     89,
+     117,
+     122,
+     150,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 24,
+   "type": "A2+A1"
+  },
+  {
+   "block_orbit_size": 15120,
+   "global_orbit_size": 14515200,
+   "invariant_AD_minus_triple_pattern": [
+    18,
+    6
+   ],
+   "pattern": [
+    6,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 251,
+    "triple_roots": [
+     0,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 48,
+   "type": "A2+A1"
+  },
+  {
+   "block_orbit_size": 3780,
+   "global_orbit_size": 3628800,
+   "invariant_AD_minus_triple_pattern": [
+    18
+   ],
+   "pattern": [
+    12,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 305,
+    "triple_roots": [
+     0,
+     75,
+     76,
+     77,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     162,
+     163,
+     164,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "triple_stabilizer_order": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_orbit_size": 7560,
+   "global_orbit_size": 7257600,
+   "invariant_AD_minus_triple_pattern": [
+    12,
+    8
+   ],
+   "pattern": [
+    12
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 12,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     88,
+     89,
+     99,
+     140,
+     150,
+     151,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "triple_stabilizer_order": 96,
+   "type": "A3"
+  },
+  {
+   "block_orbit_size": 7560,
+   "global_orbit_size": 7257600,
+   "invariant_AD_minus_triple_pattern": [
+    14,
+    8
+   ],
+   "pattern": [
+    6,
+    2,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 73,
+    "triple_roots": [
+     0,
+     1,
+     77,
+     89,
+     117,
+     122,
+     150,
+     162,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "triple_stabilizer_order": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_orbit_size": 3780,
+   "global_orbit_size": 3628800,
+   "invariant_AD_minus_triple_pattern": [
+    10,
+    8
+   ],
+   "pattern": [
+    12,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 10,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     88,
+     89,
+     99,
+     117,
+     122,
+     140,
+     150,
+     151,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    30,
+    32
+   ],
+   "triple_stabilizer_order": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_orbit_size": 5040,
+   "global_orbit_size": 4838400,
+   "invariant_AD_minus_triple_pattern": [
+    14,
+    6
+   ],
+   "pattern": [
+    6,
+    6
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 70,
+    "triple_roots": [
+     0,
+     1,
+     89,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     150,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    30,
+    32
+   ],
+   "triple_stabilizer_order": 144,
+   "type": "A2+A2"
+  },
+  {
+   "block_orbit_size": 504,
+   "global_orbit_size": 483840,
+   "invariant_AD_minus_triple_pattern": [
+    12
+   ],
+   "pattern": [
+    20
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 0,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     3,
+     87,
+     88,
+     89,
+     98,
+     99,
+     107,
+     132,
+     140,
+     141,
+     150,
+     151,
+     152,
+     236,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    30,
+    40
+   ],
+   "triple_stabilizer_order": 1440,
+   "type": "A4"
+  },
+  {
+   "block_orbit_size": 1260,
+   "global_orbit_size": 1209600,
+   "invariant_AD_minus_triple_pattern": [
+    18
+   ],
+   "pattern": [
+    12,
+    2
+   ],
+   "representative": {
+    "d8_index": 4,
+    "e6_index": 250,
+    "triple_roots": [
+     0,
+     75,
+     76,
+     77,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     162,
+     163,
+     164,
+     239
+    ]
+   },
+   "signature": [
+    32,
+    30,
+    40
+   ],
+   "triple_stabilizer_order": 576,
+   "type": "A3+A1"
+  },
+  {
+   "block_orbit_size": 2520,
+   "global_orbit_size": 2419200,
+   "invariant_AD_minus_triple_pattern": [
+    42
+   ],
+   "pattern": [
+    6,
+    6,
+    2
+   ],
+   "representative": {
+    "d8_index": 0,
+    "e6_index": 110,
+    "triple_roots": [
+     0,
+     1,
+     89,
+     107,
+     116,
+     117,
+     119,
+     120,
+     122,
+     123,
+     132,
+     150,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    56,
+    18,
+    32
+   ],
+   "triple_stabilizer_order": 288,
+   "type": "A2+A2+A1"
+  },
+  {
+   "block_orbit_size": 1512,
+   "global_orbit_size": 1451520,
+   "invariant_AD_minus_triple_pattern": [
+    34
+   ],
+   "pattern": [
+    20,
+    2
+   ],
+   "representative": {
+    "d8_index": 0,
+    "e6_index": 3,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     3,
+     87,
+     88,
+     89,
+     98,
+     99,
+     107,
+     117,
+     122,
+     132,
+     140,
+     141,
+     150,
+     151,
+     152,
+     236,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    56,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 480,
+   "type": "A4+A1"
+  },
+  {
+   "block_orbit_size": 3780,
+   "global_orbit_size": 3628800,
+   "invariant_AD_minus_triple_pattern": [
+    42
+   ],
+   "pattern": [
+    12,
+    2
+   ],
+   "representative": {
+    "d8_index": 0,
+    "e6_index": 34,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     88,
+     89,
+     99,
+     119,
+     120,
+     140,
+     150,
+     151,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    56,
+    22,
+    32
+   ],
+   "triple_stabilizer_order": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_orbit_size": 1512,
+   "global_orbit_size": 1451520,
+   "invariant_AD_minus_triple_pattern": [
+    36
+   ],
+   "pattern": [
+    20
+   ],
+   "representative": {
+    "d8_index": 0,
+    "e6_index": 7,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     3,
+     87,
+     88,
+     89,
+     98,
+     99,
+     107,
+     132,
+     140,
+     141,
+     150,
+     151,
+     152,
+     236,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    56,
+    22,
+    40
+   ],
+   "triple_stabilizer_order": 480,
+   "type": "A4"
+  },
+  {
+   "block_orbit_size": 252,
+   "global_orbit_size": 241920,
+   "invariant_AD_minus_triple_pattern": [
+    26
+   ],
+   "pattern": [
+    30
+   ],
+   "representative": {
+    "d8_index": 0,
+    "e6_index": 0,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     86,
+     87,
+     88,
+     89,
+     97,
+     98,
+     99,
+     106,
+     107,
+     113,
+     126,
+     132,
+     133,
+     140,
+     141,
+     142,
+     150,
+     151,
+     152,
+     153,
+     235,
+     236,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    56,
+    30,
+    32
+   ],
+   "triple_stabilizer_order": 2880,
+   "type": "A5"
+  },
+  {
+   "block_orbit_size": 504,
+   "global_orbit_size": 483840,
+   "invariant_AD_minus_triple_pattern": [
+    36
+   ],
+   "pattern": [
+    20
+   ],
+   "representative": {
+    "d8_index": 0,
+    "e6_index": 6,
+    "triple_roots": [
+     0,
+     1,
+     2,
+     3,
+     87,
+     88,
+     89,
+     98,
+     99,
+     107,
+     132,
+     140,
+     141,
+     150,
+     151,
+     152,
+     236,
+     237,
+     238,
+     239
+    ]
+   },
+   "signature": [
+    56,
+    30,
+    40
+   ],
+   "triple_stabilizer_order": 1440,
+   "type": "A4"
+  }
+ ],
+ "split_joint_classes": [
+  {
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "type": "A2+A1"
+  },
+  {
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "type": "A2+A1+A1"
+  }
+ ],
+ "structure": "22-class Schurian ternary orbital partition of A8xD8xE6; pairwise signature+triple type gives 20 classes, two of which split into two Weyl orbits each, separated by component pattern of (A cap D) minus triple intersection. Flattenings lie in rank-26 two-point algebra; ternary orbit label is the new information.",
+ "theorem": "Higher-order incidence of A8/D8/E6 in E8 (Mission 006, Crew 6071)",
+ "total_triples": 145152000,
+ "triple_orbits": 22,
+ "type_order": [
+  "A5",
+  "A4+A1",
+  "A4",
+  "A2+A2+A1",
+  "A3+A1",
+  "A2+A2",
+  "A3",
+  "A2+A1+A1",
+  "A2+A1",
+  "A1+A1+A1"
+ ],
+ "types": [
+  {
+   "global_distinct_sets": 40320,
+   "global_triples": 241920,
+   "orbits": 1,
+   "pattern": [
+    30
+   ],
+   "roots": 30,
+   "set_stabilizer_order": 17280,
+   "type": "A5"
+  },
+  {
+   "global_distinct_sets": 241920,
+   "global_triples": 2177280,
+   "orbits": 2,
+   "pattern": [
+    20,
+    2
+   ],
+   "roots": 22,
+   "set_stabilizer_order": 2880,
+   "type": "A4+A1"
+  },
+  {
+   "global_distinct_sets": 24192,
+   "global_triples": 2419200,
+   "orbits": 3,
+   "pattern": [
+    20
+   ],
+   "roots": 20,
+   "set_stabilizer_order": 28800,
+   "type": "A4"
+  },
+  {
+   "global_distinct_sets": 403200,
+   "global_triples": 7257600,
+   "orbits": 2,
+   "pattern": [
+    6,
+    6,
+    2
+   ],
+   "roots": 14,
+   "set_stabilizer_order": 1728,
+   "type": "A2+A2+A1"
+  },
+  {
+   "global_distinct_sets": 151200,
+   "global_triples": 19353600,
+   "orbits": 5,
+   "pattern": [
+    12,
+    2
+   ],
+   "roots": 14,
+   "set_stabilizer_order": 4608,
+   "type": "A3+A1"
+  },
+  {
+   "global_distinct_sets": 67200,
+   "global_triples": 4838400,
+   "orbits": 1,
+   "pattern": [
+    6,
+    6
+   ],
+   "roots": 12,
+   "set_stabilizer_order": 10368,
+   "type": "A2+A2"
+  },
+  {
+   "global_distinct_sets": 7560,
+   "global_triples": 7257600,
+   "orbits": 1,
+   "pattern": [
+    12
+   ],
+   "roots": 12,
+   "set_stabilizer_order": 92160,
+   "type": "A3"
+  },
+  {
+   "global_distinct_sets": 302400,
+   "global_triples": 36288000,
+   "orbits": 4,
+   "pattern": [
+    6,
+    2,
+    2
+   ],
+   "roots": 10,
+   "set_stabilizer_order": 2304,
+   "type": "A2+A1+A1"
+  },
+  {
+   "global_distinct_sets": 40320,
+   "global_triples": 43545600,
+   "orbits": 2,
+   "pattern": [
+    6,
+    2
+   ],
+   "roots": 8,
+   "set_stabilizer_order": 17280,
+   "type": "A2+A1"
+  },
+  {
+   "global_distinct_sets": 37800,
+   "global_triples": 21772800,
+   "orbits": 1,
+   "pattern": [
+    2,
+    2,
+    2
+   ],
+   "roots": 6,
+   "set_stabilizer_order": 18432,
+   "type": "A1+A1+A1"
+  }
+ ]
+}

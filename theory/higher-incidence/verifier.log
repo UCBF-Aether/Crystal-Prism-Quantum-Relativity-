@@ -1,0 +1,12 @@
+PASS families 960/135/1120
+PASS fixed-D block 1075200, joint classes 20
+PASS type order
+PASS orbit count 22 exhaustive
+PASS orbit table matches (sig,type,invariant,size,stabilizer)
+PASS split classes
+PASS type table totals/stabilizers/orbit counts
+PASS total triples
+PASS flattening coefficients
+PASS flattening Gram spectra/ranks/moments
+PASS 85 persistence pattern
+11/11 PASS
