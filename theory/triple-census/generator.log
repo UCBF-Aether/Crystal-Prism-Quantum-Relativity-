@@ -1,0 +1,14 @@
+census types 10 total 145152000
+A5 30 rank 5 global 241920 distinct 40320 mult 6
+A4+A1 22 rank 5 global 2177280 distinct 241920 mult 9
+A4 20 rank 4 global 2419200 distinct 24192 mult 100
+A2+A2+A1 14 rank 5 global 7257600 distinct 403200 mult 18
+A3+A1 14 rank 4 global 19353600 distinct 151200 mult 128
+A2+A2 12 rank 4 global 4838400 distinct 67200 mult 72
+A3 12 rank 3 global 7257600 distinct 7560 mult 960
+A2+A1+A1 10 rank 4 global 36288000 distinct 302400 mult 120
+A2+A1 8 rank 3 global 43545600 distinct 40320 mult 1080
+A1+A1+A1 6 rank 3 global 21772800 distinct 37800 mult 576
+signatures 11 ambiguous 6
+cycles {'A8': ([504, 252, 168, 126], [145152, 4032, 0, 0], 85), 'D8': ([3584, 1232, 896], [145152, 4032, 0], 85), 'E6': ([432, 208, 96, 124, 180], [145152, 0, 4032, 0, 0], 85)}
+cert bytes 22468 sha256 64de4e68bcb599abd475fe48972a9d88a76abacb3cf85c20ba037a78209f9f7d

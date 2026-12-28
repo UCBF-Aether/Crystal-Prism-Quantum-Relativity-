@@ -1,0 +1,18 @@
+positive exit 0 21/21 PASS
+total triples exit 1 FAIL total triples
+family size exit 1 FAIL family sizes cert
+census global count exit 1 FAIL census counts
+census per-block exit 1 FAIL census counts
+census type label exit 1 FAIL census counts
+census rank exit 1 FAIL representatives geometry
+distinct in block exit 1 FAIL distinct in block
+representative root exit 1 FAIL representatives geometry
+joint table entry exit 1 FAIL joint table
+determination flag exit 1 FAIL determination verdict
+ambiguous count exit 1 FAIL determination verdict
+counterexample type exit 1 FAIL counterexample witnesses
+global distinct exit 1 FAIL global distinct orbits + coverage
+cycle coefficient exit 1 FAIL cycle operators exhaustive + spectral moments
+cycle eigenvalue exit 1 FAIL cycle operators exhaustive + spectral moments
+cycle rank exit 1 FAIL cycle operators exhaustive + spectral moments
+17/17 adversarial PASS
