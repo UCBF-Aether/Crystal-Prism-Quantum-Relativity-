@@ -1,0 +1,47 @@
+T0 window lambda in (12.2523,18.6089), xi=d_nn lambda=3pi^2/2=14.8044, qd_nn=7.695299, (qd)^2=6pi^2=59.217626
+T3 exact: all D_h<=2 (positive) => C=9-12/Dax-6/Ddiff-1/D2q <= -1/2; C>0 requires some harmonic D_h>2 (PFC xi=d_nn: Ddiff=41.12)
+T3 PFC xi=d_nn D_h=(1.6449, 41.1234, 133.2397) C=1.5515
+M1 shell: j0(qd)=0.128317 onset A=7.793211
+M1 NN shell onset: D(q)=0.0000 lambda_eff=7.4601 xi_eff/d_nn=0.7099 in_window=False
+   D_h ax=0.5498 diff=1.0000 2q=0.8420 maxD_h=1.0000
+   u=-0.9094 v=0.8625 w=-4.4563 C=-20.0129 E=270.669 Ac=0.19227375398388513 all_signs=False
+M1 shell j0 extremum x*=7.725252 vs qd=7.695299 (+0.39%); lambda at extremum=x*^2/8=7.4599 (exact: j0''=-j0 there, onset A=1/j0)
+T1 depth x0.5: lambda_eff=3.7300 (ratio to s=1: 0.5000)
+T1 depth x2.0: lambda_eff=14.9201 (ratio to s=1: 2.0000)
+M2 discrete NN: D(Q)=0.00e+00 D_ax=0.00e+00 D_diff=0.00e+00 D_2q=0.00e+00  (exact aliasing: harmonics are reciprocal-lattice vectors)
+M2 curvature: D(Q+p) ~ p^2 d_nn^2/6 => lambda_eff=(qd)^2/24=2.4674, xi_eff/d_nn=0.4082; harmonic slaving singular (D_h=0)
+M3 PY eta=0.4: S_peak=2.0476 at Kpk=6.640 (Hansen-Verlet freezing S~2.85; S(0)=0.0400)
+M3 PY eta=0.4 at peak q (sigma=d_nn ident.): D(q)=0.4884 lambda_eff=5.4724 xi_eff/d_nn=0.7046 in_window=False
+   D_h ax=0.8380 diff=1.1481 2q=0.8567 maxD_h=1.1481
+   u=-0.5321 v=0.4903 w=-2.5799 C=-11.7129 E=138.117 Ac=0.20591718844859436 all_signs=False
+M3 PY eta=0.45: S_peak=2.5140 at Kpk=6.815 (Hansen-Verlet freezing S~2.85; S(0)=0.0253)
+M3 PY eta=0.45 at peak q (sigma=d_nn ident.): D(q)=0.3978 lambda_eff=8.0210 xi_eff/d_nn=0.8311 in_window=False
+   D_h ax=0.8917 diff=1.1371 2q=0.8613 maxD_h=1.1371
+   u=-0.5004 v=0.4602 w=-2.3644 C=-10.8951 E=127.111 Ac=0.20701814454135203 all_signs=False
+M3 PY eta=0.494: S_peak=3.1340 at Kpk=6.983 (Hansen-Verlet freezing S~2.85; S(0)=0.0166)
+M3 PY eta=0.494 at peak q (sigma=d_nn ident.): D(q)=0.3191 lambda_eff=11.3585 xi_eff/d_nn=0.9653 in_window=False
+   D_h ax=0.9944 diff=1.1069 2q=0.8990 maxD_h=1.1069
+   u=-0.4545 v=0.4264 w=-2.0169 C=-9.6005 E=110.666 Ac=0.20826906887407667 all_signs=False
+M3 PY eta=0.494 at FCC q (sigma=d_nn): D(q)=0.6704 lambda_eff=3.7150 xi_eff/d_nn=0.5009 in_window=False
+   D_h ax=1.6295 diff=0.7193 2q=1.2317 maxD_h=1.6295
+   u=-0.5020 v=0.5490 w=-0.8410 C=-7.5175 E=101.273 Ac=0.19265192044674279 all_signs=False
+M3 density-consistent d_nn/sigma=1.1444; xi_eff/d_nn=0.8434 (xi_eff/sigma=0.9653 from peak curvature)
+M4 LJattr: Vhat(q)=-0.10707 onset A=9.3399
+M4 LJattr onset: D(q)=-0.0000 lambda_eff=7.6174 xi_eff/d_nn=0.7173 in_window=False
+   D_h ax=0.8014 diff=0.9039 2q=1.0310 maxD_h=1.0310
+   u=-0.6771 v=0.6846 w=-2.7436 C=-13.5827 E=164.629 Ac=0.20310693220196915 all_signs=False
+M4 MorseAttr3: Vhat(q)=-0.04310 onset A=23.2039
+M4 MorseAttr3 onset: D(q)=-0.0000 lambda_eff=0.5653 xi_eff/d_nn=0.1954 in_window=False
+   D_h ax=1.2715 diff=0.8238 2q=1.0684 maxD_h=1.2715
+   u=-0.5002 v=0.5162 w=-1.3594 C=-8.6569 E=107.550 Ac=0.20061372908924993 all_signs=False
+M4 MorseAttr6: Vhat(q)=-0.12617 onset A=7.9260
+M4 MorseAttr6 onset: D(q)=-0.0000 lambda_eff=7.9149 xi_eff/d_nn=0.7312 in_window=False
+   D_h ax=0.8163 diff=0.8960 2q=1.0364 maxD_h=1.0364
+   u=-0.6706 v=0.6793 w=-2.6753 C=-13.3623 E=161.737 Ac=0.20324534303446695 all_signs=False
+M4 MorseAttr9: Vhat(q)=-0.15191 onset A=6.5828
+M4 MorseAttr9 onset: D(q)=-0.0000 lambda_eff=10.4856 xi_eff/d_nn=0.8416 in_window=False
+   D_h ax=0.5181 diff=0.9637 2q=0.9990 maxD_h=0.9990
+   u=-0.9838 v=0.9836 w=-4.7899 C=-21.3869 E=293.982 Ac=0.1907211021031636 all_signs=False
+M5 lambda=kappa_b q^4/B; kappa_b/(B d_nn^4)=lambda/(36pi^4): window=(0.003494,0.005307), xi=d_nn value=0.004222 (=1/(24 pi^2)=0.004222)
+VERDICT: no preregistered range/onset mechanism reaches lambda window + signs; all D_h<=2 hence C<=-1/2 by T3. P-xi-nn NOT derived; missing input priced as bending ratio kappa_b/(B d_nn^4) in M5 window.
+ALL CHECKS DONE
