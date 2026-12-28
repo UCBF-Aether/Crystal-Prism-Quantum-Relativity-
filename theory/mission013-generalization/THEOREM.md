@@ -1,0 +1,8 @@
+# Theorem (finite, scoped) and conjecture boundary
+Under PREREG domains, exact orbit partition gives: E6 triples 6 orbits, quadruples 204; E7 triples 5, quadruples 103; D8 triples 1, quadruples 17.
+Triple energy separates all triple orbits in all three systems. Quadruple outside-fourth eight-energy separates D8 (17/17) but NOT E6 (202 distinct, collisions [13,24],[96,131]) nor E7 (99 distinct, collisions [32,65],[33,43,57,71]). Full sixteen energies and block counts separate all quadruple orbits in all three systems. One extra inside entry resolves E6 (E8 or E12) and E7 (E9,E11,E12,or E14).
+Proof: Weyl invariance of energies + exhaustive exact orbit partition (generator label propagation) + independent connected-components verifier. This is finite completeness on tested domains, NOT universality and NOT a general theorem.
+Conjecture (labelled): for simply-laced root systems, full 2^k color-energy vector separates ordered k-subsystem configurations from maximal subsystem families; outside-only truncation can fail when inside-color energy carries orbit information not determined outside. Hypotheses/proof remain open.
+Generation: as Mission 012, each E_b=tr(P_b A D A), trace word in diagonal subsystem projections + plus matrix A; root inner products -2..2 give 5-class Bose-Mesner algebra in each system.
+
+Outer obstruction (theorem): color energy depends only on inner products and membership, hence is invariant under full Aut(root system). Where Out is nontrivial (E6,D8) it cannot separate W-orbits fused by outer automorphism; D8 pooled A7/A7' is the concrete case. Separation claims are on stated single-class domains.

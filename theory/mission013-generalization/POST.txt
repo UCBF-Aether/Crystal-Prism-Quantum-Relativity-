@@ -1,0 +1,11 @@
+We took the E8 fingerprint to other root systems to try to break it.
+
+Mission 013 tested Weisfeiler-Leman color energy on maximal-subsystem configurations in E6, E7, and D8. Triple energy separated every triple orbit: 6 in E6, 5 in E7, and a single orbit in D8.
+
+Quadruples told the sharper story. The E8-style outside-fourth eight-integer key separated all 17 D8 quadruple orbits, but failed in E6 with two collision pairs among 204 orbits, and failed in E7 with collision classes of two and four among 103 orbits. Those collisions are outside-blind: everything outside the fourth subsystem agrees, while the inside energies differ. One extra inside entry resolves each system.
+
+The full sixteen-energy vector separated every quadruple orbit in all three tested systems. So the method generalizes across the tested cases, but the outside-only truncation was an E8/D8 special, not a universal principle. That failure boundary is the discovery.
+
+Success in tested cases is not universality. A general reconstruction theorem still needs its own hypotheses and proof. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission013-generalization

@@ -1,0 +1,26 @@
+PASS D8 triples sizes sum
+PASS D8 triples orbit divides Weyl
+PASS D8 triples states sum
+PASS D8 quadruples sizes sum
+PASS D8 quadruples orbit divides Weyl
+PASS D8 quadruples states sum
+PASS D8 resolvers
+PASS E6 triples sizes sum
+PASS E6 triples orbit divides Weyl
+PASS E6 triples states sum
+PASS E6 quadruples sizes sum
+PASS E6 quadruples orbit divides Weyl
+PASS E6 quadruples states sum
+PASS E6 collision [13, 24] outside equal inside differ
+PASS E6 collision [96, 131] outside equal inside differ
+PASS E6 resolvers
+PASS E7 triples sizes sum
+PASS E7 triples orbit divides Weyl
+PASS E7 triples states sum
+PASS E7 quadruples sizes sum
+PASS E7 quadruples orbit divides Weyl
+PASS E7 quadruples states sum
+PASS E7 collision [32, 65] outside equal inside differ
+PASS E7 collision [33, 43, 57, 71] outside equal inside differ
+PASS E7 resolvers
+25/25 PASS

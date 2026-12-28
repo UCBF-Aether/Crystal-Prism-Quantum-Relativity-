@@ -1,0 +1,40 @@
+PASS E6 roots
+PASS E6 families
+PASS E6 triple orbits
+PASS E6 triple energies
+PASS E6 quad D5 orbits
+PASS E6 quad A5+A1 orbits
+PASS E6 quad A2+A2+A2 orbits
+PASS E6 quad total
+PASS E6 quad energies
+PASS E6 collisions nonconjugate
+PASS E6 quad key distinct
+PASS E6 quad full16 distinct
+PASS E6 triple key distinct
+PASS E7 roots
+PASS E7 families
+PASS E7 triple orbits
+PASS E7 triple energies
+PASS E7 quad E6 orbits
+PASS E7 quad D6+A1 orbits
+PASS E7 quad A7 orbits
+PASS E7 quad total
+PASS E7 quad energies
+PASS E7 collisions nonconjugate
+PASS E7 quad key distinct
+PASS E7 quad full16 distinct
+PASS E7 triple key distinct
+PASS D8 roots
+PASS D8 families
+PASS D8 triple orbits
+PASS D8 triple energies
+PASS D8 quad D7 orbits
+PASS D8 quad A7 orbits
+PASS D8 quad D4+D4 orbits
+PASS D8 quad total
+PASS D8 quad energies
+PASS D8 collisions nonconjugate
+PASS D8 quad key distinct
+PASS D8 quad full16 distinct
+PASS D8 triple key distinct
+39/39 PASS

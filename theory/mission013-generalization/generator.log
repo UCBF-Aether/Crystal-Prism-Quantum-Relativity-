@@ -1,0 +1,39 @@
+E6 D5 roots 40 count 27
+E6 A5+A1 roots 32 count 36
+E6 A2+A2+A2 roots 18 count 40
+E6 triples states 38880 orbits 6 key {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}
+E6 quad fourth D5 states 1049760 orbits 61
+E6 quad fourth A5+A1 states 1399680 orbits 77
+E6 quad fourth A2+A2+A2 states 1555200 orbits 66
+E6 quad total orbits 204 key {'distinct': 202, 'collision_classes': 2, 'orbits_in_collisions': 4, 'max_collision_size': 2}
+E7 E6 roots 72 count 28
+E7 D6+A1 roots 62 count 63
+E7 A7 roots 56 count 36
+E7 triples states 63504 orbits 5 key {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}
+E7 quad fourth E6 states 1778112 orbits 27
+E7 quad fourth D6+A1 states 4000752 orbits 49
+E7 quad fourth A7 states 2286144 orbits 27
+E7 quad total orbits 103 key {'distinct': 99, 'collision_classes': 2, 'orbits_in_collisions': 6, 'max_collision_size': 4}
+D8 D7 roots 84 count 8
+D8 A7 roots 56 count 64
+D8 D4+D4 roots 48 count 35
+D8 triples states 17920 orbits 1 key {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}
+D8 quad fourth D7 states 143360 orbits 3
+D8 quad fourth A7 states 1146880 orbits 10
+D8 quad fourth D4+D4 states 627200 orbits 4
+D8 quad total orbits 17 key {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}
+E6 TRIPLE {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1} {'sizes_keyhalf': {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'sizes_all': {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'block_counts': {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'quotient_keyhalf': {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'variance_keyhalf': {'distinct': 5, 'collision_classes': 1, 'orbits_in_collisions': 2, 'max_collision_size': 2}, 'paircounts_keyhalf': {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'energy_all': {'distinct': 6, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}}
+E6 QUAD {'distinct': 202, 'collision_classes': 2, 'orbits_in_collisions': 4, 'max_collision_size': 2} {'sizes_keyhalf': {'distinct': 167, 'collision_classes': 26, 'orbits_in_collisions': 63, 'max_collision_size': 4}, 'sizes_all': {'distinct': 196, 'collision_classes': 8, 'orbits_in_collisions': 16, 'max_collision_size': 2}, 'block_counts': {'distinct': 204, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'quotient_keyhalf': {'distinct': 202, 'collision_classes': 2, 'orbits_in_collisions': 4, 'max_collision_size': 2}, 'variance_keyhalf': {'distinct': 159, 'collision_classes': 14, 'orbits_in_collisions': 59, 'max_collision_size': 27}, 'paircounts_keyhalf': {'distinct': 200, 'collision_classes': 3, 'orbits_in_collisions': 7, 'max_collision_size': 3}, 'energy_all': {'distinct': 204, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}}
+E6 quad collisions [[13, 24], [96, 131]]
+E6 triple subsets {'1': [[0], [2], [4], [6]]} quad subsets {}
+E6 affine triple 6 quad 9 17
+E7 TRIPLE {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1} {'sizes_keyhalf': {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'sizes_all': {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'block_counts': {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'quotient_keyhalf': {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'variance_keyhalf': {'distinct': 4, 'collision_classes': 1, 'orbits_in_collisions': 2, 'max_collision_size': 2}, 'paircounts_keyhalf': {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'energy_all': {'distinct': 5, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}}
+E7 QUAD {'distinct': 99, 'collision_classes': 2, 'orbits_in_collisions': 6, 'max_collision_size': 4} {'sizes_keyhalf': {'distinct': 88, 'collision_classes': 11, 'orbits_in_collisions': 26, 'max_collision_size': 4}, 'sizes_all': {'distinct': 103, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'block_counts': {'distinct': 103, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'quotient_keyhalf': {'distinct': 99, 'collision_classes': 2, 'orbits_in_collisions': 6, 'max_collision_size': 4}, 'variance_keyhalf': {'distinct': 40, 'collision_classes': 29, 'orbits_in_collisions': 92, 'max_collision_size': 22}, 'paircounts_keyhalf': {'distinct': 101, 'collision_classes': 2, 'orbits_in_collisions': 4, 'max_collision_size': 2}, 'energy_all': {'distinct': 103, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}}
+E7 quad collisions [[32, 65], [33, 43, 57, 71]]
+E7 triple subsets {'1': [[1], [3], [4], [6]]} quad subsets {}
+E7 affine triple 5 quad 9 16
+D8 TRIPLE {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1} {'sizes_keyhalf': {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'sizes_all': {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'block_counts': {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'quotient_keyhalf': {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'variance_keyhalf': {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'paircounts_keyhalf': {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'energy_all': {'distinct': 1, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}}
+D8 QUAD {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1} {'sizes_keyhalf': {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'sizes_all': {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'block_counts': {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'quotient_keyhalf': {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'variance_keyhalf': {'distinct': 9, 'collision_classes': 3, 'orbits_in_collisions': 11, 'max_collision_size': 5}, 'paircounts_keyhalf': {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}, 'energy_all': {'distinct': 17, 'collision_classes': 0, 'orbits_in_collisions': 0, 'max_collision_size': 1}}
+D8 quad collisions []
+D8 triple subsets {'1': [[0], [1], [2], [3], [4], [5], [6], [7]]} quad subsets {'1': [], '2': [[1, 5], [3, 5]]}
+D8 affine triple 1 quad 9 12
