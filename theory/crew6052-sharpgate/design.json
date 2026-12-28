@@ -1,0 +1,8 @@
+{
+ "gate_new": "G2=1 M14<=1; 1-log10(M14)/log10(2) 1<M14<2; 0 M14>=2",
+ "gate_old": "G=1 M14<=1; 1-log10(M14)/log10(3) 1<M14<3; 0 M14>=3",
+ "estimator": "MC log-q likelihood stack, ND=2000, sigma_int=0.15, per-system Jensen bias correction, bins groups<1/transition1-3/clusters>=3",
+ "blind_sample": "direct WL M500, Mgas inside same r500, unseen vs 6038/6039/6043, target n>=90 (groups>=40,transition>=35,clusters>=15), median sig_lnM<=0.40 design requirement",
+ "blind_bar": "SGD |A-1|<=0.15 and |mu|<=2se overall; bins n>=8 |A-1|<=0.20; SGD loglik0>GD,B overall; SGD transition |A-1|<GD transition |A-1|",
+ "prereg_sha256": "8f15ea37178eb51d033a31d160d3ba1f364495d47d7ec3b5a9a576451fdaa95e"
+}

@@ -1,0 +1,13 @@
+seen diagnostic n=74 (6043 sample, direction only)
+all SGD:A=0.915 mu=-0.089+-0.036 ll0=-31.7 GD:A=0.861 mu=-0.150+-0.035 ll0=-36.6 B:A=1.325 mu=+0.281+-0.040 ll0=-65.1 BD:A=0.793 mu=-0.232+-0.043 ll0=-62.2 MOND:A=1.038 mu=+0.037+-0.051 ll0=-77.7
+groups<1 SGD:A=0.931 mu=-0.072+-0.053 ll0=-35.9 GD:A=0.945 mu=-0.057+-0.053 ll0=-34.4 B:A=1.715 mu=+0.539+-0.054 ll0=-70.3 BD:A=1.036 mu=+0.036+-0.059 ll0=-30.2 MOND:A=1.496 mu=+0.402+-0.070 ll0=-66.1
+transition1-3 SGD:A=0.919 mu=-0.085+-0.054 ll0=4.0 GD:A=0.794 mu=-0.231+-0.052 ll0=-2.5 B:A=1.000 mu=-0.000+-0.067 ll0=5.2 BD:A=0.613 mu=-0.490+-0.070 ll0=-20.2 MOND:A=0.734 mu=-0.309+-0.083 ll0=-6.0
+clusters>=3 SGD:A=0.811 mu=-0.210+-0.128 ll0=0.1 GD:A=0.832 mu=-0.184+-0.121 ll0=0.3 B:A=0.794 mu=-0.230+-0.136 ll0=-0.0 BD:A=0.492 mu=-0.709+-0.138 ll0=-11.9 MOND:A=0.566 mu=-0.568+-0.155 ll0=-5.6
+sim current truth=SGD: med_mu all=-0.060 trans=+0.010 cover68 all=0.17 trans=0.80 first=0.70 med_dll=0.8 resamp=0.038
+sim current truth=GD: med_mu all=-0.080 trans=-0.074 cover68 all=0.05 trans=0.20 first=0.40 med_dll=-0.6 resamp=0.013
+sim current truth=B: med_mu all=+0.046 trans=+0.032 cover68 all=0.27 trans=0.65 first=0.83 med_dll=4.4 resamp=0.749
+sim design truth=SGD: med_mu all=-0.009 trans=+0.015 cover68 all=0.75 trans=0.65 first=0.80 med_dll=2.1 resamp=0.041
+sim design truth=GD: med_mu all=-0.021 trans=-0.019 cover68 all=0.42 trans=0.62 first=0.93 med_dll=2.6 resamp=0.014
+sim design truth=B: med_mu all=+0.118 trans=+0.065 cover68 all=0.00 trans=0.02 first=0.95 med_dll=13.7 resamp=0.751
+BAR: PASS {'recovery_mu': True, 'coverage': True, 'discrimination_avg': True, 'discrimination_sgd': True, 'seen_direction': True}
+PREREG sha256 8f15ea37178eb51d033a31d160d3ba1f364495d47d7ec3b5a9a576451fdaa95e
