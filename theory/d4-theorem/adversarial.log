@@ -1,0 +1,21 @@
+PASS positive control accepted
+PASS dropped left root rejected
+PASS altered right root rejected
+PASS fake decomposition rejected
+PASS dropped weight rejected
+PASS duplicated weight rejected
+PASS swapped s/c weight rejected
+PASS altered sector root rejected
+PASS swapped sector index rejected
+PASS fake weight census rejected
+PASS fake srg params rejected
+PASS fake incidence rejected
+PASS fake sector census rejected
+PASS altered triality entry rejected
+PASS fake weight cycle rejected
+PASS dropped fixed root rejected
+PASS fake orbit count rejected
+PASS fake chain count rejected
+PASS fake subsystem count rejected
+PASS altered simple rejected
+20/20 PASS

@@ -1,0 +1,34 @@
+PASS manifest sha256
+PASS lattice roots = 240
+PASS left/right witnesses are 24+24 disjoint roots
+PASS simples D4 diagram + reflection closure = witnesses
+PASS right = orthogonal complement of left
+PASS weight sets 8v/8s/8c definitions
+PASS sectors partition mixed roots, 8x8 bijection
+PASS decomposition field
+PASS weight census v (pairs/diffs/sums recover D4)
+PASS srg(8,6,4,6) v
+PASS incidence v
+PASS weight census s (pairs/diffs/sums recover D4)
+PASS srg(8,6,4,6) s
+PASS incidence s
+PASS weight census c (pairs/diffs/sums recover D4)
+PASS srg(8,6,4,6) c
+PASS incidence c
+PASS orthogonal 12-sets are A3, 4/sector, 12 total
+PASS sector pair censuses
+PASS T orthogonal order 3 trace 1
+PASS T permutes simples (leaf 3-cycle, central fixed)
+PASS T cycles weights v->c->s->v, no fixed weights
+PASS S swaps s<->c, fixes v, order 2
+PASS T,S preserve D4 roots
+PASS fixed D4 roots = 6 forming A2
+PASS TxT preserves E8, cycles sectors vv->cc->ss->vv
+PASS SxS preserves E8, fixes vv, swaps ss<->cc
+PASS TxI does not preserve E8
+PASS TxT fixed roots 12, orbits 12+76=88
+PASS <T,S> order 6 = full S3 on weight types
+PASS global ordered D4 chains = 3,628,800
+PASS canonical ordered bases = 1,152
+PASS 3,150 D4 subsystems, 315 per root
+33/33 PASS
