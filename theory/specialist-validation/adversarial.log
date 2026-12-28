@@ -1,0 +1,10 @@
+orbit size +960 REJECTED
+stabilizer doubled REJECTED
+invariant swapped in split REJECTED
+orbit dropped REJECTED
+audit table size altered REJECTED
+A3+A1 rank 785 REJECTED
+trace altered REJECTED
+signature altered REJECTED
+positive control PASS
+ADVERSARIAL 9/9

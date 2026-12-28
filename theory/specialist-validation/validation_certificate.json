@@ -1,0 +1,376 @@
+{
+ "all_pass": true,
+ "assumptions": "ASSUMPTIONS.md A1-A7; theorem THEOREM.md H1-H4",
+ "bars": {
+  "V1_tables_agree": true,
+  "V2_counts_sums": true,
+  "V3_orbit_stabilizer": true,
+  "V4_twenty_classes_two_splits": true,
+  "V5_flattenings": true
+ },
+ "flattening_ranks": {
+  "A8-D8": {
+   "A1+A1+A1": 85,
+   "A2+A1": 85,
+   "A2+A1+A1": 85,
+   "A2+A2": 85,
+   "A2+A2+A1": 85,
+   "A3": 85,
+   "A3+A1": 85,
+   "A4": 85,
+   "A4+A1": 85,
+   "A5": 85
+  },
+  "A8-E6": {
+   "A1+A1+A1": 785,
+   "A2+A1": 785,
+   "A2+A1+A1": 785,
+   "A2+A2": 785,
+   "A2+A2+A1": 785,
+   "A3": 785,
+   "A3+A1": 85,
+   "A4": 785,
+   "A4+A1": 785,
+   "A5": 785
+  },
+  "D8-E6": {
+   "A1+A1+A1": 85,
+   "A2+A1": 85,
+   "A2+A1+A1": 85,
+   "A2+A2": 85,
+   "A2+A2+A1": 85,
+   "A3": 85,
+   "A3+A1": 85,
+   "A4": 85,
+   "A4+A1": 85,
+   "A5": 85
+  }
+ },
+ "input_sha256": {
+  "crew6071_certificate": "4b96bb1e070a9c21dcdca73f462e95120dc3f5cc76570c7855010ed432791e72",
+  "crew6072_audit_certificate": "e2a9869f3e862f0ea98be19e61eb104349db190d222ec0fb6604853b538c5c13"
+ },
+ "orbit_table": [
+  {
+   "block_size": 22680,
+   "global_size": 21772800,
+   "invariant": [
+    16,
+    10
+   ],
+   "signature": [
+    32,
+    18,
+    32
+   ],
+   "stabilizer": 32,
+   "type": "A1+A1+A1"
+  },
+  {
+   "block_size": 5040,
+   "global_size": 4838400,
+   "invariant": [
+    12,
+    6
+   ],
+   "signature": [
+    32,
+    18,
+    32
+   ],
+   "stabilizer": 144,
+   "type": "A2+A2+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    14,
+    8
+   ],
+   "signature": [
+    32,
+    18,
+    40
+   ],
+   "stabilizer": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 30240,
+   "global_size": 29030400,
+   "invariant": [
+    14,
+    10
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 24,
+   "type": "A2+A1"
+  },
+  {
+   "block_size": 15120,
+   "global_size": 14515200,
+   "invariant": [
+    18,
+    6
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 48,
+   "type": "A2+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    12,
+    10
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 15120,
+   "global_size": 14515200,
+   "invariant": [
+    16,
+    6
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 48,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    10,
+    8
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 96,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 756,
+   "global_size": 725760,
+   "invariant": [
+    10
+   ],
+   "signature": [
+    32,
+    22,
+    32
+   ],
+   "stabilizer": 960,
+   "type": "A4+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    14,
+    8
+   ],
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "stabilizer": 96,
+   "type": "A2+A1+A1"
+  },
+  {
+   "block_size": 7560,
+   "global_size": 7257600,
+   "invariant": [
+    12,
+    8
+   ],
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "stabilizer": 96,
+   "type": "A3"
+  },
+  {
+   "block_size": 3780,
+   "global_size": 3628800,
+   "invariant": [
+    18
+   ],
+   "signature": [
+    32,
+    22,
+    40
+   ],
+   "stabilizer": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 5040,
+   "global_size": 4838400,
+   "invariant": [
+    14,
+    6
+   ],
+   "signature": [
+    32,
+    30,
+    32
+   ],
+   "stabilizer": 144,
+   "type": "A2+A2"
+  },
+  {
+   "block_size": 3780,
+   "global_size": 3628800,
+   "invariant": [
+    10,
+    8
+   ],
+   "signature": [
+    32,
+    30,
+    32
+   ],
+   "stabilizer": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 1260,
+   "global_size": 1209600,
+   "invariant": [
+    18
+   ],
+   "signature": [
+    32,
+    30,
+    40
+   ],
+   "stabilizer": 576,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 504,
+   "global_size": 483840,
+   "invariant": [
+    12
+   ],
+   "signature": [
+    32,
+    30,
+    40
+   ],
+   "stabilizer": 1440,
+   "type": "A4"
+  },
+  {
+   "block_size": 2520,
+   "global_size": 2419200,
+   "invariant": [
+    42
+   ],
+   "signature": [
+    56,
+    18,
+    32
+   ],
+   "stabilizer": 288,
+   "type": "A2+A2+A1"
+  },
+  {
+   "block_size": 3780,
+   "global_size": 3628800,
+   "invariant": [
+    42
+   ],
+   "signature": [
+    56,
+    22,
+    32
+   ],
+   "stabilizer": 192,
+   "type": "A3+A1"
+  },
+  {
+   "block_size": 1512,
+   "global_size": 1451520,
+   "invariant": [
+    34
+   ],
+   "signature": [
+    56,
+    22,
+    32
+   ],
+   "stabilizer": 480,
+   "type": "A4+A1"
+  },
+  {
+   "block_size": 1512,
+   "global_size": 1451520,
+   "invariant": [
+    36
+   ],
+   "signature": [
+    56,
+    22,
+    40
+   ],
+   "stabilizer": 480,
+   "type": "A4"
+  },
+  {
+   "block_size": 252,
+   "global_size": 241920,
+   "invariant": [
+    26
+   ],
+   "signature": [
+    56,
+    30,
+    32
+   ],
+   "stabilizer": 2880,
+   "type": "A5"
+  },
+  {
+   "block_size": 504,
+   "global_size": 483840,
+   "invariant": [
+    36
+   ],
+   "signature": [
+    56,
+    30,
+    40
+   ],
+   "stabilizer": 1440,
+   "type": "A4"
+  }
+ ],
+ "package": "Crew 6073 specialist validation (Mission 006)"
+}

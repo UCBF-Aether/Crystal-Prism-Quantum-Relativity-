@@ -1,0 +1,6 @@
+V1_tables_agree PASS
+V2_counts_sums PASS
+V3_orbit_stabilizer PASS
+V4_twenty_classes_two_splits PASS
+V5_flattenings PASS
+ALL PASS
