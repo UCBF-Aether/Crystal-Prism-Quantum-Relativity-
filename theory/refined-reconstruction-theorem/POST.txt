@@ -1,0 +1,9 @@
+We attacked the refined conjecture, and it fell at four subsystems.
+
+Mission 015 left a sharper hope: full Weisfeiler-Leman color energy separates maximal-rank configurations of at most four subsystems. Mission 016 found explicit partition counterexamples. A quadruple with margins (9,3,4,7) has equal full energy and different block counts in A11 and maximal-rank D12. Energy fails at four; the hybrid (block counts plus energy) separates that pair.
+
+Then the hybrid fell too. A triple with margins (6,6,6) has sparse Fourier support whose sign is invisible to the bispectrum, so block counts, sizes, and energy all agree in A15 and maximal-rank D16. Padding gives infinite collision families.
+
+What survives is exact: the hybrid characterization theorem, completeness criteria, the outer proviso in Out-rigidity form, and generic Fourier-support recovery. The finite E6/E7/E8 certificates stand. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/refined-reconstruction-theorem

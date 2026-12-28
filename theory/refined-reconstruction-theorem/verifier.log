@@ -1,0 +1,19 @@
+PASS CE1 A margins (7,4,3,9) bit order
+PASS CE1 A sizes equal
+PASS CE1 A E equal (collision)
+PASS CE1 A B differs (H separates)
+PASS CE2 A margins (6,6,6)
+PASS CE2 A sizes+B+E equal (H collision)
+PASS CE1 D margins (7,4,3,9) bit order
+PASS CE1 D sizes equal
+PASS CE1 D E equal (collision)
+PASS CE1 D B differs (H separates)
+PASS CE2 D margins (6,6,6)
+PASS CE2 D sizes+B+E equal (H collision)
+PASS padding k=4 E equal
+PASS padding k=3 E equal
+PASS padding k=3 B equal
+PASS CE2 xhat111 sign flip
+PASS CE2 other xhat equal
+PASS C6 vs 2K3 same H
+18/18 PASS cert df24fd0d2434d9fb4c3fcc97ce970c04dfb507b727fa17d8de770679baf64068

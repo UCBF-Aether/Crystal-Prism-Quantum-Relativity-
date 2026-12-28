@@ -1,0 +1,79 @@
+{
+ "checks": [
+  [
+   "CE1 A margins (7,4,3,9) bit order",
+   true
+  ],
+  [
+   "CE1 A sizes equal",
+   true
+  ],
+  [
+   "CE1 A E equal (collision)",
+   true
+  ],
+  [
+   "CE1 A B differs (H separates)",
+   true
+  ],
+  [
+   "CE2 A margins (6,6,6)",
+   true
+  ],
+  [
+   "CE2 A sizes+B+E equal (H collision)",
+   true
+  ],
+  [
+   "CE1 D margins (7,4,3,9) bit order",
+   true
+  ],
+  [
+   "CE1 D sizes equal",
+   true
+  ],
+  [
+   "CE1 D E equal (collision)",
+   true
+  ],
+  [
+   "CE1 D B differs (H separates)",
+   true
+  ],
+  [
+   "CE2 D margins (6,6,6)",
+   true
+  ],
+  [
+   "CE2 D sizes+B+E equal (H collision)",
+   true
+  ],
+  [
+   "padding k=4 E equal",
+   true
+  ],
+  [
+   "padding k=3 E equal",
+   true
+  ],
+  [
+   "padding k=3 B equal",
+   true
+  ],
+  [
+   "CE2 xhat111 sign flip",
+   true
+  ],
+  [
+   "CE2 other xhat equal",
+   true
+  ],
+  [
+   "C6 vs 2K3 same H",
+   true
+  ]
+ ],
+ "pass": 18,
+ "total": 18,
+ "sha256": "df24fd0d2434d9fb4c3fcc97ce970c04dfb507b727fa17d8de770679baf64068"
+}
