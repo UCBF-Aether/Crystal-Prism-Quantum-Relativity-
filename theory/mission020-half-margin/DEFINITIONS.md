@@ -1,0 +1,2 @@
+# Definitions
+As M017-M019: J*=(labels,Hist,Step2,Triple,Detector where defined); Hist per color multiset of 1-WL histogram vectors. Partition families: pattern table x on {0,1}^k, A-model Phi_i=A_{s_i-1}+A_{N-s_i-1}, D-model Phi_i=D_{s_i}+D_{N-s_i}; conjugacy x up to per-bit flips; within equal margins flips supported on H={i:s_i=N/2} (alpha_i=N-2s_i=0). Binary all x[a]<=1; nonbinary max>=2 (M018 recovery, all margins).

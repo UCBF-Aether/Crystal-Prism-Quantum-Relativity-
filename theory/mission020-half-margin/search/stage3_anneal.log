@@ -1,0 +1,58 @@
+k=5 all_half double_swap r0 N=16 alpha=[0, 0, 0, 0, 0] sketch 120->108 exact_hist_dist=216 best_smooth=2.6172 exact_hist_dist_smooth=240 translate=False/False collision=False
+k=5 all_half swap_penalty r1 N=16 alpha=[0, 0, 0, 0, 0] sketch 120->96 exact_hist_dist=192 best_smooth=1.7188 exact_hist_dist_smooth=192 translate=False/False collision=False
+k=5 all_half double_swap r2 N=16 alpha=[0, 0, 0, 0, 0] sketch 120->96 exact_hist_dist=192 best_smooth=0.7812 exact_hist_dist_smooth=192 translate=False/False collision=False
+k=5 all_half swap_penalty r3 N=16 alpha=[0, 0, 0, 0, 0] sketch 120->112 exact_hist_dist=224 best_smooth=3.3818 exact_hist_dist_smooth=224 translate=False/False collision=False
+k=5 all_half double_swap r4 N=16 alpha=[0, 0, 0, 0, 0] sketch 120->90 exact_hist_dist=180 best_smooth=1.2109 exact_hist_dist_smooth=180 translate=False/False collision=False
+k=5 all_half swap_penalty r5 N=16 alpha=[0, 0, 0, 0, 0] sketch 120->102 exact_hist_dist=204 best_smooth=4.7344 exact_hist_dist_smooth=240 translate=False/False collision=False
+k=5 exactly1_half double_swap r0 N=16 alpha=[0, 4, -2, 2, -2] sketch 120->108 exact_hist_dist=216 best_smooth=1.6821 exact_hist_dist_smooth=240 translate=False/False collision=False
+k=5 exactly1_half swap_penalty r1 N=18 alpha=[-4, -4, 0, -2, 2] sketch 153->136 exact_hist_dist=272 best_smooth=3.3721 exact_hist_dist_smooth=306 translate=False/False collision=False
+k=5 exactly1_half double_swap r2 N=12 alpha=[-2, -2, 0, -2, -6] sketch 66->60 exact_hist_dist=120 best_smooth=2.0978 exact_hist_dist_smooth=132 translate=False/False collision=False
+k=5 exactly1_half swap_penalty r3 N=20 alpha=[0, -2, 2, -6, -2] sketch 190->184 exact_hist_dist=368 best_smooth=6.8246 exact_hist_dist_smooth=380 translate=False/False collision=False
+k=5 exactly1_half double_swap r4 N=8 alpha=[4, -2, -6, 0, -2] sketch 26->24 exact_hist_dist=48 best_smooth=1.2463 exact_hist_dist_smooth=52 translate=False/False collision=False
+k=5 exactly1_half swap_penalty r5 N=22 alpha=[4, -4, 2, 0, 2] sketch 231->224 exact_hist_dist=448 best_smooth=2.7387 exact_hist_dist_smooth=462 translate=False/False collision=False
+k=5 kminus1_half double_swap r0 N=8 alpha=[-8, 0, 0, 0, 0] sketch 28->28 exact_hist_dist=56 best_smooth=7.1133 exact_hist_dist_smooth=56 translate=False/False collision=False
+k=5 kminus1_half swap_penalty r1 N=8 alpha=[-8, 0, 0, 0, 0] sketch 28->24 exact_hist_dist=48 best_smooth=2.4883 exact_hist_dist_smooth=52 translate=False/False collision=False
+k=5 kminus1_half double_swap r2 N=8 alpha=[-8, 0, 0, 0, 0] sketch 28->24 exact_hist_dist=48 best_smooth=2.3809 exact_hist_dist_smooth=52 translate=False/False collision=False
+k=5 kminus1_half swap_penalty r3 N=8 alpha=[-8, 0, 0, 0, 0] sketch 26->24 exact_hist_dist=48 best_smooth=2.4053 exact_hist_dist_smooth=52 translate=False/False collision=False
+k=5 kminus1_half double_swap r4 N=8 alpha=[-8, 0, 0, 0, 0] sketch 26->24 exact_hist_dist=48 best_smooth=2.3027 exact_hist_dist_smooth=52 translate=False/False collision=False
+k=5 kminus1_half swap_penalty r5 N=8 alpha=[-8, 0, 0, 0, 0] sketch 28->24 exact_hist_dist=48 best_smooth=2.4004 exact_hist_dist_smooth=48 translate=False/False collision=False
+k=5 done 7.7s
+k=6 all_half double_swap r0 N=32 alpha=[0, 0, 0, 0, 0, 0] sketch 496->495 exact_hist_dist=992 best_smooth=4.1235 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=6 all_half swap_penalty r1 N=32 alpha=[0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=8.1344 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=6 all_half double_swap r2 N=32 alpha=[0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=2.6273 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=6 all_half swap_penalty r3 N=32 alpha=[0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=8.9625 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=6 all_half double_swap r4 N=32 alpha=[0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=3.3014 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=6 all_half swap_penalty r5 N=32 alpha=[0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=5.7801 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=6 exactly1_half double_swap r0 N=26 alpha=[6, 0, -2, 2, -4, 10] sketch 325->325 exact_hist_dist=650 best_smooth=2.8799 exact_hist_dist_smooth=650 translate=False/False collision=False
+k=6 exactly1_half swap_penalty r1 N=30 alpha=[4, -8, 6, 0, -2, 2] sketch 435->435 exact_hist_dist=870 best_smooth=6.4654 exact_hist_dist_smooth=870 translate=False/False collision=False
+k=6 exactly1_half double_swap r2 N=34 alpha=[-2, -6, -6, 0, 2, 4] sketch 561->561 exact_hist_dist=1122 best_smooth=3.6034 exact_hist_dist_smooth=1122 translate=False/False collision=False
+k=6 exactly1_half swap_penalty r3 N=30 alpha=[2, 2, 6, 6, 0, -2] sketch 435->435 exact_hist_dist=870 best_smooth=6.4881 exact_hist_dist_smooth=870 translate=False/False collision=False
+k=6 exactly1_half double_swap r4 N=36 alpha=[0, -2, -2, -2, -2, -4] sketch 630->630 exact_hist_dist=1260 best_smooth=4.2815 exact_hist_dist_smooth=1260 translate=False/False collision=False
+k=6 exactly1_half swap_penalty r5 N=30 alpha=[-4, -4, -2, -4, 4, 0] sketch 435->435 exact_hist_dist=870 best_smooth=7.1248 exact_hist_dist_smooth=870 translate=False/False collision=False
+k=6 kminus1_half double_swap r0 N=16 alpha=[-16, 0, 0, 0, 0, 0] sketch 120->96 exact_hist_dist=192 best_smooth=0.0977 exact_hist_dist_smooth=192 translate=False/False collision=False
+k=6 kminus1_half swap_penalty r1 N=16 alpha=[-16, 0, 0, 0, 0, 0] sketch 120->110 exact_hist_dist=220 best_smooth=1.8674 exact_hist_dist_smooth=240 translate=False/False collision=False
+k=6 kminus1_half double_swap r2 N=16 alpha=[-16, 0, 0, 0, 0, 0] sketch 120->96 exact_hist_dist=192 best_smooth=0.2686 exact_hist_dist_smooth=192 translate=False/False collision=False
+k=6 kminus1_half swap_penalty r3 N=16 alpha=[-16, 0, 0, 0, 0, 0] sketch 120->120 exact_hist_dist=240 best_smooth=1.8937 exact_hist_dist_smooth=240 translate=False/False collision=False
+k=6 kminus1_half double_swap r4 N=16 alpha=[-16, 0, 0, 0, 0, 0] sketch 120->96 exact_hist_dist=192 best_smooth=0.1025 exact_hist_dist_smooth=192 translate=False/False collision=False
+k=6 kminus1_half swap_penalty r5 N=16 alpha=[-16, 0, 0, 0, 0, 0] sketch 120->100 exact_hist_dist=200 best_smooth=3.3983 exact_hist_dist_smooth=232 translate=False/False collision=False
+k=6 done 11.0s
+k=7 all_half double_swap r0 N=64 alpha=[0, 0, 0, 0, 0, 0, 0] sketch 2016->2015 exact_hist_dist=4032 best_smooth=6.0778 exact_hist_dist_smooth=4032 translate=False/False collision=False
+k=7 all_half swap_penalty r1 N=64 alpha=[0, 0, 0, 0, 0, 0, 0] sketch 2016->2016 exact_hist_dist=4032 best_smooth=21.1043 exact_hist_dist_smooth=4032 translate=False/False collision=False
+k=7 all_half double_swap r2 N=64 alpha=[0, 0, 0, 0, 0, 0, 0] sketch 2016->2015 exact_hist_dist=4032 best_smooth=6.6705 exact_hist_dist_smooth=4032 translate=False/False collision=False
+k=7 all_half swap_penalty r3 N=64 alpha=[0, 0, 0, 0, 0, 0, 0] sketch 2016->2016 exact_hist_dist=4032 best_smooth=16.3217 exact_hist_dist_smooth=4032 translate=False/False collision=False
+k=7 all_half double_swap r4 N=64 alpha=[0, 0, 0, 0, 0, 0, 0] sketch 2016->2016 exact_hist_dist=4032 best_smooth=7.3118 exact_hist_dist_smooth=4032 translate=False/False collision=False
+k=7 all_half swap_penalty r5 N=64 alpha=[0, 0, 0, 0, 0, 0, 0] sketch 2016->2016 exact_hist_dist=4032 best_smooth=16.536 exact_hist_dist_smooth=4032 translate=False/False collision=False
+k=7 exactly1_half double_swap r0 N=62 alpha=[-2, 2, -6, 2, -2, 0, 4] sketch 1891->1891 exact_hist_dist=3782 best_smooth=8.2118 exact_hist_dist_smooth=3782 translate=False/False collision=False
+k=7 exactly1_half swap_penalty r1 N=70 alpha=[4, 6, -2, 8, -8, 6, 0] sketch 2415->2415 exact_hist_dist=4830 best_smooth=14.5433 exact_hist_dist_smooth=4830 translate=False/False collision=False
+k=7 exactly1_half double_swap r2 N=68 alpha=[-6, -4, 4, 6, -6, 6, 0] sketch 2278->2277 exact_hist_dist=4556 best_smooth=7.2395 exact_hist_dist_smooth=4556 translate=False/False collision=False
+k=7 exactly1_half swap_penalty r3 N=64 alpha=[-6, -2, 10, -6, 2, 0, -6] sketch 2016->2016 exact_hist_dist=4032 best_smooth=19.346 exact_hist_dist_smooth=4032 translate=False/False collision=False
+k=7 exactly1_half double_swap r4 N=54 alpha=[2, -2, 2, 2, 4, 0, -2] sketch 1431->1430 exact_hist_dist=2862 best_smooth=6.9481 exact_hist_dist_smooth=2862 translate=False/False collision=False
+k=7 exactly1_half swap_penalty r5 N=66 alpha=[-2, -2, 4, -2, -2, 0, -10] sketch 2145->2145 exact_hist_dist=4290 best_smooth=14.6073 exact_hist_dist_smooth=4290 translate=False/False collision=False
+k=7 kminus1_half double_swap r0 N=32 alpha=[-32, 0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=0.9642 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=7 kminus1_half swap_penalty r1 N=32 alpha=[-32, 0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=5.5199 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=7 kminus1_half double_swap r2 N=32 alpha=[-32, 0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=0.8858 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=7 kminus1_half swap_penalty r3 N=32 alpha=[-32, 0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=6.2066 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=7 kminus1_half double_swap r4 N=32 alpha=[-32, 0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=1.8839 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=7 kminus1_half swap_penalty r5 N=32 alpha=[-32, 0, 0, 0, 0, 0, 0] sketch 496->496 exact_hist_dist=992 best_smooth=6.4283 exact_hist_dist_smooth=992 translate=False/False collision=False
+k=7 done 22.2s
+STAGE3 DONE runs=54 collisions=0 best_exact_dist=48 at k=5 exactly1_half

@@ -1,0 +1,9 @@
+The half-margin door did not open, and now we know exactly where it would have to.
+
+Mission 019 closed partition families with no exact half margin. Mission 020 attacked the remaining case, where alpha equals zero and the triangular diagonal vanishes. Non-binary tables were already complete. For binary tables we proved a minimal counterexample must hide from every proper marginal, carry a delta-parity component in its projection, avoid every subcharacter rescue decomposition, and satisfy a covering bad sign relation. For J* it must also survive the trispectrum length bar and Step2, while the detector provably gives no help on partition families.
+
+Then we searched. Exhaustive through k=4, exhaustive k=5 over all even sizes with up to eighteen million candidate pairs, and annealing at k=6 and k=7 found zero collisions. A structured pool was capped before checking, and we disclose that plainly.
+
+General half-margin completeness is still open inside the exact locus. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission020-half-margin

@@ -1,0 +1,3 @@
+k=5 pool generated unique=156209 gen={'quad_all_k5': 65536, 'cubic_sparse_random': 15000, 'cubic_cyclic': 64, 'weight_bands': 64, 'threshold_random': 26726, 'affine_coord': 1024, 'affine_random_coset_union': 8000, 'product_and': 16000, 'xor_sum': 16000, 'or_sum': 16000, 'random_half_rejection': 12000, 'mcmc_all_half': 2501, 'mcmc_kminus1_half': 2501, 'mcmc_exactly1_half': 2501, 'switching_base': 6000, 'switching_quad': 18000, 'switching_halfspace': 18000} elapsed=3.0s
+k=5 half=125989 groups=45289 multi=8529 cand_tables=89229 elapsed=5.6s
+CAPPED: stopped before Hist-check completion per parent cap. hist_pairs_exact_checked=0 signflip_sample_run=False k6_k7_pool_generated=False. No structured Hist claim.

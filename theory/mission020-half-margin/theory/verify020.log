@@ -1,0 +1,11 @@
+[1] marginal projection identity: 1090 checks OK
+[2] moment identity + Q_I half-vanishing: 1990 checks on 328 half-margin tables OK
+[3] delta-parity example: x_R=[3, 2, 1, 2, 1, 2, 2, 1] hat=[14, 0, 2, 0, 2, 0, 2, 4] c=1 OK
+[3b] delta-parity implication constructed: 200 instances OK
+[4] detector epsilon-independence (partition): 50 checks OK
+[5] bad-relation duality: 200 checks OK
+[6] exhaustive k=3 half-margin: 67 (N,margins,Hist) groups, 0 non-H-flip collision groups
+[6] exhaustive k=4 half-margin: 10187 (N,margins,Hist) groups, 0 non-H-flip collision groups
+[7] graph balanced f m=4 exhaustive k=5: 12870 tables, 555 marginal-key groups, 0 flip-class reps Hist-checked in multi-class groups, 0 collisions
+[8] quadratic pairings: margins (8,8,8,8,6), identical fiber sizes, Hist differs OK
+ALL CHECKS PASSED in 55.5s

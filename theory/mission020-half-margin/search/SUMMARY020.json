@@ -1,0 +1,288 @@
+{
+ "mission": "020 search arm",
+ "ledger": 84,
+ "scope": "binary x on {0,1}^k, >=1 half margin s_i=N/2, equal margins, Hist as defined, conjugacy = per-bit flips (translations)",
+ "stages_present": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stage0_verify_k3_k4": {
+  "k3": {
+   "half_tables_excl_empty": 119,
+   "by_N": {
+    "2": 28,
+    "4": 62,
+    "6": 28,
+    "8": 1
+   },
+   "hist_equal_equal_margin_pairs": 76,
+   "translate_pairs": 76,
+   "nonconjugate_collisions": 0
+  },
+  "k4": {
+   "half_tables_excl_empty": 28671,
+   "by_N": {
+    "2": 120,
+    "4": 1644,
+    "6": 7016,
+    "8": 11110,
+    "10": 7016,
+    "12": 1644,
+    "14": 120,
+    "16": 1
+   },
+   "hist_equal_equal_margin_pairs": 38707,
+   "translate_pairs": 38707,
+   "nonconjugate_collisions": 0
+  }
+ },
+ "stage1_k5_exhaustive": {
+  "cases": {
+   "M2": {
+    "N_values": [
+     2,
+     30
+    ],
+    "canonical_reps": 31,
+    "exact_key_multi_groups": 0,
+    "candidate_pairs": 0,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     },
+     "x=complement(S)": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   },
+   "M4": {
+    "N_values": [
+     4,
+     28
+    ],
+    "canonical_reps": 1160,
+    "exact_key_multi_groups": 0,
+    "candidate_pairs": 0,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     },
+     "x=complement(S)": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   },
+   "M6": {
+    "N_values": [
+     6,
+     26
+    ],
+    "canonical_reps": 25647,
+    "exact_key_multi_groups": 0,
+    "candidate_pairs": 0,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     },
+     "x=complement(S)": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   },
+   "M8": {
+    "N_values": [
+     8,
+     24
+    ],
+    "canonical_reps": 282620,
+    "exact_key_multi_groups": 18295,
+    "candidate_pairs": 66945,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     },
+     "x=complement(S)": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   },
+   "M10": {
+    "N_values": [
+     10,
+     22
+    ],
+    "canonical_reps": 1681149,
+    "exact_key_multi_groups": 266451,
+    "candidate_pairs": 426555,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     },
+     "x=complement(S)": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   },
+   "M12": {
+    "N_values": [
+     12,
+     20
+    ],
+    "canonical_reps": 5769834,
+    "exact_key_multi_groups": 1230182,
+    "candidate_pairs": 3789153,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     },
+     "x=complement(S)": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   },
+   "M14": {
+    "N_values": [
+     14,
+     18
+    ],
+    "canonical_reps": 11913815,
+    "exact_key_multi_groups": 2169850,
+    "candidate_pairs": 5771760,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     },
+     "x=complement(S)": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   },
+   "M16": {
+    "N_values": [
+     16
+    ],
+    "canonical_reps": 15135005,
+    "exact_key_multi_groups": 5960937,
+    "candidate_pairs": 18046507,
+    "collisions": 0,
+    "interpretations": {
+     "x=S": {
+      "hist_hash_subgroup_pairs": 0,
+      "hist_equal_pairs": 0,
+      "collisions": 0
+     }
+    }
+   }
+  },
+  "total_collisions": 0,
+  "claim": "complete for binary k=5, all N (odd N no half; N=0,32 singletons), >=1 half, equal margins, nonconjugate Hist-equal: none"
+ },
+ "stage2_structured_k5_k7": {
+  "k5": {
+   "unique_pool": 156209,
+   "half_unique": 125989,
+   "generated": {
+    "quad_all_k5": 65536,
+    "cubic_sparse_random": 15000,
+    "cubic_cyclic": 64,
+    "weight_bands": 64,
+    "threshold_random": 26726,
+    "affine_coord": 1024,
+    "affine_random_coset_union": 8000,
+    "product_and": 16000,
+    "xor_sum": 16000,
+    "or_sum": 16000,
+    "random_half_rejection": 12000,
+    "mcmc_all_half": 2501,
+    "mcmc_kminus1_half": 2501,
+    "mcmc_exactly1_half": 2501,
+    "switching_base": 6000,
+    "switching_quad": 18000,
+    "switching_halfspace": 18000
+   },
+   "multi_groups": 8529,
+   "candidate_pairs": null,
+   "hist_equal_pairs": null,
+   "translate_pairs": null,
+   "collisions": 0,
+   "min_hist_dist_nontranslate_in_groups": null,
+   "hist_check_completed": false,
+   "signflip_sample": null,
+   "signflip_collisions": null
+  }
+ },
+ "stage2_status": "CAPPED_STOPPED_BEFORE_HIST_CHECK",
+ "stage2_cap_disclosure": {
+  "stopped_at": "k=5 candidate Hist-check (sketch grouping) after pool generation and (|alpha|,|hat|^2) grouping",
+  "hist_pairs_exact_checked": 0,
+  "hist_equal_pairs_checked": 0,
+  "collisions_checked": 0,
+  "signflip_sample_run": false,
+  "k6_k7_pool_generated": false,
+  "note": "No structured-family Hist collision claim is made. Pool/group counts below are exact for k=5 generation+grouping only. Earlier uncapped attempts stopped at the same point; signflip cap had been reduced to 500/k, flip_cap 1024, hist_check_cap 50 but was not reached."
+ },
+ "stage3_anneal": {
+  "caps": {
+   "k5": {
+    "steps_per_run": 400000,
+    "restarts_per_target": 6,
+    "targets": 3
+   },
+   "k6": {
+    "steps_per_run": 250000,
+    "restarts_per_target": 6,
+    "targets": 3
+   },
+   "k7": {
+    "steps_per_run": 120000,
+    "restarts_per_target": 6,
+    "targets": 3
+   }
+  },
+  "runs": 54,
+  "collisions": 0,
+  "best_exact_hist_dist": 48,
+  "by_k_best": {
+   "k5": 48,
+   "k6": 192,
+   "k7": 992
+  }
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "stage": 1,
+ "k": 5,
+ "cases": {
+  "M2": {
+   "M": 2,
+   "N_values": [
+    2,
+    30
+   ],
+   "enum_stdout": "M=2 enumerated=31 half=31 canonical=31 threads=3 seconds=0.00",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    },
+    "x=complement(S)": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    }
+   },
+   "records_canonical_reps": 31,
+   "exact_key_groups_multi": 0,
+   "exact_candidate_reps": 0,
+   "max_exact_group": 0,
+   "candidate_pairs": 0,
+   "elapsed_s": 0.01
+  },
+  "M4": {
+   "M": 4,
+   "N_values": [
+    4,
+    28
+   ],
+   "enum_stdout": "M=4 enumerated=4495 half=4175 canonical=1160 threads=3 seconds=0.00",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    },
+    "x=complement(S)": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    }
+   },
+   "records_canonical_reps": 1160,
+   "exact_key_groups_multi": 0,
+   "exact_candidate_reps": 0,
+   "max_exact_group": 0,
+   "candidate_pairs": 0,
+   "elapsed_s": 0.01
+  },
+  "M6": {
+   "M": 6,
+   "N_values": [
+    6,
+    26
+   ],
+   "enum_stdout": "M=6 enumerated=169911 half=150627 canonical=25647 threads=3 seconds=0.00",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    },
+    "x=complement(S)": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    }
+   },
+   "records_canonical_reps": 25647,
+   "exact_key_groups_multi": 0,
+   "exact_candidate_reps": 0,
+   "max_exact_group": 0,
+   "candidate_pairs": 0,
+   "elapsed_s": 0.02
+  },
+  "M8": {
+   "M": 8,
+   "N_values": [
+    8,
+    24
+   ],
+   "enum_stdout": "M=8 enumerated=2629575 half=2246855 canonical=282620 threads=3 seconds=0.07",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 44,
+      "mask1": 251658329,
+      "mask2": 251658341
+     },
+     "min_dist_pairs_checked": 3000
+    },
+    "x=complement(S)": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 460,
+      "mask1": 251658329,
+      "mask2": 251658341
+     },
+     "min_dist_pairs_checked": 3000
+    }
+   },
+   "records_canonical_reps": 282620,
+   "exact_key_groups_multi": 18295,
+   "exact_candidate_reps": 56050,
+   "max_exact_group": 4,
+   "candidate_pairs": 66945,
+   "elapsed_s": 9.47
+  },
+  "M10": {
+   "M": 10,
+   "N_values": [
+    10,
+    22
+   ],
+   "enum_stdout": "M=10 enumerated=20160075 half=16769175 canonical=1681149 threads=3 seconds=0.52",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 72,
+      "mask1": 3023313,
+      "mask2": 3019473
+     },
+     "min_dist_pairs_checked": 3000
+    },
+    "x=complement(S)": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 364,
+      "mask1": 620904569,
+      "mask2": 369246389
+     },
+     "min_dist_pairs_checked": 3000
+    }
+   },
+   "records_canonical_reps": 1681149,
+   "exact_key_groups_multi": 266451,
+   "exact_candidate_reps": 581646,
+   "max_exact_group": 6,
+   "candidate_pairs": 426555,
+   "elapsed_s": 63.23
+  },
+  "M12": {
+   "M": 12,
+   "N_values": [
+    12,
+    20
+   ],
+   "enum_stdout": "M=12 enumerated=84672315 half=69144915 canonical=5769834 threads=3 seconds=3.02",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 96,
+      "mask1": 55970985,
+      "mask2": 57281685
+     },
+     "min_dist_pairs_checked": 3000
+    },
+    "x=complement(S)": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 264,
+      "mask1": 55970985,
+      "mask2": 57281685
+     },
+     "min_dist_pairs_checked": 3000
+    }
+   },
+   "records_canonical_reps": 5769834,
+   "exact_key_groups_multi": 1230182,
+   "exact_candidate_reps": 3148754,
+   "max_exact_group": 28,
+   "candidate_pairs": 3789153,
+   "elapsed_s": 40.89
+  },
+  "M14": {
+   "M": 14,
+   "N_values": [
+    14,
+    18
+   ],
+   "enum_stdout": "M=14 enumerated=206253075 half=166638255 canonical=11913815 threads=3 seconds=6.42",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 148,
+      "mask1": 284339977,
+      "mask2": 284323589
+     },
+     "min_dist_pairs_checked": 3000
+    },
+    "x=complement(S)": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 232,
+      "mask1": 284339977,
+      "mask2": 284323589
+     },
+     "min_dist_pairs_checked": 3000
+    }
+   },
+   "records_canonical_reps": 11913815,
+   "exact_key_groups_multi": 2169850,
+   "exact_candidate_reps": 5350360,
+   "max_exact_group": 24,
+   "candidate_pairs": 5771760,
+   "elapsed_s": 66.63
+  },
+  "M16": {
+   "M": 16,
+   "N_values": [
+    16
+   ],
+   "enum_stdout": "M=16 enumerated=300540195 half=241960595 canonical=15135005 threads=3 seconds=9.49",
+   "interpretations": {
+    "x=S": {
+     "hist_hash_subgroup_pairs": 0,
+     "hist_equal_pairs": 0,
+     "translate_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": {
+      "dist": 196,
+      "mask1": 788762877,
+      "mask2": 552836877
+     },
+     "min_dist_pairs_checked": 3000
+    }
+   },
+   "records_canonical_reps": 15135005,
+   "exact_key_groups_multi": 5960937,
+   "exact_candidate_reps": 15073454,
+   "max_exact_group": 48,
+   "candidate_pairs": 18046507,
+   "elapsed_s": 127.11
+  }
+ }
+}

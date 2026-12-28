@@ -1,0 +1,5 @@
+PASS quad margins equal half-ish
+PASS quad Hist differs
+PASS quad fiber sizes equal
+PASS random half pairs Hist differ 60/60
+4/4 PASS

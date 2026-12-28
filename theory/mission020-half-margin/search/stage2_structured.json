@@ -1,0 +1,48 @@
+{
+ "stage": 2,
+ "seed": 609002,
+ "status": "CAPPED_STOPPED_BEFORE_HIST_CHECK",
+ "cap_disclosure": {
+  "stopped_at": "k=5 candidate Hist-check (sketch grouping) after pool generation and (|alpha|,|hat|^2) grouping",
+  "hist_pairs_exact_checked": 0,
+  "hist_equal_pairs_checked": 0,
+  "collisions_checked": 0,
+  "signflip_sample_run": false,
+  "k6_k7_pool_generated": false,
+  "note": "No structured-family Hist collision claim is made. Pool/group counts below are exact for k=5 generation+grouping only. Earlier uncapped attempts stopped at the same point; signflip cap had been reduced to 500/k, flip_cap 1024, hist_check_cap 50 but was not reached."
+ },
+ "cases": {
+  "k5": {
+   "unique_pool": 156209,
+   "half_unique": 125989,
+   "generated": {
+    "quad_all_k5": 65536,
+    "cubic_sparse_random": 15000,
+    "cubic_cyclic": 64,
+    "weight_bands": 64,
+    "threshold_random": 26726,
+    "affine_coord": 1024,
+    "affine_random_coset_union": 8000,
+    "product_and": 16000,
+    "xor_sum": 16000,
+    "or_sum": 16000,
+    "random_half_rejection": 12000,
+    "mcmc_all_half": 2501,
+    "mcmc_kminus1_half": 2501,
+    "mcmc_exactly1_half": 2501,
+    "switching_base": 6000,
+    "switching_quad": 18000,
+    "switching_halfspace": 18000
+   },
+   "groups": 45289,
+   "multi_groups": 8529,
+   "candidate_tables": 89229,
+   "candidate_pairs": null,
+   "hist_hash_pairs": 0,
+   "hist_equal_pairs": null,
+   "translate_pairs": null,
+   "collisions": [],
+   "hist_check_completed": false
+  }
+ }
+}

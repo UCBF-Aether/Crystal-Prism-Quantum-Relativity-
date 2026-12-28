@@ -1,0 +1,10 @@
+PASS k3 half tables 119=119
+PASS k3 zero collisions
+PASS delta example spectrum
+PASS delta example c=1
+PASS H-flip invariance 200 cases
+PASS summary k4 zero
+PASS summary k5 exhaustive zero
+PASS summary anneal zero best48
+PASS structured capped disclosed
+9/9 PASS
