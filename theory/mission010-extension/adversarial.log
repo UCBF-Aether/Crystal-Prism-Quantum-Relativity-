@@ -1,0 +1,12 @@
+PASS sole P2 collision: distinct orbits, same P2, distinct P3
+PASS collision counts preserved
+PASS orbit sizes sum by family
+PASS reconstruct sole-collision representative
+PASS Weyl-transformed quadruple same extension orbit
+PASS reject duplicate roots
+PASS reject wrong count
+PASS reject non-member fourth
+PASS reject bad family
+PASS tampered size breaks family sum
+PASS tampered P3 hash creates duplicate key
+11/11 adversarial PASS

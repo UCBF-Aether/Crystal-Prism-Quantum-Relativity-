@@ -1,0 +1,34 @@
+# Mission 010: Extension Orbits
+
+## How a fourth subsystem attaches to the twenty-two triple orbits of E8
+
+Cory Stephen Brent - Crystal Prism Quantum Relativity programme
+Crew 6079, 2026-12-28
+
+## Abstract
+
+Missions 001 to 009 classified the triples formed by A8, D8, and E6 subsystems of E8 into 22 Weyl orbits and built a reconstruction engine for them. Mission 010, redefined by explicit order from independent verification at scale to extension theory, asks how a fourth subsystem attaches. For each of the 22 triple orbits and each fourth family A8, D8, and E6, we classify attachments under the triple stabilizer, giving 66 exact censuses and 4,453 extension orbits in total: 1,761 with an A8 fourth subsystem, 488 with D8, and 2,204 with E6. Stabilizer generators are computed by exact Schreier-Sims and independently verified by Gram preservation, stabilization, and recursive orbit-stabilizer group orders matching earlier missions. The collision hierarchy is a primary result: an intersection profile P0 leaves 483 collision classes, Venn-region patterns leave 306, sixteen-class adjacency counts leave exactly one, and colored degree sequence separates that last pair, parent orbit 11 with an E6 fourth subsystem, two orbits of size 2 with quadruple stabilizers 48. Under named hypotheses, parent orbit, fourth family, and the final profile form a complete orbit identifier on admissible quadruples, and a reconstruction algorithm is given. The double-coset formalism is classical; novelty of the explicit tabulation is conditional on the literature searched; no physics claim is made.
+
+## 1. From classification to growth
+
+Mission 009 answers which orbit a triple belongs to. Mission 010 asks what configurations can grow out of that orbit and how many fundamentally different ways they can grow. Fixing a triple representative, the remaining symmetry is its stabilizer in W(E8), and attachments of a fourth subsystem x are classified by stabilizer orbits on the fourth family. By the standard stabilizer and double-coset correspondence, these extension orbits biject with W(E8)-orbits on ordered quadruples over the parent triple orbit, with roles explicit and same-type subsystems in different roles never permuted.
+
+## 2. Census
+
+Families are subsystem images: 960 A8 subsystems, 135 D8 subsystems, and 1,120 E6 centralizers, bare E6 not being maximal-rank maximal. Exact Schreier-Sims on the roots-plus-families domain gives stabilizer generators as root permutations for all 22 parents, with orders matching Missions 006 and 009. Breadth-first orbit partition of each fourth family is exhaustive, orbit sizes sum to the family size in all 66 censuses, and quadruple stabilizer orders follow by orbit-stabilizer arithmetic. The totals are 1,761 extension orbits for an A8 fourth subsystem, 488 for D8, and 2,204 for E6, 4,453 in all. Per parent, counts range from 20, 9, and 26 at the most symmetric parent orbit 21 to 217, 47, and 268 at parent orbit 4, the least symmetric exceptional split orbit. No extension orbit is missed, because the partition of each finite family is complete by construction and independently recomputed.
+
+## 3. Collisions as discovery
+
+A collision between distinct extension orbits under a profile is treated as a primary result, not a failure to hide. The base profile P0 records intersection sizes, pairwise, triple, and quadruple core component patterns and types. It leaves 483 collision classes covering 1,119 extension orbits, so intersection architecture alone does not reconstruct the extension. Adding Venn-region patterns P1 leaves 306 classes. Adding adjacency counts between the sixteen root color classes, membership in a, d, e, and x, for inner products plus and minus one, leaves exactly one collision: parent orbit 11, fourth family E6, extension orbits 3064 and 3066, each of size 2 with quadruple stabilizer order 48 and shared base intersections 22, 40, and 24. The colored degree sequence P3, the multiset of root-level colored degree vectors, separates that final pair. Every collision class at every level is listed in the certificate with representatives, sizes, stabilizers, shared profile, and resolution level. What the hierarchy reveals is that invariant architecture is layered: each level retains information the previous level loses, and the last binary distinction is genuinely higher-order, echoing the triple-level splits of Missions 004 to 007.
+
+## 4. Achievement levels and reconstruction
+
+Three achievement levels are kept distinct. First, P3 separates the sole P2 collision. Second, P3 separates every collision in the census, an exhaustive computational statement. Third, under hypotheses H1 family completeness, H2 the Missions 006 to 009 triple classification, and H3 the stabilizer orbit correspondence, parent orbit, fourth family, and P3 together form a complete orbit identifier on admissible quadruples. That third level is scoped to this domain; P3 is not claimed canonical or minimal. The reconstruction algorithm validates the quadruple, reconstructs the parent orbit by the Mission 009 profile, computes P3 from root sets only, and looks up the certified table, with no input-keyed labels. With P0, P1, or P2 alone reconstruction is explicitly non-unique exactly on the listed collision classes. The algorithm identifies the extension orbit, not the original quadruple.
+
+## 5. Verification, prior art, and scope
+
+An independent standard-library verifier rebuilds roots and families, checks stabilizer generators are Gram-preserving and stabilizing, recomputes group orders by recursive orbit-stabilizer, repartitions all 66 families, and recomputes representative profile hashes: all checks pass. An adversarial suite passes 11 of 11, including Weyl-transformed quadruple invariance, invalid input rejection, and tamper detection. Prior art is classical at the level of formalism: maximal subsystems, single-embedding orbits, reflection-subgroup conjugacy, and double cosets are known, and GAP or Magma could generate such a census on demand. The contribution claimed is the explicit relative-position tabulation with collision hierarchy, candidate-new conditional on sources searched, not a first classification and not physics. Mission 011 is the natural next step: complete four-subsystem classification and reconstruction in unified form, and the general extension theory beyond one fourth subsystem.
+
+## References
+
+Douglass, Pfeiffer, and Roehrle, reflection subgroups of W(E8), 2013, Table 5. Lawther, Liebeck, and Seitz, maximal subsystem subgroups, 2002. Oshima, classification of subsystems, arXiv:math/0611904. Dynkin and Minchenko, enhanced Dynkin diagrams, arXiv:0909.2289. Chenevier and Taibi, Weyl orbits of embeddings, 2026. Missions 006 to 009 and Atlas prior-art audit, E8 Structural Atlas, 2026.

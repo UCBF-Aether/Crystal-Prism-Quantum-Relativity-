@@ -1,0 +1,80 @@
+1 A 142 collP0 27
+1 D 31 collP0 7
+1 E 174 collP0 37
+2 A 79 collP0 8
+2 D 23 collP0 2
+2 E 96 collP0 15
+3 A 77 collP0 4
+3 D 20 collP0 2
+3 E 97 collP0 12
+4 A 217 collP0 30
+4 D 47 collP0 3
+4 E 268 collP0 46
+5 A 144 collP0 13
+5 D 35 collP0 0
+5 E 177 collP0 22
+6 A 96 collP0 6
+6 D 26 collP0 0
+6 E 119 collP0 8
+7 A 144 collP0 16
+7 D 35 collP0 2
+7 E 177 collP0 29
+8 A 102 collP0 6
+8 D 28 collP0 2
+8 E 132 collP0 16
+9 A 31 collP0 1
+9 D 12 collP0 0
+9 E 41 collP0 1
+10 A 96 collP0 7
+10 D 26 collP0 2
+10 E 119 collP0 14
+11 A 102 collP0 10
+11 D 28 collP0 3
+11 E 132 collP0 19
+12 A 69 collP0 5
+12 D 21 collP0 2
+12 E 88 collP0 6
+13 A 79 collP0 7
+13 D 23 collP0 0
+13 E 96 collP0 12
+14 A 69 collP0 6
+14 D 21 collP0 0
+14 E 88 collP0 8
+15 A 39 collP0 0
+15 D 14 collP0 0
+15 E 48 collP0 0
+16 A 26 collP0 2
+16 D 11 collP0 0
+16 E 32 collP0 0
+17 A 44 collP0 4
+17 D 14 collP0 0
+17 E 54 collP0 7
+18 A 69 collP0 6
+18 D 21 collP0 0
+18 E 88 collP0 13
+19 A 45 collP0 8
+19 D 16 collP0 2
+19 E 60 collP0 9
+20 A 45 collP0 4
+20 D 16 collP0 3
+20 E 60 collP0 5
+21 A 20 collP0 3
+21 D 9 collP0 0
+21 E 26 collP0 1
+22 A 26 collP0 0
+22 D 11 collP0 0
+22 E 32 collP0 0
+{
+  "extension_orbits": 4453,
+  "by_family": {
+    "A": 1761,
+    "D": 488,
+    "E": 2204
+  },
+  "collision_classes": {
+    "P0": 483,
+    "P1": 306,
+    "P2": 1,
+    "P3": 0
+  }
+}
