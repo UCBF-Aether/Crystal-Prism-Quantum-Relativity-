@@ -1,0 +1,26 @@
+PASS positive control accepted
+PASS rejected: dropped D8 root
+PASS rejected: altered D8 simple
+PASS rejected: spinor root sign flipped
+PASS rejected: fake spinor census
+PASS rejected: fake diff distinct
+PASS rejected: fake orth sets
+PASS rejected: fake branching shadow
+PASS rejected: fake chain count
+PASS rejected: fake canonical bases
+PASS rejected: fake subsystem count
+PASS rejected: dropped subsystem
+PASS rejected: subsystem root swapped
+PASS rejected: subsystem simple altered
+PASS rejected: fake orbit hash
+PASS rejected: fake pair distribution
+PASS rejected: fake intersection type
+PASS rejected: fake triple census
+PASS rejected: fake valency
+PASS rejected: altered p matrix entry
+PASS rejected: swapped relation labels
+PASS rejected: fake eigenvalue
+PASS rejected: fake multiplicity
+PASS rejected: fake SRG parameter
+PASS rejected: fake pair orbit size
+25/25 adversarial tests pass

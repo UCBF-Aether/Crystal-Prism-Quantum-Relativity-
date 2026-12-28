@@ -1,0 +1,3 @@
+certificate 157910 bytes sha256 eb4097e001caad3d66d75bbb8f1565c7b24a2803ac8da4cd73be471c9e0fbdcb
+135 D8 subsystems; pairs 56(A7)x4320 48(D4xD4)x4725; SRG(135,64,28,32); scheme rank 3 primitive Schurian
+ALL GENERATOR ASSERTS PASS

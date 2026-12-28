@@ -1,0 +1,39 @@
+PASS 240 lattice roots
+PASS root norms and dot spectrum
+PASS canonical partition 240 = 112 + 128
+PASS D8 simple Gram
+PASS spinor = even-parity sign vectors
+PASS orthogonal complement of D8 empty
+PASS D8 roots = reflection closure of simples
+PASS D8 pair census
+PASS spinor pair census
+PASS cross census
+PASS per-root cross dots constant both ways
+PASS spinor difference census
+PASS spinor sum census
+PASS orthogonal 56-sets per spinor root
+PASS branching shadow
+PASS Weyl transitive on roots
+PASS ordered chains per root (bottom-up DP)
+PASS canonical ordered bases (brute recursion)
+PASS chains / bases = 135 subsystems, no imported lemma
+PASS 135 distinct 112-root subsystems listed
+PASS every listed subsystem is D8 (simples + closure)
+PASS orbit hash
+PASS root-reflection orbit = listed 135
+PASS root incidence 63
+PASS root co-incidence by dot
+PASS pair intersection sizes
+PASS pair intersection components
+PASS 56-intersection is A7 (connected, rank 7, census)
+PASS 48-intersection is D4xD4 (components, rank, census, orthogonal)
+PASS fixed intersection distribution
+PASS triple intersection sizes
+PASS scheme points/relations/valencies
+PASS intersection matrices constant on all ordered pairs
+PASS SRG parameters
+PASS eigenmatrix and multiplicities
+PASS primitive (both relation graphs connected)
+PASS Schurian pair orbits
+37/37 PASS
+ALL CHECKS PASS
