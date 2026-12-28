@@ -18,7 +18,7 @@ Schurian: Weyl pair orbits = relation sizes. Eigenmatrix and
 multiplicities (1,35,84,700,300) exact; D5 graph spectrum
 81^1 33^35 21^84 -3^1000.
 Verification: prereg e97efa6e frozen first, 6/6 bars pass,
-certificate 54,180 bytes regenerates byte-identically, manifest OK,
+certificate 54,286 bytes regenerates byte-identically, manifest OK,
 independent verifier 22/22 PASS, adversarial 15/15 (14 corruptions
 rejected mathematically). One verifier fix disclosed: A2+A2
 component test uses non-orthogonality graph (dot=-4 graph splits

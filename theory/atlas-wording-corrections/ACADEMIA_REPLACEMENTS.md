@@ -14,7 +14,7 @@ Parent: replace the PDF attachment on each EXISTING Academia record below. Never
 ## The Five-Class Association Scheme of E6 Centralizers in the E8 Root System
 
 - Academia ID: 185015357 — https://www.academia.edu/185015357
-- Corrected PDF: `e8-e6-association-scheme/PAPER.pdf` (sha256 273fc7d1b4bb0a29f8b8337328112da0edcd22243375122f6ef26d504c500b7b)
+- Corrected PDF: `e8-e6-association-scheme/PAPER.pdf` (sha256 62835efd1094d307166f0938a56cadaaa411c69cc702cfec0fb9206a3ba3540f)
 - Abstract change: YES — abstract first sentence now rank-5 (4-class Bannai-Ito) + centralizer definition.
 - Exact replacement abstract:
 
@@ -109,3 +109,13 @@ Parent: replace the PDF attachment on each EXISTING Academia record below. Never
 - Exact replacement abstract:
 
 > Mission 006 reported that the 145,152,000 triples formed by the 960 A8 subsystems, 135 D8 subsystems, and 1,120 E6 centralizers of E8 fall into 20 classes by pairwise signature and triple-intersection type, but into 22 orbits under the Weyl group W(E8), with two classes splitting and leftover-root connectivity separating the split orbits. A hostile independent audit rebuilt the result from the roots up with none of the original code and confirmed it. This package packages that result for specialist scrutiny: a formal completeness theorem with every hypothesis named (H1-H4), an assumptions ledger listing every imported ingredient with its discharge route (A1-A7), a scrutiny guide giving 30-minute, 2-hour, and from-scratch falsification paths with four explicit predictions to attack, and an arithmetic validator cross-checking the two independent certificates entry for entry. The two split classes, both at signature (32, 22, 32), are type A2+A1 separating into orbits of 29,030,400 and 14,515,200 triples with leftover patterns (14, 10) and (18, 6), and type A2+A1+A1 separating into 14,515,200 and 7,257,600 with patterns (16, 6) and (12, 10). Signature, type, and invariant together form a complete invariant, and 22 is the smallest possible class count for a complete invariant partition. Flattening ranks are 85 for A8-D8 and D8-E6 and 785 for A8-E6 except type A3+A1 at rank 85, isomorphic trivial and 84-dimensional constituents persisting at third order. The 22 W-orbits form the coarsest W-invariant partition of A×D×E separating all triple orbits (22 classes, best possible); no W-invariant pair operator separates the split classes. Whether this extends to a ternary coherent configuration on the full cube is open. The claim offered is correctness and reproducibility, not priority, and not physics: the Atlas is a mathematical object that specialists can test independently.
+
+## W06 regeneration note (2026-12-28)
+E8-E6 PAPER.pdf was rebuilt again after the explicit W06 certificate
+regeneration because PAPER.md states the certificate byte count
+(57,131 -> 57,250 bytes). Rebuilt PDF sha256 62835efd1094d307166f0938a56cadaaa411c69cc702cfec0fb9206a3ba3540f, 6 pages,
+stamps verified, page 1 visually checked. Parent must replace Academia
+185015357 again with this rebuilt PDF (abstract unchanged). No other
+Academia record is affected by the certificate regeneration. Once this
+and the parent's Academia replacements finish, the corrected Atlas
+release is frozen; Mission 007 remains separate Track B, not started.

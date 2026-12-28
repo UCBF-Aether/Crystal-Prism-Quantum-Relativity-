@@ -16,7 +16,7 @@ Standalone package (15 directive files + PAPER.md): PREREG.md
 (with prior-exploration disclosure), DEFINITIONS.md, THEOREM.md,
 PROOF.md, REPORT.md, generate_certificate.py,
 verify_independent.py, test_adversarial.py, certificate.json
-(57,131 bytes), manifest.sha256, generator.log, verifier.log,
+(57,250 bytes), manifest.sha256, generator.log, verifier.log,
 adversarial.log, literature_review.md, README.md, PAPER.md.
 Python standard library only; exact integer/rational arithmetic;
 no floats in decisions; exhaustive verification, no sampling.

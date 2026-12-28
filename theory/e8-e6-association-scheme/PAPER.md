@@ -224,7 +224,7 @@ another researcher can rerun or break.
 
 ## 12. Computational certificate
 
-certificate.json (57,131 bytes) contains the 240 roots, A2 simples
+certificate.json (57,250 bytes) contains the 240 roots, A2 simples
 for all 1,120 vertices, Weyl simples, relation data, distinct
 intersection census, D5 incidence, intersection numbers,
 eigenmatrix, multiplicities, second eigenmatrix and Krein

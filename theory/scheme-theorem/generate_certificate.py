@@ -145,8 +145,10 @@ assert sum(mult) == n
 cert = {
     "crew": 6063,
     "source": "pasted external claim (ChatGPT text relayed by Cory), "
-              "independently verified by this package; Totaro "
-              "E8-torsors index-1120 subgroup credited",
+              "independently verified by this package; the 1,120 count "
+              "is Douglass-Pfeiffer-Roehrle 2013, Table 5; Totaro's "
+              "theorem concerns splitting degree dividing 2880 and is "
+              "not cited for the flag count",
     "roots_x2": [list(r) for r in roots],
     "a2_simples_per_vertex": [[list(a), list(b)] for (a, b), _ in verts],
     "e6_simples_weyl": [list(s) for s in simples],

@@ -1,8 +1,9 @@
 # Verification log — Crew 6075 wording corrections (2026-12-28)
 
-Regression rerun after wording edits. Certificates and verifier code are
-byte-identical to pre-correction (RELEASE_MANIFEST.json), so numerical results
-before/after are unchanged by construction and confirmed by rerun.
+Regression rerun after wording edits. Verifier code is byte-identical to pre-correction. Sixteen certificates are
+byte-identical; crew6063 and e8-e6 certificates were regenerated on Cory's
+explicit W06 order with only source/source_credit wording changed and every
+mathematical field identical (parsed diff), confirmed by fresh rerun below.
 
 ## Independent verifiers rerun (all exit 0)
 - BERPC-paper verify_independent: 11 PASS lines; adversarial 9/9.
@@ -35,8 +36,10 @@ reruns above confirmed unchanged certificates. This is the documented
 minimum: standalone verifier rerun against unchanged certificates.
 
 ## Certificates
-18 certificate files, SHA-256 before = after, byte-identical
-(RELEASE_MANIFEST.json). Manifests refreshed and sha256sum -c OK in every
+16 certificate files SHA-256 before = after byte-identical; crew6063
+7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9 -> e6e57892cd78fa93b0cf39cfb0556feca3a1feae80a97921157aab8ca6b68898 and e8-e6
+836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7 -> 9aa4d84ca4cdfcc7ae946d63e9fc797e3f4ed1b578658553bf15766531865057 by explicit W06 regeneration,
+source wording only (RELEASE_MANIFEST.json). Manifests refreshed and sha256sum -c OK in every
 affected package; BERPC-paper SHA256SUMS 10/10 OK.
 
 ## PDFs
@@ -45,3 +48,13 @@ affected package; BERPC-paper SHA256SUMS 10/10 OK.
 Unified/Higher/Audit: 3pp; Specialist: 2pp); page 1 of each visually checked.
 PDF SHA-256 in RELEASE_MANIFEST.json. PDFs not pushed (UTF-8 snapshot route);
 rebuild scripts pushed instead.
+
+## W06 certificate regeneration (2026-12-28, Cory explicit order)
+Generator source corrected first; certificates regenerated, never hand-edited.
+Parsed field diff: crew6063 only `source` changed (15 keys, all other fields
+identical); e8-e6 only `source_credit` changed (32 keys, all other fields
+identical). Second regeneration byte-identical for both. Fresh independent
+verifiers: crew6063 ALL CHECKS PASS (22/22); e8-e6 ALL CHECKS PASS (28/28).
+Fresh adversarial: crew6063 15/15; e8-e6 31/31. E8-E6 PAPER.pdf rebuilt
+(6 pages, stamps verified by extraction, page 1 visually checked,
+sha256 62835efd1094d307166f0938a56cadaaa411c69cc702cfec0fb9206a3ba3540f); parent must replace Academia 185015357 again.

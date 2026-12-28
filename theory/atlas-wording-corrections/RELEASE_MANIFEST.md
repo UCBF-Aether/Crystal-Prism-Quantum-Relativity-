@@ -4,22 +4,22 @@ Mathematical results invariant; presentation/attribution corrected only. Editori
 
 Track A: Atlas 1.0 correction/synchronization (this package). Track B: Mission 007 theorem work — NOT started in this run; Atlas 1.0 is not complete until Mission 007 has its own explicit status. Corrected Atlas and proven reconstruction theorem are related, not interchangeable. A successful verifier establishes computational reproducibility; the theorem requires proofs of invariance, separation, minimality.
 
-Numerical results before/after: unchanged — every count, orbit assignment, spectrum and certificate identical; verifiers rerun (see VERIFICATION_LOG.md)
+Numerical results before/after: unchanged — every count, orbit assignment, spectrum and mathematical certificate field identical; 16 certificates byte-identical, crew6063/e8-e6 W06-regenerated source wording only; verifiers rerun (see VERIFICATION_LOG.md)
 
 PDF limit: GitHub snapshot route accepts UTF-8 only; PDFs are not pushed. Rebuild scripts and PDF SHA-256 hashes are pushed/recorded instead.
 
-## Certificates (byte-identical)
+## Certificates (16 byte-identical; 2 W06-regenerated, source wording only)
 
-| Path | SHA-256 before = after |
+| Path | SHA-256 before = after, except W06 rows before -> after |
 |---|---|
 | BERPC-paper/certificate.json | 01c106a8dc780e264cf957b0fd515b4c106850b327434e0153e9052f52ad6d18 |
-| e8-e6-association-scheme/certificate.json | 836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7 |
+| e8-e6-association-scheme/certificate.json | 836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7 -> 9aa4d84ca4cdfcc7ae946d63e9fc797e3f4ed1b578658553bf15766531865057 (W06 source_credit only) |
 | vortex_mechanics/crew6023_berpc_theorem/certificate.json | 01c106a8dc780e264cf957b0fd515b4c106850b327434e0153e9052f52ad6d18 |
 | vortex_mechanics/crew6029_galois/certificate.json | e73899f5610cae19709c9ad3edddb5306571497818b68057100d309c16c08947 |
 | vortex_mechanics/crew6031_fiber/certificate.json | 81bb66328110e85a219e71aae23a01bebda8043c453dc581ea00820dc949752e |
 | vortex_mechanics/crew6035_moments/certificate.json | 91eaf176f2146fa56350bc60b1a20082cd857b079efbe8cff4bd0071f04c0f2b |
 | vortex_mechanics/crew6037_overlay/certificate.json | 76ee9b273515c3f01b8f7c5c19e743e846a0d16b73851f4018ee341151063f64 |
-| vortex_mechanics/crew6063_scheme/certificate.json | 7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9 |
+| vortex_mechanics/crew6063_scheme/certificate.json | 7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9 -> e6e57892cd78fa93b0cf39cfb0556feca3a1feae80a97921157aab8ca6b68898 (W06 source only) |
 | vortex_mechanics/crew6064_d8/certificate.json | eb4097e001caad3d66d75bbb8f1565c7b24a2803ac8da4cd73be471c9e0fbdcb |
 | vortex_mechanics/crew6065_a8/certificate.json | 386ebdc6ed4febd7cd3686196ff0edeaee85210a6ed43e799defb8668b60226c |
 | vortex_mechanics/crew6066_a8d8/certificate.json | b16c333b107f13ca59612a58858a173c4a45dd0485c055cde63094e22a1ae1ec |
@@ -59,7 +59,7 @@ PDF limit: GitHub snapshot route accepts UTF-8 only; PDFs are not pushed. Rebuil
 | PDF | SHA-256 |
 |---|---|
 | BERPC-paper/Paper-11-BERPC-Signature-Census-Theorem.pdf | 13dcfe680055773f73b790295272af876888ba5e35acfdcee064c02972947e1e |
-| e8-e6-association-scheme/PAPER.pdf | 273fc7d1b4bb0a29f8b8337328112da0edcd22243375122f6ef26d504c500b7b |
+| e8-e6-association-scheme/PAPER.pdf | 62835efd1094d307166f0938a56cadaaa411c69cc702cfec0fb9206a3ba3540f |
 | vortex_mechanics/crew6064_d8/PAPER.pdf | 44a990990d4659ca446d024aa1bd655308dbf21901625d89d356764496fa86d6 |
 | vortex_mechanics/crew6065_a8/PAPER.pdf | bf2353e9c47fd2e35aaba8c3ddc7e121178e016d703be45151282b04bb29efc8 |
 | vortex_mechanics/crew6066_a8d8/PAPER.pdf | 3df6881f2133c814d1a1286f1c822869b5df231abf11a9dccecdc86b71b89351 |
@@ -96,14 +96,14 @@ PDF limit: GitHub snapshot route accepts UTF-8 only; PDFs are not pushed. Rebuil
 | vortex_mechanics/crew6037_overlay/THEOREM.md | W03,W05,W12 | 84fd310bc0772ae98147ffbe5b0c1097e71e3890a0e766cc5977db9bc2b7d47b | e4a33ce8fc46cfb19caa5529b901c059968933d06a6056a07a8d05f12fa47521 |
 | vortex_mechanics/crew6063_scheme/PREREG.md | W06,W07 | e97efa6e512b4b0b3a6e782034de9455c45bb0fa8a7002c631afc42ed730d3b5 | 74dd6b7c3820a16b79161829efc0e1224b5a77387b471db5b0d0a1fb89f1b22e |
 | vortex_mechanics/crew6063_scheme/README.md | W06,W07 | 9961540095e32d345b6fb71138bf22b47a46d05b678bb080c1b2d5b6a28b91bd | b704d26145f2b46602251d2ccd4b17a00af3e9c7fd6bfe3c89a94b6c034be95b |
-| vortex_mechanics/crew6063_scheme/REPORT.md | W06,W07 | 656004c17a6bf313ac50ee4904d76994e6d574dc4fbb018e60cefda6096dba08 | 5ed602ee22c0635d4fe7dd2b05af706e006fcd54d6b9079fe25d95112a7ab8d5 |
+| vortex_mechanics/crew6063_scheme/REPORT.md | W06,W07 | 656004c17a6bf313ac50ee4904d76994e6d574dc4fbb018e60cefda6096dba08 | ec16ca21399f234992aed8c128d550b2232943e87112cf377b04f95f66b7646d |
 | vortex_mechanics/crew6063_scheme/THEOREM.md | W06,W07 | dd379f3e460495d8633d5add02cfd8d438b8e902e8e438f0869e28c19fd9182e | 4e7a7523c040331673fadedfbbde55b5d4d33be3e6fcf850f1f5f9d8968915f4 |
 | e8-e6-association-scheme/DEFINITIONS.md | W06,W07,W12 | 3e9463dc5581d21e638a3cc8d2ec9689518b736456cc9a301ac218a87ea362d3 | 6ad009be97945ed00706b08aa4349560937b0c8a6132a057ed15fa5a1048abb4 |
-| e8-e6-association-scheme/PAPER.md | W06,W07,W12 | 8d2c99446e1d93ed302f14c21d622755142931ffc767bd36da246fe47a0c8728 | 9e5bb4d43263a3fc3171375c0a230687509f9ac105c1f237437f8a34f94f3e03 |
+| e8-e6-association-scheme/PAPER.md | W06,W07,W12 | 8d2c99446e1d93ed302f14c21d622755142931ffc767bd36da246fe47a0c8728 | bf9fc81fb77c8a73de7aa49faf37f4b63b33a068e63f79d5f9f1ffd4b8bf7812 |
 | e8-e6-association-scheme/PREREG.md | W06,W07,W12 | 9d1d5482a3b460a07eacd39cf3becce02f0c787b81bb0a230f2856eaad8a80c4 | 08687f4224d916cabb1190fce35c432e0a9bd8e01cf2aaf662f12b9ef6774023 |
 | e8-e6-association-scheme/PROOF.md | W06,W07,W12 | 6a7de4b710f6f0779f5e1f60fa7276349e77f52b253cc277c1fa56a593749cbe | 6f2c5b8e16c77f823477fcf71d9e0cfc332b3b3a9b023bb6d5640e8685919fea |
 | e8-e6-association-scheme/README.md | W06,W07,W12 | 5c2c9f80ccc9ef243840acbbaacf57786bba1ef75c3ab20f32bf9d0c882bf2b3 | 51fce190f6c1e09d99b3a415c069799d2ed985239ae68badf06c10f1028d660c |
-| e8-e6-association-scheme/REPORT.md | W06,W07,W12 | c9c83a395c1b00880be0bf820d7fd342262812da6c1a32a6c7c914f4f4e853ec | 1300ffef9ff0ac2599711c45c5c0ba89ab73278c32fea58c96d8ce51808e79fd |
+| e8-e6-association-scheme/REPORT.md | W06,W07,W12 | c9c83a395c1b00880be0bf820d7fd342262812da6c1a32a6c7c914f4f4e853ec | 8427621d35977a651904dea4999caaa4400347f8354158cfff1c40342d694501 |
 | e8-e6-association-scheme/THEOREM.md | W06,W07,W12 | b3a0fa0ee264689387718adaf3c75a8cd9ffea7c0b19e2064701fbb100db474b | f4145b4437a91bb524e309c336ce54724a97b225b870242dbc2933865176763f |
 | e8-e6-association-scheme/literature_review.md | W06,W07,W12 | 7ce795db483335d1e93918e5eb79180d8d4963962d55cc450328ad347d7d99b9 | 3b1e87f534b12ac92da2ea4f0b89132662cf950e0f7eb1cbef1975df8247174c |
 | e8-e6-association-scheme/build_paper_pdf.py | W06,W07,W12 | not captured | 2850fd336d1f31f962801e27ff6456a4e5d6d7f2c46a6acda581b4c0a4ce7a86 |
@@ -179,3 +179,8 @@ PDF limit: GitHub snapshot route accepts UTF-8 only; PDFs are not pushed. Rebuil
 | CPQR-post-berpc-chain-2026-12-22.txt | see CORRECTION_LOG.md | not captured | a1a40addbafbfbb7cd423212963f56ffbcb033b7e6b85330d9824bb84fa89db1 |
 
 Before-hashes from pre-correction push-staging copies where available; local posts/records without a staging copy are marked not captured, honestly, rather than reconstructed.
+
+## W06 certificate regeneration (2026-12-28)
+Cory explicit order. Generator source corrected first; certificates regenerated, never hand-edited. Parsed diff: crew6063 only `source` changed, e8-e6 only `source_credit` changed; all mathematical fields identical. Second regeneration byte-identical both. Verifiers fresh 22/22 and 28/28; adversarial fresh 15/15 and 31/31. E8-E6 PAPER.pdf rebuilt sha256 62835efd1094d307166f0938a56cadaaa411c69cc702cfec0fb9206a3ba3540f; parent must replace Academia 185015357 again.
+
+Once this certificate regeneration and the parent's Academia replacements finish, this corrected Atlas release is frozen. No more cosmetic tinkering and no changing successful mathematics for presentation. Successful internal verification is computational reproducibility, not independent mathematical acceptance by outside specialists, which remains open. Mission 007 is a separate Track B theorem deliverable and is not started by this freeze.

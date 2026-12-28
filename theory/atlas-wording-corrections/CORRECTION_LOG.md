@@ -2,7 +2,7 @@
 
 Source: crew6074_prior_art_atlas/RECOMMENDED_WORDING.md + CLAIM_TABLE.md
 OVERCLAIMED rows. Cory's explicit order: "Apply the 18 wording corrections
-first." Wording/attribution only. No count, theorem conclusion, certificate,
+first." Wording/attribution only. No count, theorem conclusion,
 verifier logic, adversarial result, or numerical claim changed.
 Mathematical results remain invariant while presentation and attribution are
 corrected; editorial corrections must not silently become mathematical changes.
@@ -14,7 +14,7 @@ corrected; editorial corrections must not silently become mathematical changes.
 | W03 | X1 | Mathematics only; no physical claim (137 is a position count, not alpha) | APPLIED where missing (THEOREM non-claims, README-REPRODUCE, 6037, OVERLAY post, Dec-22 records relabelled); already-clean elsewhere with guards present. |
 | W04 | X2 | Never cite Totaro for E6/D5 flag counts; DPR Table 5 | ALREADY-CLEAN in projection corpus (zero Totaro); DPR citation upgraded to full journal form. |
 | W05 | B2 | CPQR-convention abelian steps E1/E2 (not Seiberg E1/E2); staircase already mapped del Pezzo/M-theory/GUT | APPLIED — 6037 THEOREM/PREREG/REPORT/README, OVERLAY post. Result-001 older E1=A1/E2=A1xA1 labels guarded as programme labels, not Seiberg, without forcing "abelian" (that would change mathematics). |
-| W06 | E14 | Totaro = splitting degree dividing 2880; 1,120 = DPR Table 5 | APPLIED in all .md/.txt (crew6063, e8-e6 package, 4 SCHEME posts). OPEN in certificate/generator text: crew6063 certificate.json source field and generate_certificate.py (6063 + e8-e6) still read "Totaro E8-torsors index-1120 subgroup credited". Certificate left byte-identical per release gate; see REPORT. |
+| W06 | E14 | Totaro = splitting degree dividing 2880; 1,120 = DPR Table 5 | APPLIED in all .md/.txt (crew6063, e8-e6 package, 4 SCHEME posts) and CLOSED in certificate/generator text 2026-12-28 on Cory's explicit regeneration order: generator source corrected first, certificates regenerated, only source/source_credit fields changed, all mathematical fields identical. Crew6063 cert 7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9 -> e6e57892cd78fa93b0cf39cfb0556feca3a1feae80a97921157aab8ca6b68898; e8-e6 cert 836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7 -> 9aa4d84ca4cdfcc7ae946d63e9fc797e3f4ed1b578658553bf15766531865057. See REPORT. |
 | W07 | E15 | Rank-5 (4-class Bannai-Ito); E6 centralizer = roots orthogonal to an A2 subsystem; TFPT prior statement noted | APPLIED — e8-e6 PAPER/THEOREM/DEFINITIONS/README/REPORT/literature_review, crew6063, SCHEME posts. Title keeps Five-Class, qualified in abstract sentence 1. |
 | W08 | D10 | D8 candidate-new narrowed; 135/scheme/SRG known | APPLIED — D8 PAPER intro+§7, THEOREM, README, REPORT, D8 post, exact sentence. |
 | W09 | A9 | A8 candidate-new narrowed; 960/orbital scheme known in substance | APPLIED — A8 PAPER intro+§7, THEOREM, README, REPORT, A8 post, exact sentence. |
@@ -36,14 +36,17 @@ dims", crew6071 PREREG "ternary orbital partition vs rank-26", crew6068 PREREG
 record; an addendum/unfreeze decision is Cory's. (crew6063/6037/e8-e6 PREREGs
 received dated correction appendices preserving history.)
 
-## Certificate-text exception (W06, open)
-crew6063_scheme/certificate.json source field and generate_certificate.py in
-crew6063 + e8-e6 still contain the retired Totaro credit. Per release gate the
-certificate was NOT silently changed: it remains byte-identical (sha256 in
-RELEASE_MANIFEST.json). Fixing requires regenerating the certificate with a
-corrected source string, which changes its hash and every manifest quoting it;
-that is a separate, explicit decision. The .md/.txt record now contradicts the
-certificate string correctly.
+## Certificate-text exception (W06, CLOSED 2026-12-28)
+Cory explicitly ordered: "Regenerate the certificate to fix the Totaro wording
+inside it." Generator source text was corrected first in crew6063_scheme and
+e8-e6-association-scheme; both certificates were then regenerated from the
+corrected generators, never hand-edited. Parsed old/new field diff proves the
+only changed fields are `source` (crew6063) and `source_credit` (e8-e6);
+every count, table, matrix, orbit, signature, and numerical field is
+identical. Hashes: crew6063 7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9 -> e6e57892cd78fa93b0cf39cfb0556feca3a1feae80a97921157aab8ca6b68898;
+e8-e6 836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7 -> 9aa4d84ca4cdfcc7ae946d63e9fc797e3f4ed1b578658553bf15766531865057. Second regeneration
+byte-identical for both; verifiers 22/22 and 28/28; adversarial 15/15 and
+31/31, all fresh.
 
 ## Files
 102 files in RELEASE_MANIFEST.json (76 in pushed trees, 26 local posts/records).

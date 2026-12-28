@@ -95,11 +95,23 @@ def main():
     cert_bad = []
     for entry in manifest["certificates"]:
         p = THEORY / entry["path"]
-        if sha256(p) != entry["sha256_before"]:
+        if sha256(p) != entry["sha256_after"]:
             cert_bad.append(entry["path"])
-    print("certificate byte-identity:",
+    print("certificate chain-of-custody (16 byte-identical, 2 W06-regenerated):",
           "PASS" if not cert_bad else f"FAIL {cert_bad}")
     failures += cert_bad
+
+    retired = "Totaro E8-torsors index-" + "1120 subgroup credited"
+    gen_hits = []
+    for rel in ("vortex_mechanics/crew6063_scheme/generate_certificate.py",
+                "vortex_mechanics/crew6063_scheme/certificate.json",
+                "e8-e6-association-scheme/generate_certificate.py",
+                "e8-e6-association-scheme/certificate.json"):
+        if retired in (THEORY / rel).read_text(errors="ignore"):
+            gen_hits.append(rel)
+    print("retired Totaro credit in generators/certificates:",
+          "PASS" if not gen_hits else f"FAIL {gen_hits}")
+    failures += gen_hits
 
     if failures:
         print("VALIDATOR: FAIL", failures)

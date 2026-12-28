@@ -252,12 +252,13 @@
    "path": "vortex_mechanics/crew6063_scheme/REPORT.md",
    "remote_tree": "scheme-theorem",
    "sha256_before": "656004c17a6bf313ac50ee4904d76994e6d574dc4fbb018e60cefda6096dba08",
-   "sha256_after": "5ed602ee22c0635d4fe7dd2b05af706e006fcd54d6b9079fe25d95112a7ab8d5",
+   "sha256_after": "ec16ca21399f234992aed8c128d550b2232943e87112cf377b04f95f66b7646d",
    "corrections": [
     "W06",
     "W07"
    ],
-   "before_source": "pre-correction push staging copy"
+   "before_source": "pre-correction push staging copy",
+   "w06_certificate_regeneration": true
   },
   {
    "path": "vortex_mechanics/crew6063_scheme/THEOREM.md",
@@ -286,13 +287,14 @@
    "path": "e8-e6-association-scheme/PAPER.md",
    "remote_tree": "e8-e6-association-scheme",
    "sha256_before": "8d2c99446e1d93ed302f14c21d622755142931ffc767bd36da246fe47a0c8728",
-   "sha256_after": "9e5bb4d43263a3fc3171375c0a230687509f9ac105c1f237437f8a34f94f3e03",
+   "sha256_after": "bf9fc81fb77c8a73de7aa49faf37f4b63b33a068e63f79d5f9f1ffd4b8bf7812",
    "corrections": [
     "W06",
     "W07",
     "W12"
    ],
-   "before_source": "pre-correction push staging copy"
+   "before_source": "pre-correction push staging copy",
+   "w06_certificate_regeneration": true
   },
   {
    "path": "e8-e6-association-scheme/PREREG.md",
@@ -334,13 +336,14 @@
    "path": "e8-e6-association-scheme/REPORT.md",
    "remote_tree": "e8-e6-association-scheme",
    "sha256_before": "c9c83a395c1b00880be0bf820d7fd342262812da6c1a32a6c7c914f4f4e853ec",
-   "sha256_after": "1300ffef9ff0ac2599711c45c5c0ba89ab73278c32fea58c96d8ce51808e79fd",
+   "sha256_after": "8427621d35977a651904dea4999caaa4400347f8354158cfff1c40342d694501",
    "corrections": [
     "W06",
     "W07",
     "W12"
    ],
-   "before_source": "pre-correction push staging copy"
+   "before_source": "pre-correction push staging copy",
+   "w06_certificate_regeneration": true
   },
   {
    "path": "e8-e6-association-scheme/THEOREM.md",
@@ -1165,8 +1168,12 @@
   {
    "path": "e8-e6-association-scheme/certificate.json",
    "sha256_before": "836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7",
-   "sha256_after": "836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7",
-   "byte_identical": true
+   "sha256_after": "9aa4d84ca4cdfcc7ae946d63e9fc797e3f4ed1b578658553bf15766531865057",
+   "byte_identical": false,
+   "w06_regenerated": true,
+   "changed_fields": [
+    "source_credit"
+   ]
   },
   {
    "path": "vortex_mechanics/crew6023_berpc_theorem/certificate.json",
@@ -1201,8 +1208,12 @@
   {
    "path": "vortex_mechanics/crew6063_scheme/certificate.json",
    "sha256_before": "7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9",
-   "sha256_after": "7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9",
-   "byte_identical": true
+   "sha256_after": "e6e57892cd78fa93b0cf39cfb0556feca3a1feae80a97921157aab8ca6b68898",
+   "byte_identical": false,
+   "w06_regenerated": true,
+   "changed_fields": [
+    "source"
+   ]
   },
   {
    "path": "vortex_mechanics/crew6064_d8/certificate.json",
@@ -1357,11 +1368,11 @@
    "verifier_sha256": "6377bb9afafdd783a9d2fab3bb0071bc9a8693bc3a9bc5f88c909cf40051f363"
   }
  ],
- "numerical_results_before_after": "unchanged \u2014 every count, orbit assignment, spectrum and certificate identical; verifiers rerun (see VERIFICATION_LOG.md)",
+ "numerical_results_before_after": "unchanged \u2014 every count, orbit assignment, spectrum and mathematical certificate field identical; 16 certificates byte-identical, crew6063/e8-e6 regenerated W06 source wording only; verifiers rerun fresh (see VERIFICATION_LOG.md)",
  "pdf_limit": "GitHub snapshot route accepts UTF-8 only; PDFs are not pushed. Rebuild scripts and PDF SHA-256 hashes are pushed/recorded instead.",
  "pdf_sha256": {
   "BERPC-paper/Paper-11-BERPC-Signature-Census-Theorem.pdf": "13dcfe680055773f73b790295272af876888ba5e35acfdcee064c02972947e1e",
-  "e8-e6-association-scheme/PAPER.pdf": "273fc7d1b4bb0a29f8b8337328112da0edcd22243375122f6ef26d504c500b7b",
+  "e8-e6-association-scheme/PAPER.pdf": "62835efd1094d307166f0938a56cadaaa411c69cc702cfec0fb9206a3ba3540f",
   "vortex_mechanics/crew6064_d8/PAPER.pdf": "44a990990d4659ca446d024aa1bd655308dbf21901625d89d356764496fa86d6",
   "vortex_mechanics/crew6065_a8/PAPER.pdf": "bf2353e9c47fd2e35aaba8c3ddc7e121178e016d703be45151282b04bb29efc8",
   "vortex_mechanics/crew6066_a8d8/PAPER.pdf": "3df6881f2133c814d1a1286f1c822869b5df231abf11a9dccecdc86b71b89351",
@@ -1372,5 +1383,39 @@
   "vortex_mechanics/crew6071_higher/PAPER.pdf": "e178fe4212a1b794a78c151dec4320020bedc0ae376330656ba6989211de0ee2",
   "vortex_mechanics/crew6072_mission006_audit/PAPER.pdf": "0bb2662cda11ad72d51223af53fcf427de3d679dd1c7957d4daf21bf5cce6f83",
   "vortex_mechanics/crew6073_specialist_validation/PAPER.pdf": "a08a655ba8235d4ca95abead43bb436f6f47dee8d198da8a9fbe424b67221cf5"
+ },
+ "release_freeze": "Once this certificate regeneration and the parent's Academia replacements finish, this corrected Atlas release is frozen. No more cosmetic tinkering and no changing successful mathematics for presentation. Successful internal verification is computational reproducibility, not independent mathematical acceptance by outside specialists, which remains open. Mission 007 is a separate Track B theorem deliverable and is not started by this freeze.",
+ "w06_certificate_regeneration": {
+  "order": "Cory explicit: Regenerate the certificate to fix the Totaro wording inside it.",
+  "crew6063": {
+   "path": "vortex_mechanics/crew6063_scheme/certificate.json",
+   "sha256_before": "7d5bdab4ee31771d61b8e30e7ad483d44647938f43fb26d6bb5800790a0fc5a9",
+   "sha256_after": "e6e57892cd78fa93b0cf39cfb0556feca3a1feae80a97921157aab8ca6b68898",
+   "bytes_before": 54180,
+   "bytes_after": 54286,
+   "changed_fields": [
+    "source"
+   ],
+   "all_other_fields_identical": true,
+   "second_regeneration_byte_identical": true,
+   "verifier": "22/22",
+   "adversarial": "15/15"
+  },
+  "e8_e6": {
+   "path": "e8-e6-association-scheme/certificate.json",
+   "sha256_before": "836a39976871138e6b2b32a4ca86197e140f7c2647d8b44c4a245f88c9c1d0a7",
+   "sha256_after": "9aa4d84ca4cdfcc7ae946d63e9fc797e3f4ed1b578658553bf15766531865057",
+   "bytes_before": 57131,
+   "bytes_after": 57250,
+   "changed_fields": [
+    "source_credit"
+   ],
+   "all_other_fields_identical": true,
+   "second_regeneration_byte_identical": true,
+   "verifier": "28/28",
+   "adversarial": "31/31",
+   "paper_pdf_sha256_after_rebuild": "62835efd1094d307166f0938a56cadaaa411c69cc702cfec0fb9206a3ba3540f",
+   "academia": "185015357 must be replaced again by parent with rebuilt PAPER.pdf (abstract unchanged)"
+  }
  }
 }

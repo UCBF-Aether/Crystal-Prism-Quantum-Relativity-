@@ -548,8 +548,10 @@ cert = {
                      "by Cory Brent, 2026-12-27), first reproduced "
                      "by Crew 6063; this package re-derives all "
                      "values. Literature audit in literature_review.md "
-                     "corrects the earlier Totaro attribution and "
-                     "records a prior public TFPT statement.",
+                     "corrects the earlier Totaro attribution (Totaro's "
+                     "theorem concerns splitting degree dividing 2880; "
+                     "the 1,120 count is Douglass-Pfeiffer-Roehrle 2013, "
+                     "Table 5) and records a prior public TFPT statement.",
     "paper11_certificate_sha256":
         "01c106a8dc780e264cf957b0fd515b4c106850b327434e0153e9052f52ad6d18",
     "roots_x2": [list(r) for r in roots],
