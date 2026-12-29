@@ -1,0 +1,2 @@
+# Mission 029 search — corroboration only
+Finite re-verification: contingency canonical vs brute partition conjugacy (300 pairs), incidence parameter counts (500 connected graphs), cycle local types, D4 split pair with unused-coordinate padding conjugate and even-Levi filler nonconjugate by even-flip signed-permutation enumeration, feasibility inequalities (2,000 profiles). Results in results.json. Corroboration, not proof of general statements.

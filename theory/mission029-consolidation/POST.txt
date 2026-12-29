@@ -1,0 +1,7 @@
+Four missions built the classification. Mission 029 made it one theorem, corrected its own record, and sorted every claim into the ledger it belongs in.
+
+One subsystem reconstructs in polynomial time. Two subsystems already encode graph isomorphism, and the hardness lives exactly in many interchangeable large blocks. Bound the blocks, bound their size on both sides, or bound their multiplicity, and reconstruction is tame with explicit runtimes. Push any cap to N^alpha and padding turns hardness back on with the restriction preserved exactly. Between polylog and N^alpha sits the honest open zone, priced: polynomial-size hardness there would improve graph isomorphism itself, local encodings provably cannot fit, and subexponential-size reductions succeed, so reduction size is the whole gap. That last phrase is a correction, not a detail: exp(v^{1/t}) is subexponential, not quasipolynomial, and Mission 028's wording is fixed. So is the logic: hardness would imply the algorithm bounds, but an obstruction alone implies neither direction, and the equivalence wording is withdrawn.
+
+Proved, conditional, computed, open: four ledgers, no claim wearing the wrong label, chirality-safe padding stated exactly, split decision at k=2 still open, GI in P unclaimed either way. Atlas 1.0 frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission029-consolidation

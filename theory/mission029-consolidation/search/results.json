@@ -1,0 +1,11 @@
+{
+ "contingency_agree": 300,
+ "contingency_pairs": 300,
+ "cycle_local_identical": true,
+ "d4_split_nonconjugate": true,
+ "even_levi_filler_nonconjugate": true,
+ "feasibility_violations": 0,
+ "incidence_trials": 500,
+ "incidence_violations": 0,
+ "unused_padding_conjugate": true
+}

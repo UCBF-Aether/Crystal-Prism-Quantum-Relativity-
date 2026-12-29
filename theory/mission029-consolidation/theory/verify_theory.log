@@ -1,0 +1,33 @@
+PASS C1 diverge t=0.25 C=0
+PASS C1 diverge t=0.25 C=1
+PASS C1 diverge t=0.25 C=3
+PASS C1 diverge t=0.25 C=8
+PASS C1 diverge t=0.5 C=0
+PASS C1 diverge t=0.5 C=1
+PASS C1 diverge t=0.5 C=3
+PASS C1 diverge t=0.5 C=8
+PASS C1 diverge t=1 C=0
+PASS C1 diverge t=1 C=1
+PASS C1 diverge t=1 C=3
+PASS C1 diverge t=1 C=8
+PASS C1 diverge t=2 C=0
+PASS C1 diverge t=2 C=1
+PASS C1 diverge t=2 C=3
+PASS C1 diverge t=2 C=8
+PASS C1 diverge t=4 C=0
+PASS C1 diverge t=4 C=1
+PASS C1 diverge t=4 C=3
+PASS C1 diverge t=4 C=8
+PASS C1 subexponential
+PASS C2 contrapositive exhaustive
+PASS C2 O compatible both A values
+PASS price loglog beats (log v)^2
+PASS price (log v)^2 comparable
+PASS price c=(logN)^2 no improvement exponent larger
+PASS h b(b+1)/2 bound form
+PASS ms<=N alpha bound
+PASS even filler parity even
+PASS odd filler parity can absorb
+PASS parts A-E present
+PASS corrections C1 C2 present
+32/32 PASS

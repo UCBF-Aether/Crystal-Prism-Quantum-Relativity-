@@ -1,0 +1,39 @@
+PASS C1 ratio grows t=0.5 C=1
+PASS C1 ratio grows t=0.5 C=2
+PASS C1 ratio grows t=0.5 C=5
+PASS C1 ratio grows t=0.5 C=10
+PASS C1 ratio grows t=1 C=1
+PASS C1 ratio grows t=1 C=2
+PASS C1 ratio grows t=1 C=5
+PASS C1 ratio grows t=1 C=10
+PASS C1 ratio grows t=2 C=1
+PASS C1 ratio grows t=2 C=2
+PASS C1 ratio grows t=2 C=5
+PASS C1 ratio grows t=2 C=10
+PASS C1 ratio grows t=3 C=1
+PASS C1 ratio grows t=3 C=2
+PASS C1 ratio grows t=3 C=5
+PASS C1 ratio grows t=3 C=10
+PASS C1 exponent o(v)
+PASS C1 not polynomial: exp(v^0.5) beats v^10 eventually
+PASS C2 H=>A models exist
+PASS C2 O and A consistent
+PASS C2 O and not-A consistent
+PASS C2 contrapositive identical
+PASS price mu log: 2^{O(log N)} poly at N=v^3
+PASS price c=logN: exp(logN loglogN)=v^{O(loglogv)}
+PASS price beats exp((log v)^2) exponent ratio
+PASS incidence c_min>=v-1 connected
+PASS filler cost Theta(hN0+h^2) N0=5 h=3
+PASS filler cost Theta(hN0+h^2) N0=10 h=7
+PASS filler cost Theta(hN0+h^2) N0=100 h=20
+PASS alpha<=1/2 from ms<=N
+PASS cb>=N random profiles
+PASS subexponential-size used
+PASS quasipolynomial-output only in correction context
+PASS implication converse denied
+PASS equivalence withdrawn
+PASS four ledgers present
+PASS ledger 84 and DOI
+PASS no GI outside P claim
+38/38 PASS

@@ -1,0 +1,33 @@
+PASS no unqualified quasipolynomial-output hardness
+PASS subexponential-size reductions succeed stated
+PASS not polynomial-time many-one stated
+PASS converse not proved
+PASS obstruction implies neither
+PASS withdrawn equivalence
+PASS price entries conditional
+PASS merely unbounded insufficient
+PASS density quantifier present
+PASS eventually quantifier present
+PASS sparse infinitely-often
+PASS limsup governs
+PASS mu_B fixed B qualification
+PASS uniform B not established
+PASS b_max XP not FPT
+PASS unreviewed preprint not used
+PASS chirality-safe conditions complete
+PASS parity-absorbing fillers named
+PASS split k=2 open
+PASS joint detector open
+PASS fixed rank separate
+PASS E8 constant not practical
+PASS no peer review claim
+PASS no first claim
+PASS no physics claim
+PASS novelty conditional
+PASS GI unresolved both directions
+PASS L5 falsified general recorded
+PASS distinct-size cost corrected
+PASS definitions carry corrections
+PASS no taxonomy expansion
+PASS falsifiers named
+32/32 PASS
