@@ -1,0 +1,60 @@
+{
+ "joint_zero_count": 0,
+ "supplement_zero": [
+  {
+   "supplement": "R1",
+   "system": "D6",
+   "chiral": true,
+   "supplement_separated": false,
+   "joint_all_separated": true,
+   "detector_distances": [
+    16,
+    80
+   ]
+  },
+  {
+   "supplement": "Wpop",
+   "system": "D6",
+   "chiral": true,
+   "supplement_separated": false,
+   "joint_all_separated": true,
+   "detector_distances": [
+    672,
+    1936
+   ]
+  },
+  {
+   "supplement": "Wpop",
+   "system": "D8",
+   "chiral": true,
+   "supplement_separated": false,
+   "joint_all_separated": true,
+   "detector_distances": [
+    6240,
+    19504,
+    15856
+   ]
+  }
+ ],
+ "m023_ce": {
+  "D8": {
+   "chiral": true,
+   "detector_distances": [
+    0,
+    1792,
+    2304
+   ],
+   "joint_both_separated": true,
+   "joint_all_separated": true
+  },
+  "D6": {
+   "chiral": true,
+   "detector_distances": [
+    0,
+    256
+   ],
+   "joint_both_separated": true,
+   "joint_all_separated": true
+  }
+ }
+}

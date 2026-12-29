@@ -1,0 +1,9 @@
+Can the missing chirality bit be recovered without enumerating the whole Weyl group? Mission 024 now has the boundary drawn.
+
+Some doors are shut for good. Determinant and sign of an intertwiner provably cannot decide split versus fused: only outer parity separates the cosets, and a split and a fused example produce identical determinant and sign data. Fixed-depth Weisfeiler-Leman layers are incomplete too, by the CFI obstruction.
+
+One door is open wider than expected. Chirality is an outer-coset problem on the colored Gram graph, so Babai canonization decides split versus fused and writes the fiber label in quasipolynomial time. No |W| enumeration. Polynomial time stays open, and a polynomial-time complete invariant would put graph isomorphism in P, because k=3 subsystem conjugacy in A_n is GI-complete.
+
+The probe families are now classified exactly: signed Levi partitions into even blocks, no D_{2m-1}+A1 family, chirality-zero exactly when the hafnian matching coefficients vanish. Joint detector completeness is still open, but it separated 12,852 of 12,852 outer pairs checked. Atlas 1.0 frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission024-efficient-restoration

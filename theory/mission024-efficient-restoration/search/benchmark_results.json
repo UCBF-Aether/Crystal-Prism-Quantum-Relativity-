@@ -1,0 +1,428 @@
+{
+ "encoding": "scalar counts exact; bytes = 8 bytes/scalar (int64) unless bits stated; J_Phi bits: color k bits + r inner products x 3 bits per root",
+ "tuples": [
+  {
+   "system": "E8",
+   "roles": [
+    "D8",
+    "E7",
+    "A8"
+   ],
+   "k": 3,
+   "sel": [
+    14,
+    118,
+    840
+   ],
+   "nroots": 240,
+   "rank": 8,
+   "weyl_order": 696729600,
+   "ncol": 8,
+   "color_sizes_nonzero": 8,
+   "hist_entries": 1920,
+   "step2_K": 23,
+   "step2_entries": 5760,
+   "triple_entries": 512,
+   "detector_ext_entries_all_split": 0,
+   "detector_sorted_color_entries_all_split": 0,
+   "detector_by_family": {},
+   "jstar_entries_hist_step2_triple_detector": 8192,
+   "jphi_frames": 696729600,
+   "jphi_root_entries": 167215104000,
+   "jphi_scalars_color_plus_inner": 1504935936000,
+   "jphi_bits_fixed_width": 4514807808000,
+   "single_frame_root_entries": 240,
+   "single_frame_scalars": 2160,
+   "single_frame_bits_fixed_width": 6480,
+   "times_s_median": {
+    "hist_plus_step2": 0.0026128292083740234,
+    "triple": 0.26548147201538086,
+    "triple_cap": "timed only ncol<=64; count exact always",
+    "detector_all_split_sum_of_medians": null,
+    "single_frame_Ew": 6.642341613769532e-05,
+    "jphi_full_extrapolated_per_frame_x_W": 46279.16015625001,
+    "jphi_full_note": "EXTRAPOLATED from 200 sampled frames (median of batches of 20), not a full enumeration; canonical min-frame search by naive enumeration has same order"
+   }
+  },
+  {
+   "system": "E8",
+   "roles": [
+    "D8",
+    "E7",
+    "E7+A1",
+    "A8",
+    "E6+A2"
+   ],
+   "k": 5,
+   "sel": [
+    16,
+    65,
+    13,
+    135,
+    964
+   ],
+   "nroots": 240,
+   "rank": 8,
+   "weyl_order": 696729600,
+   "ncol": 32,
+   "color_sizes_nonzero": 28,
+   "hist_entries": 7680,
+   "step2_K": 70,
+   "step2_entries": 17040,
+   "triple_entries": 32768,
+   "detector_ext_entries_all_split": 0,
+   "detector_sorted_color_entries_all_split": 0,
+   "detector_by_family": {},
+   "jstar_entries_hist_step2_triple_detector": 57488,
+   "jphi_frames": 696729600,
+   "jphi_root_entries": 167215104000,
+   "jphi_scalars_color_plus_inner": 1504935936000,
+   "jphi_bits_fixed_width": 4849238016000,
+   "single_frame_root_entries": 240,
+   "single_frame_scalars": 2160,
+   "single_frame_bits_fixed_width": 6960,
+   "times_s_median": {
+    "hist_plus_step2": 0.007863283157348633,
+    "triple": 1.155008316040039,
+    "triple_cap": "timed only ncol<=64; count exact always",
+    "detector_all_split_sum_of_medians": null,
+    "single_frame_Ew": 6.729364395141602e-05,
+    "jphi_full_extrapolated_per_frame_x_W": 46885.4736328125,
+    "jphi_full_note": "EXTRAPOLATED from 200 sampled frames (median of batches of 20), not a full enumeration; canonical min-frame search by naive enumeration has same order"
+   }
+  },
+  {
+   "system": "E8",
+   "roles": [
+    "D8",
+    "E7",
+    "E7+A1",
+    "A8",
+    "E6+A2",
+    "D7",
+    "A7",
+    "E6+A1"
+   ],
+   "k": 8,
+   "sel": [
+    130,
+    73,
+    71,
+    900,
+    607,
+    483,
+    6342,
+    2513
+   ],
+   "nroots": 240,
+   "rank": 8,
+   "weyl_order": 696729600,
+   "ncol": 256,
+   "color_sizes_nonzero": 86,
+   "hist_entries": 61440,
+   "step2_K": 120,
+   "step2_entries": 29040,
+   "triple_entries": 16777216,
+   "detector_ext_entries_all_split": 0,
+   "detector_sorted_color_entries_all_split": 0,
+   "detector_by_family": {},
+   "jstar_entries_hist_step2_triple_detector": 16867696,
+   "jphi_frames": 696729600,
+   "jphi_root_entries": 167215104000,
+   "jphi_scalars_color_plus_inner": 1504935936000,
+   "jphi_bits_fixed_width": 5350883328000,
+   "single_frame_root_entries": 240,
+   "single_frame_scalars": 2160,
+   "single_frame_bits_fixed_width": 7680,
+   "times_s_median": {
+    "hist_plus_step2": 0.04787731170654297,
+    "triple": null,
+    "triple_cap": "timed only ncol<=64; count exact always",
+    "detector_all_split_sum_of_medians": null,
+    "single_frame_Ew": 6.75201416015625e-05,
+    "jphi_full_extrapolated_per_frame_x_W": 47043.28125,
+    "jphi_full_note": "EXTRAPOLATED from 200 sampled frames (median of batches of 20), not a full enumeration; canonical min-frame search by naive enumeration has same order"
+   }
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "D5+A2",
+    "A4+A3",
+    "D4+D4"
+   ],
+   "k": 3,
+   "sel": [
+    30,
+    777,
+    10
+   ],
+   "nroots": 112,
+   "rank": 8,
+   "weyl_order": 5160960,
+   "ncol": 8,
+   "color_sizes_nonzero": 8,
+   "hist_entries": 896,
+   "step2_K": 26,
+   "step2_entries": 3024,
+   "triple_entries": 512,
+   "detector_ext_entries_all_split": 33280,
+   "detector_sorted_color_entries_all_split": 59136,
+   "detector_by_family": {
+    "A7_a": {
+     "probes": 64,
+     "ext_entries": 1024,
+     "sorted_color_entries": 3584,
+     "time_s_median": 6.914138793945312e-05
+    },
+    "b:A5+A1_a": {
+     "probes": 896,
+     "ext_entries": 14336,
+     "sorted_color_entries": 28672,
+     "time_s_median": 0.0008361339569091797
+    },
+    "b:A3+A3_b": {
+     "probes": 1120,
+     "ext_entries": 17920,
+     "sorted_color_entries": 26880,
+     "time_s_median": 0.0010766983032226562
+    }
+   },
+   "jstar_entries_hist_step2_triple_detector": 37712,
+   "jphi_frames": 5160960,
+   "jphi_root_entries": 578027520,
+   "jphi_scalars_color_plus_inner": 5202247680,
+   "jphi_bits_fixed_width": 15606743040,
+   "single_frame_root_entries": 112,
+   "single_frame_scalars": 1008,
+   "single_frame_bits_fixed_width": 3024,
+   "times_s_median": {
+    "hist_plus_step2": 0.0007607936859130859,
+    "triple": 0.022669553756713867,
+    "triple_cap": "timed only ncol<=64; count exact always",
+    "detector_all_split_sum_of_medians": 0.001981973648071289,
+    "single_frame_Ew": 3.2508373260498046e-05,
+    "jphi_full_extrapolated_per_frame_x_W": 167.7744140625,
+    "jphi_full_note": "EXTRAPOLATED from 200 sampled frames (median of batches of 20), not a full enumeration; canonical min-frame search by naive enumeration has same order"
+   }
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "D5+A2",
+    "A4+A3",
+    "D4+D4",
+    "D7",
+    "D6+A1"
+   ],
+   "k": 5,
+   "sel": [
+    5,
+    491,
+    26,
+    4,
+    18
+   ],
+   "nroots": 112,
+   "rank": 8,
+   "weyl_order": 5160960,
+   "ncol": 32,
+   "color_sizes_nonzero": 17,
+   "hist_entries": 3584,
+   "step2_K": 23,
+   "step2_entries": 2688,
+   "triple_entries": 32768,
+   "detector_ext_entries_all_split": 133120,
+   "detector_sorted_color_entries_all_split": 59136,
+   "detector_by_family": {
+    "A7_a": {
+     "probes": 64,
+     "ext_entries": 4096,
+     "sorted_color_entries": 3584,
+     "time_s_median": 0.00022339820861816406
+    },
+    "b:A5+A1_a": {
+     "probes": 896,
+     "ext_entries": 57344,
+     "sorted_color_entries": 28672,
+     "time_s_median": 0.0030739307403564453
+    },
+    "b:A3+A3_b": {
+     "probes": 1120,
+     "ext_entries": 71680,
+     "sorted_color_entries": 26880,
+     "time_s_median": 0.0038938522338867188
+    }
+   },
+   "jstar_entries_hist_step2_triple_detector": 172160,
+   "jphi_frames": 5160960,
+   "jphi_root_entries": 578027520,
+   "jphi_scalars_color_plus_inner": 5202247680,
+   "jphi_bits_fixed_width": 16762798080,
+   "single_frame_root_entries": 112,
+   "single_frame_scalars": 1008,
+   "single_frame_bits_fixed_width": 3248,
+   "times_s_median": {
+    "hist_plus_step2": 0.0013091564178466797,
+    "triple": 0.10532069206237793,
+    "triple_cap": "timed only ncol<=64; count exact always",
+    "detector_all_split_sum_of_medians": 0.007191181182861328,
+    "single_frame_Ew": 3.131628036499023e-05,
+    "jphi_full_extrapolated_per_frame_x_W": 161.6220703125,
+    "jphi_full_note": "EXTRAPOLATED from 200 sampled frames (median of batches of 20), not a full enumeration; canonical min-frame search by naive enumeration has same order"
+   }
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "D5+A2",
+    "D5+A2",
+    "D5+A2",
+    "D5+A2",
+    "A4+A3",
+    "A4+A3",
+    "D4+D4",
+    "D4+D4"
+   ],
+   "k": 8,
+   "sel": [
+    138,
+    34,
+    215,
+    85,
+    868,
+    798,
+    17,
+    11
+   ],
+   "nroots": 112,
+   "rank": 8,
+   "weyl_order": 5160960,
+   "ncol": 256,
+   "color_sizes_nonzero": 43,
+   "hist_entries": 28672,
+   "step2_K": 46,
+   "step2_entries": 5264,
+   "triple_entries": 16777216,
+   "detector_ext_entries_all_split": 1064960,
+   "detector_sorted_color_entries_all_split": 59136,
+   "detector_by_family": {
+    "A7_a": {
+     "probes": 64,
+     "ext_entries": 32768,
+     "sorted_color_entries": 3584,
+     "time_s_median": 0.004132747650146484
+    },
+    "b:A5+A1_a": {
+     "probes": 896,
+     "ext_entries": 458752,
+     "sorted_color_entries": 28672,
+     "time_s_median": 0.05805182456970215
+    },
+    "b:A3+A3_b": {
+     "probes": 1120,
+     "ext_entries": 573440,
+     "sorted_color_entries": 26880,
+     "time_s_median": 0.0718696117401123
+    }
+   },
+   "jstar_entries_hist_step2_triple_detector": 17876112,
+   "jphi_frames": 5160960,
+   "jphi_root_entries": 578027520,
+   "jphi_scalars_color_plus_inner": 5202247680,
+   "jphi_bits_fixed_width": 18496880640,
+   "single_frame_root_entries": 112,
+   "single_frame_scalars": 1008,
+   "single_frame_bits_fixed_width": 3584,
+   "times_s_median": {
+    "hist_plus_step2": 0.011207818984985352,
+    "triple": null,
+    "triple_cap": "timed only ncol<=64; count exact always",
+    "detector_all_split_sum_of_medians": 0.13405418395996094,
+    "single_frame_Ew": 3.1876564025878904e-05,
+    "jphi_full_extrapolated_per_frame_x_W": 164.513671875,
+    "jphi_full_note": "EXTRAPOLATED from 200 sampled frames (median of batches of 20), not a full enumeration; canonical min-frame search by naive enumeration has same order"
+   }
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "D5+A2",
+    "D5+A2",
+    "D5+A2",
+    "D5+A2",
+    "D5+A2",
+    "D5+A2",
+    "A4+A3",
+    "A4+A3",
+    "A4+A3",
+    "D4+D4",
+    "D4+D4",
+    "D4+D4"
+   ],
+   "k": 12,
+   "sel": [
+    175,
+    163,
+    111,
+    208,
+    63,
+    47,
+    815,
+    121,
+    538,
+    10,
+    15,
+    27
+   ],
+   "nroots": 112,
+   "rank": 8,
+   "weyl_order": 5160960,
+   "ncol": 4096,
+   "color_sizes_nonzero": 50,
+   "hist_entries": 458752,
+   "step2_K": 51,
+   "step2_entries": 5824,
+   "triple_entries": 68719476736,
+   "detector_ext_entries_all_split": 17039360,
+   "detector_sorted_color_entries_all_split": 59136,
+   "detector_by_family": {
+    "A7_a": {
+     "probes": 64,
+     "ext_entries": 524288,
+     "sorted_color_entries": 3584,
+     "time_s_median": 0.11792898178100586
+    },
+    "b:A5+A1_a": {
+     "probes": 896,
+     "ext_entries": 7340032,
+     "sorted_color_entries": 28672,
+     "time_s_median": 1.7589235305786133
+    },
+    "b:A3+A3_b": {
+     "probes": 1120,
+     "ext_entries": 9175040,
+     "sorted_color_entries": 26880,
+     "time_s_median": 2.1541333198547363
+    }
+   },
+   "jstar_entries_hist_step2_triple_detector": 68736980672,
+   "jphi_frames": 5160960,
+   "jphi_root_entries": 578027520,
+   "jphi_scalars_color_plus_inner": 5202247680,
+   "jphi_bits_fixed_width": 20808990720,
+   "single_frame_root_entries": 112,
+   "single_frame_scalars": 1008,
+   "single_frame_bits_fixed_width": 4032,
+   "times_s_median": {
+    "hist_plus_step2": 0.2530527114868164,
+    "triple": null,
+    "triple_cap": "timed only ncol<=64; count exact always",
+    "detector_all_split_sum_of_medians": 4.0309858322143555,
+    "single_frame_Ew": 3.658533096313476e-05,
+    "jphi_full_extrapolated_per_frame_x_W": 188.8154296875,
+    "jphi_full_note": "EXTRAPOLATED from 200 sampled frames (median of batches of 20), not a full enumeration; canonical min-frame search by naive enumeration has same order"
+   }
+  }
+ ]
+}

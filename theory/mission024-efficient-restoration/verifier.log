@@ -1,0 +1,41 @@
+PASS D6 roots=60 norm2
+PASS Aut(D6) order 46080, all (par,det,sgn) fibers equal
+PASS det=sgn*par identically
+PASS A5 probe 30 roots, tau image distinct
+PASS split S=(A5_a): stabilizer parity {+1} only (no outer normalizer)
+PASS split intertwiners attain det {+1,-1} and sgn {+1,-1}
+PASS fused S=(empty) attains same det/sgn sets {+1,-1}
+PASS D6 split family A5: 16+16, disjoint, tau swaps, 30 roots/probe
+PASS D6 split family A3+A1: 120+120, disjoint, tau swaps, 14 roots/probe
+PASS D6 split family A1^3: 60+60, disjoint, tau swaps, 6 roots/probe
+PASS D8 split family A7 count/side = 64 (partition x sign formula)
+PASS D8 split family A5+A1 count/side = 896 (partition x sign formula)
+PASS D8 split family A3+A3 count/side = 1120 (partition x sign formula)
+PASS D8 split family A3+A1+A1 count/side = 3360 (partition x sign formula)
+PASS D8 split family A1^4 count/side = 840 (partition x sign formula)
+PASS D8 A7 family enumerated 64+64, disjoint, tau swaps
+PASS odd-block Levi normalized by odd block flip (fused mechanism)
+PASS unused coordinates: single flip normalizes (fused mechanism)
+PASS D6 root orth complement sizes [2,24]=A1+D4, no D5+A1
+PASS D8 root orth complement sizes [2,60]=A1+D6, no D7+A1
+PASS Q_c(eps)=alpha_c+sum B eps_i eps_j exact, blocks [6]
+PASS Q_c(eps)=alpha_c+sum B eps_i eps_j exact, blocks [4, 2]
+PASS Q_c(eps)=alpha_c+sum B eps_i eps_j exact, blocks [2, 2, 2]
+PASS E[(prod eps) Q_c^3] = 6 haf(B_c) all colors (D6, P=[6])
+PASS fused degenerate tuple: detector identical both families
+PASS diagonal A5_a role: Det_a != Det_b (separates)
+PASS Det_a(tau S)=Det_b(S) criterion on diagonal tuple
+PASS |W(D6)|=23040 even signed perms
+PASS canonical rep W-invariant, differs on split pair A5_a/A5_b
+PASS Levi encoding path4: N=13, partitions cover, V/E block-size types
+PASS Levi encoding star4: N=13, partitions cover, V/E block-size types
+PASS Levi encoding cycle5+chord: N=23, partitions cover, V/E block-size types
+PASS counting: 2^{r(r+1)}/(r+1)! > 2^{r^2/2} at r=4,8,16,32 (Omega(r^2) bits)
+PASS swap-parity: |D| = |F_X|+|F_Y| (mod 2) all flip sets/perms, halves of 4
+PASS combined pairs 8975+2890+985+2 = 12852
+PASS collisions.json: joint chirality-zero list empty, 3 supplement-zero preserved
+PASS verify_results: joint_zero 0, supplement chiral+joint-separated, CE distances
+PASS benchmark identities: Triple k12=2^36, J_Phi E8=696729600x240, D8=5160960x112
+PASS D8 sorted-color detector 64x56+896x32+1120x24 = 59136 entries
+PASS summary verdict fields present (joint zero not found)
+40/40 PASS

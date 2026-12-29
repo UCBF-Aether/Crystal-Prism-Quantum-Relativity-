@@ -1,0 +1,884 @@
+{
+ "caps": {
+  "state_cap_per_config": 60000000,
+  "wall_budget_s": 700
+ },
+ "results": [
+  {
+   "system": "D6",
+   "roles": [
+    "b:A2+A2",
+    "A3+A1+A1",
+    "D4+A1",
+    "A3+A3",
+    "D5"
+   ],
+   "k": 5,
+   "sizes": [
+    160,
+    120,
+    30,
+    10,
+    6
+   ],
+   "states": 34560000,
+   "orbits": 3640,
+   "outer_pairs": 1752,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 1752,
+    "detector_family1_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "detector_family2_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "joint_both_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "joint_all_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "Wsum_first_separated": {
+     "separated": 1592,
+     "of": 1752
+    },
+    "Wsum_both_separated": {
+     "separated": 1751,
+     "of": 1752
+    },
+    "Wsum_all_separated": {
+     "separated": 1751,
+     "of": 1752
+    },
+    "Wpop_first_separated": {
+     "separated": 1530,
+     "of": 1752
+    },
+    "Wpop_both_separated": {
+     "separated": 1708,
+     "of": 1752
+    },
+    "Wpop_all_separated": {
+     "separated": 1708,
+     "of": 1752
+    },
+    "W3_first_separated": {
+     "separated": 1592,
+     "of": 1752
+    },
+    "W3_both_separated": {
+     "separated": 1751,
+     "of": 1752
+    },
+    "W3_all_separated": {
+     "separated": 1751,
+     "of": 1752
+    },
+    "R1_first_separated": {
+     "separated": 1592,
+     "of": 1752
+    },
+    "R1_both_separated": {
+     "separated": 1751,
+     "of": 1752
+    },
+    "R1_all_separated": {
+     "separated": 1751,
+     "of": 1752
+    },
+    "R2_first_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "R2_both_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "R2_all_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "R3_first_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "R3_both_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "R3_all_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "F_m1_ext_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "F_m4_ext_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "F_m8_ext_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "F_ext_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "F_R1_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "F_R2_separated": {
+     "separated": 1752,
+     "of": 1752
+    },
+    "F_Wcmp_separated": {
+     "separated": 1578,
+     "of": 1752
+    },
+    "F_Wpopcmp_separated": {
+     "separated": 1578,
+     "of": 1752
+    }
+   },
+   "seconds": 19.61
+  },
+  {
+   "system": "D6",
+   "roles": [
+    "b:A4",
+    "A3+A1+A1",
+    "D4+A1",
+    "A3+A3",
+    "D5"
+   ],
+   "k": 5,
+   "sizes": [
+    96,
+    120,
+    30,
+    10,
+    6
+   ],
+   "states": 20736000,
+   "orbits": 2452,
+   "outer_pairs": 956,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 956,
+    "detector_family1_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "detector_family2_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "joint_both_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "joint_all_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "Wsum_first_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "Wsum_both_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "Wsum_all_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "Wpop_first_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "Wpop_both_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "Wpop_all_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "W3_first_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "W3_both_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "W3_all_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R1_first_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R1_both_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R1_all_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R2_first_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R2_both_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R2_all_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R3_first_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R3_both_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "R3_all_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "F_m1_ext_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "F_m4_ext_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "F_m8_ext_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "F_ext_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "F_R1_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "F_R2_separated": {
+     "separated": 956,
+     "of": 956
+    },
+    "F_Wcmp_separated": {
+     "separated": 925,
+     "of": 956
+    },
+    "F_Wpopcmp_separated": {
+     "separated": 856,
+     "of": 956
+    }
+   },
+   "seconds": 11.21
+  },
+  {
+   "system": "D6",
+   "roles": [
+    "A3+A2",
+    "A3+A2",
+    "D4+A1",
+    "A3+A3",
+    "D5"
+   ],
+   "k": 5,
+   "sizes": [
+    80,
+    80,
+    30,
+    10,
+    6
+   ],
+   "states": 11520000,
+   "orbits": 1716,
+   "outer_pairs": 162,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 162,
+    "detector_family1_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "detector_family2_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "joint_both_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "joint_all_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "Wsum_first_separated": {
+     "separated": 148,
+     "of": 162
+    },
+    "Wsum_both_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "Wsum_all_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "Wpop_first_separated": {
+     "separated": 148,
+     "of": 162
+    },
+    "Wpop_both_separated": {
+     "separated": 158,
+     "of": 162
+    },
+    "Wpop_all_separated": {
+     "separated": 158,
+     "of": 162
+    },
+    "W3_first_separated": {
+     "separated": 148,
+     "of": 162
+    },
+    "W3_both_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "W3_all_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R1_first_separated": {
+     "separated": 148,
+     "of": 162
+    },
+    "R1_both_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R1_all_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R2_first_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R2_both_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R2_all_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R3_first_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R3_both_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "R3_all_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_m1_ext_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_m4_ext_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_m8_ext_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_ext_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_R1_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_R2_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_Wcmp_separated": {
+     "separated": 162,
+     "of": 162
+    },
+    "F_Wpopcmp_separated": {
+     "separated": 162,
+     "of": 162
+    }
+   },
+   "seconds": 3.71
+  },
+  {
+   "system": "D6",
+   "roles": [
+    "D5",
+    "D5",
+    "A3+A3",
+    "A3+A3",
+    "D4+A1+A1",
+    "D4+A1+A1",
+    "b:D4"
+   ],
+   "k": 7,
+   "sizes": [
+    6,
+    6,
+    10,
+    10,
+    15,
+    15,
+    15
+   ],
+   "states": 12150000,
+   "orbits": 18745,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 2.47
+  },
+  {
+   "system": "D6",
+   "roles": [
+    "A3+A3",
+    "A3+A3",
+    "A3+A3",
+    "A3+A3",
+    "A3+A3",
+    "A3+A3",
+    "A3+A3"
+   ],
+   "k": 7,
+   "sizes": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "states": 10000000,
+   "orbits": 14596,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 2.9
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "D4+A3",
+    "D5+A2",
+    "D4+D4",
+    "D7"
+   ],
+   "k": 4,
+   "sizes": [
+    560,
+    224,
+    35,
+    8
+   ],
+   "states": 35123200,
+   "orbits": 194,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 16.49
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "b:A6",
+    "D5+A2",
+    "D4+D4",
+    "D7"
+   ],
+   "k": 4,
+   "sizes": [
+    512,
+    224,
+    35,
+    8
+   ],
+   "states": 32112640,
+   "orbits": 94,
+   "outer_pairs": 20,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 20,
+    "detector_family1_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "detector_family2_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "detector_family3_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "joint_both_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "joint_all_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "Wsum_first_separated": {
+     "separated": 13,
+     "of": 20
+    },
+    "Wsum_both_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "Wsum_all_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "Wpop_first_separated": {
+     "separated": 13,
+     "of": 20
+    },
+    "Wpop_both_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "Wpop_all_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "W3_first_separated": {
+     "separated": 13,
+     "of": 20
+    },
+    "W3_both_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "W3_all_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R1_first_separated": {
+     "separated": 13,
+     "of": 20
+    },
+    "R1_both_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R1_all_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R2_first_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R2_both_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R2_all_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R3_first_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R3_both_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "R3_all_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_m1_ext_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_m4_ext_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_m8_ext_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_ext_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_R1_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_R2_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_Wcmp_separated": {
+     "separated": 20,
+     "of": 20
+    },
+    "F_Wpopcmp_separated": {
+     "separated": 20,
+     "of": 20
+    }
+   },
+   "seconds": 16.31
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "D7",
+    "D7",
+    "D7",
+    "D7",
+    "D7",
+    "D6+A1+A1",
+    "D4+D4"
+   ],
+   "k": 7,
+   "sizes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    28,
+    35
+   ],
+   "states": 32112640,
+   "orbits": 2980,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 8.58
+  },
+  {
+   "system": "D8",
+   "roles": [
+    "D7",
+    "D7",
+    "D7",
+    "D7",
+    "D7",
+    "D7",
+    "D7"
+   ],
+   "k": 7,
+   "sizes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "states": 2097152,
+   "orbits": 877,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 0.49
+  },
+  {
+   "system": "D10",
+   "roles": [
+    "D6+A3",
+    "D5+D5",
+    "D9",
+    "D9"
+   ],
+   "k": 4,
+   "sizes": [
+    1680,
+    126,
+    10,
+    10
+   ],
+   "states": 21168000,
+   "orbits": 40,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 12.33
+  },
+  {
+   "system": "D10",
+   "roles": [
+    "D7+A2",
+    "D5+D5",
+    "D9",
+    "D8+A1"
+   ],
+   "k": 4,
+   "sizes": [
+    480,
+    126,
+    10,
+    90
+   ],
+   "states": 54432000,
+   "orbits": 86,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 42.84
+  },
+  {
+   "system": "D10",
+   "roles": [
+    "D9",
+    "D9",
+    "D9",
+    "D9",
+    "D8+A1+A1",
+    "D7+A3"
+   ],
+   "k": 6,
+   "sizes": [
+    10,
+    10,
+    10,
+    10,
+    45,
+    120
+   ],
+   "states": 54000000,
+   "orbits": 980,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 11.22
+  },
+  {
+   "system": "D10",
+   "roles": [
+    "D9",
+    "D9",
+    "D9",
+    "D9",
+    "D9",
+    "D9",
+    "D9"
+   ],
+   "k": 7,
+   "sizes": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "states": 10000000,
+   "orbits": 877,
+   "outer_pairs": 0,
+   "joint_both_zero": 0,
+   "joint_all_zero": 0,
+   "joint_zero_pairs": [],
+   "separation": {
+    "n": 0
+   },
+   "seconds": 2.16
+  }
+ ],
+ "totals": {
+  "configs": 13,
+  "states": 330011632,
+  "orbits": 47277,
+  "outer_pairs": 2890,
+  "joint_both_zero": 0,
+  "joint_all_zero": 0,
+  "outer_pairs_D6": 2870,
+  "configs_D6": 5,
+  "outer_pairs_D8": 20,
+  "configs_D8": 4,
+  "outer_pairs_D10": 0,
+  "configs_D10": 4
+ }
+}

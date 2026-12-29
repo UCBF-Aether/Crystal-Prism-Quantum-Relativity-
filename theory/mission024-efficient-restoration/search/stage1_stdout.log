@@ -1,0 +1,37 @@
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+splitfull D6 families 18 split_pairs [['A5_a', 'A5_b'], ['b:A3+A1_b', 'b:A3+A1_c']] seconds 0.1
+checkpoint split_families.json elapsed 0.1
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+D8: boundary families: b:D6=28, b:D5+A1=336, b:D4+A2=1120, b:A3+A3_a=2240, b:A4+A1+A1=2688, b:A6=512, b:D4+A1+A1=840, b:A3+A2+A1=4480, b:A3+A1+A1+A1=6720, b:A5+A1_a=896, b:A5+A1_b=896, b:A2+A2+A1+A1=4480, b:A4+A2=3584, b:A3+A3_b=1120, b:A3+A3_c=1120, b:D5+A1+A1=168, b:D4+A1+A1+A1=840, b:A3+A2+A1+A1=2240, b:A3+A1+A1+A1+A1=1680, b:D4+A3=280, b:A3+A3+A1=560
+splitfull D8 families 32 split_pairs [['A7_a', 'A7_b'], ['b:A5+A1_a', 'b:A5+A1_b'], ['b:A3+A3_b', 'b:A3+A3_c']] seconds 3.4
+checkpoint split_families.json elapsed 3.5
+D10: roots=180 |W|=1857945600 maximal families: D8+A1+A1=45, D7+A3=120, D6+D4=210, D5+D5=126, D9=10, D8+A1=90, D7+A2=480, D6+A3=1680, D5+A4=4032, A5+D4=6720, A6+A3=7680, A7+A1+A1=5760, A9_a=256, A9_b=256
+D10: boundary families: b:D8=45, b:D7+A1=720, b:D6+A2=3360, b:D5+A3=10080, b:A4+D4=20160, b:A5+A3_a=26880, b:A6+A1+A1=23040, b:A8=2560, b:D6+A1+A1=2520, b:D5+A2+A1=20160, b:D4+A3+A1=50400, b:A4+A3+A1=80640, b:A5+A1+A1+A1=80640, b:A7+A1_a=5760, b:A7+A1_b=5760, b:D4+A2+A2=33600, b:A3+A3+A2=134400, b:A4+A2+A1+A1=161280, b:A6+A2=30720, b:A3+A3+A1+A1=100800, b:A5+A3_b=26880, b:A5+A3_c=26880, b:A4+A4=32256, b:D7+A1+A1=360, b:D6+A1+A1+A1=2520, b:D5+A2+A1+A1=10080, b:D4+A3+A1+A1=25200, b:A4+A3+A1+A1=40320, b:A5+A1+A1+A1+A1=20160, b:D6+A3=840, b:D5+A3+A1=5040, b:D4+A3+A2=16800, b:A3+A3+A3=16800, b:D5+D4=1260, b:D4+D4+A1=3150
+splitfull D10 families 49 split_pairs [['A9_a', 'A9_b'], ['b:A7+A1_a', 'b:A7+A1_b'], ['b:A5+A3_b', 'b:A5+A3_c']] seconds 107.7
+checkpoint split_families.json elapsed 111.2
+splitfull check D6 matches SPLIT constant: True found [('A5_a', 'A5_b'), ('b:A3+A1_b', 'b:A3+A1_c')]
+splitfull check D8 matches SPLIT constant: True found [('A7_a', 'A7_b'), ('b:A3+A3_b', 'b:A3+A3_c'), ('b:A5+A1_a', 'b:A5+A1_b')]
+splitfull check D10 matches SPLIT constant: True found [('A9_a', 'A9_b'), ('b:A5+A3_b', 'b:A5+A3_c'), ('b:A7+A1_a', 'b:A7+A1_b')]
+stage done splitfull elapsed 111.3
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+D8: boundary families: b:D6=28, b:D5+A1=336, b:D4+A2=1120, b:A3+A3_a=2240, b:A4+A1+A1=2688, b:A6=512, b:D4+A1+A1=840, b:A3+A2+A1=4480, b:A3+A1+A1+A1=6720, b:A5+A1_a=896, b:A5+A1_b=896, b:A2+A2+A1+A1=4480, b:A4+A2=3584, b:A3+A3_b=1120, b:A3+A3_c=1120, b:D5+A1+A1=168, b:D4+A1+A1+A1=840, b:A3+A2+A1+A1=2240, b:A3+A1+A1+A1+A1=1680, b:D4+A3=280, b:A3+A3+A1=560
+D10: roots=180 |W|=1857945600 maximal families: D8+A1+A1=45, D7+A3=120, D6+D4=210, D5+D5=126, D9=10, D8+A1=90, D7+A2=480, D6+A3=1680, D5+A4=4032, A5+D4=6720, A6+A3=7680, A7+A1+A1=5760, A9_a=256, A9_b=256
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+pairs D6 outer_pairs 8924 joint_both {'separated': 8924, 'of': 8924} joint_all {'separated': 8924, 'of': 8924}
+checkpoint pairs_results.json elapsed 33.7
+pairs D8 outer_pairs 44 joint_both {'separated': 44, 'of': 44} joint_all {'separated': 44, 'of': 44}
+checkpoint pairs_results.json elapsed 35.0
+pairs D10 outer_pairs 7 joint_both {'separated': 7, 'of': 7} joint_all {'separated': 7, 'of': 7}
+checkpoint pairs_results.json elapsed 44.6
+pairs total {"n": 8975, "detector_family1_separated": {"separated": 8975, "of": 8975}, "detector_family2_separated": {"separated": 8975, "of": 8975}, "joint_both_separated": {"separated": 8975, "of": 8975}, "joint_all_separated": {"separated": 8975, "of": 8975}, "Wsum_first_separated": {"separated": 8088, "of": 8975}, "Wsum_both_separated": {"separated": 8926, "of": 8975}, "Wsum_all_separated": {"separated": 8926, "of": 8975}, "Wpop_first_separated": {"separated": 7588, "of": 8975}, "Wpop_both_separated": {"separated": 8749, "of": 8975}, "Wpop_all_separated": {"separated": 8749, "of": 8975}, "W3_first_separated": {"separated": 8088, "of": 8975}, "W3_both_separated": {"separated": 8926, "of": 8975}, "W3_all_separated": {"separated": 8926, "of": 8975}, "R1_first_separated": {"separated": 8088, "of": 8975}, "R1_both_separated": {"separated": 8926, "of": 8975}, "R1_all_separated": {"separated": 8926, "of": 8975}, "R2_first_separated": {"separated": 8975, "of": 8975}, "R2_both_separated": {"separated": 8975, "of": 8975}, "R2_all_separated": {"separated": 8975, "of": 8975}, "R3_first_separated": {"separated": 8975, "of": 8975}, "R3_both_separated": {"separated": 8975, "of": 8975}, "R3_all_separated": {"separated": 8975, "of": 8975}, "F_m1_ext_separated": {"separated": 8955, "of": 8975}, "F_m4_ext_separated": {"separated": 8975, "of": 8975}, "F_m8_ext_separated": {"separated": 8975, "of": 8975}, "F_ext_separated": {"separated": 8955, "of": 8975}, "F_R1_separated": {"separated": 7557, "of": 8975}, "F_R2_separated": {"separated": 8951, "of": 8975}, "F_Wcmp_separated": {"separated": 7557, "of": 8975}, "F_Wpopcmp_separated": {"separated": 7343, "of": 8975}}
+checkpoint pairs_results.json elapsed 44.8
+stage done pairs elapsed 44.8

@@ -1,0 +1,22 @@
+PASS empty tuple not separated
+PASS full-root role not separated
+PASS empty role not separated
+PASS full+empty roles not separated
+PASS tau-invariant union not separated
+PASS odd-block Levi tuple not separated by A5 detector
+PASS unused-coordinate Levi tuple not separated
+PASS D-block tuple not separated (odd flip inside block normalizes)
+PASS split diagonal A5_a separates
+PASS split diagonal A5_b separates
+PASS Det_a(S) for A5_b equals Det_b(S) for A5_a (swap, no false origin)
+PASS role order: both separate, detector values differ
+PASS complement of A5_a still separates
+PASS repeated diagonal role still separates (no cancellation)
+PASS det trap: W transposition and outer tau both det=-1
+PASS sgn trap: identity (W) and tau (outer) both sgn=+1
+PASS constant color => B_c identically 0 => hafnian 0 (no false certificate)
+PASS counting r=1,2 finite exact (bound is Omega(r^2), not exponential)
+PASS 3 supplement-zero chiral examples, all joint-separated (R1/Wpop incomplete)
+PASS no joint chirality-zero preserved (corroboration, not completeness)
+PASS collision masks: all roles nonempty even root counts
+21/21 PASS

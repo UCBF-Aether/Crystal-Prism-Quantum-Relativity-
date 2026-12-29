@@ -1,0 +1,563 @@
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+selftest sorted-color==ext D6 120 / 120
+selftest sorted-color==ext D8 180 / 180
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+selftest sorted-color==ext D6 120 / 120
+selftest sorted-color==ext D8 180 / 180
+selftest sorted-color==ext D10 60 / 60
+selftest CE D8 chiral True detector_distances [0, 1792, 2304] joint_both True joint_all True
+selftest CE D6 chiral True detector_distances [0, 256] joint_both True joint_all True
+checkpoint selftest_results.json elapsed 23.4
+stage done selftest elapsed 23.4
+splitfull D6 families 18 split_pairs [['A5_a', 'A5_b'], ['b:A3+A1_b', 'b:A3+A1_c']] seconds 0.1
+checkpoint split_families.json elapsed 0.1
+splitfull D8 families 32 split_pairs [['A7_a', 'A7_b'], ['b:A5+A1_a', 'b:A5+A1_b'], ['b:A3+A3_b', 'b:A3+A3_c']] seconds 3.4
+checkpoint split_families.json elapsed 3.5
+splitfull D10 families 49 split_pairs [['A9_a', 'A9_b'], ['b:A7+A1_a', 'b:A7+A1_b'], ['b:A5+A3_b', 'b:A5+A3_c']] seconds 107.7
+checkpoint split_families.json elapsed 111.2
+splitfull check D6 matches SPLIT constant: True found [('A5_a', 'A5_b'), ('b:A3+A1_b', 'b:A3+A1_c')]
+splitfull check D8 matches SPLIT constant: True found [('A7_a', 'A7_b'), ('b:A3+A3_b', 'b:A3+A3_c'), ('b:A5+A1_a', 'b:A5+A1_b')]
+splitfull check D10 matches SPLIT constant: True found [('A9_a', 'A9_b'), ('b:A5+A3_b', 'b:A5+A3_c'), ('b:A7+A1_a', 'b:A7+A1_b')]
+stage done splitfull elapsed 111.3
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+pairs D6 outer_pairs 8924 joint_both {'separated': 8924, 'of': 8924} joint_all {'separated': 8924, 'of': 8924}
+checkpoint pairs_results.json elapsed 33.7
+pairs D8 outer_pairs 44 joint_both {'separated': 44, 'of': 44} joint_all {'separated': 44, 'of': 44}
+checkpoint pairs_results.json elapsed 35.0
+pairs D10 outer_pairs 7 joint_both {'separated': 7, 'of': 7} joint_all {'separated': 7, 'of': 7}
+checkpoint pairs_results.json elapsed 44.6
+pairs total {"n": 8975, "detector_family1_separated": {"separated": 8975, "of": 8975}, "detector_family2_separated": {"separated": 8975, "of": 8975}, "joint_both_separated": {"separated": 8975, "of": 8975}, "joint_all_separated": {"separated": 8975, "of": 8975}, "Wsum_first_separated": {"separated": 8088, "of": 8975}, "Wsum_both_separated": {"separated": 8926, "of": 8975}, "Wsum_all_separated": {"separated": 8926, "of": 8975}, "Wpop_first_separated": {"separated": 7588, "of": 8975}, "Wpop_both_separated": {"separated": 8749, "of": 8975}, "Wpop_all_separated": {"separated": 8749, "of": 8975}, "W3_first_separated": {"separated": 8088, "of": 8975}, "W3_both_separated": {"separated": 8926, "of": 8975}, "W3_all_separated": {"separated": 8926, "of": 8975}, "R1_first_separated": {"separated": 8088, "of": 8975}, "R1_both_separated": {"separated": 8926, "of": 8975}, "R1_all_separated": {"separated": 8926, "of": 8975}, "R2_first_separated": {"separated": 8975, "of": 8975}, "R2_both_separated": {"separated": 8975, "of": 8975}, "R2_all_separated": {"separated": 8975, "of": 8975}, "R3_first_separated": {"separated": 8975, "of": 8975}, "R3_both_separated": {"separated": 8975, "of": 8975}, "R3_all_separated": {"separated": 8975, "of": 8975}, "F_m1_ext_separated": {"separated": 8955, "of": 8975}, "F_m4_ext_separated": {"separated": 8975, "of": 8975}, "F_m8_ext_separated": {"separated": 8975, "of": 8975}, "F_ext_separated": {"separated": 8955, "of": 8975}, "F_R1_separated": {"separated": 7557, "of": 8975}, "F_R2_separated": {"separated": 8951, "of": 8975}, "F_Wcmp_separated": {"separated": 7557, "of": 8975}, "F_Wpopcmp_separated": {"separated": 7343, "of": 8975}}
+checkpoint pairs_results.json elapsed 44.8
+stage done pairs elapsed 44.8
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+exhaustive SKIP over cap D6 ['A3+A1+A1', 'A3+A2', 'D4+A1', 'D4+A1', 'A3+A3', 'D5'] 518400000
+exhaustive D6 ['b:A2+A2', 'A3+A1+A1', 'D4+A1', 'A3+A3', 'D5'] states 34560000 orbits 3640 outer_pairs 1752 joint_both_zero 0 joint_all_zero 0 19.61 s
+checkpoint exhaustive_results.json elapsed 36.4
+exhaustive D6 ['b:A4', 'A3+A1+A1', 'D4+A1', 'A3+A3', 'D5'] states 20736000 orbits 2452 outer_pairs 956 joint_both_zero 0 joint_all_zero 0 11.21 s
+checkpoint exhaustive_results.json elapsed 47.6
+exhaustive D6 ['A3+A2', 'A3+A2', 'D4+A1', 'A3+A3', 'D5'] states 11520000 orbits 1716 outer_pairs 162 joint_both_zero 0 joint_all_zero 0 3.71 s
+checkpoint exhaustive_results.json elapsed 51.3
+exhaustive D6 ['D5', 'D5', 'A3+A3', 'A3+A3', 'D4+A1+A1', 'D4+A1+A1', 'b:D4'] states 12150000 orbits 18745 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 2.47 s
+checkpoint exhaustive_results.json elapsed 53.8
+exhaustive D6 ['A3+A3', 'A3+A3', 'A3+A3', 'A3+A3', 'A3+A3', 'A3+A3', 'A3+A3'] states 10000000 orbits 14596 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 2.9 s
+checkpoint exhaustive_results.json elapsed 56.7
+exhaustive D8 ['D4+A3', 'D5+A2', 'D4+D4', 'D7'] states 35123200 orbits 194 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 16.49 s
+checkpoint exhaustive_results.json elapsed 73.2
+exhaustive D8 ['b:A6', 'D5+A2', 'D4+D4', 'D7'] states 32112640 orbits 94 outer_pairs 20 joint_both_zero 0 joint_all_zero 0 16.31 s
+checkpoint exhaustive_results.json elapsed 89.5
+exhaustive D8 ['D7', 'D7', 'D7', 'D7', 'D7', 'D6+A1+A1', 'D4+D4'] states 32112640 orbits 2980 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 8.58 s
+checkpoint exhaustive_results.json elapsed 98.1
+exhaustive D8 ['D7', 'D7', 'D7', 'D7', 'D7', 'D7', 'D7'] states 2097152 orbits 877 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 0.49 s
+checkpoint exhaustive_results.json elapsed 98.6
+exhaustive D10 ['D6+A3', 'D5+D5', 'D9', 'D9'] states 21168000 orbits 40 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 12.33 s
+checkpoint exhaustive_results.json elapsed 110.9
+exhaustive D10 ['D7+A2', 'D5+D5', 'D9', 'D8+A1'] states 54432000 orbits 86 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 42.84 s
+checkpoint exhaustive_results.json elapsed 153.8
+exhaustive D10 ['D9', 'D9', 'D9', 'D9', 'D8+A1+A1', 'D7+A3'] states 54000000 orbits 980 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 11.22 s
+checkpoint exhaustive_results.json elapsed 165.0
+exhaustive D10 ['D9', 'D9', 'D9', 'D9', 'D9', 'D9', 'D9'] states 10000000 orbits 877 outer_pairs 0 joint_both_zero 0 joint_all_zero 0 2.16 s
+checkpoint exhaustive_results.json elapsed 167.2
+exhaustive totals {"configs": 13, "states": 330011632, "orbits": 47277, "outer_pairs": 2890, "joint_both_zero": 0, "joint_all_zero": 0, "outer_pairs_D6": 2870, "configs_D6": 5, "outer_pairs_D8": 20, "configs_D8": 4, "outer_pairs_D10": 0, "configs_D10": 4}
+stage done exhaustive elapsed 167.2
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+anneal start D6-k8-jointall ['A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'A3+A2', 'D4+A1', 'D4+A1'] 30 s
+anneal D6-k8-jointall restart 0 new best 26.7333 sel [3, 94, 17, 7, 48, 26, 25, 17] it 1
+anneal D6-k8-jointall restart 0 new best 26.0333 sel [3, 94, 109, 7, 48, 52, 25, 19] it 8
+anneal D6-k8-jointall restart 0 new best 17.4667 sel [3, 94, 109, 23, 48, 52, 25, 19] it 9
+anneal D6-k8-jointall restart 0 new best 16.9333 sel [3, 94, 109, 95, 48, 52, 25, 19] it 12
+anneal D6-k8-jointall restart 0 new best 11.3333 sel [88, 42, 96, 95, 19, 52, 25, 23] it 25
+anneal D6-k8-jointall restart 0 new best 10.9333 sel [88, 42, 96, 95, 19, 52, 13, 23] it 28
+anneal D6-k8-jointall restart 0 new best 9.8667 sel [88, 42, 101, 95, 19, 52, 13, 23] it 29
+anneal D6-k8-jointall restart 0 new best 9.6 sel [88, 42, 101, 45, 19, 52, 13, 23] it 33
+anneal D6-k8-jointall restart 0 new best 9.3333 sel [65, 31, 70, 92, 50, 52, 13, 19] it 79
+anneal D6-k8-jointall restart 0 new best 9.0667 sel [93, 31, 70, 92, 50, 52, 13, 19] it 80
+anneal D6-k8-jointall restart 0 new best 3.7333 sel [31, 16, 34, 91, 51, 52, 13, 19] it 117
+anneal D6-k8-jointall restart 0 new best 3.4667 sel [18, 16, 34, 91, 51, 53, 13, 28] it 140
+anneal D6-k8-jointall restart 0 new best 3.3333 sel [18, 18, 34, 27, 51, 53, 13, 28] it 151
+anneal D6-k8-jointall restart 0 new best 3.0667 sel [66, 68, 69, 67, 9, 19, 9, 8] it 3115
+anneal D6-k8-jointall restart 0 new best 2.6667 sel [93, 88, 94, 90, 67, 21, 29, 6] it 9281
+anneal D6-k8-jointall restart 0 new best 2.5333 sel [100, 100, 100, 103, 1, 43, 10, 5] it 11477
+anneal D6-k8-jointall restart 0 new best 1.6667 sel [29, 28, 28, 34, 7, 45, 12, 23] it 13623
+anneal D6-k8-jointall restart 0 new best 0.5333 sel [74, 56, 53, 6, 47, 77, 26, 1] it 23219
+anneal D6-k8-jointall restart 0 seg_best 0.5333 iters 41690
+anneal D6-k8-jointall restart 1 seg_best 0.5333 iters 41751
+anneal D6-k8-jointall restart 2 seg_best 0.5333 iters 41785
+anneal done D6-k8-jointall best_objective 0.5333333333333333 best_distances [0, 64] best_chiral True iters 125226 zeros 0
+checkpoint anneal_results.json elapsed 42.0
+anneal start D6-k12-jointall ['A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'A3+A2', 'A3+A2', 'D4+A1', 'D4+A1', 'D4+A1'] 60 s
+anneal D6-k12-jointall restart 0 new best 26.8667 sel [21, 65, 112, 117, 56, 2, 65, 18, 12, 14, 26, 2] it 11
+anneal D6-k12-jointall restart 0 new best 22.5333 sel [21, 65, 112, 112, 56, 2, 65, 18, 12, 14, 26, 28] it 12
+anneal D6-k12-jointall restart 0 new best 18.5333 sel [21, 65, 112, 112, 56, 103, 65, 18, 12, 14, 26, 17] it 14
+anneal D6-k12-jointall restart 0 new best 11.0667 sel [6, 65, 112, 112, 53, 70, 57, 40, 70, 16, 26, 17] it 27
+anneal D6-k12-jointall restart 0 new best 10.1333 sel [6, 65, 112, 112, 53, 70, 57, 40, 70, 0, 26, 17] it 29
+anneal D6-k12-jointall restart 0 new best 9.8667 sel [4, 65, 112, 112, 53, 11, 57, 40, 70, 0, 26, 17] it 32
+anneal D6-k12-jointall restart 0 new best 9.7333 sel [4, 65, 112, 112, 53, 11, 57, 40, 70, 5, 26, 17] it 34
+anneal D6-k12-jointall restart 0 new best 9.4667 sel [4, 65, 112, 86, 96, 11, 57, 40, 70, 5, 26, 17] it 37
+anneal D6-k12-jointall restart 0 new best 9.3333 sel [10, 65, 114, 86, 96, 11, 57, 59, 70, 5, 26, 17] it 52
+anneal D6-k12-jointall restart 0 new best 9.0667 sel [40, 65, 68, 34, 9, 60, 3, 25, 65, 5, 24, 3] it 127
+anneal D6-k12-jointall restart 0 new best 8.9333 sel [13, 7, 61, 54, 113, 68, 76, 78, 40, 22, 25, 28] it 741
+anneal D6-k12-jointall restart 0 new best 8.8 sel [40, 40, 15, 38, 63, 80, 52, 17, 57, 28, 7, 15] it 913
+anneal D6-k12-jointall restart 0 new best 7.3333 sel [72, 110, 9, 35, 9, 101, 3, 58, 50, 27, 26, 16] it 1897
+anneal D6-k12-jointall restart 0 new best 6.5333 sel [104, 52, 37, 113, 52, 100, 32, 68, 16, 5, 24, 14] it 2088
+anneal D6-k12-jointall restart 0 new best 6.4 sel [106, 52, 37, 113, 52, 100, 32, 68, 65, 5, 24, 14] it 2093
+anneal D6-k12-jointall restart 0 new best 5.8667 sel [50, 101, 110, 61, 25, 113, 73, 54, 26, 11, 28, 7] it 2508
+anneal D6-k12-jointall restart 0 new best 2.9333 sel [38, 58, 66, 67, 68, 11, 14, 47, 60, 19, 5, 6] it 4130
+anneal D6-k12-jointall restart 0 new best 2.8 sel [67, 9, 67, 60, 61, 9, 32, 79, 9, 19, 28, 13] it 4407
+anneal D6-k12-jointall restart 0 new best 2.4 sel [7, 101, 107, 108, 104, 35, 52, 65, 18, 20, 26, 0] it 74674
+anneal D6-k12-jointall restart 0 seg_best 2.4 iters 80655
+anneal D6-k12-jointall restart 1 seg_best 2.8 iters 81328
+anneal D6-k12-jointall restart 2 seg_best 2.4 iters 80811
+anneal done D6-k12-jointall best_objective 2.4 best_distances [32, 48] best_chiral True iters 242794 zeros 0
+checkpoint anneal_results.json elapsed 102.1
+anneal start D6-k16-jointall ['A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'A3+A2', 'A3+A2', 'A3+A2', 'D4+A1', 'D4+A1', 'D4+A1', 'D4+A1'] 60 s
+anneal D6-k16-jointall restart 0 new best 113.3333 sel [58, 92, 23, 23, 64, 85, 58, 26, 77, 8, 60, 68, 3, 20, 5, 0] it 1
+anneal D6-k16-jointall restart 0 new best 111.6667 sel [58, 92, 23, 23, 64, 39, 58, 26, 77, 8, 60, 68, 3, 20, 5, 0] it 3
+anneal D6-k16-jointall restart 0 new best 85.2667 sel [58, 87, 23, 23, 64, 39, 58, 26, 77, 8, 60, 68, 12, 20, 5, 0] it 4
+anneal D6-k16-jointall restart 0 new best 75.1333 sel [58, 87, 23, 23, 64, 39, 58, 26, 77, 8, 60, 52, 12, 20, 5, 0] it 7
+anneal D6-k16-jointall restart 0 new best 70.0667 sel [58, 87, 23, 23, 105, 39, 58, 26, 77, 8, 60, 52, 12, 20, 5, 0] it 8
+anneal D6-k16-jointall restart 0 new best 61.7333 sel [58, 87, 23, 23, 105, 39, 58, 26, 77, 8, 60, 52, 9, 20, 5, 0] it 9
+anneal D6-k16-jointall restart 0 new best 57.1333 sel [58, 87, 23, 23, 105, 39, 58, 26, 52, 8, 60, 52, 9, 20, 5, 0] it 10
+anneal D6-k16-jointall restart 0 new best 50.6 sel [79, 87, 23, 23, 105, 39, 58, 63, 52, 8, 60, 53, 9, 20, 5, 0] it 18
+anneal D6-k16-jointall restart 0 new best 42.7333 sel [79, 87, 23, 23, 105, 39, 58, 107, 52, 8, 60, 53, 9, 20, 5, 0] it 21
+anneal D6-k16-jointall restart 0 new best 40.6667 sel [79, 64, 23, 23, 105, 39, 58, 107, 52, 8, 60, 53, 9, 20, 5, 8] it 23
+anneal D6-k16-jointall restart 0 new best 40.4667 sel [79, 0, 23, 103, 105, 39, 58, 107, 52, 8, 10, 53, 9, 20, 5, 8] it 28
+anneal D6-k16-jointall restart 0 new best 40.2 sel [79, 0, 23, 103, 46, 39, 58, 10, 52, 8, 10, 53, 9, 20, 5, 8] it 30
+anneal D6-k16-jointall restart 0 new best 35.3333 sel [58, 60, 96, 17, 46, 105, 13, 8, 52, 4, 73, 53, 15, 20, 5, 8] it 66
+anneal D6-k16-jointall restart 0 new best 35.0667 sel [58, 60, 96, 17, 46, 105, 102, 8, 52, 4, 73, 53, 15, 20, 5, 8] it 69
+anneal D6-k16-jointall restart 0 new best 27.6 sel [58, 60, 96, 101, 46, 105, 102, 8, 29, 4, 73, 53, 15, 20, 5, 8] it 71
+anneal D6-k16-jointall restart 0 new best 19.4667 sel [58, 73, 100, 101, 46, 105, 102, 8, 29, 4, 73, 53, 15, 20, 5, 8] it 72
+anneal D6-k16-jointall restart 0 new best 19.3333 sel [85, 76, 100, 101, 46, 105, 116, 8, 29, 4, 75, 58, 15, 20, 5, 8] it 84
+anneal D6-k16-jointall restart 0 new best 19.2 sel [85, 76, 100, 101, 46, 105, 116, 8, 29, 4, 41, 58, 15, 20, 5, 8] it 86
+anneal D6-k16-jointall restart 0 new best 14.5333 sel [47, 76, 100, 101, 117, 105, 116, 73, 29, 71, 56, 17, 15, 20, 0, 3] it 119
+anneal D6-k16-jointall restart 0 new best 14.1333 sel [47, 76, 100, 101, 117, 105, 108, 73, 29, 71, 56, 17, 15, 20, 0, 3] it 125
+anneal D6-k16-jointall restart 0 new best 13.7333 sel [47, 76, 100, 101, 117, 105, 108, 73, 13, 71, 56, 17, 15, 20, 0, 3] it 126
+anneal D6-k16-jointall restart 0 new best 13.6 sel [47, 76, 100, 101, 117, 105, 108, 71, 75, 71, 56, 17, 15, 20, 0, 3] it 129
+anneal D6-k16-jointall restart 0 new best 13.0667 sel [47, 76, 100, 101, 117, 105, 108, 71, 75, 71, 56, 17, 15, 20, 0, 8] it 132
+anneal D6-k16-jointall restart 0 new best 6.4 sel [47, 76, 78, 101, 117, 105, 108, 71, 75, 71, 56, 8, 15, 20, 0, 8] it 137
+anneal D6-k16-jointall restart 0 new best 6.1333 sel [47, 76, 107, 116, 117, 105, 108, 71, 29, 60, 56, 8, 15, 20, 0, 8] it 146
+anneal D6-k16-jointall restart 0 new best 6.0 sel [118, 76, 118, 7, 99, 105, 116, 99, 55, 60, 35, 5, 15, 21, 0, 8] it 211
+anneal D6-k16-jointall restart 0 new best 5.8667 sel [118, 76, 118, 7, 99, 105, 116, 99, 35, 60, 35, 5, 15, 21, 0, 8] it 212
+anneal D6-k16-jointall restart 0 new best 3.3333 sel [79, 70, 87, 20, 59, 118, 109, 96, 24, 2, 21, 5, 15, 17, 12, 10] it 1183
+anneal D6-k16-jointall restart 0 new best 2.9333 sel [84, 26, 59, 3, 98, 83, 0, 105, 42, 14, 22, 20, 15, 25, 2, 18] it 1328
+anneal D6-k16-jointall restart 0 new best 2.8 sel [70, 114, 114, 0, 71, 105, 96, 0, 15, 46, 65, 2, 16, 11, 1, 6] it 16256
+anneal D6-k16-jointall restart 0 seg_best 2.8 iters 80586
+anneal D6-k16-jointall restart 1 seg_best 2.8 iters 80770
+anneal D6-k16-jointall restart 2 seg_best 2.8 iters 79156
+anneal done D6-k16-jointall best_objective 2.8 best_distances [32, 96] best_chiral True iters 240512 zeros 0
+checkpoint anneal_results.json elapsed 162.2
+anneal start D6-k12-jointall ['b:A2+A2', 'b:A2+A2', 'b:A2+A2', 'b:A4', 'b:A4', 'b:A4', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'A3+A2', 'A3+A2'] 45 s
+anneal D6-k12-jointall restart 0 new best 112.8167 sel [56, 135, 47, 80, 95, 2, 116, 8, 114, 50, 17, 56] it 5
+anneal D6-k12-jointall restart 0 new best 105.8 sel [56, 135, 47, 80, 95, 2, 116, 8, 68, 50, 17, 56] it 6
+anneal D6-k12-jointall restart 0 new best 101.8667 sel [146, 135, 47, 80, 95, 78, 116, 8, 68, 50, 17, 56] it 9
+anneal D6-k12-jointall restart 0 new best 100.5333 sel [146, 135, 47, 80, 95, 30, 116, 8, 68, 13, 17, 56] it 11
+anneal D6-k12-jointall restart 0 new best 99.5333 sel [146, 135, 47, 80, 95, 87, 116, 8, 68, 13, 17, 56] it 15
+anneal D6-k12-jointall restart 0 new best 63.7667 sel [146, 135, 47, 80, 95, 87, 116, 8, 68, 13, 17, 73] it 18
+anneal D6-k12-jointall restart 0 new best 62.0333 sel [13, 1, 41, 74, 95, 31, 116, 64, 68, 13, 13, 73] it 33
+anneal D6-k12-jointall restart 0 new best 60.8333 sel [13, 1, 41, 74, 95, 31, 116, 64, 68, 13, 37, 73] it 34
+anneal D6-k12-jointall restart 0 new best 56.4667 sel [18, 125, 115, 56, 24, 31, 72, 64, 67, 13, 68, 26] it 67
+anneal D6-k12-jointall restart 0 new best 54.6 sel [18, 125, 92, 4, 24, 31, 72, 64, 67, 13, 68, 26] it 68
+anneal D6-k12-jointall restart 0 new best 47.2667 sel [7, 92, 91, 6, 24, 31, 72, 64, 67, 13, 68, 17] it 78
+anneal D6-k12-jointall restart 0 new best 36.8 sel [7, 92, 91, 60, 24, 31, 72, 64, 67, 13, 68, 46] it 83
+anneal D6-k12-jointall restart 0 new best 35.6 sel [7, 40, 107, 60, 24, 31, 94, 64, 67, 13, 68, 46] it 101
+anneal D6-k12-jointall restart 0 new best 34.2667 sel [150, 45, 108, 50, 20, 31, 94, 5, 15, 13, 68, 46] it 141
+anneal D6-k12-jointall restart 0 new best 29.4667 sel [150, 45, 108, 50, 20, 31, 94, 5, 93, 13, 68, 46] it 147
+anneal D6-k12-jointall restart 0 new best 18.6667 sel [152, 123, 108, 50, 20, 31, 94, 90, 93, 13, 68, 46] it 171
+anneal D6-k12-jointall restart 0 new best 18.4 sel [152, 149, 108, 50, 20, 31, 94, 90, 93, 13, 68, 46] it 172
+anneal D6-k12-jointall restart 0 new best 16.1333 sel [14, 149, 108, 50, 20, 31, 94, 90, 93, 68, 68, 46] it 179
+anneal D6-k12-jointall restart 0 new best 14.0 sel [46, 111, 108, 50, 20, 31, 54, 94, 93, 68, 68, 46] it 203
+anneal D6-k12-jointall restart 0 new best 13.4667 sel [147, 108, 16, 35, 20, 28, 94, 88, 12, 15, 46, 79] it 2754
+anneal D6-k12-jointall restart 0 new best 11.2 sel [108, 121, 16, 58, 20, 28, 94, 9, 74, 15, 39, 79] it 4090
+anneal D6-k12-jointall restart 0 new best 10.6667 sel [61, 121, 18, 58, 20, 28, 53, 9, 53, 15, 39, 79] it 8038
+anneal D6-k12-jointall restart 0 new best 10.6 sel [61, 121, 18, 58, 20, 28, 53, 9, 53, 66, 46, 79] it 8056
+anneal D6-k12-jointall restart 0 new best 10.4 sel [11, 9, 107, 58, 31, 35, 89, 37, 82, 76, 13, 51] it 8740
+anneal D6-k12-jointall restart 0 new best 6.9333 sel [124, 107, 105, 63, 35, 31, 61, 92, 9, 74, 38, 24] it 13893
+anneal D6-k12-jointall restart 0 new best 3.4667 sel [124, 126, 10, 35, 63, 35, 92, 75, 9, 38, 74, 24] it 14070
+anneal D6-k12-jointall restart 0 seg_best 3.4667 iters 58334
+anneal D6-k12-jointall restart 1 seg_best 3.4667 iters 59261
+anneal D6-k12-jointall restart 2 seg_best 3.4667 iters 59651
+anneal done D6-k12-jointall best_objective 3.466666666666667 best_distances [32, 176] best_chiral True iters 177246 zeros 0
+checkpoint anneal_results.json elapsed 207.2
+anneal start D8-k8-jointall ['D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'A4+A3', 'A4+A3', 'D4+D4', 'D4+D4'] 45 s
+anneal D8-k8-jointall restart 0 new best 12.9857 sel [72, 68, 67, 192, 819, 617, 19, 29] it 5
+anneal D8-k8-jointall restart 0 new best 11.9 sel [72, 68, 67, 192, 162, 617, 19, 29] it 6
+anneal D8-k8-jointall restart 0 new best 11.6929 sel [72, 181, 67, 192, 162, 617, 19, 29] it 7
+anneal D8-k8-jointall restart 0 new best 9.3071 sel [72, 181, 67, 192, 162, 617, 19, 24] it 10
+anneal D8-k8-jointall restart 0 new best 8.9071 sel [84, 179, 33, 192, 709, 617, 13, 11] it 40
+anneal D8-k8-jointall restart 0 new best 8.8143 sel [84, 179, 33, 192, 709, 141, 13, 11] it 41
+anneal D8-k8-jointall restart 0 new best 7.8571 sel [84, 179, 33, 73, 466, 38, 13, 11] it 46
+anneal D8-k8-jointall restart 0 new best 7.7857 sel [178, 179, 33, 73, 466, 38, 13, 11] it 47
+anneal D8-k8-jointall restart 0 new best 4.8786 sel [178, 188, 113, 12, 466, 38, 6, 24] it 68
+anneal D8-k8-jointall restart 0 new best 4.6 sel [220, 142, 55, 211, 62, 396, 33, 22] it 731
+anneal D8-k8-jointall restart 0 new best 4.0714 sel [220, 142, 44, 211, 62, 396, 26, 29] it 755
+anneal D8-k8-jointall restart 0 new best 3.9429 sel [220, 142, 141, 197, 62, 473, 19, 29] it 796
+anneal D8-k8-jointall restart 0 new best 3.9071 sel [220, 142, 68, 54, 477, 473, 23, 29] it 850
+anneal D8-k8-jointall restart 0 new best 3.6714 sel [220, 173, 68, 53, 477, 473, 29, 29] it 880
+anneal D8-k8-jointall restart 0 new best 3.5714 sel [14, 169, 139, 102, 784, 668, 34, 22] it 2319
+anneal D8-k8-jointall restart 0 new best 1.5143 sel [48, 169, 100, 212, 784, 668, 13, 6] it 2569
+anneal D8-k8-jointall restart 0 new best 1.2429 sel [48, 169, 100, 212, 784, 668, 13, 22] it 2590
+anneal D8-k8-jointall restart 0 seg_best 1.2429 iters 3035
+anneal D8-k8-jointall restart 1 seg_best 1.2429 iters 3109
+anneal D8-k8-jointall restart 2 seg_best 3.1571 iters 3057
+anneal done D8-k8-jointall best_objective 1.2428571428571429 best_distances [0, 448, 832] best_chiral True iters 9201 zeros 0
+checkpoint anneal_results.json elapsed 252.4
+anneal start D8-k12-jointall ['D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'A4+A3', 'A4+A3', 'A4+A3', 'D4+D4', 'D4+D4', 'D4+D4'] 75 s
+anneal D8-k12-jointall restart 0 new best 155.2821 sel [78, 167, 81, 153, 106, 5, 292, 186, 464, 20, 4, 24] it 1
+anneal D8-k12-jointall restart 0 new best 109.8286 sel [78, 167, 81, 19, 106, 63, 292, 186, 464, 20, 4, 24] it 5
+anneal D8-k12-jointall restart 0 new best 106.1964 sel [6, 167, 81, 19, 106, 63, 292, 186, 464, 20, 4, 24] it 6
+anneal D8-k12-jointall restart 0 new best 71.5571 sel [6, 167, 81, 19, 104, 63, 292, 186, 464, 20, 23, 24] it 8
+anneal D8-k12-jointall restart 0 new best 54.8214 sel [6, 167, 81, 19, 104, 63, 292, 186, 415, 20, 23, 24] it 9
+anneal D8-k12-jointall restart 0 new best 51.3571 sel [6, 167, 81, 19, 104, 206, 292, 186, 415, 20, 23, 24] it 10
+anneal D8-k12-jointall restart 0 new best 44.0429 sel [6, 167, 81, 19, 29, 206, 292, 186, 415, 20, 23, 24] it 11
+anneal D8-k12-jointall restart 0 new best 29.0571 sel [6, 163, 81, 19, 29, 206, 292, 823, 415, 20, 23, 24] it 15
+anneal D8-k12-jointall restart 0 new best 25.7857 sel [6, 175, 81, 19, 29, 206, 292, 823, 415, 20, 23, 24] it 22
+anneal D8-k12-jointall restart 0 new best 25.3286 sel [6, 96, 81, 19, 29, 206, 292, 823, 415, 20, 23, 24] it 23
+anneal D8-k12-jointall restart 0 new best 25.1429 sel [6, 96, 81, 19, 29, 167, 292, 823, 415, 20, 23, 24] it 25
+anneal D8-k12-jointall restart 0 new best 12.1857 sel [28, 96, 6, 117, 29, 189, 870, 823, 675, 20, 23, 24] it 44
+anneal D8-k12-jointall restart 0 new best 11.2429 sel [28, 96, 135, 117, 29, 189, 255, 436, 675, 20, 23, 24] it 52
+anneal D8-k12-jointall restart 0 new best 11.0286 sel [107, 43, 132, 117, 93, 139, 106, 140, 97, 0, 23, 30] it 94
+anneal D8-k12-jointall restart 0 new best 10.9143 sel [108, 209, 94, 167, 123, 36, 882, 581, 395, 12, 2, 29] it 154
+anneal D8-k12-jointall restart 0 new best 10.4571 sel [108, 209, 94, 167, 123, 36, 134, 581, 395, 12, 2, 29] it 159
+anneal D8-k12-jointall restart 0 new best 10.1071 sel [94, 146, 143, 219, 95, 69, 822, 329, 93, 5, 33, 34] it 228
+anneal D8-k12-jointall restart 0 new best 8.4286 sel [94, 146, 143, 223, 95, 69, 822, 329, 93, 5, 33, 34] it 230
+anneal D8-k12-jointall restart 0 new best 8.1286 sel [94, 183, 143, 223, 95, 69, 822, 329, 93, 5, 7, 34] it 239
+anneal D8-k12-jointall restart 0 new best 8.1143 sel [94, 135, 38, 223, 58, 166, 822, 888, 145, 5, 15, 34] it 294
+anneal D8-k12-jointall restart 0 new best 7.9857 sel [66, 135, 38, 223, 58, 166, 822, 888, 145, 5, 15, 34] it 299
+anneal D8-k12-jointall restart 0 new best 7.9714 sel [3, 64, 38, 223, 58, 166, 822, 888, 145, 5, 15, 34] it 302
+anneal D8-k12-jointall restart 0 new best 7.9286 sel [3, 147, 38, 223, 58, 0, 822, 327, 145, 0, 15, 29] it 314
+anneal D8-k12-jointall restart 0 new best 7.7286 sel [121, 85, 191, 223, 58, 0, 810, 691, 871, 8, 15, 29] it 334
+anneal D8-k12-jointall restart 0 new best 7.6 sel [121, 85, 211, 223, 58, 0, 810, 691, 871, 8, 15, 29] it 338
+anneal D8-k12-jointall restart 0 new best 6.9857 sel [44, 109, 171, 130, 34, 75, 56, 588, 647, 6, 21, 18] it 657
+anneal D8-k12-jointall restart 0 new best 6.8429 sel [44, 109, 171, 130, 34, 75, 56, 588, 647, 14, 21, 18] it 663
+anneal D8-k12-jointall restart 0 new best 6.7 sel [120, 181, 134, 14, 8, 58, 292, 613, 210, 26, 27, 25] it 992
+anneal D8-k12-jointall restart 0 new best 6.5571 sel [7, 141, 10, 49, 89, 89, 13, 449, 204, 24, 19, 22] it 2788
+anneal D8-k12-jointall restart 0 new best 6.4571 sel [109, 205, 181, 30, 219, 217, 252, 278, 176, 33, 25, 10] it 3923
+anneal D8-k12-jointall restart 0 new best 6.3714 sel [109, 203, 181, 30, 219, 217, 252, 278, 176, 33, 25, 10] it 3924
+anneal D8-k12-jointall restart 0 new best 6.2143 sel [109, 63, 181, 41, 219, 39, 252, 278, 176, 16, 1, 28] it 3987
+anneal D8-k12-jointall restart 0 new best 6.0714 sel [109, 63, 181, 41, 219, 39, 252, 278, 176, 16, 9, 29] it 4027
+anneal D8-k12-jointall restart 0 new best 6.0 sel [216, 63, 181, 39, 219, 111, 252, 278, 176, 18, 28, 29] it 4066
+anneal D8-k12-jointall restart 0 new best 5.6714 sel [41, 48, 175, 55, 211, 217, 120, 278, 176, 27, 29, 11] it 4785
+anneal D8-k12-jointall restart 0 seg_best 5.6714 iters 4909
+anneal D8-k12-jointall restart 1 seg_best 6.5571 iters 4766
+anneal D8-k12-jointall restart 2 seg_best 6.5 iters 4892
+anneal done D8-k12-jointall best_objective 5.671428571428572 best_distances [256, 832, 832] best_chiral True iters 14567 zeros 0
+checkpoint anneal_results.json elapsed 327.4
+anneal start D8-k16-jointall ['D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'A4+A3', 'A4+A3', 'A4+A3', 'A4+A3', 'D4+D4', 'D4+D4', 'D4+D4', 'D4+D4'] 75 s
+anneal D8-k16-jointall restart 0 new best 169.9857 sel [43, 190, 140, 18, 85, 34, 140, 201, 159, 0, 383, 370, 6, 29, 5, 0] it 1
+anneal D8-k16-jointall restart 0 new best 109.9179 sel [43, 190, 140, 18, 85, 34, 140, 50, 159, 0, 383, 370, 6, 29, 5, 0] it 2
+anneal D8-k16-jointall restart 0 new best 87.4071 sel [43, 190, 140, 18, 85, 34, 140, 130, 159, 0, 383, 21, 6, 29, 5, 0] it 4
+anneal D8-k16-jointall restart 0 new best 79.0286 sel [43, 190, 140, 18, 85, 34, 161, 130, 159, 0, 383, 21, 6, 29, 5, 0] it 6
+anneal D8-k16-jointall restart 0 new best 77.2643 sel [43, 190, 140, 17, 85, 34, 161, 130, 159, 0, 383, 21, 6, 29, 5, 0] it 9
+anneal D8-k16-jointall restart 0 new best 54.2429 sel [43, 190, 140, 17, 85, 34, 161, 130, 159, 0, 288, 21, 6, 29, 5, 0] it 14
+anneal D8-k16-jointall restart 0 new best 39.0 sel [43, 190, 107, 17, 85, 34, 161, 130, 159, 0, 288, 21, 6, 9, 5, 0] it 21
+anneal D8-k16-jointall restart 0 new best 35.7857 sel [43, 190, 107, 17, 151, 34, 161, 121, 159, 0, 288, 21, 6, 9, 5, 13] it 25
+anneal D8-k16-jointall restart 0 new best 25.3071 sel [43, 190, 107, 17, 134, 34, 161, 121, 159, 0, 288, 21, 6, 9, 5, 13] it 26
+anneal D8-k16-jointall restart 0 new best 19.6643 sel [43, 190, 107, 17, 134, 34, 161, 60, 159, 0, 288, 21, 6, 9, 5, 13] it 28
+anneal D8-k16-jointall restart 0 new best 19.5571 sel [43, 190, 69, 17, 134, 34, 161, 60, 159, 0, 288, 21, 6, 9, 5, 13] it 29
+anneal D8-k16-jointall restart 0 new best 17.1429 sel [43, 190, 69, 17, 203, 34, 161, 60, 159, 0, 288, 538, 6, 9, 5, 13] it 37
+anneal D8-k16-jointall restart 0 new best 12.7571 sel [43, 190, 116, 17, 203, 34, 161, 60, 159, 0, 517, 538, 6, 24, 5, 13] it 45
+anneal D8-k16-jointall restart 0 new best 12.5143 sel [96, 190, 116, 17, 203, 34, 161, 60, 159, 0, 517, 538, 6, 24, 5, 13] it 51
+anneal D8-k16-jointall restart 0 new best 10.75 sel [202, 190, 83, 187, 203, 34, 23, 66, 159, 0, 628, 168, 34, 24, 5, 2] it 80
+anneal D8-k16-jointall restart 0 new best 7.9429 sel [51, 190, 167, 212, 80, 138, 169, 162, 159, 664, 504, 168, 1, 30, 15, 8] it 112
+anneal D8-k16-jointall restart 0 new best 7.8714 sel [51, 190, 167, 212, 80, 138, 193, 1, 159, 664, 504, 168, 1, 30, 15, 8] it 117
+anneal D8-k16-jointall restart 0 new best 7.8571 sel [106, 61, 216, 160, 37, 214, 213, 213, 702, 343, 463, 155, 21, 19, 18, 34] it 368
+anneal D8-k16-jointall restart 0 new best 7.7714 sel [159, 132, 182, 77, 45, 2, 40, 214, 738, 42, 517, 540, 18, 15, 33, 28] it 1201
+anneal D8-k16-jointall restart 0 new best 7.6143 sel [159, 132, 182, 80, 142, 137, 40, 214, 738, 42, 517, 540, 18, 15, 33, 28] it 1207
+anneal D8-k16-jointall restart 0 new best 7.4 sel [159, 132, 182, 80, 142, 137, 40, 214, 738, 42, 517, 540, 18, 15, 19, 28] it 1210
+anneal D8-k16-jointall restart 0 new best 7.3286 sel [50, 132, 182, 80, 142, 87, 3, 18, 738, 42, 517, 540, 18, 3, 2, 28] it 1223
+anneal D8-k16-jointall restart 0 new best 7.0429 sel [94, 166, 193, 67, 131, 181, 65, 208, 710, 373, 710, 250, 5, 8, 7, 32] it 2748
+anneal D8-k16-jointall restart 0 new best 6.7 sel [94, 34, 193, 67, 137, 181, 65, 81, 193, 884, 869, 250, 10, 23, 7, 32] it 2777
+anneal D8-k16-jointall restart 0 new best 6.6286 sel [22, 123, 118, 182, 67, 219, 87, 193, 372, 451, 708, 373, 24, 26, 19, 7] it 4186
+anneal D8-k16-jointall restart 0 seg_best 6.6286 iters 4841
+anneal D8-k16-jointall restart 1 seg_best 6.6286 iters 4777
+anneal D8-k16-jointall restart 2 seg_best 6.6286 iters 4845
+anneal done D8-k16-jointall best_objective 6.628571428571429 best_distances [256, 1280, 1344] best_chiral True iters 14463 zeros 0
+checkpoint anneal_results.json elapsed 402.7
+anneal start D8-k12-jointall ['A5+A1+A1', 'A5+A1+A1', 'A5+A1+A1', 'A5+A1+A1', 'D4+A3', 'D4+A3', 'D4+A3', 'D4+A3', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2'] 60 s
+anneal D8-k12-jointall restart 0 new best 95.3821 sel [37, 631, 64, 106, 244, 541, 107, 501, 91, 158, 127, 62] it 1
+anneal D8-k12-jointall restart 0 new best 93.7857 sel [37, 631, 64, 735, 244, 541, 107, 501, 91, 117, 127, 62] it 2
+anneal D8-k12-jointall restart 0 new best 93.475 sel [485, 631, 64, 735, 244, 541, 107, 501, 91, 117, 127, 62] it 3
+anneal D8-k12-jointall restart 0 new best 83.6304 sel [485, 631, 64, 735, 26, 541, 107, 501, 91, 117, 127, 62] it 6
+anneal D8-k12-jointall restart 0 new best 83.2982 sel [485, 631, 64, 735, 26, 541, 90, 501, 91, 117, 127, 62] it 7
+anneal D8-k12-jointall restart 0 new best 78.5161 sel [485, 631, 64, 735, 26, 541, 90, 501, 91, 117, 13, 62] it 11
+anneal D8-k12-jointall restart 0 new best 77.8482 sel [485, 631, 64, 735, 383, 541, 90, 501, 91, 210, 13, 62] it 17
+anneal D8-k12-jointall restart 0 new best 77.6705 sel [485, 631, 64, 735, 383, 541, 110, 501, 91, 210, 13, 62] it 18
+anneal D8-k12-jointall restart 0 new best 68.1643 sel [485, 772, 660, 735, 383, 541, 445, 501, 91, 168, 13, 62] it 25
+anneal D8-k12-jointall restart 0 new best 58.8464 sel [485, 772, 660, 735, 383, 541, 39, 501, 91, 168, 13, 62] it 27
+anneal D8-k12-jointall restart 0 new best 50.2768 sel [413, 772, 660, 735, 258, 541, 39, 67, 91, 168, 13, 62] it 39
+anneal D8-k12-jointall restart 0 new best 50.2473 sel [413, 772, 427, 735, 258, 436, 39, 67, 91, 168, 13, 62] it 43
+anneal D8-k12-jointall restart 0 new best 49.1759 sel [413, 772, 619, 735, 500, 436, 39, 14, 91, 168, 13, 62] it 50
+anneal D8-k12-jointall restart 0 new best 48.9813 sel [413, 772, 619, 735, 249, 436, 39, 14, 91, 168, 13, 62] it 55
+anneal D8-k12-jointall restart 0 new best 48.8973 sel [413, 772, 619, 735, 249, 436, 39, 14, 92, 168, 13, 62] it 58
+anneal D8-k12-jointall restart 0 new best 33.1536 sel [413, 772, 157, 735, 249, 436, 39, 14, 92, 168, 13, 62] it 63
+anneal D8-k12-jointall restart 0 new best 24.9607 sel [413, 27, 157, 735, 249, 436, 39, 317, 92, 168, 13, 62] it 71
+anneal D8-k12-jointall restart 0 new best 20.7964 sel [413, 27, 157, 735, 249, 436, 39, 317, 92, 168, 13, 154] it 74
+anneal D8-k12-jointall restart 0 new best 20.0893 sel [817, 27, 157, 735, 168, 436, 39, 317, 92, 168, 13, 154] it 86
+anneal D8-k12-jointall restart 0 new best 17.1179 sel [607, 27, 878, 877, 515, 498, 39, 317, 92, 129, 13, 154] it 118
+anneal D8-k12-jointall restart 0 new best 17.1107 sel [607, 146, 878, 877, 515, 498, 39, 317, 92, 129, 13, 154] it 120
+anneal D8-k12-jointall restart 0 new best 15.125 sel [801, 764, 809, 686, 129, 387, 39, 317, 169, 166, 164, 103] it 294
+anneal D8-k12-jointall restart 0 new best 15.0571 sel [138, 127, 569, 855, 52, 312, 405, 448, 46, 48, 164, 93] it 398
+anneal D8-k12-jointall restart 0 new best 14.9643 sel [138, 127, 569, 855, 401, 312, 405, 448, 46, 48, 167, 93] it 399
+anneal D8-k12-jointall restart 0 new best 14.8571 sel [804, 127, 569, 855, 381, 312, 405, 448, 46, 48, 167, 93] it 407
+anneal D8-k12-jointall restart 0 new best 14.3286 sel [804, 127, 770, 855, 381, 0, 405, 448, 46, 48, 167, 93] it 417
+anneal D8-k12-jointall restart 0 new best 14.3214 sel [348, 127, 770, 855, 381, 0, 405, 448, 46, 48, 167, 93] it 422
+anneal D8-k12-jointall restart 0 new best 14.1857 sel [348, 127, 770, 855, 381, 185, 405, 448, 46, 48, 167, 93] it 426
+anneal D8-k12-jointall restart 0 new best 12.0 sel [259, 618, 884, 836, 463, 52, 405, 556, 101, 170, 165, 1] it 630
+anneal D8-k12-jointall restart 0 new best 11.8571 sel [414, 538, 588, 410, 232, 182, 535, 507, 62, 195, 164, 133] it 1648
+anneal D8-k12-jointall restart 0 new best 9.0143 sel [776, 143, 691, 500, 303, 321, 147, 507, 116, 76, 151, 133] it 2121
+anneal D8-k12-jointall restart 0 new best 8.9786 sel [776, 143, 691, 500, 391, 321, 147, 507, 116, 76, 151, 133] it 2134
+anneal D8-k12-jointall restart 0 new best 8.7571 sel [581, 738, 141, 363, 25, 304, 305, 507, 61, 163, 93, 1] it 2428
+anneal D8-k12-jointall restart 0 new best 8.7214 sel [685, 877, 357, 150, 438, 463, 162, 506, 106, 76, 153, 133] it 2810
+anneal D8-k12-jointall restart 0 new best 8.4857 sel [685, 877, 357, 150, 438, 463, 162, 506, 47, 192, 153, 133] it 2826
+anneal D8-k12-jointall restart 0 seg_best 8.4857 iters 3918
+anneal D8-k12-jointall restart 1 seg_best 13.1 iters 3863
+anneal D8-k12-jointall restart 2 seg_best 17.3857 iters 3859
+anneal done D8-k12-jointall best_objective 8.485714285714286 best_distances [256, 2176, 2304] best_chiral True iters 11640 zeros 0
+checkpoint anneal_results.json elapsed 462.7
+anneal start D10-k8-jointboth ['D7+A2', 'D7+A2', 'D7+A2', 'D5+D5', 'D5+D5', 'D9', 'D8+A1', 'b:A8'] 45 s
+anneal D10-k8-jointboth restart 0 new best 245.3729 sel [406, 151, 285, 110, 70, 9, 54, 1761] it 7
+anneal D10-k8-jointboth restart 0 new best 43.1285 sel [406, 151, 285, 110, 70, 9, 74, 1761] it 8
+anneal D10-k8-jointboth restart 0 new best 35.1396 sel [406, 151, 285, 110, 70, 3, 74, 1761] it 11
+anneal D10-k8-jointboth restart 0 new best 23.4632 sel [220, 151, 285, 110, 70, 3, 88, 1761] it 18
+anneal D10-k8-jointboth restart 0 new best 17.9833 sel [220, 151, 285, 110, 70, 3, 88, 196] it 22
+anneal D10-k8-jointboth restart 0 new best 17.2569 sel [220, 151, 285, 110, 70, 3, 88, 163] it 25
+anneal D10-k8-jointboth restart 0 new best 15.1396 sel [220, 151, 159, 60, 70, 3, 29, 163] it 38
+anneal D10-k8-jointboth restart 0 new best 13.3194 sel [220, 151, 159, 60, 70, 4, 29, 163] it 46
+anneal D10-k8-jointboth restart 0 new best 4.8563 sel [210, 151, 327, 60, 107, 5, 29, 163] it 72
+anneal D10-k8-jointboth restart 0 new best 4.7083 sel [269, 151, 327, 67, 107, 5, 29, 163] it 89
+anneal D10-k8-jointboth restart 0 new best 4.2278 sel [269, 151, 327, 67, 107, 5, 31, 163] it 92
+anneal D10-k8-jointboth restart 0 new best 4.1056 sel [269, 151, 327, 89, 107, 5, 31, 163] it 97
+anneal D10-k8-jointboth restart 0 new best 4.0944 sel [355, 151, 327, 89, 107, 5, 31, 163] it 117
+anneal D10-k8-jointboth restart 0 new best 4.05 sel [372, 151, 327, 89, 107, 5, 31, 178] it 128
+anneal D10-k8-jointboth restart 0 new best 3.4743 sel [372, 151, 327, 89, 34, 5, 82, 178] it 150
+anneal D10-k8-jointboth restart 0 new best 3.3778 sel [238, 151, 327, 89, 34, 5, 82, 178] it 163
+anneal D10-k8-jointboth restart 0 seg_best 3.3778 iters 500
+anneal D10-k8-jointboth restart 1 seg_best 3.909 iters 521
+anneal D10-k8-jointboth restart 2 seg_best 3.3778 iters 522
+anneal done D10-k8-jointboth best_objective 3.3777777777777778 best_distances [512, 7936, 34088] best_chiral True iters 1543 zeros 0
+checkpoint anneal_results.json elapsed 512.7
+anneal start D10-k12-jointboth ['D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D5+D5', 'D5+D5', 'D5+D5', 'D8+A1', 'D8+A1', 'D8+A1'] 60 s
+anneal D10-k12-jointboth restart 0 new best 4.9333 sel [352, 340, 126, 241, 337, 161, 65, 80, 120, 72, 79, 85] it 4
+anneal D10-k12-jointboth restart 0 new best 4.8444 sel [352, 216, 126, 241, 337, 161, 65, 80, 120, 72, 79, 85] it 5
+anneal D10-k12-jointboth restart 0 new best 4.8 sel [19, 262, 105, 39, 337, 161, 87, 65, 120, 4, 68, 63] it 22
+anneal D10-k12-jointboth restart 0 new best 4.6667 sel [19, 262, 260, 45, 387, 161, 71, 75, 74, 32, 68, 35] it 36
+anneal D10-k12-jointboth restart 0 new best 4.5778 sel [19, 339, 71, 45, 244, 196, 1, 75, 82, 32, 68, 53] it 52
+anneal D10-k12-jointboth restart 0 new best 2.3111 sel [272, 31, 196, 45, 443, 336, 12, 75, 31, 26, 9, 9] it 96
+anneal D10-k12-jointboth restart 0 seg_best 2.3111 iters 837
+anneal D10-k12-jointboth restart 1 seg_best 4.3556 iters 851
+anneal D10-k12-jointboth restart 2 seg_best 4.4 iters 851
+anneal done D10-k12-jointboth best_objective 2.311111111111111 best_distances [512, 1792, 4096] best_chiral True iters 2539 zeros 0
+checkpoint anneal_results.json elapsed 574.4
+anneal start D10-k16-jointboth ['D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D7+A2', 'D5+D5', 'D5+D5', 'D5+D5', 'D5+D5', 'D8+A1', 'D8+A1', 'D8+A1', 'D8+A1'] 60 s
+anneal D10-k16-jointboth restart 0 new best 88.8444 sel [343, 82, 342, 276, 443, 134, 288, 411, 30, 18, 105, 113, 13, 44, 63, 65] it 9
+anneal D10-k16-jointboth restart 0 new best 7.7778 sel [343, 91, 342, 276, 443, 134, 288, 411, 30, 18, 105, 10, 13, 44, 63, 65] it 10
+anneal D10-k16-jointboth restart 0 new best 5.2444 sel [343, 91, 342, 276, 443, 134, 288, 411, 30, 18, 105, 10, 53, 44, 63, 65] it 11
+anneal D10-k16-jointboth restart 0 new best 5.2 sel [343, 91, 342, 276, 467, 134, 288, 411, 30, 18, 105, 10, 53, 44, 63, 6] it 15
+anneal D10-k16-jointboth restart 0 new best 4.8889 sel [376, 103, 125, 276, 467, 305, 361, 305, 30, 18, 105, 10, 53, 44, 63, 6] it 24
+anneal D10-k16-jointboth restart 0 new best 4.8444 sel [376, 103, 125, 276, 467, 305, 361, 305, 122, 121, 109, 10, 53, 42, 63, 6] it 30
+anneal D10-k16-jointboth restart 0 new best 4.6667 sel [145, 147, 125, 205, 467, 22, 117, 119, 38, 77, 13, 98, 53, 42, 62, 68] it 71
+anneal D10-k16-jointboth restart 0 new best 4.6222 sel [145, 147, 125, 205, 467, 73, 117, 119, 97, 77, 22, 98, 53, 42, 62, 68] it 82
+anneal D10-k16-jointboth restart 0 new best 4.5778 sel [145, 147, 125, 248, 6, 73, 117, 119, 5, 77, 79, 98, 20, 21, 62, 68] it 96
+anneal D10-k16-jointboth restart 0 new best 4.5333 sel [418, 173, 46, 394, 383, 465, 470, 220, 19, 73, 60, 12, 24, 43, 24, 21] it 265
+anneal D10-k16-jointboth restart 0 new best 4.4444 sel [418, 173, 46, 394, 383, 465, 190, 220, 19, 73, 60, 12, 24, 43, 24, 21] it 266
+anneal D10-k16-jointboth restart 0 new best 4.4 sel [133, 399, 245, 270, 172, 322, 193, 132, 65, 99, 84, 111, 17, 27, 19, 39] it 734
+anneal D10-k16-jointboth restart 0 seg_best 4.4 iters 832
+anneal D10-k16-jointboth restart 1 seg_best 4.5778 iters 815
+anneal D10-k16-jointboth restart 2 seg_best 4.4 iters 817
+anneal done D10-k16-jointboth best_objective 4.4 best_distances [1024, 2304, 6656] best_chiral True iters 2464 zeros 0
+checkpoint anneal_results.json elapsed 637.6
+stage done anneal elapsed 637.6
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+supp anneal start D6-k8-R1 ['A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'A3+A2', 'D4+A1', 'D4+A1'] 25 s
+anneal D6-k8-R1 restart 0 new best 7.4667 sel [20, 92, 44, 90, 14, 35, 17, 22] it 1
+anneal D6-k8-R1 restart 0 new best 7.2333 sel [20, 92, 94, 90, 46, 35, 17, 22] it 2
+anneal D6-k8-R1 restart 0 new best 2.9333 sel [20, 22, 94, 90, 21, 35, 17, 22] it 7
+anneal D6-k8-R1 restart 0 new best 2.5 sel [20, 65, 48, 68, 21, 54, 17, 23] it 59
+anneal D6-k8-R1 restart 0 new best 1.5333 sel [101, 35, 7, 7, 71, 14, 6, 2] it 526
+anneal D6-k8-R1 restart 0 new best 1.35 sel [20, 47, 67, 18, 69, 68, 14, 6] it 17468
+anneal D6-k8-R1 restart 0 new best 1.25 sel [20, 47, 67, 20, 67, 69, 23, 0] it 17541
+anneal D6-k8-R1 restart 0 new best 1.1 sel [87, 51, 26, 26, 5, 75, 28, 25] it 19740
+anneal D6-k8-R1 restart 0 new best 0.8333 sel [87, 3, 26, 26, 5, 65, 27, 19] it 19793
+anneal D6-k8-R1 restart 0 new best 0.2667 sel [79, 118, 71, 1, 7, 51, 10, 13] it 20706
+anneal ZERO chiral D6-k8-R1 sel [115, 1, 71, 1, 7, 43, 10, 14]
+supp anneal done D6-k8-R1 best 0.0 zeros 1 iters 21038
+checkpoint supplements_results.json elapsed 17.5
+supp anneal start D6-k12-R2 ['A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'A3+A2', 'A3+A2', 'D4+A1', 'D4+A1', 'D4+A1'] 30 s
+anneal D6-k12-R2 restart 0 new best 166.0333 sel [104, 89, 12, 111, 115, 38, 30, 63, 9, 19, 16, 23] it 1
+anneal D6-k12-R2 restart 0 new best 158.4667 sel [104, 89, 12, 111, 115, 38, 30, 63, 7, 19, 16, 23] it 3
+anneal D6-k12-R2 restart 0 new best 104.1667 sel [104, 10, 12, 111, 75, 38, 30, 63, 7, 19, 16, 23] it 5
+anneal D6-k12-R2 restart 0 new best 92.1667 sel [104, 10, 69, 111, 75, 38, 30, 63, 7, 19, 16, 23] it 7
+anneal D6-k12-R2 restart 0 new best 84.9 sel [104, 10, 69, 111, 75, 38, 30, 26, 7, 19, 16, 23] it 9
+anneal D6-k12-R2 restart 0 new best 79.5 sel [104, 79, 69, 111, 75, 38, 30, 26, 7, 19, 16, 10] it 10
+anneal D6-k12-R2 restart 0 new best 77.3 sel [104, 50, 69, 111, 75, 38, 30, 26, 7, 13, 6, 19] it 14
+anneal D6-k12-R2 restart 0 new best 76.9 sel [104, 50, 69, 111, 75, 38, 30, 26, 7, 13, 11, 19] it 24
+anneal D6-k12-R2 restart 0 new best 43.7333 sel [104, 50, 69, 111, 113, 38, 30, 26, 7, 13, 11, 19] it 27
+anneal D6-k12-R2 restart 0 new best 43.2 sel [104, 50, 69, 111, 113, 38, 40, 26, 7, 4, 11, 19] it 29
+anneal D6-k12-R2 restart 0 new best 37.3333 sel [104, 50, 69, 111, 64, 38, 40, 26, 7, 4, 11, 26] it 31
+anneal D6-k12-R2 restart 0 new best 21.6 sel [104, 50, 69, 111, 64, 38, 47, 26, 7, 4, 11, 29] it 35
+anneal D6-k12-R2 restart 0 new best 21.0667 sel [104, 50, 69, 111, 64, 38, 47, 5, 7, 4, 4, 29] it 41
+anneal D6-k12-R2 restart 0 new best 18.1333 sel [104, 50, 111, 111, 64, 38, 47, 5, 7, 4, 4, 29] it 43
+anneal D6-k12-R2 restart 0 new best 15.7333 sel [11, 50, 111, 40, 13, 38, 47, 5, 7, 5, 4, 14] it 57
+anneal D6-k12-R2 restart 0 new best 12.8 sel [103, 13, 60, 40, 13, 55, 76, 5, 7, 5, 4, 14] it 78
+anneal D6-k12-R2 restart 0 new best 5.8667 sel [107, 68, 52, 38, 62, 54, 76, 59, 26, 17, 22, 27] it 118
+anneal D6-k12-R2 restart 0 new best 2.9333 sel [107, 68, 111, 38, 62, 54, 76, 59, 26, 16, 22, 16] it 124
+anneal D6-k12-R2 restart 0 new best 2.8 sel [9, 25, 110, 60, 37, 37, 65, 58, 43, 21, 3, 29] it 1028
+anneal D6-k12-R2 restart 0 new best 2.6667 sel [69, 65, 67, 62, 66, 69, 45, 16, 16, 24, 24, 21] it 4229
+anneal D6-k12-R2 restart 0 seg_best 2.6667 iters 4759
+anneal D6-k12-R2 restart 1 seg_best 2.8 iters 4801
+anneal D6-k12-R2 restart 2 seg_best 2.8 iters 4881
+supp anneal done D6-k12-R2 best 2.6666666666666665 zeros 0 iters 14441
+checkpoint supplements_results.json elapsed 47.5
+supp anneal start D6-k12-Wpop ['A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'A3+A2', 'A3+A2', 'D4+A1', 'D4+A1', 'D4+A1'] 25 s
+anneal D6-k12-Wpop restart 0 new best 2.5667 sel [119, 45, 67, 118, 118, 80, 58, 35, 67, 13, 13, 16] it 1
+anneal D6-k12-Wpop restart 0 new best 2.4833 sel [119, 45, 67, 118, 84, 80, 14, 35, 67, 13, 13, 22] it 6
+anneal D6-k12-Wpop restart 0 new best 2.3 sel [119, 45, 67, 118, 84, 80, 14, 35, 67, 13, 13, 2] it 7
+anneal D6-k12-Wpop restart 0 new best 0.9333 sel [119, 94, 111, 118, 95, 80, 14, 64, 41, 13, 13, 5] it 14
+anneal D6-k12-Wpop restart 0 new best 0.9 sel [43, 94, 111, 118, 95, 80, 14, 4, 41, 13, 13, 4] it 18
+anneal D6-k12-Wpop restart 0 new best 0.8 sel [42, 42, 91, 39, 59, 57, 63, 10, 41, 13, 29, 18] it 49
+anneal D6-k12-Wpop restart 0 new best 0.7667 sel [9, 108, 53, 57, 52, 117, 22, 31, 74, 3, 5, 8] it 169
+anneal D6-k12-Wpop restart 0 new best 0.5667 sel [51, 113, 77, 46, 6, 35, 50, 62, 0, 17, 8, 18] it 319
+anneal ZERO chiral D6-k12-Wpop sel [51, 113, 77, 46, 6, 35, 50, 62, 0, 17, 28, 18]
+supp anneal done D6-k12-Wpop best 0.0 zeros 1 iters 321
+checkpoint supplements_results.json elapsed 47.6
+supp anneal start D8-k8-R1 ['D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'A4+A3', 'A4+A3', 'D4+D4', 'D4+D4'] 35 s
+anneal D8-k8-R1 restart 0 new best 9.3857 sel [130, 195, 192, 120, 621, 481, 16, 17] it 3
+anneal D8-k8-R1 restart 0 new best 8.2634 sel [91, 195, 192, 120, 621, 481, 16, 17] it 6
+anneal D8-k8-R1 restart 0 new best 6.7054 sel [10, 34, 19, 120, 621, 481, 20, 17] it 14
+anneal D8-k8-R1 restart 0 new best 6.3795 sel [124, 34, 19, 120, 621, 481, 20, 17] it 15
+anneal D8-k8-R1 restart 0 new best 5.4938 sel [124, 199, 19, 120, 621, 481, 23, 17] it 19
+anneal D8-k8-R1 restart 0 new best 5.4768 sel [95, 199, 19, 120, 621, 481, 0, 17] it 22
+anneal D8-k8-R1 restart 0 new best 4.1384 sel [107, 129, 91, 49, 778, 500, 19, 9] it 81
+anneal D8-k8-R1 restart 0 new best 3.5214 sel [107, 118, 42, 49, 778, 500, 19, 9] it 85
+anneal D8-k8-R1 restart 0 new best 3.175 sel [107, 118, 42, 49, 778, 500, 19, 14] it 89
+anneal D8-k8-R1 restart 0 new best 3.0518 sel [107, 118, 42, 49, 778, 500, 7, 14] it 92
+anneal D8-k8-R1 restart 0 new best 2.9393 sel [146, 12, 142, 189, 327, 722, 8, 21] it 557
+anneal D8-k8-R1 restart 0 new best 2.7009 sel [122, 215, 125, 204, 755, 112, 19, 2] it 943
+anneal D8-k8-R1 restart 0 new best 2.5857 sel [36, 122, 197, 208, 317, 755, 16, 26] it 1358
+anneal D8-k8-R1 restart 0 new best 2.1107 sel [36, 122, 197, 208, 317, 630, 11, 11] it 1393
+anneal D8-k8-R1 restart 0 new best 2.1 sel [36, 122, 199, 208, 317, 357, 0, 0] it 1638
+anneal D8-k8-R1 restart 0 new best 2.0589 sel [36, 121, 199, 208, 317, 357, 4, 16] it 1740
+anneal D8-k8-R1 restart 0 new best 2.0268 sel [207, 121, 199, 208, 317, 357, 4, 16] it 1791
+anneal D8-k8-R1 restart 0 new best 1.9946 sel [207, 121, 199, 208, 317, 357, 6, 16] it 1818
+anneal D8-k8-R1 restart 0 new best 1.7161 sel [12, 97, 40, 208, 317, 357, 16, 17] it 1983
+anneal D8-k8-R1 restart 0 new best 1.6482 sel [12, 97, 40, 208, 317, 357, 16, 23] it 2011
+anneal D8-k8-R1 restart 0 new best 1.5625 sel [12, 97, 40, 208, 317, 357, 16, 16] it 2067
+anneal D8-k8-R1 restart 0 new best 1.3429 sel [86, 97, 40, 208, 317, 357, 5, 4] it 2123
+anneal D8-k8-R1 restart 0 new best 1.2661 sel [86, 97, 40, 208, 317, 357, 5, 10] it 2126
+anneal D8-k8-R1 restart 0 new best 1.1857 sel [86, 97, 40, 208, 317, 357, 5, 11] it 2128
+anneal D8-k8-R1 restart 0 new best 0.9214 sel [16, 97, 40, 208, 317, 357, 11, 11] it 2143
+anneal D8-k8-R1 restart 0 seg_best 0.9214 iters 2341
+anneal D8-k8-R1 restart 1 new best 0.7714 sel [162, 143, 40, 143, 491, 768, 6, 18] it 1386
+anneal D8-k8-R1 restart 1 new best 0.7357 sel [19, 143, 141, 143, 491, 768, 6, 1] it 1398
+anneal D8-k8-R1 restart 1 new best 0.6143 sel [19, 143, 141, 143, 491, 768, 9, 27] it 1419
+anneal D8-k8-R1 restart 1 new best 0.5429 sel [19, 143, 141, 19, 449, 768, 9, 22] it 1508
+anneal D8-k8-R1 restart 1 new best 0.4714 sel [19, 40, 141, 19, 449, 768, 31, 5] it 1649
+anneal D8-k8-R1 restart 1 new best 0.45 sel [19, 50, 141, 89, 449, 768, 15, 22] it 2030
+anneal D8-k8-R1 restart 1 new best 0.3786 sel [19, 50, 141, 89, 449, 768, 18, 15] it 2093
+anneal D8-k8-R1 restart 1 seg_best 0.3786 iters 2389
+anneal D8-k8-R1 restart 2 seg_best 0.6071 iters 2379
+supp anneal done D8-k8-R1 best 0.3785714285714286 zeros 0 iters 7109
+checkpoint supplements_results.json elapsed 82.7
+supp anneal start D8-k12-Wpop ['D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'D5+A2', 'A4+A3', 'A4+A3', 'A4+A3', 'D4+D4', 'D4+D4', 'D4+D4'] 35 s
+anneal D8-k12-Wpop restart 0 new best 0.8188 sel [9, 129, 207, 54, 7, 221, 200, 84, 261, 24, 16, 8] it 1
+anneal D8-k12-Wpop restart 0 new best 0.458 sel [9, 129, 207, 190, 7, 221, 200, 84, 261, 24, 16, 8] it 2
+anneal D8-k12-Wpop restart 0 new best 0.2179 sel [36, 26, 61, 119, 171, 78, 268, 173, 129, 17, 10, 21] it 108
+anneal D8-k12-Wpop restart 0 new best 0.1991 sel [129, 32, 183, 53, 141, 120, 531, 247, 770, 24, 8, 21] it 285
+anneal ZERO chiral D8-k12-Wpop sel [155, 42, 179, 130, 106, 91, 440, 13, 479, 27, 9, 18]
+supp anneal done D8-k12-Wpop best 0.0 zeros 1 iters 612
+checkpoint supplements_results.json elapsed 87.4
+supp anneal start D10-k8-R1 ['D7+A2', 'D7+A2', 'D7+A2', 'D5+D5', 'D5+D5', 'D9', 'D8+A1', 'b:A8'] 35 s
+anneal D10-k8-R1 restart 0 new best 2.5326 sel [366, 286, 27, 66, 99, 4, 64, 1546] it 13
+anneal D10-k8-R1 restart 0 new best 2.3905 sel [297, 286, 204, 111, 99, 8, 9, 1546] it 19
+anneal D10-k8-R1 restart 0 new best 2.2935 sel [297, 286, 204, 111, 8, 8, 9, 1546] it 21
+anneal D10-k8-R1 restart 0 new best 2.2366 sel [334, 286, 368, 55, 8, 7, 9, 1546] it 32
+anneal D10-k8-R1 restart 0 new best 2.1157 sel [334, 286, 188, 61, 6, 0, 9, 1546] it 41
+anneal D10-k8-R1 restart 0 new best 2.0892 sel [334, 286, 188, 88, 92, 0, 9, 1546] it 42
+anneal D10-k8-R1 restart 0 new best 2.0851 sel [334, 286, 188, 88, 92, 5, 9, 1546] it 46
+anneal D10-k8-R1 restart 0 new best 2.0821 sel [334, 286, 188, 109, 45, 5, 9, 1546] it 51
+anneal D10-k8-R1 restart 0 new best 2.0037 sel [334, 302, 188, 109, 64, 5, 9, 1546] it 54
+anneal D10-k8-R1 restart 0 new best 1.9826 sel [334, 302, 188, 109, 61, 5, 9, 1546] it 55
+anneal D10-k8-R1 restart 0 new best 1.9823 sel [334, 302, 188, 36, 92, 5, 9, 1546] it 60
+anneal D10-k8-R1 restart 0 new best 1.3755 sel [334, 302, 188, 36, 92, 5, 22, 1546] it 61
+anneal D10-k8-R1 restart 0 new best 1.2468 sel [334, 302, 188, 52, 92, 3, 22, 1546] it 68
+anneal D10-k8-R1 restart 0 new best 1.1386 sel [334, 302, 188, 114, 90, 3, 22, 1546] it 72
+anneal D10-k8-R1 restart 0 seg_best 1.1386 iters 83
+anneal D10-k8-R1 restart 1 new best 1.1037 sel [77, 399, 74, 115, 11, 0, 65, 457] it 20
+anneal D10-k8-R1 restart 1 new best 1.076 sel [77, 399, 74, 81, 11, 0, 65, 457] it 24
+anneal D10-k8-R1 restart 1 new best 0.8794 sel [77, 399, 89, 81, 11, 5, 17, 457] it 29
+anneal D10-k8-R1 restart 1 new best 0.8312 sel [385, 24, 310, 77, 54, 0, 29, 2071] it 89
+anneal D10-k8-R1 restart 1 seg_best 0.8312 iters 92
+anneal D10-k8-R1 restart 2 seg_best 1.0409 iters 93
+supp anneal done D10-k8-R1 best 0.8311507936507936 zeros 0 iters 268
+checkpoint supplements_results.json elapsed 126.7
+supp sample D6 k 12 trials 200 chiral 200 fused 0 joint_all {'separated': 200, 'of': 200} R1_all {'separated': 200, 'of': 200} R2_all {'separated': 200, 'of': 200}
+checkpoint supplements_results.json elapsed 128.7
+supp sample D6 k 16 trials 200 chiral 200 fused 0 joint_all {'separated': 200, 'of': 200} R1_all {'separated': 200, 'of': 200} R2_all {'separated': 200, 'of': 200}
+checkpoint supplements_results.json elapsed 156.3
+supp sample D8 k 12 trials 200 chiral 196 fused 4 joint_all {'separated': 196, 'of': 196} R1_all {'separated': 196, 'of': 196} R2_all {'separated': 196, 'of': 196}
+checkpoint supplements_results.json elapsed 170.4
+supp sample D8 k 16 trials 200 chiral 199 fused 1 joint_all {'separated': 199, 'of': 199} R1_all {'separated': 199, 'of': 199} R2_all {'separated': 199, 'of': 199}
+checkpoint supplements_results.json elapsed 216.6
+supp sample D10 k 12 trials 150 chiral 71 fused 79 joint_all {'separated': 71, 'of': 71} R1_all {'separated': 71, 'of': 71} R2_all {'separated': 71, 'of': 71}
+checkpoint supplements_results.json elapsed 460.0
+supp sample D10 k 16 trials 150 chiral 119 fused 31 joint_all {'separated': 119, 'of': 119} R1_all {'separated': 119, 'of': 119} R2_all {'separated': 119, 'of': 119}
+checkpoint supplements_results.json elapsed 856.9
+stage done supp elapsed 856.9
+bench E8 k 3 hist 1920 step2 5760 triple 512 det_ext 0 det_sorted 0 jphi_root_entries 167215104000 t_hist_step2 0.00261 t_frame 6.6e-05 t_jphi_extrap_s 46279.2
+checkpoint benchmark_results.json elapsed 23.0
+bench E8 k 5 hist 7680 step2 17040 triple 32768 det_ext 0 det_sorted 0 jphi_root_entries 167215104000 t_hist_step2 0.00786 t_frame 6.7e-05 t_jphi_extrap_s 46885.5
+checkpoint benchmark_results.json elapsed 29.1
+bench E8 k 8 hist 61440 step2 29040 triple 16777216 det_ext 0 det_sorted 0 jphi_root_entries 167215104000 t_hist_step2 0.04788 t_frame 6.8e-05 t_jphi_extrap_s 47043.3
+checkpoint benchmark_results.json elapsed 29.6
+bench D8 k 3 hist 896 step2 3024 triple 512 det_ext 33280 det_sorted 59136 jphi_root_entries 578027520 t_hist_step2 0.00076 t_frame 3.3e-05 t_jphi_extrap_s 167.8
+checkpoint benchmark_results.json elapsed 29.8
+bench D8 k 5 hist 3584 step2 2688 triple 32768 det_ext 133120 det_sorted 59136 jphi_root_entries 578027520 t_hist_step2 0.00131 t_frame 3.1e-05 t_jphi_extrap_s 161.6
+checkpoint benchmark_results.json elapsed 30.6
+bench D8 k 8 hist 28672 step2 5264 triple 16777216 det_ext 1064960 det_sorted 59136 jphi_root_entries 578027520 t_hist_step2 0.01121 t_frame 3.2e-05 t_jphi_extrap_s 164.5
+checkpoint benchmark_results.json elapsed 33.5
+bench D8 k 12 hist 458752 step2 5824 triple 68719476736 det_ext 17039360 det_sorted 59136 jphi_root_entries 578027520 t_hist_step2 0.25305 t_frame 3.7e-05 t_jphi_extrap_s 188.8
+checkpoint benchmark_results.json elapsed 59.0
+stage done bench elapsed 59.0
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+D10 targeted b:A7+A1_a type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A7+A1_b type ['A7', 'A1'] count 5760 outer_inv False
+D10 targeted b:A5+A3_b type ['A5', 'A3'] count 26880 outer_inv False
+D10 targeted b:A5+A3_c type ['A5', 'A3'] count 26880 outer_inv False
+FINAL joint chirality-zero 0 (corroboration only); combined outer pairs 12852/12852 joint both/all separated; R2 both 12852/12852; R1 both misses 50; Wpop both misses 283; supplement-zero chiral preserved 3 in collisions.json; verify PASS

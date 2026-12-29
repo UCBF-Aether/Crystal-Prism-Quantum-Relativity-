@@ -1,0 +1,20 @@
+probe family A5: |Fa|=|Fb|=16, tau swaps, disjoint OK
+probe family A3+A1: |Fa|=|Fb|=120, tau swaps, disjoint OK
+probe family A1^3: |Fa|=|Fb|=60, tau swaps, disjoint OK
+root (1, 1, 0, 0, 0, 0): orthogonal complement components sizes [2, 24] = A1+D4, no D5+A1 OK
+root (1, -1, 0, 0, 0, 0): orthogonal complement components sizes [2, 24] = A1+D4, no D5+A1 OK
+characters of Aut(D6): det and sgn each independent of outer parity (equal fibers) OK
+split S=(A5_a): Stab parity {+1} only, intertwiner det/sgn attain {+1,-1} OK
+fused S=(empty): intertwiner coset = all Aut, det/sgn attain {+1,-1} OK
+partition [6]: Q_c identity (64 eps x 8 patterns) + Fourier moment identity OK
+partition [4, 2]: Q_c identity (64 eps x 8 patterns) + Fourier moment identity OK
+partition [2, 2, 2]: Q_c identity (64 eps x 8 patterns) + Fourier moment identity OK
+hafnian identity E[(prod eps) Q_c^3] = 6 haf(B_c) for all color patterns c OK
+diagonal role: Det_a has diagonal ext entry, Det_b has none; Det_a != Det_b OK
+Levi encoding path4: padded nv=10 me=9 N=37, blocks>=2, component supports recover partitions, types distinguished by block sizes OK
+Levi encoding star4: padded nv=10 me=9 N=37, blocks>=2, component supports recover partitions, types distinguished by block sizes OK
+counting r=4: orbits >= 2^20/5! , bits >= r^2/2 = 8 OK
+counting r=8: orbits >= 2^72/9! , bits >= r^2/2 = 32 OK
+counting r=16: orbits >= 2^272/17! , bits >= r^2/2 = 128 OK
+counting r=32: orbits >= 2^1056/33! , bits >= r^2/2 = 512 OK
+ALL CHECKS PASSED
