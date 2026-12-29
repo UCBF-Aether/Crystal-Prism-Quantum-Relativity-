@@ -1,0 +1,11 @@
+translate_mask vs core020.translate: OK (180)
+H-flip Hist/margin invariance: OK (80)
+hist_sketch + group_digest translate-invariance: OK (k=6,7,8)
+full support => T3 kernel 0: OK (30)
+example bent_quad_k6: {'alpha': (-4, -4, -4, -4, -4, -4), 'H': [], 'N': 28, 'support_size': 64, 't3_dim': 0, 't4_dim': 0, 'hflip_rank': 0, 'excess_dim': 0, 'binary_flips': 0, 'binary_nontranslate': 0, 'collisions': 0}
+example parity_lift_bent_k7: {'alpha': (0, 0, 0, 0, 0, 0, -8), 'H': [0, 1, 2, 3, 4, 5], 'N': 64, 'support_size': 65, 't3_dim': 63, 't4_dim': 6, 'hflip_rank': 6, 'excess_dim': 57, 'binary_flips': 0, 'binary_nontranslate': 0, 'collisions': 0}
+example dup_lift_bent_k7: {'alpha': (-8, -8, -8, -8, -8, -8, 0), 'H': [6], 'N': 56, 'support_size': 64, 't3_dim': 0, 't4_dim': 0, 'hflip_rank': 0, 'excess_dim': 0, 'binary_flips': 0, 'binary_nontranslate': 0, 'collisions': 0}
+example product_3_3_k6: {'alpha': (0, 0, 8, 0, 0, 0), 'H': [0, 1, 3, 4, 5], 'N': 16, 'support_size': 10, 't3_dim': 4, 't4_dim': 3, 'hflip_rank': 3, 'excess_dim': 1, 'binary_flips': 7, 'binary_nontranslate': 0, 'collisions': 0}
+example xorsum_3_3_k6: {'alpha': (0, 0, 0, 0, 0, 0), 'H': [0, 1, 2, 3, 4, 5], 'N': 32, 'support_size': 5, 't3_dim': 4, 't4_dim': 3, 'hflip_rank': 3, 'excess_dim': 1, 'binary_flips': 7, 'binary_nontranslate': 0, 'collisions': 0}
+cluster_translates: OK (10 clusters / 20 masks)
+STAGE0 DONE elapsed=0.92s

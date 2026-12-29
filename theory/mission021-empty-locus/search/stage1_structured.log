@@ -1,0 +1,23 @@
+k=6 pool unique=260895 generated=332159 elapsed=3.9s
+k=6 half=183575 groups=97156 multi=12324 cand_tables=98743 elapsed=8.8s
+k=6 sketch_subgroups=25346 max_subgroup=32 elapsed=23.4s
+k=6 translate_pairs=108475 rep_pairs_checked=0 skipped=0 hist_eq_rep_pairs=0 collisions=0 elapsed=24.5s
+k=6 min_dist={'dist': 44, 'mask1': '144715521460273696', 'mask2': '38421886224859144', 'alpha1': (-8, 8, 2, -2, 0, 0), 'alpha2': (-8, -8, -2, 2, 0, 0)} checked=3000 elapsed=28.6s
+k=6 DONE half=183575 multi=12324 rep_checked=0 collisions=0 jstar=0
+k=7 pool unique=232916 generated=311816 elapsed=4.8s
+k=7 half=176065 groups=124549 multi=8380 cand_tables=59896 elapsed=15.0s
+k=7 sketch_subgroups=7409 max_subgroup=128 elapsed=54.1s
+k=7 translate_pairs=85037 rep_pairs_checked=0 skipped=0 hist_eq_rep_pairs=0 collisions=0 elapsed=55.1s
+k=7 min_dist={'dist': 456, 'mask1': '3675162692378702592', 'mask2': '3675161599745707008', 'alpha1': (0, 8, 0, -8, 8, -8, 24), 'alpha2': (0, -8, 0, -8, -8, 8, 24)} checked=3000 elapsed=94.1s
+k=7 DONE half=176065 multi=8380 rep_checked=0 collisions=0 jstar=0
+k=8 pool unique=146241 generated=239303 elapsed=4.9s
+k=8 half=106427 groups=81790 multi=4524 cand_tables=29161 elapsed=13.2s
+k=8 sketch_subgroups=5411 max_subgroup=128 elapsed=44.1s
+k=8 translate_pairs=221050 rep_pairs_checked=0 skipped=0 hist_eq_rep_pairs=0 collisions=0 elapsed=45.0s
+k=8 pool unique=146104 generated=239458 elapsed=4.4s
+k=8 half=106226 groups=81720 multi=4486 cand_tables=28992 elapsed=12.5s
+k=8 sketch_subgroups=5339 max_subgroup=128 elapsed=50.1s
+k=8 translate_pairs=220246 rep_pairs_checked=0 skipped=0 hist_eq_rep_pairs=0 collisions=0 elapsed=51.2s
+k=8 min_dist={'dist': 2936, 'mask1': '61748236647052418077983724826861366600', 'mask2': '17688182582810571357858262612469200779519989083791928561157632265469663641600', 'alpha1': (8, 0, 8, -8, 0, -8, 0, 56), 'alpha2': (8, 0, 8, 8, 0, 8, 0, -56)} checked=500 elapsed=81.5s
+k=8 DONE half=106226 multi=4486 rep_checked=0 collisions=0 jstar=0
+STAGE1 DONE collisions=0 jstar=0

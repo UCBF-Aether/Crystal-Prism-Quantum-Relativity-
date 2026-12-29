@@ -1,0 +1,7 @@
+PASS empty/singleton Hist empty
+PASS full table flips invariant
+PASS complement adversarial: equal margins+Hist => translate
+PASS all-half-ish k=6 flips + random pairs (30 flips)
+PASS D-model histogram = 2x A-model, 4 sign roots (brute k=3)
+PASS non-binary d=0 fiber present, binary absent
+ALL PASS

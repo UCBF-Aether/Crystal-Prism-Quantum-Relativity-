@@ -1,0 +1,7 @@
+The half-margin locus is empty, and this time it is a proof, not a search result.
+
+Mission 020 mapped exactly where a counterexample would have to hide and found zero collisions in searched domains. But zero collisions can never prove completeness in an infinite domain, so Mission 021 proved it. The missing move was choosing the moment characters from a bad relation itself, instead of from subcharacters of a flipped character. Induction on relation length then does the rest: lower relations make every lower monomial invariant and force shifted characters out of the Fourier support, leaving two main terms whose sign flip contradicts Hist equality.
+
+So Hist alone is complete on partition families, half margins included, for every k. On that domain, equal J* fingerprint means Weyl-equivalent, proved. General subsystem tuples outside partition families and detector chirality remain open, plainly stated. The search agreed, zero collisions across structured pools, 18.4 million sign flips, and exhaustive k=6 slices, but the search is corroboration, not the proof. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission021-empty-locus

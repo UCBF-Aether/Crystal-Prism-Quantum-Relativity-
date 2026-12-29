@@ -1,0 +1,99 @@
+{
+ "stage": 4,
+ "seed": 609104,
+ "k": 6,
+ "cases": {
+  "M2": {
+   "M": 2,
+   "enum_counts": "M=2 enumerated=63 half=63 canonical=63",
+   "canonical_reps": 63,
+   "exact_key_groups": 63,
+   "max_group": 1,
+   "interpretations": {
+    "x=S": {
+     "multi_groups": 0,
+     "candidate_reps": 0,
+     "candidate_pairs": 0,
+     "sketch_equal_pairs_exact_checked": 0,
+     "hist_equal_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    },
+    "x=complement(S)": {
+     "multi_groups": 0,
+     "candidate_reps": 0,
+     "candidate_pairs": 0,
+     "sketch_equal_pairs_exact_checked": 0,
+     "hist_equal_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    }
+   },
+   "elapsed_s": 0.0
+  },
+  "M4": {
+   "M": 4,
+   "enum_counts": "M=4 enumerated=39711 half=37751 canonical=9926",
+   "canonical_reps": 9926,
+   "exact_key_groups": 9926,
+   "max_group": 1,
+   "interpretations": {
+    "x=S": {
+     "multi_groups": 0,
+     "candidate_reps": 0,
+     "candidate_pairs": 0,
+     "sketch_equal_pairs_exact_checked": 0,
+     "hist_equal_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    },
+    "x=complement(S)": {
+     "multi_groups": 0,
+     "candidate_reps": 0,
+     "candidate_pairs": 0,
+     "sketch_equal_pairs_exact_checked": 0,
+     "hist_equal_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    }
+   },
+   "elapsed_s": 0.02
+  },
+  "M6": {
+   "M": 6,
+   "enum_counts": "M=6 enumerated=7028847 half=6404739 canonical=1072339",
+   "canonical_reps": 1072339,
+   "exact_key_groups": 1072339,
+   "max_group": 1,
+   "interpretations": {
+    "x=S": {
+     "multi_groups": 0,
+     "candidate_reps": 0,
+     "candidate_pairs": 0,
+     "sketch_equal_pairs_exact_checked": 0,
+     "hist_equal_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    },
+    "x=complement(S)": {
+     "multi_groups": 0,
+     "candidate_reps": 0,
+     "candidate_pairs": 0,
+     "sketch_equal_pairs_exact_checked": 0,
+     "hist_equal_pairs": 0,
+     "collisions": [],
+     "min_hist_dist_sample": null,
+     "min_dist_pairs_checked": 0
+    }
+   },
+   "elapsed_s": 4.2
+  }
+ },
+ "total_collisions": 0,
+ "claim": "complete for binary k=6, N in {2,4,6,58,60,62}, >=1 half margin, equal margins, nonconjugate Hist-equal: none (within exact-key/sketch grouping, no false negatives)"
+}

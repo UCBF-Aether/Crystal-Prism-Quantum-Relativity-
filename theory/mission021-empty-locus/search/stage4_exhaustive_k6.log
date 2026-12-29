@@ -1,0 +1,10 @@
+M=2 enumerated=63 half=63 canonical=63
+M=2 x=S: multi=0 cand_pairs=0 sketch_pairs=0 hist_eq=0 collisions=0 min_dist=None
+M=2 x=complement(S): multi=0 cand_pairs=0 sketch_pairs=0 hist_eq=0 collisions=0 min_dist=None
+M=4 enumerated=39711 half=37751 canonical=9926
+M=4 x=S: multi=0 cand_pairs=0 sketch_pairs=0 hist_eq=0 collisions=0 min_dist=None
+M=4 x=complement(S): multi=0 cand_pairs=0 sketch_pairs=0 hist_eq=0 collisions=0 min_dist=None
+M=6 enumerated=7028847 half=6404739 canonical=1072339
+M=6 x=S: multi=0 cand_pairs=0 sketch_pairs=0 hist_eq=0 collisions=0 min_dist=None
+M=6 x=complement(S): multi=0 cand_pairs=0 sketch_pairs=0 hist_eq=0 collisions=0 min_dist=None
+STAGE4 DONE collisions=0

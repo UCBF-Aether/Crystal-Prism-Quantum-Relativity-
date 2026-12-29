@@ -1,0 +1,11 @@
+PASS CE pair margins equal (8,10,10,10,8)
+PASS CE pair |hat| equal
+PASS CE pair Hist differ
+PASS CE pair not translates
+PASS CE moment M=160 vs -96 diff=-prod (got 160,-96,prod 256)
+PASS CE shifted hats 16,26 vanish
+PASS k=4 N=8 exhaustive: 12870 tables, 870 Hist classes, non-translate collisions 0
+PASS random half-margin k=6,7 flips Hist-invariant + no swap collision (4800 flips)
+PASS search collisions.json empty
+PASS search summary total collisions 0
+ALL PASS

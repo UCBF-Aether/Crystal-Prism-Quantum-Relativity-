@@ -1,0 +1,79 @@
+k=6 pool unique=260725 half=183793 min_support=1 elapsed=7.3s
+k=6 selected=12000 (global_cap=12000, per_family_cap=1500) support_range=(1,13) elapsed=7.6s
+k=6 analyzed 2000/12000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=8.2s
+k=6 analyzed 4000/12000 excess_pos=1910 bin_nontrans=0 collisions=0 elapsed=9.2s
+k=6 analyzed 6000/12000 excess_pos=3466 bin_nontrans=0 collisions=0 elapsed=10.1s
+k=6 analyzed 8000/12000 excess_pos=4885 bin_nontrans=0 collisions=0 elapsed=12.4s
+k=6 analyzed 10000/12000 excess_pos=6321 bin_nontrans=0 collisions=0 elapsed=13.4s
+k=6 analyzed 12000/12000 excess_pos=7794 bin_nontrans=0 collisions=0 elapsed=21.4s
+k=6 DONE analyzed=12000 excess_pos=7794 excess_t4_pos=0 bin_flips=56263 bin_nontrans=0 collisions=0 elapsed=21.4s
+k=7 pool unique=233049 half=176214 min_support=1 elapsed=10.9s
+k=7 selected=10000 (global_cap=10000, per_family_cap=1200) support_range=(1,22) elapsed=11.1s
+k=7 analyzed 2000/10000 excess_pos=624 bin_nontrans=0 collisions=0 elapsed=12.2s
+k=7 analyzed 4000/10000 excess_pos=1469 bin_nontrans=0 collisions=0 elapsed=19.2s
+k=7 analyzed 6000/10000 excess_pos=1570 bin_nontrans=4863 collisions=0 elapsed=48.4s
+k=7 pool unique=232869 half=176507 min_support=1 elapsed=10.7s
+k=7 selected=10000 (global_cap=10000, per_family_cap=1200) support_range=(1,22) elapsed=11.1s
+k=7 analyzed 1000/10000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=11.5s
+k=7 analyzed 2000/10000 excess_pos=577 bin_nontrans=0 collisions=0 elapsed=12.1s
+k=7 analyzed 3000/10000 excess_pos=1060 bin_nontrans=0 collisions=0 elapsed=13.3s
+k=7 analyzed 4000/10000 excess_pos=1379 bin_nontrans=0 collisions=0 elapsed=18.2s
+k=7 analyzed 5000/10000 excess_pos=1385 bin_nontrans=0 collisions=0 elapsed=19.6s
+k=7 analyzed 6000/10000 excess_pos=1576 bin_nontrans=9775 collisions=0 elapsed=72.9s
+k=7 pool unique=232869 half=176507 min_support=1 elapsed=10.9s
+k=7 selected=10000 (global_cap=10000, per_family_cap=1200) support_range=(1,22) elapsed=11.2s
+k=7 analyzed 1000/10000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=11.6s
+k=7 analyzed 2000/10000 excess_pos=577 bin_nontrans=0 collisions=0 elapsed=12.2s
+k=7 analyzed 3000/10000 excess_pos=1060 bin_nontrans=0 collisions=0 elapsed=13.4s
+k=7 analyzed 4000/10000 excess_pos=1379 bin_nontrans=0 collisions=0 elapsed=18.4s
+k=7 analyzed 5000/10000 excess_pos=1385 bin_nontrans=0 collisions=0 elapsed=19.8s
+k=7 analyzed 6000/10000 excess_pos=1576 bin_nontrans=9775 collisions=0 elapsed=44.2s
+k=7 analyzed 7000/10000 excess_pos=2576 bin_nontrans=62097 collisions=0 elapsed=170.2s
+k=7 pool unique=232869 half=176507 min_support=1 elapsed=10.8s
+k=7 selected=10000 (global_cap=10000, per_family_cap=1200) support_range=(1,22) elapsed=11.0s
+k=7 analyzed 1000/10000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=11.4s
+k=7 analyzed 2000/10000 excess_pos=577 bin_nontrans=0 collisions=0 elapsed=12.0s
+k=7 analyzed 3000/10000 excess_pos=1060 bin_nontrans=0 collisions=0 elapsed=13.1s
+k=7 analyzed 4000/10000 excess_pos=1379 bin_nontrans=0 collisions=0 elapsed=17.5s
+k=7 analyzed 5000/10000 excess_pos=1385 bin_nontrans=0 collisions=0 elapsed=18.9s
+k=7 analyzed 6000/10000 excess_pos=1576 bin_nontrans=9775 collisions=0 elapsed=39.9s
+k=7 analyzed 7000/10000 excess_pos=2576 bin_nontrans=62097 collisions=0 elapsed=145.2s
+k=7 pool unique=232869 half=176507 min_support=1 elapsed=10.8s
+k=7 selected=10000 (global_cap=10000, per_family_cap=1200) support_range=(1,22) elapsed=11.1s
+k=7 analyzed 1000/10000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=11.6s
+k=7 analyzed 2000/10000 excess_pos=577 bin_nontrans=0 collisions=0 elapsed=12.3s
+k=7 analyzed 3000/10000 excess_pos=1060 bin_nontrans=0 collisions=0 elapsed=13.3s
+k=7 analyzed 4000/10000 excess_pos=1379 bin_nontrans=0 collisions=0 elapsed=17.1s
+k=7 analyzed 5000/10000 excess_pos=1385 bin_nontrans=0 collisions=0 elapsed=18.6s
+k=7 analyzed 6000/10000 excess_pos=1576 bin_nontrans=9775 collisions=0 elapsed=36.8s
+k=7 analyzed 7000/10000 excess_pos=2576 bin_nontrans=62097 collisions=0 elapsed=128.3s
+k=7 analyzed 8000/10000 excess_pos=3576 bin_nontrans=113158 collisions=0 elapsed=234.9s
+k=7 pool unique=232869 half=176507 min_support=1 elapsed=10.8s
+k=7 selected=10000 (global_cap=10000, per_family_cap=1200) support_range=(1,22) elapsed=11.1s
+k=7 analyzed 1000/10000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=11.6s
+k=7 analyzed 2000/10000 excess_pos=577 bin_nontrans=0 collisions=0 elapsed=12.2s
+k=7 analyzed 3000/10000 excess_pos=1060 bin_nontrans=0 collisions=0 elapsed=13.0s
+k=7 analyzed 4000/10000 excess_pos=1379 bin_nontrans=0 collisions=0 elapsed=15.2s
+k=7 analyzed 5000/10000 excess_pos=1385 bin_nontrans=0 collisions=0 elapsed=16.6s
+k=7 analyzed 6000/10000 excess_pos=1576 bin_nontrans=9775 collisions=0 elapsed=29.6s
+k=7 analyzed 7000/10000 excess_pos=2576 bin_nontrans=62097 collisions=0 elapsed=92.6s
+k=7 analyzed 8000/10000 excess_pos=3576 bin_nontrans=113158 collisions=0 elapsed=156.2s
+k=7 analyzed 9000/10000 excess_pos=4576 bin_nontrans=158687 collisions=0 elapsed=216.1s
+k=7 analyzed 10000/10000 excess_pos=5120 bin_nontrans=169264 collisions=0 elapsed=236.4s
+k=7 DONE analyzed=10000 excess_pos=5120 excess_t4_pos=0 bin_flips=205887 bin_nontrans=169264 collisions=0 elapsed=236.36s
+k=8 pool unique=146069 half=106907 min_support=1 elapsed=11.0s
+k=8 selected=6000 (global_cap=6000, per_family_cap=800) support_range=(1,34) elapsed=11.1s
+k=8 analyzed 1000/6000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=12.0s
+k=8 analyzed 2000/6000 excess_pos=376 bin_nontrans=0 collisions=0 elapsed=12.7s
+k=8 analyzed 3000/6000 excess_pos=767 bin_nontrans=8960 collisions=0 elapsed=89.4s
+k=8 analyzed 4000/6000 excess_pos=1767 bin_nontrans=35319 collisions=0 elapsed=311.0s
+k=8 pool unique=146069 half=106907 min_support=1 elapsed=11.4s
+k=8 selected=6000 (global_cap=6000, per_family_cap=800) support_range=(1,34) elapsed=11.6s
+k=8 analyzed 1000/6000 excess_pos=0 bin_nontrans=0 collisions=0 elapsed=12.5s
+k=8 analyzed 2000/6000 excess_pos=376 bin_nontrans=0 collisions=0 elapsed=13.2s
+k=8 analyzed 3000/6000 excess_pos=767 bin_nontrans=4582 collisions=0 elapsed=74.0s
+k=8 analyzed 4000/6000 excess_pos=1767 bin_nontrans=17691 collisions=0 elapsed=248.4s
+k=8 analyzed 5000/6000 excess_pos=2387 bin_nontrans=22440 collisions=0 elapsed=313.9s
+k=8 analyzed 6000/6000 excess_pos=3270 bin_nontrans=32705 collisions=0 elapsed=358.9s
+k=8 DONE analyzed=6000 excess_pos=3270 excess_t4_pos=0 bin_flips=41526 bin_nontrans=32705 collisions=0 elapsed=358.92s
+STAGE2 DONE collisions=0 jstar=0

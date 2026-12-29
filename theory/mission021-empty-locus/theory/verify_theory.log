@@ -1,0 +1,8 @@
+[1] moment identity Hist=monomial: 240 checks; xor-zero degree<=|E|+2 monomials: 20824 OK
+[2] quadratic pair margins (8,10,10,10,8), |hat| equal, T3 holds, bad relation (2, 8, 18, 24), shifted hats 16/26 vanish, M(E,psi) 160 vs -96, diff -prod=-256 OK
+[3] induction algebra L=4..9: 48000 (Lambda,relation) checks OK
+[4a] flip sign linearity + (T_L) L<=6: 7869 relation checks OK
+[4b] random all-half k=7 graph pairs: 60 pairs (20 deliberate flips), 20 Hist-equal (all H-flips) OK
+[5a] Step2 -> Hist marginalisation: 20 tables OK
+[5b] delta-parity single table x_R=[3, 2, 1, 2, 1, 2, 2, 1] hat=[14, 0, 2, 0, 2, 0, 2, 4] c=1 OK (non-vacuous alone; pair excluded by Theorem 2)
+ALL CHECKS PASSED in 33.6s
