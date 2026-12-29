@@ -1,0 +1,16 @@
+PASS attack_L5_general_completeness_succeeds_outside_domain L5 collides C6+C6 vs C12 subsystem pairs in A11 (non-conjugate: component structure); search corroboration is scoped, and general L5 completeness would imply GI in P
+PASS attack_1WL_regular_blindness stable 1-WL colors identical on cycle pair (regular)
+PASS attack_fixed_degree_moments tr((PQ)^j) equal j<L differ j=L: no fixed degree works as L grows (Omega(r))
+PASS attack_k1_block_sizes_alone same Dynkin type A1+A1, non-conjugate: kind (D vs Levi) necessary
+PASS attack_k1_without_parity_bit identical (kind,size) list in D6, non-conjugate: parity bit necessary in split type
+PASS attack_k1_parity_overreach odd Levi blocks: sign flip absorbed, conjugate (parity bit only in split type)
+PASS attack_triangle_padding_cancellation G+2K3 iso H+2K3 iff G iso H on test pairs (component multiset)
+PASS attack_balanced_scope_bounded_search bounded search over 64 unbalanced signed-role instances (halves 4+4, 2 roles): half-preserving-even + odd-swap example not found; sharpness of balanced hypothesis remains open either way
+PASS attack_anti_invariant_below_degree_m m=4: 1200 sampled monomials degree<4, anti-invariant average always zero
+PASS attack_hafnian_vanishing_certifies_nothing nonzero B with haf(B)=0: vanishing is not a fused certificate (algebraic level)
+PASS attack_bounded_block_hypothesis Levi block size b gives doubled-graph degree b-1 at a coordinate: bound is load-bearing
+PASS attack_fixed_rank_size_bookkeeping E8 k=1: ID tuple alone 1920 bits > Mk=240; paper states O(Mk+M log M) for dictionary form, Mk for canonical coloring
+PASS attack_scope_wording package text keeps split decision open and GI-in-P conditional
+PASS attack_search_counterexamples_preserved 677 preserved collision examples re-verified from masks
+
+ALL 14 ADVERSARIAL CHECKS PASS

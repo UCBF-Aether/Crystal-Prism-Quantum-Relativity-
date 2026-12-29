@@ -1,0 +1,26 @@
+PASS k1_A_partition_invariant partitions=52 pairs=2704
+PASS k1_D_block_invariant_vs_brute_W random pairs D6=60
+PASS k1_D4_dynkin_type_insufficient A1+A1: D2-block vs two Levi A1; A3: D3-block vs Levi A3
+PASS k1_D6_split_parity_brute |W(D6)|=23040 brute
+PASS k2_pair_partition_encoding_A curated graph pairs=6 recovery exact
+PASS k2_pair_partition_encoding_D triangle+iso vs P4 in D6, brute W
+PASS subset_k1_D_encoding 4 graphs on 4 vertices, all pairs
+PASS fixed_rank_color_compression D4 k=5 random subset tuples vs brute W
+PASS fixed_rank_W_orders {'E6': 51840, 'E7': 2903040, 'E8': 696729600}
+PASS trace_cycle_lower_bound tr((PQ)^j) equal j<L, differ j=L, L=2..6, walk formula exact
+PASS L5_cycle_counterexample L5 identical on C_{2L}+C_{2L} vs C_{4L} pairs, L=3,4,5 (A11,A15,A19): L5 not general-complete
+PASS anti_invariant_degree_lower_bound m=3: every monomial deg<3 has zero anti-invariant average; matching deg3 nonzero
+PASS hafnian_and_complete_product haf anti-invariant all flips m=3,4; product parity identity
+PASS coordinate_anti_invariant_degree all exponents odd => degree>=2m (m=3 enumerated)
+PASS balanced_two_half_obstruction 40 random balanced instances, involutive-swap construction verified on 1044 swap automorphisms
+PASS bounded_block_degree_bound root-node incidence per (i,sigma) <= 2(b-1), b=2,3,4,6
+PASS counting_bits_Omega_r_k2 log2 orbits > r/2 at m=10,20,40
+PASS search_domain_counts {'systems': ['A2', 'A3', 'A4', 'A5', 'A6', 'D4', 'D5', 'D6', 'E6'], 'k2_configs': 1689, 'k2_states': 32811834, 'k2_orbits': 9085, 'k1_orbits': 101, 'skipped_configs': 0}
+PASS search_L5_collisions L5 pooled: 0 outside D4/D6; D4 231/231, D6 960/960 Aut-explained
+PASS search_weaker_candidates_fail L2 first fail A4; L4 non-Aut A5; WL 26 unexplained D6; Pmom_full collides
+PASS search_moment_saturation Emom2=Emom3=Emom4 every system, still colliding
+PASS search_chirality_k_le_2 split orbits D4 18/96, D6 636/3078, zero A4/A5/A6/D5/E6 (scoped universe)
+PASS search_framebench_fixed_rank bits=|Phi|(k+3r) k=2; E8 naive extrap ~475,816 s
+PASS search_collisions_reverified {'collisions_verified': '677/677', 'split_examples_verified': '29/29', 'split_genuine': 28, 'failures': []}
+
+ALL 24 CHECKS PASS

@@ -1,0 +1,68 @@
+STAGE chirality
+A5: roots=30 |W|=720 maximal families: A4=6, A3+A1=15, A2+A2=10
+A5: boundary families: b:A3=15, b:A2+A1=60, b:A1+A1+A1=15
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 split family pairs []
+A6: roots=42 |W|=5040 maximal families: A5=7, A4+A1=21, A3+A2=35
+A6: boundary families: b:A4=21, b:A3+A1=105, b:A2+A2=70, b:A2+A1+A1=105
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 split family pairs []
+D4: roots=24 |W|=192 maximal families: A1+A1+A1+A1=3, A3_a=4, A1+A1+A1=12, A3_b=4, A3_c=4
+D4: boundary families: b:A1+A1_a=6, b:A2=16, b:A1+A1_b=6, b:A1+A1_c=6
+D4 deep families: deep:A1=12 skipped: []
+D4 split family pairs [('A3_b', 'A3_c'), ('b:A1+A1_b', 'b:A1+A1_c')]
+D5: roots=40 |W|=1920 maximal families: A3+A1+A1=10, D4=5, A3+A1=20, A2+A1+A1=40, A4=16
+D5: boundary families: b:A3_a=10, b:A1+A1+A1=60, b:A3_b=40, b:A2+A1=80, b:A1+A1+A1+A1=15
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D5 split family pairs []
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 split family pairs [('A5_a', 'A5_b'), ('b:A3+A1_b', 'b:A3+A1_c'), ('deep:A1+A1+A1_a', 'deep:A1+A1+A1_b')]
+E6: roots=72 |W|=51840 maximal families: A5+A1=36, A2+A2+A2=40, D5=27, A5=36, A4+A1=216, A2+A2+A1=360
+E6: boundary families: b:A4=216, b:A2+A1+A1=1080, b:A3+A1=540, b:D4=45, b:A2+A2=120, b:A3+A1+A1=270
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 split family pairs []
+A5: roots=30 |W|=720 maximal families: A4=6, A3+A1=15, A2+A2=10
+A5: boundary families: b:A3=15, b:A2+A1=60, b:A1+A1+A1=15
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 k2 outer-invariant configs 81 orbits 258 split orbits 0
+checkpoint chirality_results.json elapsed 1.1
+A6: roots=42 |W|=5040 maximal families: A5=7, A4+A1=21, A3+A2=35
+A6: boundary families: b:A4=21, b:A3+A1=105, b:A2+A2=70, b:A2+A1+A1=105
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 k2 outer-invariant configs 169 orbits 854 split orbits 0
+checkpoint chirality_results.json elapsed 1.4
+D4: roots=24 |W|=192 maximal families: A1+A1+A1+A1=3, A3_a=4, A1+A1+A1=12, A3_b=4, A3_c=4
+D4: boundary families: b:A1+A1_a=6, b:A2=16, b:A1+A1_b=6, b:A1+A1_c=6
+D4 deep families: deep:A1=12 skipped: []
+D4 k2 outer-invariant configs 36 orbits 96 split orbits 18
+checkpoint chirality_results.json elapsed 1.4
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 outer-invariant configs 484 orbits 3078 split orbits 636
+checkpoint chirality_results.json elapsed 3.1
+E6: roots=72 |W|=51840 maximal families: A5+A1=36, A2+A2+A2=40, D5=27, A5=36, A4+A1=216, A2+A2+A1=360
+E6: boundary families: b:A4=216, b:A2+A1+A1=1080, b:A3+A1=540, b:D4=45, b:A2+A2=120, b:A3+A1+A1=270
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 k2 outer-invariant configs 324 orbits 2610 split orbits 0
+checkpoint chirality_results.json elapsed 10.4
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k1 split example A5_a ->tau A5_b {'A5_a': {'R1_separates': True}, 'A5_b': {'R1_separates': True}, 'b:A3+A1_b': {'R1_separates': True}, 'b:A3+A1_c': {'R1_separates': True}, 'deep:A1+A1+A1_a': {'R1_separates': True}, 'deep:A1+A1+A1_b': {'R1_separates': True}}
+D4: roots=24 |W|=192 maximal families: A1+A1+A1+A1=3, A3_a=4, A1+A1+A1=12, A3_b=4, A3_c=4
+D4: boundary families: b:A1+A1_a=6, b:A2=16, b:A1+A1_b=6, b:A1+A1_c=6
+D4 deep families: deep:A1=12 skipped: []
+D4 k1 split example A3_a ->tau A3_a {'A3_b': {'R1_separates': False}, 'A3_c': {'R1_separates': False}, 'b:A1+A1_b': {'R1_separates': False}, 'b:A1+A1_c': {'R1_separates': False}}
+D4: roots=24 |W|=192 maximal families: A1+A1+A1+A1=3, A3_a=4, A1+A1+A1=12, A3_b=4, A3_c=4
+D4: boundary families: b:A1+A1_a=6, b:A2=16, b:A1+A1_b=6, b:A1+A1_c=6
+D4 deep families: deep:A1=12 skipped: []
+D4 k1 split example A3_b ->tau A3_c {'A3_b': {'R1_separates': True}, 'A3_c': {'R1_separates': True}, 'b:A1+A1_b': {'R1_separates': True}, 'b:A1+A1_c': {'R1_separates': True}}
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 split-role per F: {'D4+A1+A1': 240, 'A3+A3': 160, 'D5': 96, 'D4+A1': 480, 'A3+A2': 1280, 'A3+A1+A1': 1920, 'b:D4': 240, 'b:A3+A1_a': 1920, 'b:A2+A1+A1': 3840, 'b:A4': 1536, 'b:A1+A1+A1+A1': 2880, 'b:A2+A2': 2560, 'b:A3+A1+A1': 960, 'b:A1+A1+A1+A1+A1': 1440, 'deep:A1': 480, 'deep:A2': 1280, 'deep:A1+A1_a': 2880, 'deep:A1+A1_b': 240, 'deep:A3_a': 1920, 'deep:A2+A1': 7680, 'deep:A1+A1+A1_c': 2880, 'deep:A3_b': 320}
+checkpoint chirality_results.json elapsed 11.5
+DONE elapsed 11.5

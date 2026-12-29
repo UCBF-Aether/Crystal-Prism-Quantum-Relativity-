@@ -1,0 +1,2687 @@
+{
+ "systems": {
+  "A5": {
+   "outer_reps": 2,
+   "levels": {
+    "L4_step2": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 2,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 2
+     }
+    },
+    "L5_projprof": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L6_wl": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L7_full": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "Emom4": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 6,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 6
+     }
+    },
+    "Pmom_full": {
+     "k2": {
+      "pooled_collision_pairs": 20,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 20
+     }
+    }
+   }
+  },
+  "A6": {
+   "outer_reps": 2,
+   "levels": {
+    "L4_step2": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 13,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 13
+     }
+    },
+    "L5_projprof": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L6_wl": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L7_full": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "Emom4": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 32,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 32
+     }
+    },
+    "Pmom_full": {
+     "k2": {
+      "pooled_collision_pairs": 128,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 128
+     }
+    }
+   }
+  },
+  "D4": {
+   "outer_reps": 6,
+   "levels": {
+    "L4_step2": {
+     "k1": {
+      "pooled_collision_pairs": 6,
+      "aut_explained_pairs": 6,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 231,
+      "aut_explained_pairs": 231,
+      "unexplained_pairs": 0
+     }
+    },
+    "L5_projprof": {
+     "k1": {
+      "pooled_collision_pairs": 6,
+      "aut_explained_pairs": 6,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 231,
+      "aut_explained_pairs": 231,
+      "unexplained_pairs": 0
+     }
+    },
+    "L6_wl": {
+     "k1": {
+      "pooled_collision_pairs": 6,
+      "aut_explained_pairs": 6,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 231,
+      "aut_explained_pairs": 231,
+      "unexplained_pairs": 0
+     }
+    },
+    "L7_full": {
+     "k1": {
+      "pooled_collision_pairs": 6,
+      "aut_explained_pairs": 6,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 231,
+      "aut_explained_pairs": 231,
+      "unexplained_pairs": 0
+     }
+    },
+    "Emom4": {
+     "k1": {
+      "pooled_collision_pairs": 6,
+      "aut_explained_pairs": 6,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 249,
+      "aut_explained_pairs": 231,
+      "unexplained_pairs": 18
+     }
+    },
+    "Pmom_full": {
+     "k2": {
+      "pooled_collision_pairs": 272,
+      "aut_explained_pairs": 231,
+      "unexplained_pairs": 41
+     }
+    }
+   }
+  },
+  "D5": {
+   "outer_reps": 2,
+   "levels": {
+    "L4_step2": {
+     "k1": {
+      "pooled_collision_pairs": 2,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 2
+     },
+     "k2": {
+      "pooled_collision_pairs": 89,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 89
+     }
+    },
+    "L5_projprof": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L6_wl": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L7_full": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "Emom4": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 5,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 5
+     }
+    },
+    "Pmom_full": {
+     "k2": {
+      "pooled_collision_pairs": 307,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 307
+     }
+    }
+   }
+  },
+  "D6": {
+   "outer_reps": 2,
+   "levels": {
+    "L4_step2": {
+     "k1": {
+      "pooled_collision_pairs": 10,
+      "aut_explained_pairs": 3,
+      "unexplained_pairs": 7
+     },
+     "k2": {
+      "pooled_collision_pairs": 2819,
+      "aut_explained_pairs": 960,
+      "unexplained_pairs": 1859
+     }
+    },
+    "L5_projprof": {
+     "k1": {
+      "pooled_collision_pairs": 3,
+      "aut_explained_pairs": 3,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 960,
+      "aut_explained_pairs": 960,
+      "unexplained_pairs": 0
+     }
+    },
+    "L6_wl": {
+     "k1": {
+      "pooled_collision_pairs": 3,
+      "aut_explained_pairs": 3,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 986,
+      "aut_explained_pairs": 960,
+      "unexplained_pairs": 26
+     }
+    },
+    "L7_full": {
+     "k1": {
+      "pooled_collision_pairs": 3,
+      "aut_explained_pairs": 3,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 960,
+      "aut_explained_pairs": 960,
+      "unexplained_pairs": 0
+     }
+    },
+    "Emom4": {
+     "k1": {
+      "pooled_collision_pairs": 3,
+      "aut_explained_pairs": 3,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 1212,
+      "aut_explained_pairs": 960,
+      "unexplained_pairs": 252
+     }
+    },
+    "Pmom_full": {
+     "k2": {
+      "pooled_collision_pairs": 6521,
+      "aut_explained_pairs": 960,
+      "unexplained_pairs": 5561
+     }
+    }
+   }
+  },
+  "E6": {
+   "outer_reps": 2,
+   "levels": {
+    "L4_step2": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 158,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 158
+     }
+    },
+    "L5_projprof": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L6_wl": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "L7_full": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     }
+    },
+    "Emom4": {
+     "k1": {
+      "pooled_collision_pairs": 0,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 0
+     },
+     "k2": {
+      "pooled_collision_pairs": 298,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 298
+     }
+    },
+    "Pmom_full": {
+     "k2": {
+      "pooled_collision_pairs": 1316,
+      "aut_explained_pairs": 0,
+      "unexplained_pairs": 1316
+     }
+    }
+   }
+  }
+ },
+ "unexplained_examples": [
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      11
+     ],
+     "masks_hex": [
+      "23f100",
+      "20d2c10"
+     ],
+     "orbit_size": 360
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      41
+     ],
+     "masks_hex": [
+      "23f100",
+      "18112206"
+     ],
+     "orbit_size": 360
+    }
+   ],
+   "invariant_sha256": "6d1fa53d2b1d332db2cd611169edcd704c0c147be9648a84a4ea9d7d6181c40a",
+   "invariant_repr_trunc": "(('A2', 'A1'), ('A2', 'A1'), 2, ('A1',), ('A5',), 5, ((16, 0, 0, 0, 0, 6, 0, 0, 0, 0, 6, 0, 0, 0, 0, 2), (60, 30, 30, 8, 30, 4, 10, 4, 30, 10, 4, 4, 8, 4, 4, 0), (104, 36, 36, 16, 36, 16, 16, 4, 36, 16, 16, 4, 16, 4, 4, 0), (60, 30, 30, 8, 30, 4, 10, 4, 30, 10, 4, 4, 8, 4, 4, 0), (16, 0, 0, 0, 0, 6, 0, 0, 0, 0, 6, 0, 0, 0, 0, 2)))",
+   "system": "A5"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "deep:A1+A1",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      16
+     ],
+     "masks_hex": [
+      "4c800",
+      "2012010"
+     ],
+     "orbit_size": 180
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "deep:A1+A1",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      24
+     ],
+     "masks_hex": [
+      "4c800",
+      "4400088"
+     ],
+     "orbit_size": 180
+    }
+   ],
+   "invariant_sha256": "ae0cfdc0ff11eda2001e9840ff6ac34623204532a5c29599e621fb27b556239d",
+   "invariant_repr_trunc": "(('A1', 'A1'), ('A1', 'A1'), 0, (), ('A3', 'A1'), 4, ((22, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0), (120, 28, 28, 0, 28, 0, 4, 0, 28, 4, 0, 0, 0, 0, 0, 0), (200, 32, 32, 0, 32, 8, 8, 0, 32, 8, 8, 0, 0, 0, 0, 0), (120, 28, 28, 0, 28, 0, 4, 0, 28, 4, 0, 0, 0, 0, 0, 0), (22, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0)))",
+   "system": "A5"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "A3+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      2
+     ],
+     "masks_hex": [
+      "21ffe10",
+      "64c980"
+     ],
+     "orbit_size": 180
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "A3+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      18
+     ],
+     "masks_hex": [
+      "21ffe10",
+      "620c118"
+     ],
+     "orbit_size": 180
+    }
+   ],
+   "invariant_sha256": "a5a6c5c371dd50966e5b2fe1125c11fb82d973702ba8d22ddb2ad5cad742bb00",
+   "invariant_repr_trunc": "(('A3', 'A1'), ('A2', 'A1'), Fraction(5, 2), Fraction(9, 4), Fraction(17, 8), Fraction(33, 16), Fraction(65, 32))",
+   "system": "A5"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "A3+A1",
+      "deep:A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "21ffe10",
+      "c000"
+     ],
+     "orbit_size": 90
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "A3+A1",
+      "deep:A1"
+     ],
+     "sel": [
+      0,
+      10
+     ],
+     "masks_hex": [
+      "21ffe10",
+      "2000010"
+     ],
+     "orbit_size": 15
+    }
+   ],
+   "invariant_sha256": "e1761e1e6556210054d31cc41f60f9468e360a747ddc57fcd7311ef39ef104a5",
+   "invariant_repr_trunc": "(('A3', 'A1'), ('A1',), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1))",
+   "system": "A5"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "A3+A1",
+      "deep:A2"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "21ffe10",
+      "640980"
+     ],
+     "orbit_size": 180
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "A3+A1",
+      "deep:A2"
+     ],
+     "sel": [
+      0,
+      10
+     ],
+     "masks_hex": [
+      "21ffe10",
+      "6200118"
+     ],
+     "orbit_size": 60
+    }
+   ],
+   "invariant_sha256": "2b23964895c59d69d7c2aa769ba2ec5c3735d5c5a24b8bf153251c9bccdeb98e",
+   "invariant_repr_trunc": "(('A3', 'A1'), ('A2',), Fraction(3, 2), Fraction(5, 4), Fraction(9, 8), Fraction(17, 16), Fraction(33, 32))",
+   "system": "A5"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      11
+     ],
+     "masks_hex": [
+      "23f100",
+      "20d2c10"
+     ],
+     "orbit_size": 360
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      41
+     ],
+     "masks_hex": [
+      "23f100",
+      "18112206"
+     ],
+     "orbit_size": 360
+    }
+   ],
+   "invariant_sha256": "90981a0f2f78d265daccf2474def4f4a7c7da3035e6b14dcaf42a4d467e11708",
+   "invariant_repr_trunc": "(('A2', 'A1'), ('A2', 'A1'), (16, 0, 0, 0, 0, 6, 0, 0, 0, 0, 6, 0, 0, 0, 0, 2), (60, 30, 30, 8, 30, 4, 10, 4, 30, 10, 4, 4, 8, 4, 4, 0), (576, 192, 192, 64, 192, 96, 72, 24, 192, 72, 96, 24, 64, 24, 24, 16), (4336, 1656, 1656, 544, 1656, 592, 616, 208, 1656, 616, 592, 208, 544, 208, 208, 64), (35072, 13056, 13056, 4352, 13056, 4992, 4896, 1632, 13056, 4896, 4992, 1632, 4352, 1632, 1632, 576))",
+   "system": "A5"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "204c810",
+      "a1400"
+     ],
+     "orbit_size": 90
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "204c810",
+      "212100"
+     ],
+     "orbit_size": 360
+    }
+   ],
+   "invariant_sha256": "f4daa1f3877a46d7b12288edd675bc927aa9f6017d7d11f3ebf541b4f2de5be4",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1'), ('A1', 'A1'), (20, 0, 0, 0, 0, 6, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0), (96, 40, 24, 0, 40, 0, 8, 0, 24, 8, 0, 0, 0, 0, 0, 0), (880, 240, 160, 0, 240, 96, 48, 0, 160, 48, 48, 0, 0, 0, 0, 0), (6784, 2080, 1376, 0, 2080, 576, 416, 0, 1376, 416, 256, 0, 0, 0, 0, 0), (54720, 16320, 10880, 0, 16320, 4992, 3264, 0, 10880, 3264, 2240, 0, 0, 0, 0, 0))",
+   "system": "A5"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "deep:A1+A1",
+      "b:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "4c800",
+      "20a1410"
+     ],
+     "orbit_size": 90
+    },
+    {
+     "system": "A5",
+     "k": 2,
+     "families": [
+      "deep:A1+A1",
+      "b:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "4c800",
+      "4821048"
+     ],
+     "orbit_size": 360
+    }
+   ],
+   "invariant_sha256": "0effb61d296bdb014a3afa4468f66b4c956dd7bcdb0fa81f85341d3fee49091c",
+   "invariant_repr_trunc": "(('A1', 'A1'), ('A1', 'A1', 'A1'), (20, 0, 0, 0, 0, 4, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0), (96, 24, 40, 0, 24, 0, 8, 0, 40, 8, 0, 0, 0, 0, 0, 0), (880, 160, 240, 0, 160, 48, 48, 0, 240, 48, 96, 0, 0, 0, 0, 0), (6784, 1376, 2080, 0, 1376, 256, 416, 0, 2080, 416, 576, 0, 0, 0, 0, 0), (54720, 10880, 16320, 0, 10880, 2240, 3264, 0, 16320, 3264, 4992, 0, 0, 0, 0, 0))",
+   "system": "A5"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      18
+     ],
+     "masks_hex": [
+      "3087ff8430",
+      "188304600"
+     ],
+     "orbit_size": 1260
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      64
+     ],
+     "masks_hex": [
+      "3087ff8430",
+      "1019026020"
+     ],
+     "orbit_size": 630
+    }
+   ],
+   "invariant_sha256": "ddd1ae1baf1867b239a2738ca9e9a3e7586c5dc5c9fa471b19ae2e5c722d1aa1",
+   "invariant_repr_trunc": "(('A3', 'A2'), ('A2', 'A1'), 4, ('A1', 'A1'), ('A6',), 6, ((20, 0, 0, 0, 0, 14, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4), (84, 76, 16, 24, 76, 36, 16, 12, 16, 16, 4, 4, 24, 12, 4, 0), (192, 128, 48, 32, 128, 96, 24, 32, 48, 24, 0, 8, 32, 32, 8, 8), (84, 76, 16, 24, 76, 36, 16, 12, 16, 16, 4, 4, 24, 12, 4, 0), (20, 0, 0, 0, 0, 14, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4)))",
+   "system": "A6"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A3+A1",
+      "b:A3+A1"
+     ],
+     "sel": [
+      0,
+      16
+     ],
+     "masks_hex": [
+      "87ff8400",
+      "103b4b7020"
+     ],
+     "orbit_size": 840
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A3+A1",
+      "b:A3+A1"
+     ],
+     "sel": [
+      0,
+      67
+     ],
+     "masks_hex": [
+      "87ff8400",
+      "1c0434b080e"
+     ],
+     "orbit_size": 840
+    }
+   ],
+   "invariant_sha256": "d41d6de8a35bc0c0b761dbacb3ef38f486b84f0ab5af0affdbefac4b392c9ee5",
+   "invariant_repr_trunc": "(('A3', 'A1'), ('A3', 'A1'), 6, ('A2',), ('A6',), 6, ((20, 0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0, 0, 0, 0, 6), (92, 42, 42, 24, 42, 12, 14, 12, 42, 14, 12, 12, 24, 12, 12, 12), (176, 76, 76, 72, 76, 24, 36, 24, 76, 36, 24, 24, 72, 24, 24, 0), (92, 42, 42, 24, 42, 12, 14, 12, 42, 14, 12, 12, 24, 12, 12, 12), (20, 0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0, 0, 0, 0, 6)))",
+   "system": "A6"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A2+A2",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      45
+     ],
+     "masks_hex": [
+      "188fc4600",
+      "1000300020"
+     ],
+     "orbit_size": 1260
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A2+A2",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      51
+     ],
+     "masks_hex": [
+      "188fc4600",
+      "1008004020"
+     ],
+     "orbit_size": 420
+    }
+   ],
+   "invariant_sha256": "165407435156a186e7446429a19737171114e8b1bf2b5d4257269739e2b5de42",
+   "invariant_repr_trunc": "(('A2', 'A2'), ('A1', 'A1'), 2, ('A1',), ('A3', 'A2'), 5, ((28, 0, 0, 0, 0, 10, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2), (172, 76, 16, 16, 76, 16, 4, 4, 16, 4, 0, 0, 16, 4, 0, 0), (384, 128, 24, 24, 128, 48, 12, 12, 24, 12, 0, 4, 24, 12, 4, 0), (172, 76, 16, 16, 76, 16, 4, 4, 16, 4, 0, 0, 16, 4, 0, 0), (28, 0, 0, 0, 0, 10, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2)))",
+   "system": "A6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A4+A1",
+      "b:A2+A2"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "107ffff820",
+      "188fc4600"
+     ],
+     "orbit_size": 420
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A4+A1",
+      "b:A2+A2"
+     ],
+     "sel": [
+      0,
+      10
+     ],
+     "masks_hex": [
+      "107ffff820",
+      "3080fc0430"
+     ],
+     "orbit_size": 420
+    }
+   ],
+   "invariant_sha256": "afbd037845b7ff833adf2328336b0aa081d67bfb74deface5ed73691a37f3921",
+   "invariant_repr_trunc": "(('A4', 'A1'), ('A2', 'A2'), Fraction(53, 15), Fraction(739, 225), Fraction(10637, 3375), Fraction(155971, 50625), Fraction(2310893, 759375), Fraction(34434019, 11390625))",
+   "system": "A6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A4+A1",
+      "deep:A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "107ffff820",
+      "300000"
+     ],
+     "orbit_size": 210
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A4+A1",
+      "deep:A1"
+     ],
+     "sel": [
+      0,
+      15
+     ],
+     "masks_hex": [
+      "107ffff820",
+      "1000000020"
+     ],
+     "orbit_size": 21
+    }
+   ],
+   "invariant_sha256": "5629b7a7a614b6089c705f18413e39598a049b42ea84ccecb325e7e29c9ab8b5",
+   "invariant_repr_trunc": "(('A4', 'A1'), ('A1',), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(1, 1))",
+   "system": "A6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A4+A1",
+      "deep:A2"
+     ],
+     "sel": [
+      0,
+      10
+     ],
+     "masks_hex": [
+      "107ffff820",
+      "188004600"
+     ],
+     "orbit_size": 420
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A4+A1",
+      "deep:A2"
+     ],
+     "sel": [
+      0,
+      20
+     ],
+     "masks_hex": [
+      "107ffff820",
+      "3080000430"
+     ],
+     "orbit_size": 105
+    }
+   ],
+   "invariant_sha256": "7c7f49f0a4e5736e9bd7ca8ee79ada90f6d1e7d9067f08d083e39133625faff5",
+   "invariant_repr_trunc": "(('A4', 'A1'), ('A2',), Fraction(23, 15), Fraction(289, 225), Fraction(3887, 3375), Fraction(54721, 50625), Fraction(792143, 759375), Fraction(11652769, 11390625))",
+   "system": "A6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      18
+     ],
+     "masks_hex": [
+      "3087ff8430",
+      "188304600"
+     ],
+     "orbit_size": 1260
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      64
+     ],
+     "masks_hex": [
+      "3087ff8430",
+      "1019026020"
+     ],
+     "orbit_size": 630
+    }
+   ],
+   "invariant_sha256": "6ebcefebd6b72efd2499c0d44f89e1250bc412b5bc98811888cdca9bd038be34",
+   "invariant_repr_trunc": "(('A3', 'A2'), ('A2', 'A1'), (20, 0, 0, 0, 0, 14, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4), (84, 76, 16, 24, 76, 36, 16, 12, 16, 16, 4, 4, 24, 12, 4, 0), (1004, 636, 176, 184, 636, 512, 128, 124, 176, 128, 60, 36, 184, 124, 36, 56), (9508, 6692, 1872, 1928, 6692, 4648, 1344, 1316, 1872, 1344, 404, 380, 1928, 1316, 380, 376), (95532, 66508, 18928, 19032, 66508, 46920, 13312, 13260, 18928, 13312, 3964, 3796, 1",
+   "system": "A6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A3+A1",
+      "b:A3+A1"
+     ],
+     "sel": [
+      0,
+      16
+     ],
+     "masks_hex": [
+      "87ff8400",
+      "103b4b7020"
+     ],
+     "orbit_size": 840
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A3+A1",
+      "b:A3+A1"
+     ],
+     "sel": [
+      0,
+      67
+     ],
+     "masks_hex": [
+      "87ff8400",
+      "1c0434b080e"
+     ],
+     "orbit_size": 840
+    }
+   ],
+   "invariant_sha256": "bf76c7fa0815c5e309a92d30db29ae0e55e72abb6ae0561e3b21cab87c5f5307",
+   "invariant_repr_trunc": "(('A3', 'A1'), ('A3', 'A1'), (20, 0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0, 0, 0, 0, 6), (92, 42, 42, 24, 42, 12, 14, 12, 42, 14, 12, 12, 24, 12, 12, 12), (1012, 362, 362, 264, 362, 188, 142, 108, 362, 142, 188, 108, 264, 108, 108, 120), (9564, 3814, 3814, 2808, 3814, 1540, 1506, 1140, 3814, 1506, 1540, 1140, 2808, 1140, 1140, 912), (95636, 37986, 37986, 28392, 37986, 15468, 15158, 11388, 37986, 15158, 154",
+   "system": "A6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A2+A2",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      45
+     ],
+     "masks_hex": [
+      "188fc4600",
+      "1000300020"
+     ],
+     "orbit_size": 1260
+    },
+    {
+     "system": "A6",
+     "k": 2,
+     "families": [
+      "b:A2+A2",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      51
+     ],
+     "masks_hex": [
+      "188fc4600",
+      "1008004020"
+     ],
+     "orbit_size": 420
+    }
+   ],
+   "invariant_sha256": "f374ebabd7d86ebc981bed2c2346f58e5b26bde99b8f3c05a04078187431f9b0",
+   "invariant_repr_trunc": "(('A2', 'A2'), ('A1', 'A1'), (28, 0, 0, 0, 0, 10, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2), (172, 76, 16, 16, 76, 16, 4, 4, 16, 4, 0, 0, 16, 4, 0, 0), (1908, 636, 128, 128, 636, 276, 44, 44, 128, 44, 20, 8, 128, 44, 8, 20), (18620, 6692, 1344, 1344, 6692, 2372, 468, 468, 1344, 468, 100, 88, 1344, 468, 88, 100), (186868, 66508, 13312, 13312, 66508, 24028, 4732, 4732, 13312, 4732, 1020, 936, 13312, 4732, 936, ",
+   "system": "A6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "A1+A1+A1+A1",
+      "A1+A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "32424c",
+      "32424c"
+     ],
+     "orbit_size": 3
+    },
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "A1+A1+A1+A1",
+      "A1+A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "32424c",
+      "498192"
+     ],
+     "orbit_size": 6
+    }
+   ],
+   "invariant_sha256": "6849e33bdd9121883c4e277a9b14ec4147c30638fe96bed2a419efaf2ddf2529",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1', 'A1'), ('A1', 'A1', 'A1', 'A1'), Fraction(4, 1), Fraction(4, 1), Fraction(4, 1), Fraction(4, 1))",
+   "system": "D4"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "A1+A1+A1+A1",
+      "A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "32424c",
+      "43c20"
+     ],
+     "orbit_size": 24
+    },
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "A1+A1+A1+A1",
+      "A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      2
+     ],
+     "masks_hex": [
+      "32424c",
+      "124248"
+     ],
+     "orbit_size": 12
+    }
+   ],
+   "invariant_sha256": "85c9065451d55f72e0cd3c92df30e3dbd2014cce8a0e0516e6f258dd66ea13fd",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1', 'A1'), ('A1', 'A1', 'A1'), Fraction(3, 1), Fraction(3, 1), Fraction(3, 1), Fraction(3, 1))",
+   "system": "D4"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "A1+A1+A1+A1",
+      "b:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "32424c",
+      "3c00"
+     ],
+     "orbit_size": 12
+    },
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "A1+A1+A1+A1",
+      "b:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      2
+     ],
+     "masks_hex": [
+      "32424c",
+      "24240"
+     ],
+     "orbit_size": 6
+    }
+   ],
+   "invariant_sha256": "e8318fdb7e5f9ff38f44fa4d1b54a0495b170bbfa6c08cf736ad754e94d0b991",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1', 'A1'), ('A1', 'A1'), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1))",
+   "system": "D4"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "b:A1+A1_a",
+      "b:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "3c00",
+      "18180"
+     ],
+     "orbit_size": 24
+    },
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "b:A1+A1_a",
+      "b:A1+A1_b"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "3c00",
+      "88110"
+     ],
+     "orbit_size": 24
+    }
+   ],
+   "invariant_sha256": "24ebf1b14ab8078bcc07b8b309f7de7c2ed6c1a67951546ca2646c2b407d855e",
+   "invariant_repr_trunc": "(('A1', 'A1'), ('A1', 'A1'), (16, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0), (80, 24, 24, 0, 24, 0, 8, 0, 24, 8, 0, 0, 0, 0, 0, 0), (704, 160, 160, 0, 160, 64, 32, 0, 160, 32, 64, 0, 0, 0, 0, 0), (5376, 1408, 1408, 0, 1408, 256, 384, 0, 1408, 384, 256, 0, 0, 0, 0, 0), (44032, 10752, 10752, 0, 10752, 3072, 2560, 0, 10752, 2560, 3072, 0, 0, 0, 0, 0))",
+   "system": "D4"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "b:A1+A1_a",
+      "b:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "3c00",
+      "18180"
+     ],
+     "orbit_size": 24
+    },
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "b:A1+A1_a",
+      "b:A1+A1_c"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "3c00",
+      "90090"
+     ],
+     "orbit_size": 24
+    }
+   ],
+   "invariant_sha256": "24ebf1b14ab8078bcc07b8b309f7de7c2ed6c1a67951546ca2646c2b407d855e",
+   "invariant_repr_trunc": "(('A1', 'A1'), ('A1', 'A1'), (16, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0), (80, 24, 24, 0, 24, 0, 8, 0, 24, 8, 0, 0, 0, 0, 0, 0), (704, 160, 160, 0, 160, 64, 32, 0, 160, 32, 64, 0, 0, 0, 0, 0), (5376, 1408, 1408, 0, 1408, 256, 384, 0, 1408, 384, 256, 0, 0, 0, 0, 0), (44032, 10752, 10752, 0, 10752, 3072, 2560, 0, 10752, 2560, 3072, 0, 0, 0, 0, 0))",
+   "system": "D4"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "b:A1+A1_a",
+      "b:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "3c00",
+      "18180"
+     ],
+     "orbit_size": 24
+    },
+    {
+     "system": "D4",
+     "k": 2,
+     "families": [
+      "b:A1+A1_b",
+      "b:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "41820",
+      "18180"
+     ],
+     "orbit_size": 24
+    }
+   ],
+   "invariant_sha256": "24ebf1b14ab8078bcc07b8b309f7de7c2ed6c1a67951546ca2646c2b407d855e",
+   "invariant_repr_trunc": "(('A1', 'A1'), ('A1', 'A1'), (16, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0), (80, 24, 24, 0, 24, 0, 8, 0, 24, 8, 0, 0, 0, 0, 0, 0), (704, 160, 160, 0, 160, 64, 32, 0, 160, 32, 64, 0, 0, 0, 0, 0), (5376, 1408, 1408, 0, 1408, 256, 384, 0, 1408, 384, 256, 0, 0, 0, 0, 0), (44032, 10752, 10752, 0, 10752, 3072, 2560, 0, 10752, 2560, 3072, 0, 0, 0, 0, 0))",
+   "system": "D4"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 1,
+     "families": [
+      "b:A3_a"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "3ffc000"
+     ],
+     "orbit_size": 10
+    },
+    {
+     "system": "D5",
+     "k": 1,
+     "families": [
+      "b:A3_b"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "1cdb3800"
+     ],
+     "orbit_size": 40
+    }
+   ],
+   "invariant_sha256": "10798982fa617234e91e14142daa303f5d185dce1f86e859db604140e96e7147",
+   "invariant_repr_trunc": "(('A3',), ((28, 0, 0, 12), (240, 96, 96, 48), (248, 144, 144, 24), (240, 96, 96, 48), (28, 0, 0, 12)))",
+   "system": "D5"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 1,
+     "families": [
+      "deep:A1+A1_a"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "4182000"
+     ],
+     "orbit_size": 60
+    },
+    {
+     "system": "D5",
+     "k": 1,
+     "families": [
+      "deep:A1+A1_b"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "3c0000"
+     ],
+     "orbit_size": 10
+    }
+   ],
+   "invariant_sha256": "a4fb6a83f8ee85f7495e60fdc207429d7b993cc8179ede8084318c83b38066d4",
+   "invariant_repr_trunc": "(('A1', 'A1'), ((36, 0, 0, 4), (384, 48, 48, 0), (456, 48, 48, 8), (384, 48, 48, 0), (36, 0, 0, 4)))",
+   "system": "D5"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "deep:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      12
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "100180080"
+     ],
+     "orbit_size": 240
+    },
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "deep:A1+A1_b"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "3c0000"
+     ],
+     "orbit_size": 60
+    }
+   ],
+   "invariant_sha256": "759e90528156ca3f9488df0607b0dfe4c54c357e1cd0903258012976585947bb",
+   "invariant_repr_trunc": "(('A3', 'A1', 'A1'), ('A1', 'A1'), 0, (), ('D5',), 5, ((20, 0, 0, 0, 0, 16, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0), (96, 120, 24, 0, 120, 48, 24, 0, 24, 24, 0, 0, 0, 0, 0, 0), (168, 80, 32, 0, 80, 128, 16, 0, 32, 16, 8, 0, 0, 0, 0, 0), (96, 120, 24, 0, 120, 48, 24, 0, 24, 24, 0, 0, 0, 0, 0, 0), (20, 0, 0, 0, 0, 16, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0)))",
+   "system": "D5"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "A3+A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "18ce427318"
+     ],
+     "orbit_size": 10
+    },
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "A3+A1+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "24b581ad24"
+     ],
+     "orbit_size": 60
+    }
+   ],
+   "invariant_sha256": "a1a10318e1e649c134520a870e49d7ae6b5bb3a92a23652f748d76b809c9493f",
+   "invariant_repr_trunc": "(('A3', 'A1', 'A1'), ('A3', 'A1', 'A1'), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1))",
+   "system": "D5"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "A3+A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "18ce427318"
+     ],
+     "orbit_size": 10
+    },
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "A3+A1+A1"
+     ],
+     "sel": [
+      0,
+      2
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "3c843c213c"
+     ],
+     "orbit_size": 30
+    }
+   ],
+   "invariant_sha256": "a1a10318e1e649c134520a870e49d7ae6b5bb3a92a23652f748d76b809c9493f",
+   "invariant_repr_trunc": "(('A3', 'A1', 'A1'), ('A3', 'A1', 'A1'), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1))",
+   "system": "D5"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "A3+A1+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "24b581ad24"
+     ],
+     "orbit_size": 60
+    },
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "A3+A1+A1",
+      "A3+A1+A1"
+     ],
+     "sel": [
+      0,
+      2
+     ],
+     "masks_hex": [
+      "18ce427318",
+      "3c843c213c"
+     ],
+     "orbit_size": 30
+    }
+   ],
+   "invariant_sha256": "a1a10318e1e649c134520a870e49d7ae6b5bb3a92a23652f748d76b809c9493f",
+   "invariant_repr_trunc": "(('A3', 'A1', 'A1'), ('A3', 'A1', 'A1'), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1), Fraction(5, 1))",
+   "system": "D5"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1",
+      "b:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      13
+     ],
+     "masks_hex": [
+      "43c2000",
+      "101818080"
+     ],
+     "orbit_size": 480
+    },
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1",
+      "b:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      27
+     ],
+     "masks_hex": [
+      "43c2000",
+      "1800420018"
+     ],
+     "orbit_size": 480
+    }
+   ],
+   "invariant_sha256": "241d39b799870048646eac0fc329ba5f2af616d2d248fe76ccc831aff4463f79",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1'), ('A1', 'A1', 'A1'), (28, 0, 0, 0, 0, 6, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0), (220, 58, 58, 0, 58, 0, 14, 0, 58, 14, 0, 0, 0, 0, 0, 0), (2904, 564, 564, 0, 564, 184, 116, 0, 564, 116, 184, 0, 0, 0, 0, 0), (33584, 7400, 7400, 0, 7400, 1360, 1608, 0, 7400, 1608, 1360, 0, 0, 0, 0, 0), (407648, 86480, 86480, 0, 86480, 19488, 18448, 0, 86480, 18448, 19488, 0, 0, 0, 0, 0))",
+   "system": "D5"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "100db0080",
+      "218181840"
+     ],
+     "orbit_size": 960
+    },
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "b:A2+A1"
+     ],
+     "sel": [
+      0,
+      7
+     ],
+     "masks_hex": [
+      "100db0080",
+      "260180640"
+     ],
+     "orbit_size": 960
+    }
+   ],
+   "invariant_sha256": "42552b99f5b13c50a92612dfbb0ccf438b053dffd1043a4ece4c582d50071e6a",
+   "invariant_repr_trunc": "(('A2', 'A1'), ('A2', 'A1'), (26, 0, 0, 0, 0, 6, 0, 0, 0, 0, 6, 0, 0, 0, 0, 2), (196, 50, 50, 16, 50, 4, 14, 4, 50, 14, 4, 4, 16, 4, 4, 0), (2464, 548, 548, 184, 548, 160, 116, 40, 548, 116, 160, 40, 184, 40, 40, 24), (29088, 6792, 6792, 2256, 6792, 1440, 1608, 528, 6792, 1608, 1440, 528, 2256, 528, 528, 144), (350912, 80656, 80656, 26912, 80656, 19136, 18448, 6176, 80656, 18448, 19136, 6176, 2691",
+   "system": "D5"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "deep:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      20
+     ],
+     "masks_hex": [
+      "100db0080",
+      "208001040"
+     ],
+     "orbit_size": 960
+    },
+    {
+     "system": "D5",
+     "k": 2,
+     "families": [
+      "b:A2+A1",
+      "deep:A1+A1_a"
+     ],
+     "sel": [
+      0,
+      22
+     ],
+     "masks_hex": [
+      "100db0080",
+      "220000440"
+     ],
+     "orbit_size": 960
+    }
+   ],
+   "invariant_sha256": "e102c28f891d4965c49175adf6c6a58fc555c71c1d7fcefc5f55cafd7a19412b",
+   "invariant_repr_trunc": "(('A2', 'A1'), ('A1', 'A1'), (28, 0, 0, 0, 0, 8, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0), (228, 72, 36, 0, 72, 12, 12, 0, 36, 12, 0, 0, 0, 0, 0, 0), (2856, 784, 392, 0, 784, 264, 104, 0, 392, 104, 80, 0, 0, 0, 0, 0), (33744, 9760, 4880, 0, 9760, 2640, 1424, 0, 4880, 1424, 608, 0, 0, 0, 0, 0), (406944, 115776, 57888, 0, 115776, 33696, 16416, 0, 57888, 16416, 8640, 0, 0, 0, 0, 0))",
+   "system": "D5"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 1,
+     "families": [
+      "A3+A1+A1"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "1c0c10f0830380"
+     ],
+     "orbit_size": 120
+    },
+    {
+     "system": "D6",
+     "k": 1,
+     "families": [
+      "b:A3+A1+A1"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "633909cc6000"
+     ],
+     "orbit_size": 60
+    }
+   ],
+   "invariant_sha256": "0fd4e49913a0780ff5044b10b2b64d84bdd01470c21b150b75fd539b5f796ae6",
+   "invariant_repr_trunc": "(('A3', 'A1', 'A1'), ((44, 0, 0, 16), (496, 208, 208, 48), (856, 288, 288, 128), (496, 208, 208, 48), (44, 0, 0, 16)))",
+   "system": "D6"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 1,
+     "families": [
+      "b:A3+A1_a"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "40fff020000"
+     ],
+     "orbit_size": 120
+    },
+    {
+     "system": "D6",
+     "k": 1,
+     "families": [
+      "b:A3+A1_b"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "400736ce00200"
+     ],
+     "orbit_size": 120
+    }
+   ],
+   "invariant_sha256": "885ca677e82d1d204aac556df1c57427fef19acc0ee38456954f83e43be582d1",
+   "invariant_repr_trunc": "(('A3', 'A1'), ((46, 0, 0, 14), (560, 176, 176, 48), (904, 292, 292, 72), (560, 176, 176, 48), (46, 0, 0, 14)))",
+   "system": "D6"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 1,
+     "families": [
+      "b:A3+A1_a"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "40fff020000"
+     ],
+     "orbit_size": 120
+    },
+    {
+     "system": "D6",
+     "k": 1,
+     "families": [
+      "b:A3+A1_c"
+     ],
+     "sel": [
+      0
+     ],
+     "masks_hex": [
+      "400b59ad00200"
+     ],
+     "orbit_size": 120
+    }
+   ],
+   "invariant_sha256": "885ca677e82d1d204aac556df1c57427fef19acc0ee38456954f83e43be582d1",
+   "invariant_repr_trunc": "(('A3', 'A1'), ((46, 0, 0, 14), (560, 176, 176, 48), (904, 292, 292, 72), (560, 176, 176, 48), (46, 0, 0, 14)))",
+   "system": "D6"
+  },
+  {
+   "level": "L6_wl",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1+A1",
+      "b:A3+A1_b"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "40010f0800200",
+      "838036c01c100"
+     ],
+     "orbit_size": 2880
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1+A1",
+      "b:A3+A1_b"
+     ],
+     "sel": [
+      0,
+      6
+     ],
+     "masks_hex": [
+      "40010f0800200",
+      "9500a9500a900"
+     ],
+     "orbit_size": 2880
+    }
+   ],
+   "invariant_sha256": "edf8c9303f9bf21606aa6f08ee03399208d8b49d38b6b5877825c15cb9a499e4",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1', 'A1'), ('A3', 'A1'), 2, ('A1',), ('D6',), 6, ((2, (2, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 4, 2, 0, 2, 0, 4, 0, 0, 0, 16, 0, 0, 0, 0, 2, 0, 2, 0, 2, 2, 2, 0, 4, 0, 4, 2, 0, 2, 0, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0)), (2, (5, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 8, 0, 0, 4, 2, 0, 2, 0, 0, 0, 0, 0, 0, 8, 2, 0, 0, 0, 0, 2, 8, 2, 2, 2, 8, 0, 0, 4, 2, 0, 2, 0, 0, ",
+   "system": "D6"
+  },
+  {
+   "level": "L6_wl",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1+A1",
+      "b:A3+A1_b"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "40010f0800200",
+      "838036c01c100"
+     ],
+     "orbit_size": 2880
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1+A1",
+      "b:A3+A1_c"
+     ],
+     "sel": [
+      0,
+      6
+     ],
+     "masks_hex": [
+      "40010f0800200",
+      "9300c6300c900"
+     ],
+     "orbit_size": 2880
+    }
+   ],
+   "invariant_sha256": "edf8c9303f9bf21606aa6f08ee03399208d8b49d38b6b5877825c15cb9a499e4",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1', 'A1'), ('A3', 'A1'), 2, ('A1',), ('D6',), 6, ((2, (2, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 4, 2, 0, 2, 0, 4, 0, 0, 0, 16, 0, 0, 0, 0, 2, 0, 2, 0, 2, 2, 2, 0, 4, 0, 4, 2, 0, 2, 0, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0)), (2, (5, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 8, 0, 0, 4, 2, 0, 2, 0, 0, 0, 0, 0, 0, 8, 2, 0, 0, 0, 0, 2, 8, 2, 2, 2, 8, 0, 0, 4, 2, 0, 2, 0, 0, ",
+   "system": "D6"
+  },
+  {
+   "level": "L6_wl",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1+A1",
+      "b:A3+A1_b"
+     ],
+     "sel": [
+      0,
+      6
+     ],
+     "masks_hex": [
+      "40010f0800200",
+      "9500a9500a900"
+     ],
+     "orbit_size": 2880
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A1+A1+A1+A1",
+      "b:A3+A1_c"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "40010f0800200",
+      "858059a01a100"
+     ],
+     "orbit_size": 2880
+    }
+   ],
+   "invariant_sha256": "edf8c9303f9bf21606aa6f08ee03399208d8b49d38b6b5877825c15cb9a499e4",
+   "invariant_repr_trunc": "(('A1', 'A1', 'A1', 'A1'), ('A3', 'A1'), 2, ('A1',), ('D6',), 6, ((2, (2, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 4, 2, 0, 2, 0, 4, 0, 0, 0, 16, 0, 0, 0, 0, 2, 0, 2, 0, 2, 2, 2, 0, 4, 0, 4, 2, 0, 2, 0, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0)), (2, (5, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 8, 0, 0, 4, 2, 0, 2, 0, 0, 0, 0, 0, 0, 8, 2, 0, 0, 0, 0, 2, 8, 2, 2, 2, 8, 0, 0, 4, 2, 0, 2, 0, 0, ",
+   "system": "D6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "D4+A1+A1",
+      "D4+A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "c39f3909cf9c30",
+      "c39f3909cf9c30"
+     ],
+     "orbit_size": 15
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "D4+A1+A1",
+      "D4+A1+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "c39f3909cf9c30",
+      "1236ed606b76c48"
+     ],
+     "orbit_size": 120
+    }
+   ],
+   "invariant_sha256": "f453eb1420af641c9f8215b149a95f455ef8624124e0d3c2dbc35a605940f7e2",
+   "invariant_repr_trunc": "(('D4', 'A1', 'A1'), ('D4', 'A1', 'A1'), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1))",
+   "system": "D6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "D4+A1+A1",
+      "D4+A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "c39f3909cf9c30",
+      "c39f3909cf9c30"
+     ],
+     "orbit_size": 15
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "D4+A1+A1",
+      "D4+A1+A1"
+     ],
+     "sel": [
+      0,
+      3
+     ],
+     "masks_hex": [
+      "c39f3909cf9c30",
+      "3f2040fff0204fc"
+     ],
+     "orbit_size": 90
+    }
+   ],
+   "invariant_sha256": "f453eb1420af641c9f8215b149a95f455ef8624124e0d3c2dbc35a605940f7e2",
+   "invariant_repr_trunc": "(('D4', 'A1', 'A1'), ('D4', 'A1', 'A1'), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1))",
+   "system": "D6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "D4+A1+A1",
+      "D4+A1+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "c39f3909cf9c30",
+      "1236ed606b76c48"
+     ],
+     "orbit_size": 120
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "D4+A1+A1",
+      "D4+A1+A1"
+     ],
+     "sel": [
+      0,
+      3
+     ],
+     "masks_hex": [
+      "c39f3909cf9c30",
+      "3f2040fff0204fc"
+     ],
+     "orbit_size": 90
+    }
+   ],
+   "invariant_sha256": "f453eb1420af641c9f8215b149a95f455ef8624124e0d3c2dbc35a605940f7e2",
+   "invariant_repr_trunc": "(('D4', 'A1', 'A1'), ('D4', 'A1', 'A1'), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1))",
+   "system": "D6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      8
+     ],
+     "masks_hex": [
+      "c040fff020300",
+      "c1060830000"
+     ],
+     "orbit_size": 1440
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      84
+     ],
+     "masks_hex": [
+      "c040fff020300",
+      "4003108c00200"
+     ],
+     "orbit_size": 2880
+    }
+   ],
+   "invariant_sha256": "8f03c489c2dbddd6b3d6904f73e07e63c8331d4026ba1f04791a5108d95f256e",
+   "invariant_repr_trunc": "(('A3', 'A2'), ('A2', 'A1'), (38, 0, 0, 0, 0, 14, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4), (368, 156, 36, 48, 156, 36, 20, 12, 36, 20, 4, 4, 48, 12, 4, 0), (6304, 2160, 640, 624, 2160, 960, 224, 240, 640, 224, 96, 64, 624, 240, 64, 96), (98304, 36544, 10304, 10496, 36544, 13120, 3904, 3776, 10304, 3904, 1088, 1088, 10496, 3776, 1088, 1024), (1579520, 579328, 165888, 165632, 579328, 216064, 60928, 61184, 165",
+   "system": "D6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      9
+     ],
+     "masks_hex": [
+      "c040fff020300",
+      "c1090830000"
+     ],
+     "orbit_size": 1440
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "A3+A2",
+      "deep:A2+A1"
+     ],
+     "sel": [
+      0,
+      84
+     ],
+     "masks_hex": [
+      "c040fff020300",
+      "4003108c00200"
+     ],
+     "orbit_size": 2880
+    }
+   ],
+   "invariant_sha256": "8f03c489c2dbddd6b3d6904f73e07e63c8331d4026ba1f04791a5108d95f256e",
+   "invariant_repr_trunc": "(('A3', 'A2'), ('A2', 'A1'), (38, 0, 0, 0, 0, 14, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4), (368, 156, 36, 48, 156, 36, 20, 12, 36, 20, 4, 4, 48, 12, 4, 0), (6304, 2160, 640, 624, 2160, 960, 224, 240, 640, 224, 96, 64, 624, 240, 64, 96), (98304, 36544, 10304, 10496, 36544, 13120, 3904, 3776, 10304, 3904, 1088, 1088, 10496, 3776, 1088, 1024), (1579520, 579328, 165888, 165632, 579328, 216064, 60928, 61184, 165",
+   "system": "D6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A3+A1_a",
+      "b:A3+A1_a"
+     ],
+     "sel": [
+      0,
+      21
+     ],
+     "masks_hex": [
+      "40fff020000",
+      "401e0f0780200"
+     ],
+     "orbit_size": 1440
+    },
+    {
+     "system": "D6",
+     "k": 2,
+     "families": [
+      "b:A3+A1_a",
+      "b:A3+A1_a"
+     ],
+     "sel": [
+      0,
+      48
+     ],
+     "masks_hex": [
+      "40fff020000",
+      "1e00010f0800078"
+     ],
+     "orbit_size": 1440
+    }
+   ],
+   "invariant_sha256": "4cdbc6e06b2de2b5d74d6e297e75e77906af876e594bbc74a90dd4798c707cef",
+   "invariant_repr_trunc": "(('A3', 'A1'), ('A3', 'A1'), (36, 0, 0, 0, 0, 10, 0, 0, 0, 0, 10, 0, 0, 0, 0, 4), (340, 102, 102, 32, 102, 16, 26, 16, 102, 26, 16, 16, 32, 16, 16, 0), (5728, 1456, 1456, 576, 1456, 544, 400, 160, 1456, 400, 544, 160, 576, 160, 160, 128), (88384, 24672, 24672, 9728, 24672, 6656, 6816, 2816, 24672, 6816, 6656, 2816, 9728, 2816, 2816, 1024), (1418752, 391936, 391936, 156672, 391936, 111104, 108800, ",
+   "system": "D6"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A2+A2+A2",
+      "deep:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      3
+     ],
+     "masks_hex": [
+      "990c0442422030990",
+      "881811000000"
+     ],
+     "orbit_size": 2160
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A2+A2+A2",
+      "deep:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "990c0442422030990",
+      "890091000000"
+     ],
+     "orbit_size": 8640
+    }
+   ],
+   "invariant_sha256": "d5a569f52c3eb642ebf9512b2fb417124794aa1e3f0753e35ab8ec9fcf3632fb",
+   "invariant_repr_trunc": "(('A2', 'A2', 'A2'), ('A1', 'A1', 'A1'), 0, (), ('E6',), 6, ((48, 0, 0, 0, 0, 18, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0), (588, 288, 84, 0, 288, 36, 36, 0, 84, 36, 0, 0, 0, 0, 0, 0), (1032, 288, 120, 0, 288, 216, 36, 0, 120, 36, 24, 0, 0, 0, 0, 0), (588, 288, 84, 0, 288, 36, 36, 0, 84, 36, 0, 0, 0, 0, 0, 0), (48, 0, 0, 0, 0, 18, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0)))",
+   "system": "E6"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "b:A4"
+     ],
+     "sel": [
+      0,
+      16
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "f001da5b800f000"
+     ],
+     "orbit_size": 2160
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "b:A4"
+     ],
+     "sel": [
+      0,
+      21
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "2704cc813320e400"
+     ],
+     "orbit_size": 1080
+    }
+   ],
+   "invariant_sha256": "031c4182e59ad4e3b694e51bc9cdeb5a6fd33dc04caaebd2292b199f6ec3f859",
+   "invariant_repr_trunc": "(('D5',), ('A4',), 12, ('A3',), ('E6',), 6, ((24, 0, 0, 0, 0, 28, 0, 0, 0, 0, 8, 0, 0, 0, 0, 12), (184, 168, 56, 72, 168, 240, 56, 96, 56, 56, 24, 24, 72, 96, 24, 48), (160, 336, 80, 144, 336, 248, 112, 144, 80, 112, 0, 48, 144, 144, 48, 24), (184, 168, 56, 72, 168, 240, 56, 96, 56, 56, 24, 24, 72, 96, 24, 48), (24, 0, 0, 0, 0, 28, 0, 0, 0, 0, 8, 0, 0, 0, 0, 12)))",
+   "system": "E6"
+  },
+  {
+   "level": "L4_step2",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "9900000000"
+     ],
+     "orbit_size": 1620
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      18
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "440022000000"
+     ],
+     "orbit_size": 270
+    }
+   ],
+   "invariant_sha256": "f25ad27275ead9d0b5be0a85419712c23d9e102f8832ec720f549c4fb624ef49",
+   "invariant_repr_trunc": "(('D5',), ('A1', 'A1'), 4, ('A1', 'A1'), ('D5',), 5, ((32, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4), (320, 288, 0, 32, 288, 384, 0, 48, 0, 0, 0, 0, 32, 48, 0, 0), (320, 576, 0, 64, 576, 456, 0, 48, 0, 0, 0, 0, 64, 48, 0, 8), (320, 288, 0, 32, 288, 384, 0, 48, 0, 0, 0, 0, 32, 48, 0, 0), (32, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4)))",
+   "system": "E6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A5+A1",
+      "A5+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "e91d1e1a5878b8970",
+      "e91d1e1a5878b8970"
+     ],
+     "orbit_size": 36
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A5+A1",
+      "A5+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "e91d1e1a5878b8970",
+      "1549aad2c34b5592a8"
+     ],
+     "orbit_size": 720
+    }
+   ],
+   "invariant_sha256": "3f5d820e514ff041908becd6bd37d50b924027c6d1ecff4ba573d85f1004d2f4",
+   "invariant_repr_trunc": "(('A5', 'A1'), ('A5', 'A1'), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1))",
+   "system": "E6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A5+A1",
+      "A5+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "e91d1e1a5878b8970",
+      "e91d1e1a5878b8970"
+     ],
+     "orbit_size": 36
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A5+A1",
+      "A5+A1"
+     ],
+     "sel": [
+      0,
+      2
+     ],
+     "masks_hex": [
+      "e91d1e1a5878b8970",
+      "1bd884cc9933211bd8"
+     ],
+     "orbit_size": 540
+    }
+   ],
+   "invariant_sha256": "3f5d820e514ff041908becd6bd37d50b924027c6d1ecff4ba573d85f1004d2f4",
+   "invariant_repr_trunc": "(('A5', 'A1'), ('A5', 'A1'), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1))",
+   "system": "E6"
+  },
+  {
+   "level": "Pmom_full",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A5+A1",
+      "A5+A1"
+     ],
+     "sel": [
+      0,
+      1
+     ],
+     "masks_hex": [
+      "e91d1e1a5878b8970",
+      "1549aad2c34b5592a8"
+     ],
+     "orbit_size": 720
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A5+A1",
+      "A5+A1"
+     ],
+     "sel": [
+      0,
+      2
+     ],
+     "masks_hex": [
+      "e91d1e1a5878b8970",
+      "1bd884cc9933211bd8"
+     ],
+     "orbit_size": 540
+    }
+   ],
+   "invariant_sha256": "3f5d820e514ff041908becd6bd37d50b924027c6d1ecff4ba573d85f1004d2f4",
+   "invariant_repr_trunc": "(('A5', 'A1'), ('A5', 'A1'), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1), Fraction(6, 1))",
+   "system": "E6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A2+A2+A2",
+      "deep:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      3
+     ],
+     "masks_hex": [
+      "990c0442422030990",
+      "881811000000"
+     ],
+     "orbit_size": 2160
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "A2+A2+A2",
+      "deep:A1+A1+A1"
+     ],
+     "sel": [
+      0,
+      4
+     ],
+     "masks_hex": [
+      "990c0442422030990",
+      "890091000000"
+     ],
+     "orbit_size": 8640
+    }
+   ],
+   "invariant_sha256": "f33e5ac484556974dccf837134414d34676c19c5c1bebc629253f6a370bf5e03",
+   "invariant_repr_trunc": "(('A2', 'A2', 'A2'), ('A1', 'A1', 'A1'), (48, 0, 0, 0, 0, 18, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0), (588, 288, 84, 0, 288, 36, 36, 0, 84, 36, 0, 0, 0, 0, 0, 0), (13032, 4608, 1560, 0, 4608, 2016, 576, 0, 1560, 576, 264, 0, 0, 0, 0, 0), (255120, 96768, 32112, 0, 96768, 35136, 12096, 0, 32112, 12096, 3792, 0, 0, 0, 0, 0), (5123616, 1916928, 639456, 0, 1916928, 723456, 239616, 0, 639456, 239616, 80928, 0, 0",
+   "system": "E6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "b:A4"
+     ],
+     "sel": [
+      0,
+      16
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "f001da5b800f000"
+     ],
+     "orbit_size": 2160
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "b:A4"
+     ],
+     "sel": [
+      0,
+      21
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "2704cc813320e400"
+     ],
+     "orbit_size": 1080
+    }
+   ],
+   "invariant_sha256": "ec651ff50cf12a30048378960dffa43aa04707a7529578258d659c7f4f229d93",
+   "invariant_repr_trunc": "(('D5',), ('A4',), (24, 0, 0, 0, 0, 28, 0, 0, 0, 0, 8, 0, 0, 0, 0, 12), (184, 168, 56, 72, 168, 240, 56, 96, 56, 56, 24, 24, 72, 96, 24, 48), (3280, 3696, 1040, 1584, 3696, 4448, 1232, 1824, 1040, 1232, 400, 528, 1584, 1824, 528, 864), (64032, 74592, 21408, 31968, 74592, 87104, 24864, 37440, 21408, 24864, 7072, 10656, 31968, 37440, 10656, 15936), (1280576, 1493184, 426304, 639936, 1493184, 1742976",
+   "system": "E6"
+  },
+  {
+   "level": "Emom4",
+   "scope": "pooled_by_type",
+   "pair": [
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      0
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "9900000000"
+     ],
+     "orbit_size": 1620
+    },
+    {
+     "system": "E6",
+     "k": 2,
+     "families": [
+      "D5",
+      "deep:A1+A1"
+     ],
+     "sel": [
+      0,
+      18
+     ],
+     "masks_hex": [
+      "ffffffffff0000",
+      "440022000000"
+     ],
+     "orbit_size": 270
+    }
+   ],
+   "invariant_sha256": "6faaa06055e1652565905b889d598cc7d019ee6c6a71be53b68d6ecf2b0bb2b9",
+   "invariant_repr_trunc": "(('D5',), ('A1', 'A1'), (32, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4), (320, 288, 0, 32, 288, 384, 0, 48, 0, 0, 0, 0, 32, 48, 0, 0), (5760, 6336, 0, 704, 6336, 7296, 0, 768, 0, 0, 0, 0, 704, 768, 0, 128), (113920, 127872, 0, 14208, 127872, 144000, 0, 16128, 0, 0, 0, 0, 14208, 16128, 0, 1664), (2275840, 2559744, 0, 284416, 2559744, 2880768, 0, 319488, 0, 0, 0, 0, 284416, 319488, 0, 36096))",
+   "system": "E6"
+  }
+ ]
+}

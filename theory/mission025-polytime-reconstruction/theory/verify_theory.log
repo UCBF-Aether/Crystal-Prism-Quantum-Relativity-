@@ -1,0 +1,15 @@
+PASS A4_k1_invariant_equals_orbits subsystems=52 orbits=7
+PASS D4_k1_invariant_equals_orbits subsystems=72 orbits=11
+PASS D4_dynkin_type_insufficient A1+A1: D2 vs Levi+Levi; A3: D3 vs Levi A3
+PASS D6_k1_split_parity A5/A3+A1/A1^3 a!=b; unused/odd-block fused
+PASS k2_pair_partitions_GI_encoding A and D, brute conjugacy == graph iso
+PASS subset_k1_D_graph_encoding difference-root subset, brute W(D4)
+PASS fixed_rank_W_orders E6=51840 E7=2903040 E8=696729600 via degrees
+PASS trace_cycle_lower_bound tr((PQ)^j) equal j<L, differ j=L, L=3,4,5
+PASS anti_invariant_degree_lower_bound monomials deg<m have odd component
+PASS hafnian_sharp_degree_m anti under flips, perm-invariant; complete product
+PASS coordinate_anti_invariant_degree all exponents odd, degree>=2m
+PASS balanced_two_half_obstruction 200 random instances, swap=>half-preserving same parity
+PASS counting_bits_Omega_r_k2 log2 orbits > r/2 at m=10,20,40
+
+ALL 13 CHECKS PASS

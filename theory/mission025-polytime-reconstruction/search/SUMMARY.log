@@ -1,0 +1,537 @@
+STAGE selftest
+A4 deep families: deep:A1=10 skipped: []
+selftest A4 |W| BFS True 120
+selftest A4 orbit labels == brute W orbits (A3,deep:A1) True orbits=2
+D4 deep families: deep:A1=12 skipped: []
+selftest D4 |W| BFS True 192
+selftest D4 orbit labels == brute W orbits (A1+A1+A1+A1,deep:A1) True orbits=2
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+selftest A5 ladder/moments generator-invariant (12 trials) True 
+selftest A5 projection fixes S, tr P = rank True tr=4
+STAGE selftest
+A4 deep families: deep:A1=10 skipped: []
+selftest A4 |W| BFS True 120
+selftest A4 orbit labels == brute W orbits (A3,deep:A1) True orbits=2
+D4 deep families: deep:A1=12 skipped: []
+selftest D4 |W| BFS True 192
+selftest D4 orbit labels == brute W orbits (A1+A1+A1+A1,deep:A1) True orbits=2
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+selftest A5 ladder/moments generator-invariant (12 trials) True 
+selftest A5 projection fixes S, tr P = rank True tr=4
+selftest A5 Emom0 diag = color sizes True 
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+selftest D6 ladder/moments generator-invariant (12 trials) True 
+selftest D6 projection fixes S, tr P = rank True tr=6
+selftest D6 Emom0 diag = color sizes True 
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+selftest E6 ladder/moments generator-invariant (12 trials) True 
+selftest E6 projection fixes S, tr P = rank True tr=6
+selftest E6 Emom0 diag = color sizes True 
+checkpoint selftest_results.json elapsed 1.2
+DONE elapsed 1.2
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+STAGE exhaustive
+A2 deep families: (none) skipped: []
+A2 k2 configs 1 states 9 orbits 2 skipped 0 runtime 0.0
+  L1_inter within pairs 0 pooled pairs 0
+  L2_intertype within pairs 0 pooled pairs 0
+  L4_step2 within pairs 0 pooled pairs 0
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 0 pooled pairs 0
+  Pmom_full within pairs 0 pooled pairs 0
+  Emom1 within pairs 0 pooled pairs 0
+  Emom4 within pairs 0 pooled pairs 0
+checkpoint exhaustive_results.json elapsed 0.0
+A3 deep families: (none) skipped: []
+A3 k2 configs 9 states 169 orbits 17 skipped 0 runtime 0.0
+  L1_inter within pairs 1 pooled pairs 1
+  L2_intertype within pairs 0 pooled pairs 0
+  L4_step2 within pairs 0 pooled pairs 0
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 0 pooled pairs 0
+  Pmom_full within pairs 0 pooled pairs 0
+  Emom1 within pairs 1 pooled pairs 1
+  Emom4 within pairs 1 pooled pairs 1
+checkpoint exhaustive_results.json elapsed 0.0
+A4 deep families: deep:A1=10 skipped: []
+A4 k2 configs 25 states 2500 orbits 67 skipped 0 runtime 0.1
+  L1_inter within pairs 12 pooled pairs 12
+  L2_intertype within pairs 4 pooled pairs 4
+  L4_step2 within pairs 0 pooled pairs 0
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 4 pooled pairs 4
+  Pmom_full within pairs 4 pooled pairs 4
+  Emom1 within pairs 12 pooled pairs 12
+  Emom4 within pairs 12 pooled pairs 12
+checkpoint exhaustive_results.json elapsed 0.2
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 k2 configs 81 states 40401 orbits 258 skipped 0 runtime 0.5
+  L1_inter within pairs 100 pooled pairs 100
+  L2_intertype within pairs 29 pooled pairs 29
+  L4_step2 within pairs 2 pooled pairs 2
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 24 pooled pairs 24
+  Pmom_full within pairs 20 pooled pairs 20
+  Emom1 within pairs 100 pooled pairs 100
+  Emom4 within pairs 100 pooled pairs 100
+checkpoint exhaustive_results.json elapsed 0.7
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 k2 configs 169 states 765625 orbits 854 skipped 0 runtime 2.7
+  L1_inter within pairs 666 pooled pairs 666
+  L2_intertype within pairs 215 pooled pairs 215
+  L4_step2 within pairs 13 pooled pairs 13
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 153 pooled pairs 153
+  Pmom_full within pairs 128 pooled pairs 128
+  Emom1 within pairs 666 pooled pairs 666
+  Emom4 within pairs 666 pooled pairs 666
+checkpoint exhaustive_results.json elapsed 3.4
+D4 deep families: deep:A1=12 skipped: []
+D4 k2 configs 100 states 5329 orbits 212 skipped 0 runtime 0.3
+  L1_inter within pairs 41 pooled pairs 299
+  L2_intertype within pairs 27 pooled pairs 231
+  L4_step2 within pairs 27 pooled pairs 231
+  L5_projprof within pairs 27 pooled pairs 231
+  L6_wl within pairs 27 pooled pairs 231
+  L7_full within pairs 27 pooled pairs 231
+  Pmom1 within pairs 44 pooled pairs 326
+  Pmom_full within pairs 38 pooled pairs 272
+  Emom1 within pairs 41 pooled pairs 299
+  Emom4 within pairs 41 pooled pairs 299
+checkpoint exhaustive_results.json elapsed 3.7
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D5 k2 configs 196 states 181476 orbits 703 skipped 0 runtime 1.6
+  L1_inter within pairs 289 pooled pairs 585
+  L2_intertype within pairs 83 pooled pairs 219
+  L4_step2 within pairs 11 pooled pairs 89
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 180 pooled pairs 352
+  Pmom_full within pairs 158 pooled pairs 307
+  Emom1 within pairs 289 pooled pairs 585
+  Emom4 within pairs 289 pooled pairs 585
+checkpoint exhaustive_results.json elapsed 5.4
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 configs 784 states 7392961 orbits 4362 skipped 0 runtime 19.0
+  L1_inter within pairs 4878 pooled pairs 14609
+  L2_intertype within pairs 1794 pooled pairs 6263
+  L4_step2 within pairs 610 pooled pairs 2819
+  L5_projprof within pairs 318 pooled pairs 960
+  L6_wl within pairs 328 pooled pairs 986
+  L7_full within pairs 318 pooled pairs 960
+  Pmom1 within pairs 2538 pooled pairs 8279
+  Pmom_full within pairs 2005 pooled pairs 6521
+  Emom1 within pairs 4878 pooled pairs 14609
+  Emom4 within pairs 4878 pooled pairs 14609
+checkpoint exhaustive_results.json elapsed 24.4
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 k2 configs 324 states 24423364 orbits 2610 skipped 0 runtime 21.3
+  L1_inter within pairs 4834 pooled pairs 4834
+  L2_intertype within pairs 2007 pooled pairs 2007
+  L4_step2 within pairs 158 pooled pairs 158
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 1602 pooled pairs 1602
+  Pmom_full within pairs 1316 pooled pairs 1316
+  Emom1 within pairs 4834 pooled pairs 4834
+  Emom4 within pairs 4834 pooled pairs 4834
+checkpoint exhaustive_results.json elapsed 45.8
+checkpoint collisions.json elapsed 45.8
+DONE elapsed 45.9
+STAGE selftest
+A4 deep families: deep:A1=10 skipped: []
+selftest A4 |W| BFS True 120
+selftest A4 orbit labels == brute W orbits (A3,deep:A1) True orbits=2
+D4 deep families: deep:A1=12 skipped: []
+selftest D4 |W| BFS True 192
+selftest D4 orbit labels == brute W orbits (A1+A1+A1+A1,deep:A1) True orbits=2
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+selftest A5 ladder/moments generator-invariant (12 trials) True 
+selftest A5 projection fixes S, tr P = rank True tr=4
+selftest A5 Emom0 diag = color sizes True 
+selftest A5 Gram moments vanish (G 1_c = 0 all colors) True 
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+selftest D6 ladder/moments generator-invariant (12 trials) True 
+selftest D6 projection fixes S, tr P = rank True tr=6
+selftest D6 Emom0 diag = color sizes True 
+selftest D6 Gram moments vanish (G 1_c = 0 all colors) True 
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+selftest E6 ladder/moments generator-invariant (12 trials) True 
+selftest E6 projection fixes S, tr P = rank True tr=6
+selftest E6 Emom0 diag = color sizes True 
+selftest E6 Gram moments vanish (G 1_c = 0 all colors) True 
+checkpoint selftest_results.json elapsed 1.1
+STAGE exhaustive
+A2 deep families: (none) skipped: []
+A2 k2 configs 1 states 9 orbits 2 skipped 0 runtime 0.0
+  L1_inter within pairs 0 pooled pairs 0
+  L2_intertype within pairs 0 pooled pairs 0
+  L4_step2 within pairs 0 pooled pairs 0
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 0 pooled pairs 0
+  Pmom_full within pairs 0 pooled pairs 0
+  Emom1 within pairs 0 pooled pairs 0
+  Emom4 within pairs 0 pooled pairs 0
+checkpoint exhaustive_results.json elapsed 1.1
+A3 deep families: (none) skipped: []
+A3 k2 configs 9 states 169 orbits 17 skipped 0 runtime 0.0
+  L1_inter within pairs 1 pooled pairs 1
+  L2_intertype within pairs 0 pooled pairs 0
+  L4_step2 within pairs 0 pooled pairs 0
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 0 pooled pairs 0
+  Pmom_full within pairs 0 pooled pairs 0
+  Emom1 within pairs 0 pooled pairs 0
+  Emom4 within pairs 0 pooled pairs 0
+checkpoint exhaustive_results.json elapsed 1.1
+A4 deep families: deep:A1=10 skipped: []
+A4 k2 configs 25 states 2500 orbits 67 skipped 0 runtime 0.1
+  L1_inter within pairs 12 pooled pairs 12
+  L2_intertype within pairs 4 pooled pairs 4
+  L4_step2 within pairs 0 pooled pairs 0
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 4 pooled pairs 4
+  Pmom_full within pairs 4 pooled pairs 4
+  Emom1 within pairs 0 pooled pairs 0
+  Emom4 within pairs 0 pooled pairs 0
+checkpoint exhaustive_results.json elapsed 1.2
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 k2 configs 81 states 40401 orbits 258 skipped 0 runtime 0.5
+  L1_inter within pairs 100 pooled pairs 100
+  L2_intertype within pairs 29 pooled pairs 29
+  L4_step2 within pairs 2 pooled pairs 2
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 24 pooled pairs 24
+  Pmom_full within pairs 20 pooled pairs 20
+  Emom1 within pairs 6 pooled pairs 6
+  Emom4 within pairs 6 pooled pairs 6
+checkpoint exhaustive_results.json elapsed 1.7
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 k2 configs 169 states 765625 orbits 854 skipped 0 runtime 2.5
+  L1_inter within pairs 666 pooled pairs 666
+  L2_intertype within pairs 215 pooled pairs 215
+  L4_step2 within pairs 13 pooled pairs 13
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 153 pooled pairs 153
+  Pmom_full within pairs 128 pooled pairs 128
+  Emom1 within pairs 32 pooled pairs 32
+  Emom4 within pairs 32 pooled pairs 32
+checkpoint exhaustive_results.json elapsed 4.2
+D4 deep families: deep:A1=12 skipped: []
+D4 k2 configs 100 states 5329 orbits 212 skipped 0 runtime 0.3
+  L1_inter within pairs 41 pooled pairs 299
+  L2_intertype within pairs 27 pooled pairs 231
+  L4_step2 within pairs 27 pooled pairs 231
+  L5_projprof within pairs 27 pooled pairs 231
+  L6_wl within pairs 27 pooled pairs 231
+  L7_full within pairs 27 pooled pairs 231
+  Pmom1 within pairs 44 pooled pairs 326
+  Pmom_full within pairs 38 pooled pairs 272
+  Emom1 within pairs 27 pooled pairs 249
+  Emom4 within pairs 27 pooled pairs 249
+checkpoint exhaustive_results.json elapsed 4.6
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D5 k2 configs 196 states 181476 orbits 703 skipped 0 runtime 1.7
+  L1_inter within pairs 289 pooled pairs 585
+  L2_intertype within pairs 83 pooled pairs 219
+  L4_step2 within pairs 11 pooled pairs 89
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 180 pooled pairs 352
+  Pmom_full within pairs 158 pooled pairs 307
+  Emom1 within pairs 19 pooled pairs 112
+  Emom4 within pairs 5 pooled pairs 5
+checkpoint exhaustive_results.json elapsed 6.3
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 configs 784 states 7392961 orbits 4362 skipped 0 runtime 20.1
+  L1_inter within pairs 4878 pooled pairs 14609
+  L2_intertype within pairs 1794 pooled pairs 6263
+  L4_step2 within pairs 610 pooled pairs 2819
+  L5_projprof within pairs 318 pooled pairs 960
+  L6_wl within pairs 328 pooled pairs 986
+  L7_full within pairs 318 pooled pairs 960
+  Pmom1 within pairs 2538 pooled pairs 8279
+  Pmom_full within pairs 2005 pooled pairs 6521
+  Emom1 within pairs 848 pooled pairs 3624
+  Emom4 within pairs 490 pooled pairs 1212
+checkpoint exhaustive_results.json elapsed 26.4
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 k2 configs 324 states 24423364 orbits 2610 skipped 0 runtime 24.7
+  L1_inter within pairs 4834 pooled pairs 4834
+  L2_intertype within pairs 2007 pooled pairs 2007
+  L4_step2 within pairs 158 pooled pairs 158
+  L5_projprof within pairs 0 pooled pairs 0
+  L6_wl within pairs 0 pooled pairs 0
+  L7_full within pairs 0 pooled pairs 0
+  Pmom1 within pairs 1602 pooled pairs 1602
+  Pmom_full within pairs 1316 pooled pairs 1316
+  Emom1 within pairs 298 pooled pairs 298
+  Emom4 within pairs 298 pooled pairs 298
+checkpoint exhaustive_results.json elapsed 51.1
+checkpoint collisions.json elapsed 51.2
+DONE elapsed 51.3
+STAGE chirality
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 split family pairs []
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 split family pairs []
+D4 deep families: deep:A1=12 skipped: []
+D4 split family pairs [('A3_b', 'A3_c'), ('b:A1+A1_b', 'b:A1+A1_c')]
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D5 split family pairs []
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 split family pairs [('A5_a', 'A5_b'), ('b:A3+A1_b', 'b:A3+A1_c'), ('deep:A1+A1+A1_a', 'deep:A1+A1+A1_b')]
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 split family pairs []
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 k2 outer-invariant configs 81 orbits 258 split orbits 0
+checkpoint chirality_results.json elapsed 1.1
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 k2 outer-invariant configs 169 orbits 854 split orbits 0
+checkpoint chirality_results.json elapsed 1.4
+D4 deep families: deep:A1=12 skipped: []
+D4 k2 outer-invariant configs 36 orbits 96 split orbits 18
+checkpoint chirality_results.json elapsed 1.4
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 outer-invariant configs 484 orbits 3078 split orbits 636
+checkpoint chirality_results.json elapsed 3.1
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 k2 outer-invariant configs 324 orbits 2610 split orbits 0
+checkpoint chirality_results.json elapsed 10.4
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k1 split example A5_a ->tau A5_b {'A5_a': {'R1_separates': True}, 'A5_b': {'R1_separates': True}, 'b:A3+A1_b': {'R1_separates': True}, 'b:A3+A1_c': {'R1_separates': True}, 'deep:A1+A1+A1_a': {'R1_separates': True}, 'deep:A1+A1+A1_b': {'R1_separates': True}}
+D4 deep families: deep:A1=12 skipped: []
+D4 k1 split example A3_a ->tau A3_a {'A3_b': {'R1_separates': False}, 'A3_c': {'R1_separates': False}, 'b:A1+A1_b': {'R1_separates': False}, 'b:A1+A1_c': {'R1_separates': False}}
+D4 deep families: deep:A1=12 skipped: []
+D4 k1 split example A3_b ->tau A3_c {'A3_b': {'R1_separates': True}, 'A3_c': {'R1_separates': True}, 'b:A1+A1_b': {'R1_separates': True}, 'b:A1+A1_c': {'R1_separates': True}}
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 split-role per F: {'D4+A1+A1': 240, 'A3+A3': 160, 'D5': 96, 'D4+A1': 480, 'A3+A2': 1280, 'A3+A1+A1': 1920, 'b:D4': 240, 'b:A3+A1_a': 1920, 'b:A2+A1+A1': 3840, 'b:A4': 1536, 'b:A1+A1+A1+A1': 2880, 'b:A2+A2': 2560, 'b:A3+A1+A1': 960, 'b:A1+A1+A1+A1+A1': 1440, 'deep:A1': 480, 'deep:A2': 1280, 'deep:A1+A1_a': 2880, 'deep:A1+A1_b': 240, 'deep:A3_a': 1920, 'deep:A2+A1': 7680, 'deep:A1+A1+A1_c': 2880, 'deep:A3_b': 320}
+checkpoint chirality_results.json elapsed 11.5
+DONE elapsed 11.5
+STAGE chirality
+A4 deep families: deep:A1=10 skipped: []
+A4 split family pairs []
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 split family pairs []
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 split family pairs []
+D4 deep families: deep:A1=12 skipped: []
+D4 split family pairs [('A3_b', 'A3_c'), ('b:A1+A1_b', 'b:A1+A1_c')]
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D5 split family pairs []
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 split family pairs [('A5_a', 'A5_b'), ('b:A3+A1_b', 'b:A3+A1_c'), ('deep:A1+A1+A1_a', 'deep:A1+A1+A1_b')]
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 split family pairs []
+A4 deep families: deep:A1=10 skipped: []
+A4 k2 outer-invariant configs 25 orbits 67 split orbits 0
+checkpoint chirality_results.json elapsed 1.0
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 k2 outer-invariant configs 81 orbits 258 split orbits 0
+checkpoint chirality_results.json elapsed 1.1
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 k2 outer-invariant configs 169 orbits 854 split orbits 0
+checkpoint chirality_results.json elapsed 1.4
+D4 deep families: deep:A1=12 skipped: []
+D4 k2 outer-invariant configs 36 orbits 96 split orbits 18
+checkpoint chirality_results.json elapsed 1.4
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D5 k2 outer-invariant configs 196 orbits 703 split orbits 0
+checkpoint chirality_results.json elapsed 1.5
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 outer-invariant configs 484 orbits 3078 split orbits 636
+checkpoint chirality_results.json elapsed 3.1
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 k2 outer-invariant configs 324 orbits 2610 split orbits 0
+checkpoint chirality_results.json elapsed 10.5
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k1 split example A5_a ->tau A5_b {'A5_a': {'R1_separates': True}, 'A5_b': {'R1_separates': True}, 'b:A3+A1_b': {'R1_separates': True}, 'b:A3+A1_c': {'R1_separates': True}, 'deep:A1+A1+A1_a': {'R1_separates': True}, 'deep:A1+A1+A1_b': {'R1_separates': True}}
+D4 deep families: deep:A1=12 skipped: []
+D4 k1 split example A3_a ->tau A3_a {'A3_b': {'R1_separates': False}, 'A3_c': {'R1_separates': False}, 'b:A1+A1_b': {'R1_separates': False}, 'b:A1+A1_c': {'R1_separates': False}}
+D4 deep families: deep:A1=12 skipped: []
+D4 k1 split example A3_b ->tau A3_c {'A3_b': {'R1_separates': True}, 'A3_c': {'R1_separates': True}, 'b:A1+A1_b': {'R1_separates': True}, 'b:A1+A1_c': {'R1_separates': True}}
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 k2 split-role per F: {'D4+A1+A1': 240, 'A3+A3': 160, 'D5': 96, 'D4+A1': 480, 'A3+A2': 1280, 'A3+A1+A1': 1920, 'b:D4': 240, 'b:A3+A1_a': 1920, 'b:A2+A1+A1': 3840, 'b:A4': 1536, 'b:A1+A1+A1+A1': 2880, 'b:A2+A2': 2560, 'b:A3+A1+A1': 960, 'b:A1+A1+A1+A1+A1': 1440, 'deep:A1': 480, 'deep:A2': 1280, 'deep:A1+A1_a': 2880, 'deep:A1+A1_b': 240, 'deep:A3_a': 1920, 'deep:A2+A1': 7680, 'deep:A1+A1+A1_c': 2880, 'deep:A3_b': 320}
+checkpoint chirality_results.json elapsed 11.6
+STAGE autcheck
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A5 L4_step2 k1 pairs 0 aut-explained 0 unexplained 0
+A5 L5_projprof k1 pairs 0 aut-explained 0 unexplained 0
+A5 L6_wl k1 pairs 0 aut-explained 0 unexplained 0
+A5 L7_full k1 pairs 0 aut-explained 0 unexplained 0
+A5 Emom4 k1 pairs 0 aut-explained 0 unexplained 0
+A5 L4_step2 k2 pairs 2 aut-explained 0 unexplained 2
+A5 L5_projprof k2 pairs 0 aut-explained 0 unexplained 0
+A5 L6_wl k2 pairs 0 aut-explained 0 unexplained 0
+A5 L7_full k2 pairs 0 aut-explained 0 unexplained 0
+A5 Pmom_full k2 pairs 20 aut-explained 0 unexplained 20
+A5 Emom4 k2 pairs 6 aut-explained 0 unexplained 6
+checkpoint autcheck_results.json elapsed 12.1
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+A6 L4_step2 k1 pairs 0 aut-explained 0 unexplained 0
+A6 L5_projprof k1 pairs 0 aut-explained 0 unexplained 0
+A6 L6_wl k1 pairs 0 aut-explained 0 unexplained 0
+A6 L7_full k1 pairs 0 aut-explained 0 unexplained 0
+A6 Emom4 k1 pairs 0 aut-explained 0 unexplained 0
+A6 L4_step2 k2 pairs 13 aut-explained 0 unexplained 13
+A6 L5_projprof k2 pairs 0 aut-explained 0 unexplained 0
+A6 L6_wl k2 pairs 0 aut-explained 0 unexplained 0
+A6 L7_full k2 pairs 0 aut-explained 0 unexplained 0
+A6 Pmom_full k2 pairs 128 aut-explained 0 unexplained 128
+A6 Emom4 k2 pairs 32 aut-explained 0 unexplained 32
+checkpoint autcheck_results.json elapsed 14.6
+D4 deep families: deep:A1=12 skipped: []
+D4 L4_step2 k1 pairs 6 aut-explained 6 unexplained 0
+D4 L5_projprof k1 pairs 6 aut-explained 6 unexplained 0
+D4 L6_wl k1 pairs 6 aut-explained 6 unexplained 0
+D4 L7_full k1 pairs 6 aut-explained 6 unexplained 0
+D4 Emom4 k1 pairs 6 aut-explained 6 unexplained 0
+D4 L4_step2 k2 pairs 231 aut-explained 231 unexplained 0
+D4 L5_projprof k2 pairs 231 aut-explained 231 unexplained 0
+D4 L6_wl k2 pairs 231 aut-explained 231 unexplained 0
+D4 L7_full k2 pairs 231 aut-explained 231 unexplained 0
+D4 Pmom_full k2 pairs 272 aut-explained 231 unexplained 41
+D4 Emom4 k2 pairs 249 aut-explained 231 unexplained 18
+checkpoint autcheck_results.json elapsed 14.9
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D5 L4_step2 k1 pairs 2 aut-explained 0 unexplained 2
+D5 L5_projprof k1 pairs 0 aut-explained 0 unexplained 0
+D5 L6_wl k1 pairs 0 aut-explained 0 unexplained 0
+D5 L7_full k1 pairs 0 aut-explained 0 unexplained 0
+D5 Emom4 k1 pairs 0 aut-explained 0 unexplained 0
+D5 L4_step2 k2 pairs 89 aut-explained 0 unexplained 89
+D5 L5_projprof k2 pairs 0 aut-explained 0 unexplained 0
+D5 L6_wl k2 pairs 0 aut-explained 0 unexplained 0
+D5 L7_full k2 pairs 0 aut-explained 0 unexplained 0
+D5 Pmom_full k2 pairs 307 aut-explained 0 unexplained 307
+D5 Emom4 k2 pairs 5 aut-explained 0 unexplained 5
+checkpoint autcheck_results.json elapsed 16.5
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+D6 L4_step2 k1 pairs 10 aut-explained 3 unexplained 7
+D6 L5_projprof k1 pairs 3 aut-explained 3 unexplained 0
+D6 L6_wl k1 pairs 3 aut-explained 3 unexplained 0
+D6 L7_full k1 pairs 3 aut-explained 3 unexplained 0
+D6 Emom4 k1 pairs 3 aut-explained 3 unexplained 0
+D6 L4_step2 k2 pairs 2819 aut-explained 960 unexplained 1859
+D6 L5_projprof k2 pairs 960 aut-explained 960 unexplained 0
+D6 L6_wl k2 pairs 986 aut-explained 960 unexplained 26
+D6 L7_full k2 pairs 960 aut-explained 960 unexplained 0
+D6 Pmom_full k2 pairs 6521 aut-explained 960 unexplained 5561
+D6 Emom4 k2 pairs 1212 aut-explained 960 unexplained 252
+checkpoint autcheck_results.json elapsed 35.9
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+E6 L4_step2 k1 pairs 0 aut-explained 0 unexplained 0
+E6 L5_projprof k1 pairs 0 aut-explained 0 unexplained 0
+E6 L6_wl k1 pairs 0 aut-explained 0 unexplained 0
+E6 L7_full k1 pairs 0 aut-explained 0 unexplained 0
+E6 Emom4 k1 pairs 0 aut-explained 0 unexplained 0
+E6 L4_step2 k2 pairs 158 aut-explained 0 unexplained 158
+E6 L5_projprof k2 pairs 0 aut-explained 0 unexplained 0
+E6 L6_wl k2 pairs 0 aut-explained 0 unexplained 0
+E6 L7_full k2 pairs 0 aut-explained 0 unexplained 0
+E6 Pmom_full k2 pairs 1316 aut-explained 0 unexplained 1316
+E6 Emom4 k2 pairs 298 aut-explained 0 unexplained 298
+checkpoint autcheck_results.json elapsed 62.5
+STAGE framebench
+A4 W 120 frames enumerated k2 bits 280 per-frame us 44.4 naive min-frame s (extrap) 0.005
+checkpoint framebench_results.json elapsed 62.7
+A5 W 720 frames enumerated k2 bits 510 per-frame us 69.9 naive min-frame s (extrap) 0.05
+checkpoint framebench_results.json elapsed 63.2
+A6 W 5040 frames enumerated k2 bits 840 per-frame us 102.2 naive min-frame s (extrap) 0.515
+checkpoint framebench_results.json elapsed 65.6
+A7 W 40320 frames enumerated k2 bits 1288 per-frame us 141.0 naive min-frame s (extrap) 5.684
+checkpoint framebench_results.json elapsed 74.2
+A8 W 362880 frames sampled k2 bits 1872 per-frame us 192.8 naive min-frame s (extrap) 69.953
+checkpoint framebench_results.json elapsed 78.3
+D4 W 192 frames enumerated k2 bits 336 per-frame us 53.0 naive min-frame s (extrap) 0.01
+checkpoint framebench_results.json elapsed 78.4
+D5 W 1920 frames enumerated k2 bits 680 per-frame us 90.9 naive min-frame s (extrap) 0.175
+checkpoint framebench_results.json elapsed 80.1
+D6 W 23040 frames enumerated k2 bits 1200 per-frame us 149.5 naive min-frame s (extrap) 3.444
+checkpoint framebench_results.json elapsed 86.3
+D7 W 322560 frames sampled k2 bits 1932 per-frame us 221.8 naive min-frame s (extrap) 71.537
+checkpoint framebench_results.json elapsed 90.7
+D8 W 5160960 frames sampled k2 bits 2912 per-frame us 320.2 naive min-frame s (extrap) 1652.341
+checkpoint framebench_results.json elapsed 99.5
+E6 W 51840 frames enumerated k2 bits 1440 per-frame us 173.5 naive min-frame s (extrap) 8.994
+checkpoint framebench_results.json elapsed 115.0
+E7 W 2903040 frames sampled k2 bits 2898 per-frame us 349.4 naive min-frame s (extrap) 1014.334
+checkpoint framebench_results.json elapsed 125.1
+STAGE framebench
+A4 W 120 frames enumerated k2 bits 280 per-frame us 46.0 naive min-frame s (extrap) 0.006
+checkpoint framebench_results.json elapsed 0.1
+A5 W 720 frames enumerated k2 bits 510 per-frame us 69.0 naive min-frame s (extrap) 0.05
+checkpoint framebench_results.json elapsed 0.6
+A6 W 5040 frames enumerated k2 bits 840 per-frame us 100.7 naive min-frame s (extrap) 0.507
+checkpoint framebench_results.json elapsed 2.9
+A7 W 40320 frames enumerated k2 bits 1288 per-frame us 145.5 naive min-frame s (extrap) 5.867
+checkpoint framebench_results.json elapsed 11.2
+A8 W 362880 frames sampled k2 bits 1872 per-frame us 188.9 naive min-frame s (extrap) 68.557
+checkpoint framebench_results.json elapsed 14.8
+D4 W 192 frames enumerated k2 bits 336 per-frame us 52.7 naive min-frame s (extrap) 0.01
+checkpoint framebench_results.json elapsed 14.9
+D5 W 1920 frames enumerated k2 bits 680 per-frame us 91.4 naive min-frame s (extrap) 0.176
+checkpoint framebench_results.json elapsed 16.6
+D6 W 23040 frames enumerated k2 bits 1200 per-frame us 142.4 naive min-frame s (extrap) 3.281
+checkpoint framebench_results.json elapsed 22.7
+D7 W 322560 frames sampled k2 bits 1932 per-frame us 227.0 naive min-frame s (extrap) 73.233
+checkpoint framebench_results.json elapsed 26.6
+D8 W 5160960 frames sampled k2 bits 2912 per-frame us 298.7 naive min-frame s (extrap) 1541.787
+checkpoint framebench_results.json elapsed 32.1
+E6 W 51840 frames enumerated k2 bits 1440 per-frame us 173.6 naive min-frame s (extrap) 9.002
+checkpoint framebench_results.json elapsed 44.3
+E7 W 2903040 frames sampled k2 bits 2898 per-frame us 331.4 naive min-frame s (extrap) 962.081
+checkpoint framebench_results.json elapsed 50.7
+E8 W 696729600 frames sampled k2 bits 6240 per-frame us 682.9 naive min-frame s (extrap) 475816.341
+checkpoint framebench_results.json elapsed 81.3
+DONE elapsed 81.3
+A2 deep families: (none) skipped: []
+A3 deep families: (none) skipped: []
+A4 deep families: deep:A1=10 skipped: []
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+D4 deep families: deep:A1=12 skipped: []
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+A2 deep families: (none) skipped: []
+A3 deep families: (none) skipped: []
+A4 deep families: deep:A1=10 skipped: []
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+D4 deep families: deep:A1=12 skipped: []
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []
+A2 deep families: (none) skipped: []
+A3 deep families: (none) skipped: []
+A4 deep families: deep:A1=10 skipped: []
+A5 deep families: deep:A1=15, deep:A2=20, deep:A1+A1=45 skipped: []
+A6 deep families: deep:A1=21, deep:A2=35, deep:A1+A1=105, deep:A3=35, deep:A2+A1=210, deep:A1+A1+A1=105 skipped: []
+D4 deep families: deep:A1=12 skipped: []
+D5 deep families: deep:A1=20, deep:A2=40, deep:A1+A1_a=60, deep:A1+A1_b=10 skipped: []
+D6 deep families: deep:A1=30, deep:A2=80, deep:A1+A1_a=180, deep:A1+A1_b=15, deep:A3_a=120, deep:A2+A1=480, deep:A1+A1+A1_a=60, deep:A1+A1+A1_b=60, deep:A1+A1+A1_c=180, deep:A3_b=20 skipped: []
+E6 deep families: deep:A1=36, deep:A1+A1=270, deep:A2=120, deep:A2+A1=720, deep:A1+A1+A1=540, deep:A3=270 skipped: []

@@ -1,0 +1,388 @@
+{
+ "caps": {
+  "frame_enumeration_cap_W": 51840,
+  "frame_sample_count": 2000
+ },
+ "systems": {
+  "A4": {
+   "rank": 4,
+   "roots": 20,
+   "weyl": 120,
+   "tuple_family": "A2+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 280,
+     "per_frame_encode_s_median": 4.597225833625392e-05,
+     "naive_minframe_s_extrapolated": 0.00551667100035047,
+     "frames": 120,
+     "naive_minframe_s_measured": 0.005431775000033667,
+     "minframe_sha256": "bbbc1d5fc4d5905782c339fd80bc13b42150eddfd9f3706c1e5f0140d0deba33"
+    },
+    "8": {
+     "encoding_bits": 400,
+     "per_frame_encode_s_median": 4.4487624999571075e-05,
+     "naive_minframe_s_extrapolated": 0.005338514999948529,
+     "frames": 120
+    },
+    "32": {
+     "encoding_bits": 880,
+     "per_frame_encode_s_median": 4.4989708336136876e-05,
+     "naive_minframe_s_extrapolated": 0.005398765000336425,
+     "frames": 120
+    }
+   },
+   "frames_enumerated": 120,
+   "frames_sampled": null
+  },
+  "A5": {
+   "rank": 5,
+   "roots": 30,
+   "weyl": 720,
+   "tuple_family": "A3+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 510,
+     "per_frame_encode_s_median": 6.897358472189e-05,
+     "naive_minframe_s_extrapolated": 0.049660980999760795,
+     "frames": 720,
+     "naive_minframe_s_measured": 0.05012086899978385,
+     "minframe_sha256": "5568618d265673fff8301ca479f3a1e12bea44be520be3414ad49c8fa563a0a2"
+    },
+    "8": {
+     "encoding_bits": 690,
+     "per_frame_encode_s_median": 6.561435138918468e-05,
+     "naive_minframe_s_extrapolated": 0.047242333000212966,
+     "frames": 720
+    },
+    "32": {
+     "encoding_bits": 1410,
+     "per_frame_encode_s_median": 6.760656249993089e-05,
+     "naive_minframe_s_extrapolated": 0.04867672499995024,
+     "frames": 720
+    }
+   },
+   "frames_enumerated": 720,
+   "frames_sampled": null
+  },
+  "A6": {
+   "rank": 6,
+   "roots": 42,
+   "weyl": 5040,
+   "tuple_family": "A3+A2",
+   "by_k": {
+    "2": {
+     "encoding_bits": 840,
+     "per_frame_encode_s_median": 0.00010067705699998442,
+     "naive_minframe_s_extrapolated": 0.5074123672799215,
+     "frames": 5040,
+     "naive_minframe_s_measured": 0.5114665670002978,
+     "minframe_sha256": "c77e1daab8a5ed3b7ab77365ebe7f91627e59b1877be07971bfad6e3d5ac1799"
+    },
+    "8": {
+     "encoding_bits": 1092,
+     "per_frame_encode_s_median": 9.423771199999465e-05,
+     "naive_minframe_s_extrapolated": 0.474958068479973,
+     "frames": 5040
+    },
+    "32": {
+     "encoding_bits": 2100,
+     "per_frame_encode_s_median": 9.737550199997713e-05,
+     "naive_minframe_s_extrapolated": 0.49077253007988475,
+     "frames": 5040
+    }
+   },
+   "frames_enumerated": 5040,
+   "frames_sampled": null
+  },
+  "A7": {
+   "rank": 7,
+   "roots": 56,
+   "weyl": 40320,
+   "tuple_family": "A4+A2",
+   "by_k": {
+    "2": {
+     "encoding_bits": 1288,
+     "per_frame_encode_s_median": 0.0001455194620000384,
+     "naive_minframe_s_extrapolated": 5.867344707841548,
+     "frames": 40320,
+     "naive_minframe_s_measured": 5.588003285000013,
+     "minframe_sha256": "d8c34dc230f580eda8fb31cfdd953603f2f9d5f24c046f15c16285fd07c88c73"
+    },
+    "8": {
+     "encoding_bits": 1624,
+     "per_frame_encode_s_median": 0.00013052712800003973,
+     "naive_minframe_s_extrapolated": 5.262853800961602,
+     "frames": 40320
+    },
+    "32": {
+     "encoding_bits": 2968,
+     "per_frame_encode_s_median": 0.000136021841999991,
+     "naive_minframe_s_extrapolated": 5.484400669439637,
+     "frames": 40320
+    }
+   },
+   "frames_enumerated": 40320,
+   "frames_sampled": null
+  },
+  "A8": {
+   "rank": 8,
+   "roots": 72,
+   "weyl": 362880,
+   "tuple_family": "A4+A3",
+   "by_k": {
+    "2": {
+     "encoding_bits": 1872,
+     "per_frame_encode_s_median": 0.0001889255690000482,
+     "naive_minframe_s_extrapolated": 68.55731047873749,
+     "frames": 362880
+    },
+    "8": {
+     "encoding_bits": 2304,
+     "per_frame_encode_s_median": 0.00019119522200003304,
+     "naive_minframe_s_extrapolated": 69.38092215937199,
+     "frames": 362880
+    },
+    "32": {
+     "encoding_bits": 4032,
+     "per_frame_encode_s_median": 0.00018528228149989446,
+     "naive_minframe_s_extrapolated": 67.2352343106817,
+     "frames": 362880
+    }
+   },
+   "frames_enumerated": null,
+   "frames_sampled": 2000
+  },
+  "D4": {
+   "rank": 4,
+   "roots": 24,
+   "weyl": 192,
+   "tuple_family": "A1+A1+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 336,
+     "per_frame_encode_s_median": 5.268852603990126e-05,
+     "naive_minframe_s_extrapolated": 0.010116196999661042,
+     "frames": 192,
+     "naive_minframe_s_measured": 0.010412682999685785,
+     "minframe_sha256": "00e6038ce602227531347b7290d0540ab6e462525aadf241c4d5e8dd2f16bb16"
+    },
+    "8": {
+     "encoding_bits": 480,
+     "per_frame_encode_s_median": 5.052289062490445e-05,
+     "naive_minframe_s_extrapolated": 0.009700394999981654,
+     "frames": 192
+    },
+    "32": {
+     "encoding_bits": 1056,
+     "per_frame_encode_s_median": 5.283390625028991e-05,
+     "naive_minframe_s_extrapolated": 0.010144110000055662,
+     "frames": 192
+    }
+   },
+   "frames_enumerated": 192,
+   "frames_sampled": null
+  },
+  "D5": {
+   "rank": 5,
+   "roots": 40,
+   "weyl": 1920,
+   "tuple_family": "A2+A1+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 680,
+     "per_frame_encode_s_median": 9.141651979168348e-05,
+     "naive_minframe_s_extrapolated": 0.1755197180000323,
+     "frames": 1920,
+     "naive_minframe_s_measured": 0.17487850799989246,
+     "minframe_sha256": "5bb2178f288d5d99092dd31078cbf1fc25b350799840e1e0a9cc7eb2061a81dd"
+    },
+    "8": {
+     "encoding_bits": 920,
+     "per_frame_encode_s_median": 8.523966510409764e-05,
+     "naive_minframe_s_extrapolated": 0.16366015699986747,
+     "frames": 1920
+    },
+    "32": {
+     "encoding_bits": 1880,
+     "per_frame_encode_s_median": 8.730121979165044e-05,
+     "naive_minframe_s_extrapolated": 0.16761834199996883,
+     "frames": 1920
+    }
+   },
+   "frames_enumerated": 1920,
+   "frames_sampled": null
+  },
+  "D6": {
+   "rank": 6,
+   "roots": 60,
+   "weyl": 23040,
+   "tuple_family": "A3+A1+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 1200,
+     "per_frame_encode_s_median": 0.00014238625949997185,
+     "naive_minframe_s_extrapolated": 3.280579418879351,
+     "frames": 23040,
+     "naive_minframe_s_measured": 3.397841145000257,
+     "minframe_sha256": "9247b1e98f469d81538275efce26037d3b6916b15c41f30331a5cdcd022a457f"
+    },
+    "8": {
+     "encoding_bits": 1560,
+     "per_frame_encode_s_median": 0.00013604573300017364,
+     "naive_minframe_s_extrapolated": 3.1344936883240004,
+     "frames": 23040
+    },
+    "32": {
+     "encoding_bits": 3000,
+     "per_frame_encode_s_median": 0.0001393432170000324,
+     "naive_minframe_s_extrapolated": 3.210467719680746,
+     "frames": 23040
+    }
+   },
+   "frames_enumerated": 23040,
+   "frames_sampled": null
+  },
+  "D7": {
+   "rank": 7,
+   "roots": 84,
+   "weyl": 322560,
+   "tuple_family": "A4+A1+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 1932,
+     "per_frame_encode_s_median": 0.00022703562500009866,
+     "naive_minframe_s_extrapolated": 73.23261120003183,
+     "frames": 322560
+    },
+    "8": {
+     "encoding_bits": 2436,
+     "per_frame_encode_s_median": 0.00019716607999998814,
+     "naive_minframe_s_extrapolated": 63.597890764796176,
+     "frames": 322560
+    },
+    "32": {
+     "encoding_bits": 4452,
+     "per_frame_encode_s_median": 0.0002027354800000012,
+     "naive_minframe_s_extrapolated": 65.39435642880039,
+     "frames": 322560
+    }
+   },
+   "frames_enumerated": null,
+   "frames_sampled": 2000
+  },
+  "D8": {
+   "rank": 8,
+   "roots": 112,
+   "weyl": 5160960,
+   "tuple_family": "A4+A3",
+   "by_k": {
+    "2": {
+     "encoding_bits": 2912,
+     "per_frame_encode_s_median": 0.00029874036199998953,
+     "naive_minframe_s_extrapolated": 1541.787058667466,
+     "frames": 5160960
+    },
+    "8": {
+     "encoding_bits": 3584,
+     "per_frame_encode_s_median": 0.00027533194900001943,
+     "naive_minframe_s_extrapolated": 1420.9771755111403,
+     "frames": 5160960
+    },
+    "32": {
+     "encoding_bits": 6272,
+     "per_frame_encode_s_median": 0.0002816880840000522,
+     "naive_minframe_s_extrapolated": 1453.7809340009094,
+     "frames": 5160960
+    }
+   },
+   "frames_enumerated": null,
+   "frames_sampled": 2000
+  },
+  "E6": {
+   "rank": 6,
+   "roots": 72,
+   "weyl": 51840,
+   "tuple_family": "A2+A2+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 1440,
+     "per_frame_encode_s_median": 0.0001736431699998775,
+     "naive_minframe_s_extrapolated": 9.001661932793649,
+     "frames": 51840,
+     "naive_minframe_s_measured": 8.944019790000311,
+     "minframe_sha256": "161a285e09f848025c0ffe69f993217bc5fa93ee4c8241dd35262fbe4e427d33"
+    },
+    "8": {
+     "encoding_bits": 1872,
+     "per_frame_encode_s_median": 0.00016176152549996913,
+     "naive_minframe_s_extrapolated": 8.3857174819184,
+     "frames": 51840
+    },
+    "32": {
+     "encoding_bits": 3600,
+     "per_frame_encode_s_median": 0.00016455657100004827,
+     "naive_minframe_s_extrapolated": 8.530612640642502,
+     "frames": 51840
+    }
+   },
+   "frames_enumerated": 51840,
+   "frames_sampled": null
+  },
+  "E7": {
+   "rank": 7,
+   "roots": 126,
+   "weyl": 2903040,
+   "tuple_family": "A3+A2+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 2898,
+     "per_frame_encode_s_median": 0.00033140463249992536,
+     "naive_minframe_s_extrapolated": 962.0809043325834,
+     "frames": 2903040
+    },
+    "8": {
+     "encoding_bits": 3654,
+     "per_frame_encode_s_median": 0.00030724848350018876,
+     "naive_minframe_s_extrapolated": 891.954637540388,
+     "frames": 2903040
+    },
+    "32": {
+     "encoding_bits": 6678,
+     "per_frame_encode_s_median": 0.00031162370850006484,
+     "naive_minframe_s_extrapolated": 904.6560907240282,
+     "frames": 2903040
+    }
+   },
+   "frames_enumerated": null,
+   "frames_sampled": 2000
+  },
+  "E8": {
+   "rank": 8,
+   "roots": 240,
+   "weyl": 696729600,
+   "tuple_family": "A4+A2+A1",
+   "by_k": {
+    "2": {
+     "encoding_bits": 6240,
+     "per_frame_encode_s_median": 0.000682928271000037,
+     "naive_minframe_s_extrapolated": 475816.3410825474,
+     "frames": 696729600
+    },
+    "8": {
+     "encoding_bits": 7680,
+     "per_frame_encode_s_median": 0.0006327072560000034,
+     "naive_minframe_s_extrapolated": 440825.87338997994,
+     "frames": 696729600
+    },
+    "32": {
+     "encoding_bits": 13440,
+     "per_frame_encode_s_median": 0.0006134222609998687,
+     "naive_minframe_s_extrapolated": 427389.4465375341,
+     "frames": 696729600
+    }
+   },
+   "frames_enumerated": null,
+   "frames_sampled": 2000
+  }
+ }
+}

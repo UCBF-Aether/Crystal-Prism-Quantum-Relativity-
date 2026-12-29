@@ -1,0 +1,84 @@
+{
+ "checks": [
+  {
+   "name": "A4 |W| BFS",
+   "ok": true,
+   "detail": "120"
+  },
+  {
+   "name": "A4 orbit labels == brute W orbits (A3,deep:A1)",
+   "ok": true,
+   "detail": "orbits=2"
+  },
+  {
+   "name": "D4 |W| BFS",
+   "ok": true,
+   "detail": "192"
+  },
+  {
+   "name": "D4 orbit labels == brute W orbits (A1+A1+A1+A1,deep:A1)",
+   "ok": true,
+   "detail": "orbits=2"
+  },
+  {
+   "name": "A5 ladder/moments generator-invariant (12 trials)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A5 projection fixes S, tr P = rank",
+   "ok": true,
+   "detail": "tr=4"
+  },
+  {
+   "name": "A5 Emom0 diag = color sizes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A5 Gram moments vanish (G 1_c = 0 all colors)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6 ladder/moments generator-invariant (12 trials)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6 projection fixes S, tr P = rank",
+   "ok": true,
+   "detail": "tr=6"
+  },
+  {
+   "name": "D6 Emom0 diag = color sizes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6 Gram moments vanish (G 1_c = 0 all colors)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 ladder/moments generator-invariant (12 trials)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 projection fixes S, tr P = rank",
+   "ok": true,
+   "detail": "tr=6"
+  },
+  {
+   "name": "E6 Emom0 diag = color sizes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 Gram moments vanish (G 1_c = 0 all colors)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+One subsystem is easy. Two subsystems already contain graph isomorphism. That is the sharp line Mission 025 just drew.
+
+With a single closed subsystem, reconstruction is polynomial in every type: in A_n you read off the sorted Levi block sizes, and in D_n you read off the support blocks with their kinds and sizes, plus one parity bit exactly in split type. Dynkin type alone was never enough, and now the complete invariant is explicit and cheap.
+
+Add a second subsystem and the problem jumps. A pair of Levi subsystems is a pair of partitions, a pair of partitions is an incidence bipartite graph, and incidence graphs encode arbitrary graphs. So conjugacy of subsystem pairs is GI-complete in A_n and in D_n, and a polynomial-time complete invariant there would put graph isomorphism in P. Mission 024 had hardness at k=3; the true threshold is k=1 versus k=2, and subsets are already hard at k=1. At fixed rank the story flips back to tame: near-linear in k, with the Weyl group size as a constant, enormous at E8 but constant. Compact algebraic signatures pay a different price, degree Omega(r): trace words below length 2L cannot tell C_{2L}+C_{2L} from C_{4L}, and every anti-invariant polynomial needs degree at least r/2, with the hafnian exactly optimal.
+
+The chirality bit keeps its own boundary. Split decision is polynomial at k<=1, at fixed rank, and with bounded block size, but at k=2 it stays open, and the balanced two-half obstruction now shows the standard Mathon road cannot settle it. In the tested k<=2 domain the L5 projection profile separated everything except the outer-automorphism pairs, 32.8 million states with zero unexplained collisions, and the same cycle pair that forces the degree bound falsifies L5 in general, exactly as GI-completeness says it must. Atlas 1.0 frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission025-polytime-reconstruction
