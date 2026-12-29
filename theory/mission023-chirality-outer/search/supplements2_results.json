@@ -1,0 +1,27 @@
+{
+ "D6": {
+  "outer_pairs": 8924,
+  "counts": {
+   "B5cmp_weighted_compare": 7506,
+   "B2lex_bit": 8904,
+   "B6_second_probe_weighted_compare": 6896,
+   "B6_fixed_second_probe_ext": 8705
+  }
+ },
+ "D8": {
+  "outer_pairs": 44,
+  "counts": {
+   "B5cmp_weighted_compare": 44,
+   "B2lex_bit": 44,
+   "B6_second_probe_weighted_compare": 35,
+   "B6_fixed_second_probe_ext": 42
+  }
+ },
+ "D10": {
+  "outer_pairs": 7,
+  "counts": {
+   "B5cmp_weighted_compare": 7,
+   "B2lex_bit": 7
+  }
+ }
+}

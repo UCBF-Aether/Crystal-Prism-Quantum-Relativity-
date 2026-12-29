@@ -1,0 +1,133 @@
+{
+ "D4_families": {
+  "A1+A1+A1+A1": {
+   "count": 3,
+   "outer_inv": true
+  },
+  "A3_a": {
+   "count": 4,
+   "outer_inv": true
+  },
+  "A1+A1+A1": {
+   "count": 12,
+   "outer_inv": true
+  },
+  "A3_b": {
+   "count": 4,
+   "outer_inv": false
+  },
+  "A3_c": {
+   "count": 4,
+   "outer_inv": false
+  },
+  "b:A1+A1_a": {
+   "count": 6,
+   "outer_inv": true
+  },
+  "b:A2": {
+   "count": 16,
+   "outer_inv": true
+  },
+  "b:A1+A1_b": {
+   "count": 6,
+   "outer_inv": false
+  },
+  "b:A1+A1_c": {
+   "count": 6,
+   "outer_inv": false
+  }
+ },
+ "D4_A3": {
+  "counts": [
+   4,
+   4,
+   4
+  ],
+  "pairwise_disjoint": true,
+  "pooled": 12,
+  "W_orbits_in_pooled": [
+   3,
+   [
+    4,
+    4,
+    4
+   ]
+  ]
+ },
+ "D4_tau_on_A3": {
+  "a_to_a": true,
+  "b_to_c": true,
+  "c_to_b": true
+ },
+ "D4_ordered_triple": {
+  "roles": [
+   "A3_a",
+   "A3_b",
+   "A3_c"
+  ],
+  "states": 64,
+  "W_orbits": 2,
+  "orbit_sizes": [
+   16,
+   48
+  ],
+  "detector_probe_A3a_distinct_values": 2,
+  "detector_value_multiplicities": [
+   1,
+   1
+  ]
+ },
+ "D6_A5": {
+  "counts": {
+   "A5_a": 16,
+   "A5_b": 16
+  },
+  "pooled": 32,
+  "tau_image": {
+   "A5_a": [
+    "A5_b"
+   ],
+   "A5_b": [
+    "A5_a"
+   ]
+  },
+  "W_orbits_in_pooled": [
+   2,
+   [
+    16,
+    16
+   ]
+  ]
+ },
+ "D6_bA3A1": {
+  "counts": {
+   "b:A3+A1_a": 120,
+   "b:A3+A1_b": 120,
+   "b:A3+A1_c": 120
+  },
+  "pooled": 360,
+  "tau_image": {
+   "b:A3+A1_a": [
+    "b:A3+A1_a"
+   ],
+   "b:A3+A1_b": [
+    "b:A3+A1_c"
+   ],
+   "b:A3+A1_c": [
+    "b:A3+A1_b"
+   ]
+  }
+ },
+ "chirality_test_validation": {
+  "config": [
+   "D5",
+   "A3+A3",
+   "D4+A1+A1",
+   "D4+A1",
+   "A3+A2"
+  ],
+  "trials": 300,
+  "agree": 300,
+  "chiral_in_sample": 0
+ }
+}

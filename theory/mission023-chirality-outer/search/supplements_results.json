@@ -1,0 +1,31 @@
+{
+ "D6": {
+  "outer_pairs": 8924,
+  "detector_separated": 8924,
+  "bit_separation_counts": {
+   "B2_fixed_probe_ext": 8904,
+   "B4_compare_full": 1115,
+   "B1_second_probe_detector": 8924,
+   "detector_or_any_bit": 8924
+  }
+ },
+ "D8": {
+  "outer_pairs": 44,
+  "detector_separated": 44,
+  "bit_separation_counts": {
+   "B2_fixed_probe_ext": 44,
+   "B4_compare_full": 26,
+   "B1_second_probe_detector": 44,
+   "detector_or_any_bit": 44
+  }
+ },
+ "D10": {
+  "outer_pairs": 7,
+  "detector_separated": 7,
+  "bit_separation_counts": {
+   "B2_fixed_probe_ext": 7,
+   "B4_compare_full": 5,
+   "detector_or_any_bit": 7
+  }
+ }
+}

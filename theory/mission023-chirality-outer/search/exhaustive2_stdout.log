@@ -1,0 +1,51 @@
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+D8: boundary families: b:D6=28, b:D5+A1=336, b:D4+A2=1120, b:A3+A3_a=2240, b:A4+A1+A1=2688, b:A6=512, b:D4+A1+A1=840, b:A3+A2+A1=4480, b:A3+A1+A1+A1=6720, b:A5+A1_a=896, b:A5+A1_b=896, b:A2+A2+A1+A1=4480, b:A4+A2=3584, b:A3+A3_b=1120, b:A3+A3_c=1120, b:D5+A1+A1=168, b:D4+A1+A1+A1=840, b:A3+A2+A1+A1=2240, b:A3+A1+A1+A1+A1=1680, b:D4+A3=280, b:A3+A3+A1=560
+D10: roots=180 |W|=1857945600 maximal families: D8+A1+A1=45, D7+A3=120, D6+D4=210, D5+D5=126, D9=10, D8+A1=90, D7+A2=480, D6+A3=1680, D5+A4=4032, A5+D4=6720, A6+A3=7680, A7+A1+A1=5760, A9_a=256, A9_b=256
+D10 targeted b:D8 type ['D8'] count 45 outer_inv True
+D10 targeted b:D6+A3 type ['D6', 'A2'] count 3360 outer_inv True
+D10 targeted b:A8 type ['A8'] count 2560 outer_inv True
+PLAN configs 40 total_states 1861766336 cap 120000000 wall_budget_s 1100
+skip done D6 ['A3+A2', 'A3+A2', 'D5', 'A3+A3', 'D4+A1+A1']
+[2/40] D8 ['D4+A3', 'D4+A3', 'D7'] states=2508800 orbits=32 outer_pairs=2 chirality_zero=0 0.97s elapsed=9s
+[3/40] D10 ['A5+D4', 'D9', 'D8+A1+A1'] states=3024000 orbits=10 outer_pairs=0 chirality_zero=0 1.14s elapsed=10s
+[4/40] D6 ['b:A2+A1+A1', 'D5', 'A3+A3', 'D4+A1+A1', 'D4+A1'] states=6480000 orbits=1684 outer_pairs=0 chirality_zero=0 1.96s elapsed=12s
+[5/40] D8 ['A5+A1+A1', 'D4+A3', 'D7'] states=4014080 orbits=31 outer_pairs=6 chirality_zero=0 0.91s elapsed=13s
+[6/40] D10 ['D9', 'D9', 'D8+A1+A1', 'D6+A3'] states=7560000 orbits=42 outer_pairs=0 chirality_zero=0 6.15s elapsed=19s
+[7/40] D6 ['D5', 'D5', 'A3+A3', 'A3+A1+A1', 'b:A2+A2'] states=6912000 orbits=786 outer_pairs=359 chirality_zero=0 2.15s elapsed=22s
+[8/40] D8 ['A5+A1+A1', 'A4+A3', 'D7'] states=6422528 orbits=38 outer_pairs=7 chirality_zero=0 1.67s elapsed=23s
+[9/40] D10 ['b:A8', 'D7+A2', 'D9'] states=12288000 orbits=17 outer_pairs=4 chirality_zero=0 5.08s elapsed=28s
+[10/40] D6 ['A3+A1+A1', 'A3+A1+A1', 'A3+A1+A1', 'D5'] states=10368000 orbits=1327 outer_pairs=517 chirality_zero=0 2.16s elapsed=30s
+[11/40] D8 ['A4+A3', 'A4+A3', 'D7'] states=6422528 orbits=40 outer_pairs=4 chirality_zero=0 1.51s elapsed=32s
+[12/40] D10 ['D6+A3', 'D5+D5', 'D9', 'D9'] states=21168000 orbits=40 outer_pairs=0 chirality_zero=0 8.46s elapsed=40s
+[13/40] D6 ['A3+A1+A1', 'A3+A1+A1', 'D5', 'A3+A3', 'D4+A1+A1'] states=12960000 orbits=1588 outer_pairs=318 chirality_zero=0 2.64s elapsed=43s
+[14/40] D8 ['A4+A3', 'D5+A2', 'D6+A1'] states=11239424 orbits=73 outer_pairs=5 chirality_zero=0 2.6s elapsed=46s
+[15/40] D10 ['A7+A1+A1', 'D9', 'D9', 'D8+A1+A1'] states=25920000 orbits=35 outer_pairs=0 chirality_zero=0 7.65s elapsed=53s
+[16/40] D6 ['D5', 'A3+A3', 'D4+A1', 'A3+A1+A1', 'A3+A2'] states=17280000 orbits=2181 outer_pairs=454 chirality_zero=0 5.72s elapsed=59s
+[17/40] D8 ['D5+A2', 'A4+A3', 'D7', 'D7'] states=12845056 orbits=93 outer_pairs=0 chirality_zero=0 5.07s elapsed=64s
+[18/40] D10 ['A7+A1+A1', 'D7+A2', 'D9'] states=27648000 orbits=21 outer_pairs=3 chirality_zero=0 8.34s elapsed=73s
+[19/40] D6 ['b:A1+A1+A1+A1', 'A3+A1+A1', 'D5', 'D4+A1+A1', 'A3+A3'] states=19440000 orbits=2481 outer_pairs=574 chirality_zero=0 5.31s elapsed=78s
+[20/40] D8 ['D7', 'D4+D4', 'D5+A3', 'A5+A1+A1'] states=14049280 orbits=67 outer_pairs=0 chirality_zero=0 7.09s elapsed=85s
+[21/40] D10 ['A6+A3', 'D7+A2', 'D9'] states=36864000 orbits=21 outer_pairs=0 chirality_zero=0 11.13s elapsed=96s
+[22/40] D6 ['b:A2+A1+A1', 'b:A2+A2', 'D5', 'A3+A3', 'D4+A1+A1'] states=34560000 orbits=3387 outer_pairs=1406 chirality_zero=0 8.93s elapsed=105s
+[23/40] D8 ['D4+A3', 'D5+A2', 'D7', 'D6+A1+A1'] states=28098560 orbits=219 outer_pairs=0 chirality_zero=0 9.42s elapsed=115s
+[24/40] D10 ['b:D6+A3', 'D5+D5', 'D9', 'D9'] states=42336000 orbits=93 outer_pairs=0 chirality_zero=0 8.94s elapsed=124s
+[25/40] D6 ['D5', 'D4+A1+A1', 'A3+A3', 'A3+A1+A1', 'D4+A1', 'b:D4'] states=48600000 orbits=7455 outer_pairs=407 chirality_zero=0 16.91s elapsed=141s
+[26/40] D8 ['b:A6', 'D5+A2', 'D7', 'D4+D4'] states=32112640 orbits=94 outer_pairs=20 chirality_zero=0 10.69s elapsed=151s
+[27/40] D10 ['b:D6+A3', 'D6+A3', 'D9'] states=56448000 orbits=54 outer_pairs=0 chirality_zero=0 43.02s elapsed=194s
+[28/40] D6 ['b:A3+A1_a', 'A3+A2', 'D5', 'D5', 'A3+A3', 'D4+A1+A1'] states=51840000 orbits=12418 outer_pairs=0 chirality_zero=0 16.8s elapsed=211s
+[29/40] D8 ['b:A3+A3+A1', 'D5+A2', 'D7', 'D4+D4'] states=35123200 orbits=318 outer_pairs=0 chirality_zero=0 16.49s elapsed=228s
+[30/40] D10 ['D6+A3', 'D7+A2', 'D9', 'D9'] states=80640000 orbits=98 outer_pairs=0 chirality_zero=0 48.38s elapsed=276s
+[31/40] D6 ['A3+A1+A1', 'A3+A2', 'b:A4', 'D5', 'A3+A3'] states=55296000 orbits=5888 outer_pairs=2439 chirality_zero=0 11.24s elapsed=287s
+[32/40] D8 ['D7', 'D7', 'D6+A1+A1', 'D4+D4', 'A5+A1+A1'] states=56197120 orbits=233 outer_pairs=0 chirality_zero=0 29.15s elapsed=317s
+[33/40] D10 ['D9', 'D8+A1+A1', 'D6+A3', 'D5+D5'] states=95256000 orbits=95 outer_pairs=0 chirality_zero=0 75.48s elapsed=392s
+[34/40] D6 ['D5', 'D5', 'D5', 'D5', 'D5', 'D5', 'D5', 'D5', 'D5', 'D5'] states=60466176 orbits=109299 outer_pairs=0 chirality_zero=0 11.51s elapsed=404s
+[35/40] D8 ['D7', 'D5+A2', 'A4+A3', 'D4+D4'] states=56197120 orbits=190 outer_pairs=0 chirality_zero=0 30.87s elapsed=435s
+[36/40] D10 ['D7+A2', 'D7+A2', 'D9', 'D8+A1+A1'] states=103680000 orbits=181 outer_pairs=0 chirality_zero=0 69.33s elapsed=504s
+[37/40] D6 ['A3+A1+A1', 'A3+A1+A1', 'A3+A2', 'D5', 'A3+A3'] states=69120000 orbits=7249 outer_pairs=2450 chirality_zero=0 14.46s elapsed=519s
+[38/40] D8 ['b:A6', 'b:D4+A3', 'D7', 'D5+A3'] states=64225280 orbits=148 outer_pairs=0 chirality_zero=0 19.21s elapsed=538s
+SKIP over cap D6 ['A3+A1+A1', 'A3+A2', 'A3+A1+A1', 'A3+A2', 'D5'] 552960000
+[40/40] D8 ['b:D5+A1', 'A4+A3', 'D7', 'D6+A1+A1'] states=67436544 orbits=372 outer_pairs=0 chirality_zero=0 35.91s elapsed=574s
+EXHAUSTIVE TOTALS {"configs": 50, "states": 1458600392, "orbits": 196274, "outer_pairs": 8975, "chirality_zero": 0, "configs_D6": 16, "outer_pairs_D6": 8924, "chirality_zero_D6": 0, "states_D6": 414540576, "orbits_D6": 182240, "configs_D8": 18, "outer_pairs_D8": 44, "chirality_zero_D8": 0, "states_D8": 498466816, "orbits_D8": 12129, "configs_D10": 16, "outer_pairs_D10": 7, "chirality_zero_D10": 0, "states_D10": 545593000, "orbits_D10": 1905}
+exhaustive done elapsed 574.1

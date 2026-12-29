@@ -1,0 +1,12 @@
+PASS empty tuple frame trivial, self-equiv
+PASS full vs empty-part frames differ
+PASS full not W-equiv empty-part
+PASS complement frame iff equiv
+PASS role perm frame iff W-equiv
+  ordered outer triple perms W-classes: 6
+PASS outer triple perms split into >=2 W-classes
+PASS frame separates exactly those classes
+PASS tau-invariant config detector-equal both families
+PASS detector empty tuple equal
+PASS detector full set equal
+10/10 PASS

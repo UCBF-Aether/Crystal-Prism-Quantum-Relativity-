@@ -1,0 +1,101 @@
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+subsets random D6-k1 {"trials": 200, "chiral_separated": 142, "chiral_zero": 13, "fused_separated": 0, "fused_unseparated": 45}
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+subsets random D6-k2 {"trials": 200, "chiral_separated": 200, "chiral_zero": 0, "fused_separated": 0, "fused_unseparated": 0}
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+subsets random D6-k3 {"trials": 200, "chiral_separated": 200, "chiral_zero": 0, "fused_separated": 0, "fused_unseparated": 0}
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+subsets random D8-k2 {"trials": 100, "chiral_separated": 100, "chiral_zero": 0, "fused_separated": 0, "fused_unseparated": 0}
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+subsets random D8-k3 {"trials": 100, "chiral_separated": 100, "chiral_zero": 0, "fused_separated": 0, "fused_unseparated": 0}
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+subset anneal D6 2 best 320 it 3
+subset anneal D6 2 best 224 it 5
+subset anneal D6 2 best 192 it 9
+subset anneal D6 2 best 176 it 19
+subset anneal D6 2 best 168 it 20
+subset anneal D6 2 best 160 it 27
+subset anneal D6 2 best 144 it 34
+subset anneal D6 2 best 120 it 59
+subset anneal D6 2 best 96 it 85
+subset anneal D6 2 best 88 it 98
+subset anneal D6 2 best 64 it 157
+subset anneal D6 2 best 56 it 199
+subset anneal D6 2 best 32 it 441
+subset anneal D6 2 best 0 it 476
+subset anneal CHIRALITY-ZERO D6 2
+subset anneal done D6 2 best 0 iters 476 found True
+D6: roots=60 |W|=23040 maximal families: D4+A1+A1=15, A3+A3=10, D5=6, D4+A1=30, A3+A2=80, A3+A1+A1=120, A5_a=16, A5_b=16
+D6: boundary families: b:D4=15, b:A3+A1_a=120, b:A2+A1+A1=240, b:A4=96, b:A1+A1+A1+A1=180, b:A3+A1_b=120, b:A3+A1_c=120, b:A2+A2=160, b:A3+A1+A1=60, b:A1+A1+A1+A1+A1=90
+subset anneal D6 3 best 296 it 6
+subset anneal D6 3 best 272 it 8
+subset anneal D6 3 best 200 it 13
+subset anneal D6 3 best 184 it 15
+subset anneal D6 3 best 176 it 39
+subset anneal D6 3 best 168 it 42
+subset anneal D6 3 best 160 it 82
+subset anneal D6 3 best 152 it 149
+subset anneal D6 3 best 136 it 267
+subset anneal D6 3 best 112 it 272
+subset anneal D6 3 best 96 it 278
+subset anneal D6 3 best 80 it 279
+subset anneal D6 3 best 64 it 283
+subset anneal D6 3 best 32 it 648
+subset anneal D6 3 best 0 it 1797
+subset anneal CHIRALITY-ZERO D6 3
+subset anneal done D6 3 best 0 iters 1797 found True
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+subset anneal D8 3 best 1832 it 2
+subset anneal D8 3 best 1800 it 6
+subset anneal D8 3 best 1768 it 8
+subset anneal D8 3 best 1672 it 10
+subset anneal D8 3 best 1640 it 29
+subset anneal D8 3 best 1624 it 31
+subset anneal D8 3 best 1616 it 45
+subset anneal D8 3 best 1592 it 47
+subset anneal D8 3 best 1568 it 48
+subset anneal D8 3 best 1552 it 58
+subset anneal D8 3 best 1496 it 59
+subset anneal D8 3 best 1440 it 89
+subset anneal D8 3 best 1424 it 98
+subset anneal D8 3 best 1352 it 103
+subset anneal D8 3 best 1344 it 112
+subset anneal D8 3 best 1208 it 146
+subset anneal D8 3 best 1200 it 163
+subset anneal D8 3 best 1176 it 165
+subset anneal D8 3 best 1080 it 193
+subset anneal D8 3 best 1040 it 196
+subset anneal D8 3 best 1024 it 211
+subset anneal D8 3 best 1016 it 212
+subset anneal D8 3 best 952 it 257
+subset anneal D8 3 best 920 it 272
+subset anneal D8 3 best 888 it 287
+subset anneal D8 3 best 880 it 296
+subset anneal D8 3 best 816 it 302
+subset anneal D8 3 best 808 it 304
+subset anneal D8 3 best 784 it 311
+subset anneal D8 3 best 760 it 402
+subset anneal D8 3 best 696 it 498
+subset anneal D8 3 best 688 it 510
+subset anneal D8 3 best 672 it 519
+subset anneal D8 3 best 664 it 546
+subset anneal D8 3 best 648 it 576
+subset anneal D8 3 best 640 it 967
+subset anneal D8 3 best 512 it 984
+subset anneal D8 3 best 464 it 1001
+subset anneal D8 3 best 424 it 1044
+subset anneal D8 3 best 416 it 1052
+subset anneal D8 3 best 376 it 1123
+subset anneal D8 3 best 360 it 1127
+subset anneal D8 3 best 312 it 1128
+subset anneal D8 3 best 248 it 1149
+subset anneal D8 3 best 128 it 1152
+subset anneal D8 3 best 64 it 1432
+subset anneal D8 3 best 0 it 1524
+subset anneal CHIRALITY-ZERO D8 3
+subset anneal done D8 3 best 0 iters 1524 found True
+subsets done elapsed 2.0

@@ -1,0 +1,64 @@
+{
+ "counterexample": {
+  "label": "D6-k8",
+  "system": "D6",
+  "roles": [
+   "A3+A1+A1",
+   "A3+A1+A1",
+   "A3+A1+A1",
+   "A3+A1+A1",
+   "A3+A2",
+   "A3+A2",
+   "D4+A1",
+   "D4+A1"
+  ],
+  "sel": [
+   99,
+   102,
+   116,
+   4,
+   48,
+   54,
+   10,
+   15
+  ],
+  "chiral": true,
+  "masks": [
+   "0x84a404909202521",
+   "0x88a208909104511",
+   "0xc40448909122023",
+   "0x4c244909224320",
+   "0x52849240249214a",
+   "0x618a21090845186",
+   "0x401f80fff01f802",
+   "0x738233909cc41ce"
+  ]
+ },
+ "tau_sel": [
+  102,
+  99,
+  117,
+  10,
+  47,
+  55,
+  10,
+  16
+ ],
+ "tau_masks": [
+  "0x88a208909104511",
+  "0x84a404909202521",
+  "0xc80244909224013",
+  "0x8c448909122310",
+  "0x52829220449414a",
+  "0x618c21060843186",
+  "0x401f80fff01f802",
+  "0x738433909cc21ce"
+ ],
+ "Det_a_equals_Det_b_exact": true,
+ "chiral_by_parity_test": true,
+ "W_orbit_size_of_S": 11520,
+ "tauS_in_W_orbit_BFS": false,
+ "hist_equal": true,
+ "step2_equal": true,
+ "triple_equal": true
+}

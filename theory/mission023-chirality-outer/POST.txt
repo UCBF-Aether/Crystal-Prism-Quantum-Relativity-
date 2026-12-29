@@ -1,0 +1,5 @@
+Chirality loss is now exact, the minimal restoration is proved, and the detector fell.
+
+Mission 023 separated three questions. First, loss: an Aut-orbit splits into exactly f = [Out : P] Weyl orbits, so every Aut-invariant layer, Hist, Step2, Triple included, loses exactly the position inside that fiber and nothing else. Subsystems split only in D2m and D4; E7 and E8 have no outer automorphism at all. Second, restoration: a separating label needs at least f values and f suffice, so one bit is exactly right in split Z/2 cases and provably insufficient in D4, where fibers of 3 and 6 occur. Third, the detector: redundant where nothing splits, partial in D2m, and now falsified as a complete supplement. Exhaustive search separated 8,975 of 8,975 outer pairs, then annealing at k=8 found chirality-zero pairs in D6 and D8 with labels, Hist, Step2, Triple and Detector all equal. Those are J* collisions: J* is not complete for general tuples. The J_Phi frame invariant still is. Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission023-chirality-outer

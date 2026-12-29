@@ -1,0 +1,19 @@
+PASS D4 roots=24 norm2
+PASS |W(D4)|=192 signed-perms=384
+PASS alpha Gram=D4 Cartan
+PASS triality maps preserve roots+Gram
+PASS |Aut(D4)|=1152 = |W|*|S3|
+PASS W normal index 6 in Aut
+PASS D4 splitting formula worbits=6/|proj Stab| [(1, 1, 24), (6, 6, 576), (1, 1, 24), (1, 1, 192), (3, 3, 576)]
+PASS D4 some config splits >1 (chirality exists)
+PASS D6 roots=60
+PASS D6 A5 probes split 16+16
+PASS probe size 30 closed A5
+PASS tau swaps probe families
+PASS Det_a(tau S)=Det_b(S) 60 random tuples
+  detector separated outer pair in 52 / 60 random tuples (checked, not proof)
+PASS D4 outer simple roots W-equivalent (roots one orbit)
+  ordered outer triple vs cyclic perm W-equivalent: False
+PASS all-bases frame equal on Aut pair
+PASS W-frame equality iff W-equivalence (outer triple)
+16/16 PASS

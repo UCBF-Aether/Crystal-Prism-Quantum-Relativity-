@@ -1,0 +1,90 @@
+[
+ {
+  "system": "D6",
+  "roles": [
+   "A3+A1+A1",
+   "A3+A2",
+   "b:A4",
+   "D5",
+   "A3+A3"
+  ],
+  "trials": 200,
+  "chiral_separated": 170,
+  "chiral_zero": 0,
+  "fused_separated": 0,
+  "fused_unseparated": 30,
+  "min_detector_dist_chiral": 128
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "D5+A2",
+   "A4+A3",
+   "D4+D4",
+   "D7",
+   "b:A6",
+   "D5+A3",
+   "D6+A1",
+   "b:D4+A3"
+  ],
+  "trials": 200,
+  "chiral_separated": 162,
+  "chiral_zero": 0,
+  "fused_separated": 0,
+  "fused_unseparated": 38,
+  "min_detector_dist_chiral": 512
+ },
+ {
+  "system": "D8",
+  "roles": [
+   "A5+A1+A1",
+   "A4+A3",
+   "D5+A2",
+   "b:A6",
+   "D4+A3",
+   "D7"
+  ],
+  "trials": 200,
+  "chiral_separated": 195,
+  "chiral_zero": 0,
+  "fused_separated": 0,
+  "fused_unseparated": 5,
+  "min_detector_dist_chiral": 1024
+ },
+ {
+  "system": "D10",
+  "roles": [
+   "D7+A2",
+   "D5+D5",
+   "D9",
+   "D8+A1",
+   "b:D6+A3",
+   "D6+D4",
+   "D7+A3",
+   "D8+A1+A1"
+  ],
+  "trials": 200,
+  "chiral_separated": 0,
+  "chiral_zero": 0,
+  "fused_separated": 0,
+  "fused_unseparated": 200,
+  "min_detector_dist_chiral": null
+ },
+ {
+  "system": "D10",
+  "roles": [
+   "A7+A1+A1",
+   "D6+A3",
+   "D7+A2",
+   "D9",
+   "D5+D5",
+   "b:D7+A1+A1"
+  ],
+  "trials": 200,
+  "chiral_separated": 99,
+  "chiral_zero": 0,
+  "fused_separated": 0,
+  "fused_unseparated": 101,
+  "min_detector_dist_chiral": 2048
+ }
+]
