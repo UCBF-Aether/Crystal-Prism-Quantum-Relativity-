@@ -1,0 +1,9 @@
+The universal equation is proved on its declared domain, and the boundary is honest.
+
+Mission 021 closed partition families with Hist. Mission 022 went general: arbitrary ordered tuples of closed subsystems, any k, in any irreducible simply-laced root system. Fix one ordered simple basis, encode every root by its color and inner products against each Weyl translate of that basis, and take the multiset over the whole Weyl group. That invariant J_Phi separates exactly the Weyl orbits: equal fingerprint if and only if some Weyl element carries one tuple to the other. The frame orbit itself keeps the chirality that Hist, Step2 and Triple lose.
+
+But hear the boundary plainly. This is depth-r individualization, a completeness ceiling with |W| encodings, not an efficient algorithm. Whether J* itself is complete for general tuples, and whether a polynomial-size complete invariant exists, remain open. The search found 33 genuine Hist+Step2 collisions, every one Detector-separated, and zero J* collisions in 93 configs.
+
+Atlas 1.0 stays frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission022-general-reconstruction

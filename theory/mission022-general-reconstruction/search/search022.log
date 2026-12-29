@@ -1,0 +1,123 @@
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+D10: roots=180 |W|=1857945600 maximal families: D8+A1+A1=45, D7+A3=120, D6+D4=210, D5+D5=126, D9=10, D8+A1=90, D7+A2=480, D6+A3=1680, D5+A4=4032, A5+D4=6720, A6+A3=7680, A7+A1+A1=5760, A9_a=256, A9_b=256
+D12: roots=264 |W|=980995276800 maximal families: D10+A1+A1=66, D9+A3=220, D8+D4=495, D7+D5=792, D6+D6=462, D11=12, D10+A1=132, D9+A2=880, D8+A3=3960, D7+A4=12672, D6+A5=29568, A6+D5=50688, A7+D4=63360, A8+A3=56320, A9+A1+A1=33792, A11_a=1024, A11_b=1024
+D8 boundary loaded from cache 21
+D10 boundary loaded from cache 35
+D12 targeted b:D10 66 outer_inv True
+D12 targeted b:D9+A1 1320 outer_inv True
+D12 targeted b:D8+A1+A1 5940 outer_inv True
+D12 targeted b:A10 12288 outer_inv True
+D12 targeted b:D8+A2 7920 outer_inv True
+D8 outer-invariant usable families: [('D7', 8), ('D6+A1+A1', 28), ('b:D6', 28), ('D4+D4', 35), ('D5+A3', 56), ('D6+A1', 56), ('b:D5+A1+A1', 168), ('D5+A2', 224), ('b:D4+A3', 280), ('b:D5+A1', 336), ('b:A6', 512), ('D4+A3', 560), ('b:A3+A3+A1', 560), ('b:D4+A1+A1', 840), ('b:D4+A1+A1+A1', 840), ('A4+A3', 896), ('A5+A1+A1', 896), ('b:D4+A2', 1120), ('b:A3+A1+A1+A1+A1', 1680), ('b:A3+A2+A1+A1', 2240), ('b:A3+A3_a', 2240), ('b:A4+A1+A1', 2688), ('b:A4+A2', 3584), ('b:A2+A2+A1+A1', 4480), ('b:A3+A2+A1', 4480), ('b:A3+A1+A1+A1', 6720)]
+D10 outer-invariant usable families: [('D9', 10), ('D8+A1+A1', 45), ('b:D8', 45), ('D8+A1', 90), ('D7+A3', 120), ('D5+D5', 126), ('D6+D4', 210), ('b:D7+A1+A1', 360), ('D7+A2', 480), ('b:D7+A1', 720), ('b:D6+A3', 840), ('b:D5+D4', 1260), ('D6+A3', 1680), ('b:D6+A1+A1', 2520), ('b:D6+A1+A1+A1', 2520), ('b:A8', 2560), ('b:D4+D4+A1', 3150), ('b:D6+A2', 3360), ('D5+A4', 4032), ('b:D5+A3+A1', 5040), ('A7+A1+A1', 5760), ('A5+D4', 6720), ('A6+A3', 7680), ('b:D5+A2+A1+A1', 10080), ('b:D5+A3', 10080), ('b:A3+A3+A3', 16800), ('b:D4+A3+A2', 16800)]
+D12 outer-invariant usable families: [('D11', 12), ('D10+A1+A1', 66), ('b:D10', 66), ('D10+A1', 132), ('D9+A3', 220), ('D6+D6', 462), ('D8+D4', 495), ('D7+D5', 792), ('D9+A2', 880), ('b:D9+A1', 1320), ('D8+A3', 3960), ('b:D8+A1+A1', 5940), ('b:D8+A2', 7920), ('b:A10', 12288), ('D7+A4', 12672)]
+SELF-TEST PASS: detector==M018, hist/step2/triple tau-invariant, det(tau S,F_a)==det(S,F_b)
+plan D8-max-k4-all pool 9 added 79
+plan D8-maxbnd-k5-sample pool 17 cands 125 added 40
+plan D8-maxbnd-k6-sample pool 13 cands 26 added 25
+plan D10-max-k4-all pool 12 added 27
+plan D10-maxbnd-k5-sample pool 18 cands 29 added 29
+plan D10-maxbnd-k6-sample pool 11 cands 5 added 5
+plan D12-max-k3-all pool 10 added 42
+plan D12-maxbnd-k4-sample pool 15 cands 41 added 41
+plan D12-maxbnd-k5-sample pool 9 cands 10 added 10
+plan D8-maxbnd-k4-sample pool 18 cands 349 added 30
+plan D10-maxbnd-k4-sample pool 18 cands 104 added 30
+plan D8-maxbnd-k7-sample pool 10 cands 4 added 4
+plan D12-maxbnd-k6-sample pool 7 cands 1 added 1
+plan D10-maxbnd-k7-sample pool 9 cands 1 added 1
+PLAN configs=375 total_states=1539842646 cap/config=12000000 budget=260000000
+PLAN slices {'D8-max-k4-all': 79, 'D8-maxbnd-k5-sample': 40, 'D8-maxbnd-k6-sample': 25, 'D10-max-k4-all': 27, 'D10-maxbnd-k5-sample': 29, 'D10-maxbnd-k6-sample': 5, 'D12-max-k3-all': 42, 'D12-maxbnd-k4-sample': 41, 'D12-maxbnd-k5-sample': 10, 'D8-maxbnd-k4-sample': 30, 'D10-maxbnd-k4-sample': 30, 'D8-maxbnd-k7-sample': 4, 'D12-maxbnd-k6-sample': 1, 'D10-maxbnd-k7-sample': 1, 'D8-repeat3': 4, 'D8-repeat4': 2, 'D10-repeat3': 3, 'D10-repeat4': 1, 'D12-repeat3': 1}
+[1/375] D8 ('D7', 'D7', 'D7', 'D7') states=4096 orbits=15 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.01s elapsed=51s
+[2/375] D8 ('D7', 'D7', 'D6+A1+A1', 'D6+A1+A1', 'b:D6') states=1404928 orbits=315 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.5s elapsed=51s
+[3/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D6+A1+A1') states=917504 orbits=363 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.9s elapsed=52s
+[4/375] D10 ('D9', 'D9', 'D9', 'D9') states=10000 orbits=15 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.03s elapsed=52s
+[5/375] D10 ('D9', 'D9', 'D9', 'D9', 'D9') states=100000 orbits=52 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.19s elapsed=52s
+[6/375] D10 ('D9', 'D9', 'D9', 'D9', 'D9', 'D9') states=1000000 orbits=203 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 2.07s elapsed=54s
+[7/375] D12 ('D11', 'D11', 'D11') states=1728 orbits=5 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.02s elapsed=54s
+[8/375] D12 ('D11', 'D11', 'D11', 'D10+A1+A1') states=114048 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.18s elapsed=55s
+[9/375] D12 ('D11', 'D11', 'D11', 'D11', 'D11') states=248832 orbits=52 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.81s elapsed=55s
+[10/375] D8 ('D7', 'D6+A1+A1', 'D6+A1', 'b:D5+A1+A1') states=2107392 orbits=197 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.06s elapsed=56s
+[11/375] D10 ('D9', 'D8+A1+A1', 'b:D8', 'D8+A1') states=1822500 orbits=66 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.52s elapsed=58s
+[12/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D7', 'D7') states=2097152 orbits=877 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.45s elapsed=62s
+[13/375] D12 ('D11', 'D11', 'D11', 'D11', 'D11', 'D11') states=2985984 orbits=203 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 8.56s elapsed=71s
+[14/375] D10 ('D9', 'D9', 'D9', 'D9', 'D9', 'D9', 'D9') states=10000000 orbits=877 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 17.68s elapsed=89s
+[15/375] D8 ('D6+A1+A1', 'D6+A1+A1', 'D6+A1+A1') states=21952 orbits=16 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.01s elapsed=89s
+[16/375] D8 ('D5+A3', 'D5+A3', 'D5+A3', 'D5+A3') states=9834496 orbits=749 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 3.92s elapsed=93s
+[17/375] D10 ('D8+A1+A1', 'D8+A1+A1', 'D8+A1+A1') states=91125 orbits=16 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.05s elapsed=93s
+[18/375] D10 ('D8+A1+A1', 'D8+A1+A1', 'D8+A1+A1', 'D8+A1+A1') states=4100625 orbits=139 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.9s elapsed=95s
+[19/375] D12 ('D9+A3', 'D9+A3', 'D9+A3') states=10648000 orbits=39 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.78s elapsed=99s
+[20/375] D8 ('D7', 'D7', 'D7', 'D6+A1+A1') states=14336 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.01s elapsed=99s
+[21/375] D8 ('D7', 'D7', 'D6+A1+A1', 'b:D6', 'D4+D4') states=1756160 orbits=233 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.5s elapsed=100s
+[22/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'b:D6') states=917504 orbits=363 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.95s elapsed=101s
+[23/375] D10 ('D9', 'D9', 'D9', 'D8+A1+A1') states=45000 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.04s elapsed=101s
+[24/375] D10 ('D9', 'D9', 'D9', 'D9', 'D8+A1+A1') states=450000 orbits=83 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.36s elapsed=101s
+[25/375] D10 ('D9', 'D9', 'D9', 'D9', 'D9', 'D8+A1+A1') states=4500000 orbits=363 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.27s elapsed=105s
+[26/375] D12 ('D11', 'D11', 'D10+A1+A1') states=9504 orbits=6 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.02s elapsed=105s
+[27/375] D12 ('D11', 'D11', 'D11', 'b:D10') states=114048 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.16s elapsed=106s
+[28/375] D12 ('D11', 'D11', 'D11', 'D11', 'D10+A1+A1') states=1368576 orbits=83 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.53s elapsed=107s
+[29/375] D8 ('D7', 'D6+A1+A1', 'D5+A3', 'b:D5+A1+A1') states=2107392 orbits=280 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.51s elapsed=108s
+[30/375] D10 ('D9', 'D8+A1+A1', 'b:D8', 'D7+A3') states=2430000 orbits=85 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.65s elapsed=108s
+[31/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D7', 'D6+A1+A1') states=7340032 orbits=1733 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 9.41s elapsed=118s
+[32/375] D8 ('D5+A3', 'D5+A3', 'D5+A3') states=175616 orbits=38 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.06s elapsed=118s
+[33/375] D8 ('D6+A1', 'D6+A1', 'D6+A1', 'D6+A1') states=9834496 orbits=274 outer_pairs=1 chirality_zero=0 genuine_hist=31 genuine_Jstar=0 7.99s elapsed=126s
+[34/375] D10 ('D8+A1', 'D8+A1', 'D8+A1') states=729000 orbits=26 outer_pairs=0 chirality_zero=0 genuine_hist=1 genuine_Jstar=0 0.77s elapsed=127s
+[35/375] D8 ('D7', 'D7', 'D7', 'D4+D4') states=17920 orbits=11 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.01s elapsed=127s
+[36/375] D8 ('D7', 'D7', 'D6+A1+A1', 'b:D6', 'D5+A3') states=2809856 orbits=430 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.83s elapsed=127s
+[37/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D4+D4') states=1146880 orbits=226 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.67s elapsed=128s
+[38/375] D10 ('D9', 'D9', 'D9', 'D8+A1') states=90000 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.1s elapsed=128s
+[39/375] D10 ('D9', 'D9', 'D9', 'D9', 'b:D8') states=450000 orbits=83 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.36s elapsed=129s
+[40/375] D10 ('D9', 'D9', 'D9', 'D9', 'D9', 'b:D8') states=4500000 orbits=363 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.21s elapsed=133s
+[41/375] D12 ('D11', 'D11', 'D10+A1') states=19008 orbits=6 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.05s elapsed=133s
+[42/375] D12 ('D11', 'D11', 'D11', 'D10+A1') states=228096 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.38s elapsed=133s
+[43/375] D12 ('D11', 'D11', 'D11', 'D11', 'b:D10') states=1368576 orbits=83 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.53s elapsed=135s
+[44/375] D8 ('D6+A1+A1', 'b:D6', 'D5+A3', 'D6+A1') states=2458624 orbits=192 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.35s elapsed=136s
+[45/375] D10 ('D9', 'D8+A1+A1', 'b:D8', 'D5+D5') states=2551500 orbits=46 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.57s elapsed=137s
+[46/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D7', 'b:D6') states=7340032 orbits=1733 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 9.23s elapsed=146s
+[47/375] D8 ('D6+A1', 'D6+A1', 'D6+A1') states=175616 orbits=26 outer_pairs=0 chirality_zero=0 genuine_hist=1 genuine_Jstar=0 0.13s elapsed=146s
+[48/375] D10 ('D7+A3', 'D7+A3', 'D7+A3') states=1728000 orbits=39 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.66s elapsed=147s
+[49/375] D8 ('D7', 'D7', 'D7', 'D5+A3') states=28672 orbits=22 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.01s elapsed=147s
+[50/375] D8 ('D7', 'D7', 'D6+A1+A1', 'b:D6', 'D6+A1') states=2809856 orbits=315 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.78s elapsed=148s
+[51/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D6+A1') states=1835008 orbits=363 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.82s elapsed=150s
+[52/375] D10 ('D9', 'D9', 'D9', 'D7+A3') states=120000 orbits=22 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.06s elapsed=150s
+[53/375] D10 ('D9', 'D9', 'D9', 'D9', 'D8+A1') states=900000 orbits=83 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.06s elapsed=151s
+[54/375] D10 ('D9', 'D9', 'D9', 'D9', 'D9', 'D8+A1') states=9000000 orbits=363 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 11.04s elapsed=162s
+[55/375] D12 ('D11', 'D11', 'D9+A3') states=31680 orbits=6 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.03s elapsed=162s
+[56/375] D12 ('D11', 'D11', 'D11', 'D9+A3') states=380160 orbits=22 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.21s elapsed=163s
+[57/375] D12 ('D11', 'D11', 'D11', 'D11', 'D10+A1') states=2737152 orbits=83 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.41s elapsed=167s
+[58/375] D8 ('D7', 'D6+A1+A1', 'D6+A1', 'b:D4+A3') states=3512320 orbits=233 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.62s elapsed=169s
+[59/375] D10 ('D9', 'D8+A1+A1', 'D8+A1', 'D8+A1') states=3645000 orbits=75 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 3.03s elapsed=172s
+[60/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D7', 'D4+D4') states=9175040 orbits=1193 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 7.22s elapsed=179s
+[61/375] D8 ('b:D5+A1+A1', 'b:D5+A1+A1', 'b:D5+A1+A1') states=4741632 orbits=462 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.51s elapsed=181s
+[62/375] D8 ('D7', 'D7', 'D7', 'D6+A1') states=28672 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.02s elapsed=181s
+[63/375] D8 ('D7', 'D7', 'D6+A1+A1', 'D6+A1+A1', 'D5+A3') states=2809856 orbits=430 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.83s elapsed=181s
+[64/375] D8 ('D7', 'D7', 'D7', 'D7', 'D7', 'D5+A3') states=1835008 orbits=438 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.27s elapsed=183s
+[65/375] D10 ('D9', 'D9', 'D9', 'D5+D5') states=126000 orbits=11 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.04s elapsed=183s
+[66/375] D10 ('D9', 'D9', 'D9', 'D9', 'D7+A3') states=1200000 orbits=93 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.52s elapsed=183s
+[67/375] D10 ('D9', 'D9', 'D9', 'D9', 'D9', 'D7+A3') states=12000000 orbits=438 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 6.46s elapsed=190s
+[68/375] D12 ('D11', 'D10+A1+A1', 'D10+A1+A1') states=52272 orbits=9 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.04s elapsed=190s
+[69/375] D12 ('D11', 'D11', 'D10+A1+A1', 'b:D10') states=627264 orbits=35 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.35s elapsed=190s
+[70/375] D12 ('D11', 'D11', 'D11', 'D11', 'D9+A3') states=4561920 orbits=93 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 2.4s elapsed=192s
+[71/375] D8 ('D7', 'D6+A1+A1', 'D5+A3', 'b:D4+A3') states=3512320 orbits=361 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.9s elapsed=193s
+[72/375] D10 ('D9', 'D8+A1+A1', 'b:D8', 'D6+D4') states=4252500 orbits=91 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.95s elapsed=194s
+[73/375] D8 ('D7', 'D7', 'D6+A1+A1', 'D6+A1+A1') states=50176 orbits=35 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.02s elapsed=194s
+[74/375] D8 ('D7', 'D7', 'D6+A1+A1', 'D6+A1+A1', 'D6+A1') states=2809856 orbits=315 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.78s elapsed=196s
+[75/375] D8 ('D7', 'D7', 'D7', 'D7', 'D6+A1+A1', 'b:D6') states=3211264 orbits=734 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 2.16s elapsed=198s
+[76/375] D10 ('D9', 'D9', 'D8+A1+A1', 'D8+A1+A1') states=202500 orbits=35 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.09s elapsed=198s
+[77/375] D10 ('D9', 'D9', 'D9', 'D9', 'D5+D5') states=1260000 orbits=47 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.46s elapsed=199s
+[78/375] D12 ('D11', 'D11', 'D6+D6') states=66528 orbits=3 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.03s elapsed=199s
+[79/375] D12 ('D11', 'D11', 'D10+A1+A1', 'D10+A1+A1') states=627264 orbits=35 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.38s elapsed=199s
+[80/375] D12 ('D11', 'D11', 'D11', 'D10+A1+A1', 'b:D10') states=7527168 orbits=153 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.11s elapsed=203s
+[81/375] D8 ('D7', 'D5+A3', 'D6+A1', 'b:D5+A1+A1') states=4214784 orbits=280 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 1.96s elapsed=205s
+[82/375] D10 ('D9', 'D8+A1+A1', 'D8+A1', 'D7+A3') states=4860000 orbits=85 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 3.7s elapsed=209s
+[83/375] D8 ('D7', 'D7', 'D6+A1+A1', 'D4+D4') states=62720 orbits=21 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.02s elapsed=209s
+[84/375] D8 ('D7', 'D7', 'D6+A1+A1', 'D4+D4', 'D5+A3') states=3512320 orbits=361 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.82s elapsed=210s
+[85/375] D8 ('D7', 'D7', 'D7', 'D7', 'D6+A1+A1', 'D6+A1+A1') states=3211264 orbits=734 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 2.14s elapsed=212s
+[86/375] D10 ('D9', 'D9', 'D9', 'D6+D4') states=210000 orbits=22 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.07s elapsed=212s
+[87/375] D10 ('D9', 'D9', 'D9', 'D8+A1+A1', 'b:D8') states=2025000 orbits=153 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.9s elapsed=213s
+[88/375] D12 ('D11', 'D11', 'D8+D4') states=71280 orbits=6 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.05s elapsed=213s
+[89/375] D12 ('D11', 'D11', 'b:D10', 'b:D10') states=627264 orbits=35 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.36s elapsed=213s
+[90/375] D12 ('D11', 'D11', 'D11', 'D10+A1+A1', 'D10+A1+A1') states=7527168 orbits=153 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.12s elapsed=218s
+[91/375] D8 ('D7', 'D6+A1+A1', 'D6+A1', 'b:D5+A1') states=4214784 orbits=217 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 2.29s elapsed=220s
+[92/375] D10 ('D9', 'b:D8', 'D8+A1', 'D7+A3') states=4860000 orbits=85 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 4.18s elapsed=224s
+[93/375] D8 ('D7', 'D7', 'D4+D4', 'D4+D4') states=78400 orbits=17 outer_pairs=0 chirality_zero=0 genuine_hist=0 genuine_Jstar=0 0.02s elapsed=224s

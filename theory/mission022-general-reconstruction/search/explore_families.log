@@ -1,0 +1,119 @@
+D8: roots=112 |W|=5160960 maximal families: D6+A1+A1=28, D5+A3=56, D4+D4=35, D7=8, D6+A1=56, D5+A2=224, D4+A3=560, A4+A3=896, A5+A1+A1=896, A7_a=64, A7_b=64
+D8 maximal build 0.3 s
+ MAX D6+A1+A1 28 outer_inv True roots 64
+ MAX D5+A3 56 outer_inv True roots 52
+ MAX D4+D4 35 outer_inv True roots 48
+ MAX D7 8 outer_inv True roots 84
+ MAX D6+A1 56 outer_inv True roots 62
+ MAX D5+A2 224 outer_inv True roots 46
+ MAX D4+A3 560 outer_inv True roots 36
+ MAX A4+A3 896 outer_inv True roots 32
+ MAX A5+A1+A1 896 outer_inv True roots 34
+ MAX A7_a 64 outer_inv False roots 56
+ MAX A7_b 64 outer_inv False roots 56
+D8: boundary families: b:D6=28, b:D5+A1=336, b:D4+A2=1120, b:A3+A3_a=2240, b:A4+A1+A1=2688, b:A6=512, b:D4+A1+A1=840, b:A3+A2+A1=4480, b:A3+A1+A1+A1=6720, b:A5+A1_a=896, b:A5+A1_b=896, b:A2+A2+A1+A1=4480, b:A4+A2=3584, b:A3+A3_b=1120, b:A3+A3_c=1120, b:D5+A1+A1=168, b:D4+A1+A1+A1=840, b:A3+A2+A1+A1=2240, b:A3+A1+A1+A1+A1=1680, b:D4+A3=280, b:A3+A3+A1=560
+D8 boundary build 2.9 s
+ BND b:D6 28 outer_inv True roots 60 perms True
+ BND b:D5+A1 336 outer_inv True roots 42 perms True
+ BND b:D4+A2 1120 outer_inv True roots 30 perms True
+ BND b:A3+A3_a 2240 outer_inv True roots 24 perms True
+ BND b:A4+A1+A1 2688 outer_inv True roots 24 perms True
+ BND b:A6 512 outer_inv True roots 42 perms True
+ BND b:D4+A1+A1 840 outer_inv True roots 28 perms True
+ BND b:A3+A2+A1 4480 outer_inv True roots 20 perms True
+ BND b:A3+A1+A1+A1 6720 outer_inv True roots 18 perms True
+ BND b:A5+A1_a 896 outer_inv False roots 32 perms True
+ BND b:A5+A1_b 896 outer_inv False roots 32 perms True
+ BND b:A2+A2+A1+A1 4480 outer_inv True roots 16 perms True
+ BND b:A4+A2 3584 outer_inv True roots 26 perms True
+ BND b:A3+A3_b 1120 outer_inv False roots 24 perms True
+ BND b:A3+A3_c 1120 outer_inv False roots 24 perms True
+ BND b:D5+A1+A1 168 outer_inv True roots 44 perms True
+ BND b:D4+A1+A1+A1 840 outer_inv True roots 30 perms True
+ BND b:A3+A2+A1+A1 2240 outer_inv True roots 22 perms True
+ BND b:A3+A1+A1+A1+A1 1680 outer_inv True roots 20 perms True
+ BND b:D4+A3 280 outer_inv True roots 36 perms True
+ BND b:A3+A3+A1 560 outer_inv True roots 26 perms True
+D10: roots=180 |W|=1857945600 maximal families: D8+A1+A1=45, D7+A3=120, D6+D4=210, D5+D5=126, D9=10, D8+A1=90, D7+A2=480, D6+A3=1680, D5+A4=4032, A5+D4=6720, A6+A3=7680, A7+A1+A1=5760, A9_a=256, A9_b=256
+D10 maximal build 3.9 s
+ MAX D8+A1+A1 45 outer_inv True roots 116
+ MAX D7+A3 120 outer_inv True roots 96
+ MAX D6+D4 210 outer_inv True roots 84
+ MAX D5+D5 126 outer_inv True roots 80
+ MAX D9 10 outer_inv True roots 144
+ MAX D8+A1 90 outer_inv True roots 114
+ MAX D7+A2 480 outer_inv True roots 90
+ MAX D6+A3 1680 outer_inv True roots 72
+ MAX D5+A4 4032 outer_inv True roots 60
+ MAX A5+D4 6720 outer_inv True roots 54
+ MAX A6+A3 7680 outer_inv True roots 54
+ MAX A7+A1+A1 5760 outer_inv True roots 60
+ MAX A9_a 256 outer_inv False roots 90
+ MAX A9_b 256 outer_inv False roots 90
+D10: boundary families: b:D8=45, b:D7+A1=720, b:D6+A2=3360, b:D5+A3=10080, b:A4+D4=20160, b:A5+A3_a=26880, b:A6+A1+A1=23040, b:A8=2560, b:D6+A1+A1=2520, b:D5+A2+A1=20160, b:D4+A3+A1=50400, b:A4+A3+A1=80640, b:A5+A1+A1+A1=80640, b:A7+A1_a=5760, b:A7+A1_b=5760, b:D4+A2+A2=33600, b:A3+A3+A2=134400, b:A4+A2+A1+A1=161280, b:A6+A2=30720, b:A3+A3+A1+A1=100800, b:A5+A3_b=26880, b:A5+A3_c=26880, b:A4+A4=32256, b:D7+A1+A1=360, b:D6+A1+A1+A1=2520, b:D5+A2+A1+A1=10080, b:D4+A3+A1+A1=25200, b:A4+A3+A1+A1=40320, b:A5+A1+A1+A1+A1=20160, b:D6+A3=840, b:D5+A3+A1=5040, b:D4+A3+A2=16800, b:A3+A3+A3=16800, b:D5+D4=1260, b:D4+D4+A1=3150
+D10 boundary build 105.3 s
+ BND b:D8 45 outer_inv True roots 112 perms True
+ BND b:D7+A1 720 outer_inv True roots 86 perms True
+ BND b:D6+A2 3360 outer_inv True roots 66 perms True
+ BND b:D5+A3 10080 outer_inv True roots 52 perms True
+ BND b:A4+D4 20160 outer_inv False roots 44 perms False
+ BND b:A5+A3_a 26880 outer_inv False roots 42 perms False
+ BND b:A6+A1+A1 23040 outer_inv False roots 46 perms False
+ BND b:A8 2560 outer_inv True roots 72 perms True
+ BND b:D6+A1+A1 2520 outer_inv True roots 64 perms True
+ BND b:D5+A2+A1 20160 outer_inv False roots 48 perms False
+ BND b:D4+A3+A1 50400 outer_inv False roots 38 perms False
+ BND b:A4+A3+A1 80640 outer_inv False roots 34 perms False
+ BND b:A5+A1+A1+A1 80640 outer_inv False roots 36 perms False
+ BND b:A7+A1_a 5760 outer_inv False roots 58 perms True
+ BND b:A7+A1_b 5760 outer_inv False roots 58 perms True
+ BND b:D4+A2+A2 33600 outer_inv False roots 36 perms False
+ BND b:A3+A3+A2 134400 outer_inv False roots 30 perms False
+ BND b:A4+A2+A1+A1 161280 outer_inv False roots 30 perms False
+ BND b:A6+A2 30720 outer_inv False roots 48 perms False
+ BND b:A3+A3+A1+A1 100800 outer_inv False roots 28 perms False
+ BND b:A5+A3_b 26880 outer_inv False roots 42 perms False
+ BND b:A5+A3_c 26880 outer_inv False roots 42 perms False
+ BND b:A4+A4 32256 outer_inv False roots 40 perms False
+ BND b:D7+A1+A1 360 outer_inv True roots 88 perms True
+ BND b:D6+A1+A1+A1 2520 outer_inv True roots 66 perms True
+ BND b:D5+A2+A1+A1 10080 outer_inv True roots 50 perms True
+ BND b:D4+A3+A1+A1 25200 outer_inv False roots 40 perms False
+ BND b:A4+A3+A1+A1 40320 outer_inv False roots 36 perms False
+ BND b:A5+A1+A1+A1+A1 20160 outer_inv False roots 38 perms False
+ BND b:D6+A3 840 outer_inv True roots 72 perms True
+ BND b:D5+A3+A1 5040 outer_inv True roots 54 perms True
+ BND b:D4+A3+A2 16800 outer_inv True roots 42 perms True
+ BND b:A3+A3+A3 16800 outer_inv True roots 36 perms True
+ BND b:D5+D4 1260 outer_inv True roots 64 perms True
+ BND b:D4+D4+A1 3150 outer_inv True roots 50 perms True
+D12: roots=264 |W|=980995276800 maximal families: D10+A1+A1=66, D9+A3=220, D8+D4=495, D7+D5=792, D6+D6=462, D11=12, D10+A1=132, D9+A2=880, D8+A3=3960, D7+A4=12672, D6+A5=29568, A6+D5=50688, A7+D4=63360, A8+A3=56320, A9+A1+A1=33792, A11_a=1024, A11_b=1024
+MAX D10+A1+A1 66 outer True roots 184 perms True
+MAX D9+A3 220 outer True roots 156 perms True
+MAX D8+D4 495 outer True roots 136 perms True
+MAX D7+D5 792 outer True roots 124 perms True
+MAX D6+D6 462 outer True roots 120 perms True
+MAX D11 12 outer True roots 220 perms True
+MAX D10+A1 132 outer True roots 182 perms True
+MAX D9+A2 880 outer True roots 150 perms True
+MAX D8+A3 3960 outer True roots 124 perms True
+MAX D7+A4 12672 outer True roots 104 perms True
+MAX D6+A5 29568 outer False roots 90 perms False
+MAX A6+D5 50688 outer False roots 82 perms False
+MAX A7+D4 63360 outer False roots 80 perms False
+MAX A8+A3 56320 outer False roots 84 perms False
+MAX A9+A1+A1 33792 outer False roots 94 perms False
+MAX A11_a 1024 outer False roots 132 perms True
+MAX A11_b 1024 outer False roots 132 perms True
+BNDcand s (0, 1) D10 roots 180 orbit 66 NEW 0.0 s
+BNDcand s (0, 2) D9+A1 roots 146 orbit 1320 NEW 0.2 s
+BNDcand s (0, 3) D8+A2 roots 118 orbit 7920 NEW 1.1 s
+BNDcand s (0, 4) D7+A3 roots 96 orbit 31680 NEW 3.7 s
+BNDcand s (0, 5) D6+A4 roots 80 orbit 88704 NEW 11.4 s
+BNDcand s (0, 6) A5+D5 roots 70 orbit 177408 NEW 21.5 s
+BNDcand s (0, 9) A8+A1+A1 roots 76 orbit 168960 NEW 22.1 s
+BNDcand s (0, 10) A10 roots 110 orbit 12288 NEW 2.3 s
+BNDcand s (0, 11) A10 roots 110 orbit 12288 dup 2.5 s
+BNDcand s (1, 2) D9+A1 roots 146 orbit 1320 dup 0.3 s
+BNDcand s (1, 3) D8+A1+A1 roots 116 orbit 5940 NEW 1.3 s
+BNDcand s (1, 4) D7+A2+A1 roots 92 orbit 63360 NEW 10.5 s

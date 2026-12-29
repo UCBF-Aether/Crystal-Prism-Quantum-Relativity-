@@ -1,0 +1,16 @@
+PASS D4 roots=24, norm2
+PASS |W(D4)|=192 |Aut|=384
+PASS alpha0 Gram = D4 Cartan
+PASS G*Ginv=I exact
+PASS A3a 12 roots
+PASS outer pair Hist equal (Aut-invariant layer fails W-separation)
+PASS outer pair not W-conjugate
+PASS outer pair Frame differs (J_Phi separates)
+PASS Hist reconstructed from one frame encoding exact
+PASS random D4 subsystem tuples Frame iff W-equiv (14 trials,7 equiv)
+PASS Frame W-invariant
+PASS CE1 E equal, Hist differ (E fails, Hist sees)
+PASS CE2 E equal, Hist differ (E fails, Hist sees)
+PASS CE2 B,E,sizes equal (hybrid H fails)
+PASS CE3 sizes/B/E/trispectrum equal, Hist differ (Triple fails)
+15/15 PASS

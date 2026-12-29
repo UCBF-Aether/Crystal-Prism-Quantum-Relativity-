@@ -1,0 +1,8 @@
+PASS D4 two A3 classes under signed-perm Aut (triality Aut=1152 larger)
+PASS Frame separates A3 classes
+PASS degenerate empty vs full separated
+PASS k=0 trivial tuple frame well-defined
+PASS complement role separated unless W-equiv
+PASS role order matters: (A3a,empty) vs (empty,A3a) iff W-equiv
+PASS repeated role (A3a,A3a) vs (A3a,A3b) separated
+7/7 PASS

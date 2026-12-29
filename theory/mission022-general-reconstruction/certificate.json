@@ -1,0 +1,51 @@
+{
+ "mission": "022 general subsystem reconstruction",
+ "crew": 6092,
+ "date": "2026-12-28",
+ "grade": "SOLVED as scoped general completeness theorem + boundary + corroboration",
+ "ledger": 84,
+ "atlas_doi": "10.5281/zenodo.25718183",
+ "theorem": "J_Phi frame over one W-orbit of fixed simple basis: equality iff W-equivalence, Phi irreducible simply-laced, any k, ordered closed-subsystem tuples (arbitrary subsets); depth-r, |W| encodings, efficiency unclaimed",
+ "proved_vs_checked": "Completeness proved (PAPER Sec3, THEORY022 Sec11); search zero J* collisions corroboration only",
+ "open": [
+  "J* general completeness",
+  "polynomial-size/efficient complete invariant",
+  "Detector-size chirality D2m",
+  "invariant-algebra minimality"
+ ],
+ "search": {
+  "configs_completed": 93,
+  "configs_planned": 375,
+  "states": 225338206,
+  "orbits": 19918,
+  "genuine_hist_step2_pairs": 33,
+  "jstar_collisions": 0,
+  "chirality_zero": "0/1 weak"
+ },
+ "verifier": "15/15 PASS",
+ "adversarial": "7/7 PASS",
+ "paper_pages": 3,
+ "post_chars": 1204,
+ "files_sha256": {
+  "DEFINITIONS.md": "eebbb684219ed72dcfcd55c60e44a18e5d0685801d46c637ac02621aabcd13d1",
+  "PAPER.md": "fa60fcaa4eedfdd5d155f7424baded820b54a2f443aff6262cc32d4ffcc53822",
+  "PAPER.pdf": "7024d648e8655337cdd52ea81c926c9a855c88ec426df686a271c888ec8a52dd",
+  "POST.txt": "b143e235b4ea8e7445cc3961a634e344441fe5baf95c8c71b2ef1b546824684a",
+  "README.md": "171f5a0224d31bd33ec0192b02e97f421deb1736bad3f7b69b1087c8947ddcd2",
+  "REPORT.md": "c9492766144b630d8aa7af5bf354c56332f81d646032789349a6862ec638dcce",
+  "adversarial.log": "a0e97edb7400fef6db3f015167d141e7e3e60906244acccf10a31783aeaadd64",
+  "build_paper_pdf.py": "458fb2f1e071ed85d62e38e61683ed0b6efb35dad01b7688663755f6e966e42e",
+  "make_poster.py": "65c530e8885e5e0e495601a471f82685aa265fc8580fbb370f5d637adb71161e",
+  "poster.png": "c2df426727a826dbf9e0d6aff7f78c018a32afab5e8a0d38709c3abe16fd43c3",
+  "search/README.md": "134def7313e910d279ad209b9f489f5fb4d09a86a75bd418b2b40e6ec6e7abc7",
+  "search/dry_run.log": "ae6da5e69f88be4e0594407021f25e145461c7b7e444f41eafeca6cbccdd94b9",
+  "search/explore_families.log": "f6874b9cf1adf6d2adae4c48b9b105ece0f0c34adce1d22c23d5f7d22c1743ba",
+  "search/search022.log": "b504f7d2f10a12a21100981746f975c0eecc16ef82906db9401bdd62b3c68382",
+  "search/search022.py": "441d8a625086369b1c565a239e8ad07fcc8dcaae0348f6f6df21768d6d2d7517",
+  "search/search022_results.json": "ac7523f567fdbcef68cb9ff9eb75c6c8b4e4b5014ef569664d43371f5ed57ad1",
+  "test_adversarial.py": "46318b5a10cfe3e8c8a334294a8356f0901c86c8e497ba4e09b4c8ff68712473",
+  "theory/THEORY022.md": "cbaaf52208212a7bb32987f78b19a8e8dd2e2e1c1fe93d4888d366ca96a8fb65",
+  "verifier.log": "b129d8ba7e4cbb0fffbe994f924837b9ca5f6dcb40bed621c2131d44610dcb01",
+  "verify_independent.py": "401c3125b6c3fafabdf842fd45986e011bbadc556f9628ed023505915de0f1f7"
+ }
+}
