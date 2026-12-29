@@ -1,0 +1,27 @@
+PASS c,b<=log N infeasible N=1e6
+PASS c,b<=log N infeasible N=1e12
+PASS c,b<=log N infeasible N=1e100
+PASS s=2 cycles tame
+PASS s=3,m large: bounded degree, not GI-hard unless GI in P
+PASS log cap padding exp(20) superpoly
+PASS log cap padding exp(40) superpoly
+PASS log cap padding exp(80) superpoly
+PASS log cap: N=exp(v) not polynomial in v
+PASS alpha=0.5 padding N poly, f(N)>=v
+PASS alpha=0.25 padding N poly, f(N)>=v
+PASS alpha=0.1 padding N poly, f(N)>=v
+PASS sparse subsequence gaps superpolynomial
+PASS alternating liminf=3 limsup unbounded
+PASS c=logN/loglogN => exp(c log c) poly-scale
+PASS c=(logN)^2 => quasipoly exponent
+PASS m=logN => 2^m poly
+PASS m=(logN)^2 => 2^m quasipoly
+PASS b=O(1) => N^{O(log b)} poly
+PASS b=exp(sqrt logN): N^{log b} quasipoly-scale
+PASS distinct sizes mu=1
+PASS one-sided b=2 hard encoding preserved
+PASS s,m>=N^alpha feasible only alpha<=1/2
+PASS h=g=N^0.25 infeasible large N
+PASS h=g=N^0.3 infeasible large N
+PASS E8 c<=240 blocks roles bounded by roots
+adversarial 26/26 PASS

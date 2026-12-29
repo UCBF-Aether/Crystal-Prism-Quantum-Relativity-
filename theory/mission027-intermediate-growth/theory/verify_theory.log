@@ -1,0 +1,21 @@
+PASS c=O(1) poly
+PASS c=logN/loglogN poly boundary
+PASS c=polylog quasipoly
+PASS c=N^alpha hard regime padding
+PASS c=N^o(1) subexp algorithm
+PASS m=O(logN) poly
+PASS m=polylog quasipoly
+PASS m=N^alpha hard
+PASS b=O(1) poly classical
+PASS b=polylog quasipoly via Luks/Babai
+PASS b=N^alpha hard padding
+PASS cb>=N
+PASS N<=h b(b+1)/2
+PASS ms<=N alpha<=1/2
+PASS tractability uniform eventually
+PASS hardness polynomially dense constructible subsequence
+PASS sparse subsequence infinitely-often only
+PASS limsup governs worst case
+PASS E6/E7/E8 fixed rank poly in k
+PASS split decision not settled by conjugacy hardness
+theory verifier 20/20 PASS

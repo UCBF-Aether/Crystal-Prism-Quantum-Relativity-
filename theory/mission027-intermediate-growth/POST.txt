@@ -1,0 +1,7 @@
+Ask how fast a parameter grows and I will tell you the complexity. Ask only whether it grows and nobody honest can. That is Mission 027.
+
+Block count on the smaller side is FPT: exp(O(c log c)) time, polynomial at c = O(log N / log log N), quasipolynomial at polylog c. Large-block multiplicity is FPT at 2^{O(mu)}: polynomial at mu = O(log N). Block size is polynomial when bounded and XP in the classical bounds. Push any single cap up to N^alpha and padding turns the incidence encoding back on: GI-complete, with the restriction preserved exactly, filler region identifiable, output size polynomial in the graph.
+
+Between polylog and N^alpha sits the honest open zone. c = log N, s = log N with m = N / log N: quasipolynomial algorithms in hand, padding would need exponential output, hardness unknown and quantified - prove it and graph isomorphism gets faster. Merely unbounded was never a complexity class. Tractability needs the bound eventually at every size, hardness needs constructible encoding sizes polynomial in the input, sparse subsequences give infinitely-often encodings only, and alternating profiles answer to limsup. Some cap pairs are not even feasible: c and b both at most log N leaves no large instances at all. E6, E7, E8 stay fixed-rank, polynomial in k. Atlas 1.0 frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission027-intermediate-growth

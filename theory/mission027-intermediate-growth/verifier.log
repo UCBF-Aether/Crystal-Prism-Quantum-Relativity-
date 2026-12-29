@@ -1,0 +1,15 @@
+PASS contingency canonical = brute conjugacy (1800 pairs)
+PASS incidence encoding iso-equivalence (176 graph pairs)
+PASS huge padding block intersection = P unique max
+PASS dummy size-2 blocks intersection 2 > encoded max 1
+PASS feasibility c*b>=N, N<=h*b(b+1)/2 (2000 profiles)
+PASS region s=3 m=100 ms=300
+PASS region s=10 m=10 ms=100
+PASS region s=100 m=3 ms=300
+PASS region s=2 m=50 ms=100
+PASS adjacency+matching parallels degree exactly 2v-2
+PASS |W(E6)|=51840
+PASS |W(E7)|=2903040
+PASS |W(E8)|=696729600
+PASS E8 roots 240, c,b,m bounded by type
+independent verifier 14/14 PASS

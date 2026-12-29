@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "v": 8,
+   "alpha": 0.5,
+   "N": 4096,
+   "cap_N_alpha": 64.0,
+   "cmin_encoding": 9,
+   "padding": 4068,
+   "poly_in_v": true
+  },
+  {
+   "v": 8,
+   "alpha": 0.25,
+   "N": 16777216,
+   "cap_N_alpha": 64.0,
+   "cmin_encoding": 9,
+   "padding": 16777188,
+   "poly_in_v": true
+  },
+  {
+   "v": 16,
+   "alpha": 0.5,
+   "N": 65536,
+   "cap_N_alpha": 256.0,
+   "cmin_encoding": 17,
+   "padding": 65416,
+   "poly_in_v": true
+  },
+  {
+   "v": 16,
+   "alpha": 0.25,
+   "N": 4294967296,
+   "cap_N_alpha": 256.0,
+   "cmin_encoding": 17,
+   "padding": 4294967176,
+   "poly_in_v": true
+  },
+  {
+   "v": 32,
+   "alpha": 0.5,
+   "N": 1048576,
+   "cap_N_alpha": 1024.0,
+   "cmin_encoding": 33,
+   "padding": 1048080,
+   "poly_in_v": true
+  },
+  {
+   "v": 32,
+   "alpha": 0.25,
+   "N": 1099511627776,
+   "cap_N_alpha": 1024.0,
+   "cmin_encoding": 33,
+   "padding": 1099511627280,
+   "poly_in_v": true
+  },
+  {
+   "v": 64,
+   "alpha": 0.5,
+   "N": 16777216,
+   "cap_N_alpha": 4096.0,
+   "cmin_encoding": 65,
+   "padding": 16775200,
+   "poly_in_v": true
+  },
+  {
+   "v": 64,
+   "alpha": 0.25,
+   "N": 281474976710656,
+   "cap_N_alpha": 4096.0,
+   "cmin_encoding": 65,
+   "padding": 281474976708640,
+   "poly_in_v": true
+  },
+  {
+   "cap": "logN",
+   "f(1e12)": 27.63
+  },
+  {
+   "cap": "logN^2",
+   "f(1e12)": 763.47
+  },
+  {
+   "cap": "sqrtN",
+   "f(1e12)": 1000000.0
+  }
+ ],
+ "note": "corroboration only; theorems in PAPER.md"
+}
