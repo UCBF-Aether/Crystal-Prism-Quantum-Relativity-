@@ -1,0 +1,14 @@
+PASS region isolation sizes
+PASS region isolation preserves nonconjugacy
+PASS selected blocks unique size 2? rest sizes 1,3,4 distinct from 2
+PASS region isolation preserves conjugacy
+PASS A rank n+1-c
+PASS D-block partition rank sum sizes
+PASS D Levi block rank size-1
+PASS regular c=b=20
+PASS distinct c=40 b=40 comparable
+PASS regular large multiplicity
+PASS distinct large multiplicity 1
+PASS incidence c1=5 c2=m b2=2
+PASS incidence total coordinates 2m
+13/13 PASS

@@ -1,0 +1,19 @@
+PASS bounded c one side poly
+PASS bounded b both poly
+PASS one-sided b=2 hard
+PASS one-sided b=1 poly
+PASS both b infinite hard
+PASS bounded c and hard b still poly
+PASS regular s=20,m=20 hard profile
+PASS distinct sizes poly profile
+PASS many pairs poly profile
+PASS one huge block poly profile
+PASS many medium blocks hard profile
+PASS full vs singletons
+PASS singletons vs full
+PASS role order matters
+PASS maximal-rank D cycle pair nonconjugate
+PASS cycle pair same profile
+PASS finite type support bounded
+PASS regular pattern support s^2
+18/18 PASS

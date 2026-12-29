@@ -1,0 +1,11 @@
+PASS W(D4) order 192
+PASS D4 irreducible count 47
+PASS root sets distinct
+PASS D2+Levi parity split
+PASS D2+Levi same parity conjugate
+PASS bounded-c canonical = brute orbit partition
+PASS regular encoding contingency=adjacency
+PASS regular encoding block sizes
+PASS D-block partition rank n
+PASS A maximal rank c<=2
+10/10 PASS

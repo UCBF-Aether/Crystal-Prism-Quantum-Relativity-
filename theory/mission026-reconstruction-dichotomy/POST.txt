@@ -1,0 +1,7 @@
+Two subsystems contain graph isomorphism. Mission 026 found exactly where it hides: many interchangeable large blocks.
+
+Bound the number of blocks on one side and reconstruction is polynomial, by a contingency-matrix canonical form. Bound block size on both sides and it is polynomial by bounded-degree canonization. But bound block size on one side only and nothing is tamed, because edge blocks of size exactly two are the hard encoding itself. Same Dynkin type in both roles splits by profile: a size class with size and multiplicity both unbounded encodes regular bipartite graph isomorphism, while distinct component sizes are labeled by size and reconstruct in polynomial time. Irreducible pairs and maximal proper pairs collapse to explicit polynomial decisions, parity term included. Maximal rank collapses in A_n and does not collapse in D_n, where every D-block partition is already maximal rank, with a same-type nonconjugate pair in D12 to prove the boundary is real.
+
+The threshold moves exactly when interchangeable large blocks are removed. Split decision at k=2 stays open, and GI in P stays unresolved and unclaimed. Atlas 1.0 frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission026-reconstruction-dichotomy

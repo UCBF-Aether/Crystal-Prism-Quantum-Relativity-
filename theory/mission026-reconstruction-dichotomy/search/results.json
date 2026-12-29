@@ -1,0 +1,95 @@
+{
+ "A_bounded_c_n2": {
+  "orbits": 4,
+  "pairs": 4
+ },
+ "A_bounded_c_n3": {
+  "orbits": 10,
+  "pairs": 25
+ },
+ "A_bounded_c_n4": {
+  "orbits": 33,
+  "pairs": 225
+ },
+ "A_bounded_c_n5": {
+  "orbits": 91,
+  "pairs": 2704
+ },
+ "A_bounded_c_n6": {
+  "orbits": 227,
+  "pairs": 800
+ },
+ "A_distinct_sizes_n10": {
+  "orbits": 146,
+  "pairs": 300
+ },
+ "A_distinct_sizes_n6": {
+  "orbits": 12,
+  "pairs": 300
+ },
+ "A_distinct_sizes_n9": {
+  "orbits": 36,
+  "pairs": 300
+ },
+ "A_irreducible_n3": {
+  "orbits": 5,
+  "pairs": 16
+ },
+ "A_irreducible_n4": {
+  "orbits": 14,
+  "pairs": 121
+ },
+ "A_irreducible_n5": {
+  "orbits": 29,
+  "pairs": 676
+ },
+ "A_irreducible_n6": {
+  "orbits": 51,
+  "pairs": 3000
+ },
+ "A_irreducible_n7": {
+  "orbits": 80,
+  "pairs": 3000
+ },
+ "A_irreducible_n8": {
+  "orbits": 114,
+  "pairs": 3000
+ },
+ "D_irreducible_n4": {
+  "algorithm_checks": 9865,
+  "orbits_found": 88,
+  "pairs": 2209,
+  "subsystems": 47
+ },
+ "D_irreducible_n5": {
+  "algorithm_checks": 39624,
+  "orbits_found": 140,
+  "pairs": 20164,
+  "subsystems": 142
+ },
+ "D_irreducible_n6": {
+  "algorithm_checks": 65756,
+  "orbits_found": 253,
+  "pairs": 2000,
+  "subsystems": 415
+ },
+ "D_maximal_rank_cycle_pair": {
+  "block_size": 2,
+  "blocks_each_role": 6,
+  "conjugate": false,
+  "coordinates": 12,
+  "type_each_role": "(A1+A1)^6 D-block partition, rank 12"
+ },
+ "regular_bipartite_m5_s2": {
+  "classes": 2,
+  "graphs": 40
+ },
+ "regular_bipartite_m6_s3": {
+  "classes": 6,
+  "graphs": 40
+ },
+ "regular_bipartite_m7_s3": {
+  "classes": 11,
+  "graphs": 40
+ }
+}

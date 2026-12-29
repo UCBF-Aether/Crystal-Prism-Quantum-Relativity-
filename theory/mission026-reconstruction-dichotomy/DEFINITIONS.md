@@ -1,0 +1,2 @@
+# Definitions
+c = block count incl singletons/unused. b = max block size. m_{kind,s} = multiplicity of blocks of given kind (D-block/signed-Levi in D_n; Levi in A_n) and support size s. Irreducible = one support block. Maximal proper = maximal by inclusion among proper closed subsystems. Maximal rank = rank r or r-1. Profile class = class defined by type/block (kind,size) multiset. Cap class = class defined by caps on c1,c2,b1,b2.
