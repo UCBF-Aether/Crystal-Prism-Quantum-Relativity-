@@ -1,0 +1,20 @@
+PASS D4 split A3 pair distinct W-orbits
+PASS D4 A3 orbit size 4 (eps product invariant)
+PASS D2-block filler absorbs parity: conjugate in D6
+PASS unused coordinate absorbs parity: conjugate in D5
+PASS odd Levi filler absorbs parity: conjugate in D7
+PASS even Levi filler chirality-safe: non-conjugate in D6
+PASS even Levi filler eps=(+,-) chirality-safe
+PASS incidence c_min >= v-1 (connected, +filler)
+PASS incidence b_max >= Delta
+PASS 4-regular v=9: mu_3 = v
+PASS 4-regular v=12: mu_3 = v
+PASS 4-regular v=15: mu_3 = v
+PASS local types C_6+C_6 = C_12 at r=1
+PASS local types C_8+C_8 = C_16 at r=2
+PASS local types C_10+C_10 = C_20 at r=3
+PASS size-2 filler intersection 2 unique max
+PASS encoding intersections <=1
+PASS exponent order v=1e6: logv*loglogv < (logv)^2
+PASS exponent order v=1e12: logv*loglogv < (logv)^2
+19/19 PASS

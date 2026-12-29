@@ -1,0 +1,33 @@
+PASS poly output deg2 cap t=1: (deg log v)^t << v-1
+PASS poly output deg5 cap t=1: (deg log v)^t << v-1
+PASS poly output deg10 cap t=1: (deg log v)^t << v-1
+PASS poly output deg2 cap t=2: (deg log v)^t << v-1
+PASS poly output deg5 cap t=2: (deg log v)^t << v-1
+PASS poly output deg10 cap t=2: (deg log v)^t << v-1
+PASS poly output deg2 cap t=3: (deg log v)^t << v-1
+PASS poly output deg5 cap t=3: (deg log v)^t << v-1
+PASS poly output deg10 cap t=3: (deg log v)^t << v-1
+PASS quasipoly output t=1: c_min=v+1 <= (logN)^t=v+2
+PASS multiplicity output t=1: v^2 <= (logN)^t
+PASS quasipoly output t=2: c_min=v+1 <= (logN)^t=v+2
+PASS multiplicity output t=2: v^2 <= (logN)^t
+PASS quasipoly output t=3: c_min=v+1 <= (logN)^t=v+2
+PASS multiplicity output t=3: v^2 <= (logN)^t
+PASS distinct filler cost N0=10 h=3
+PASS distinct filler cost N0=100 h=7
+PASS distinct filler cost N0=5 h=1
+PASS constant flip parity size 1 = 1
+PASS constant flip parity size 2 = 0
+PASS constant flip parity size 3 = 1
+PASS constant flip parity size 4 = 0
+PASS constant flip parity size 5 = 1
+PASS constant flip parity size 6 = 0
+PASS constant flip parity size 7 = 1
+PASS constant flip parity size 8 = 0
+PASS mu_T nonincreasing
+PASS log b_max t=1 proportional loglogN
+PASS log b_max t=2 proportional loglogN
+PASS log b_max t=5 proportional loglogN
+PASS C6+C6 vs C12 component count 2 vs 1
+PASS d<=B: mu_B from vertex blocks = 0
+32/32 PASS

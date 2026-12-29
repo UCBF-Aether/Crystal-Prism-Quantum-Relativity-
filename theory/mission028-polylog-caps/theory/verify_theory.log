@@ -1,0 +1,22 @@
+PASS x=50 poly < xlogx
+PASS x=50 xlogx < x^2 (beats HJ)
+PASS x=50 x^2 < x^2 logx (no improvement)
+PASS x=200 poly < xlogx
+PASS x=200 xlogx < x^2 (beats HJ)
+PASS x=200 x^2 < x^2 logx (no improvement)
+PASS x=1000 poly < xlogx
+PASS x=1000 xlogx < x^2 (beats HJ)
+PASS x=1000 x^2 < x^2 logx (no improvement)
+PASS t=1 c_min fits quasipoly output
+PASS t=1 b_max fits
+PASS t=1 mu fits
+PASS t=2 c_min fits quasipoly output
+PASS t=2 b_max fits
+PASS t=2 mu fits
+PASS t=3 c_min fits quasipoly output
+PASS t=3 b_max fits
+PASS t=3 mu fits
+PASS t=4 c_min fits quasipoly output
+PASS t=4 b_max fits
+PASS t=4 mu fits
+21/21 PASS

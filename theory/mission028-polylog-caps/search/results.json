@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "v": 50,
+   "e": 143,
+   "c_min": 51,
+   "Delta": 11,
+   "cap_log2_Npoly": 137.7
+  },
+  {
+   "v": 100,
+   "e": 290,
+   "c_min": 101,
+   "Delta": 15,
+   "cap_log2_Npoly": 190.9
+  },
+  {
+   "v": 200,
+   "e": 596,
+   "c_min": 201,
+   "Delta": 14,
+   "cap_log2_Npoly": 252.6
+  },
+  {
+   "v": 500,
+   "e": 1493,
+   "c_min": 501,
+   "Delta": 17,
+   "cap_log2_Npoly": 347.6
+  },
+  {
+   "v": 1000,
+   "e": 2994,
+   "c_min": 1001,
+   "Delta": 17,
+   "cap_log2_Npoly": 429.5
+  }
+ ],
+ "note": "c_min>=v-1 always; polylog cap at N=v^3 is (3 log v)^2 << v for large v"
+}

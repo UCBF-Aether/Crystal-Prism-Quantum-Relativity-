@@ -1,0 +1,7 @@
+Mission 028 attacked the polylogarithmic caps head-on, and the answer is an obstruction with a price tag.
+
+No local encoding fits. The incidence encoding that carried every hardness proof so far has c_min at least v-1 on a connected graph, so squeezing it under a (log N)^t cap forces output size exp(v^{1/t}) — padding was never the bottleneck, the encoding itself is. Local type-class encodings fail differently: they cannot tell C_{2L}+C_{2L} from C_{4L}. A polynomial-size reduction into the polylog zone would have to be genuinely nonlocal, and here is the price: hardness at b_max <= (log N)^t for any fixed t, or c_min <= log N, would give graph isomorphism in v^{O(log log v)}, beating the best cited exponent; hardness at mu_B = O(log N) would put GI in P outright. With quasipolynomial output the same caps are GI-hard, so reduction size is the entire gap.
+
+The audit mattered too. The mu_B algorithm is FPT only at fixed B — uniformly the exponent of N depends on B. Block size is XP, not FPT, under classical bounds. And padding can silently kill chirality: a D-block filler, an unused coordinate, or an odd Levi block absorbs flip parity and merges split pairs, verified exactly in D4-D7. Even-size Levi filler with identical signs in both roles is chirality-safe. Atlas 1.0 frozen, DOI 10.5281/zenodo.25718183.
+
+Engine: https://github.com/UCBF-Aether/Crystal-Prism-Quantum-Relativity-/tree/main/theory/mission028-polylog-caps
